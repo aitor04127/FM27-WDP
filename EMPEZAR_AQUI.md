@@ -48,3 +48,6 @@ Usar el HEAD del repositorio y las últimas entradas de SEGUIMIENTO.md. Alcance:
 
 ## Última continuación
 El contrato anual de escritura y antiduplicados de laboratorio está en `documentacion/TRANSACCION_ANUAL.md`. No es una integración real del escritor ni una distribución instalable. Usar el HEAD y no repetir los ensayos históricos.
+
+## Menú candidato reversible
+Ver `documentacion/INSTALACION_MENU_BETA.md`. `INSTALAR_MENU_BETA.cmd` compila y, solo con autorización expresa, instala exclusivamente el menú candidato de solo lectura. `RESTAURAR_MENU_BETA.cmd` revierte la DLL sin sustituir el registro. No habilita el escritor ni convierte el proyecto en beta de producción.
