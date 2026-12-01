@@ -1,0 +1,366 @@
+{
+  "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6": [
+    {
+      "nation_code": 755,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 757,
+      "sex": "MALE",
+      "division_label": "Profvoetbal 1A",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 761,
+      "sex": "MALE",
+      "division_label": "HNL",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 765,
+      "sex": "MALE",
+      "division_label": "EFL Championship",
+      "raw_values": [
+        1,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 765,
+      "sex": "FEMALE",
+      "division_label": "WSL",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 769,
+      "sex": "MALE",
+      "division_label": "Ligue 1",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 769,
+      "sex": "FEMALE",
+      "division_label": "Première Ligue",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 771,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 771,
+      "sex": "FEMALE",
+      "division_label": "Frauen-Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 776,
+      "sex": "MALE",
+      "division_label": "Serie A",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 776,
+      "sex": "FEMALE",
+      "division_label": "Serie A Women",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 784,
+      "sex": "MALE",
+      "division_label": "Eredivisie",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 788,
+      "sex": "MALE",
+      "division_label": "Liga Portugal",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 796,
+      "sex": "MALE",
+      "division_label": "Segunda Federación",
+      "raw_values": [
+        3,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 796,
+      "sex": "FEMALE",
+      "division_label": "Liga F",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 799,
+      "sex": "MALE",
+      "division_label": "Süper Lig",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1649,
+      "sex": "MALE",
+      "division_label": "Liga Profesional",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1651,
+      "sex": "MALE",
+      "division_label": "Brasileirão",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    }
+  ],
+  "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6": [
+    {
+      "nation_code": 755,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 757,
+      "sex": "MALE",
+      "division_label": "Profvoetbal 1A",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 761,
+      "sex": "MALE",
+      "division_label": "HNL",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 765,
+      "sex": "MALE",
+      "division_label": "EFL Championship",
+      "raw_values": [
+        1,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 765,
+      "sex": "FEMALE",
+      "division_label": "WSL",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 769,
+      "sex": "MALE",
+      "division_label": "Ligue 1",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 769,
+      "sex": "FEMALE",
+      "division_label": "Première Ligue",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 771,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 771,
+      "sex": "FEMALE",
+      "division_label": "Frauen-Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 776,
+      "sex": "MALE",
+      "division_label": "Serie A",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 776,
+      "sex": "FEMALE",
+      "division_label": "Serie A Women",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 784,
+      "sex": "MALE",
+      "division_label": "Eredivisie",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 788,
+      "sex": "MALE",
+      "division_label": "Liga Portugal",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 796,
+      "sex": "MALE",
+      "division_label": "Segunda Federación",
+      "raw_values": [
+        3,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 796,
+      "sex": "FEMALE",
+      "division_label": "Liga F",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 799,
+      "sex": "MALE",
+      "division_label": "Süper Lig",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1649,
+      "sex": "MALE",
+      "division_label": "Liga Profesional",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1651,
+      "sex": "MALE",
+      "division_label": "Brasileirão",
+      "raw_values": [
+        0,
+        0
+      ],
+      "playable_mode": "UNKNOWN"
+    }
+  ]
+}

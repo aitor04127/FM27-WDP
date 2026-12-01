@@ -41,7 +41,14 @@ class Worker:
             chosen=choose_baseline(reg,dict(state,count=state['count']),files)
             if chosen is None:return blocked('WAITING_REGISTERED_BASELINE')
             base,baseline=chosen;selection=self.root/'alcance_confirmado.json'
-            if not selection.is_file():return blocked('WAITING_MANUAL_SCOPE')
+            if not selection.is_file():
+                pending = blocked('WAITING_MANUAL_SCOPE')
+                try:
+                    from alcance_resumen import read_summary
+                    pending['league_settings'] = read_summary(current)
+                except (ImportError, OSError, ValueError, RuntimeError) as error:
+                    pending['league_settings_error'] = str(error)
+                return pending
             selection_hash=hashlib.sha256(selection.read_bytes()).hexdigest()
             try:
                 s=json.loads(selection.read_text(encoding='utf-8-sig'));e=s['extraction']
