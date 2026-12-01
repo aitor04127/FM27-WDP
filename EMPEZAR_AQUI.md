@@ -1,3 +1,9 @@
+# Continuación actual: observador diagnóstico de guardados
+
+Leer `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. 759 pruebas Python, 17 Rust previas. Metadatos de siete DLL analizados sin ejecutarlas. Solo una nueva prueba opt-in de eventos en Windows; no ejecutar escritor, no avanzar fecha ni sobrescribir guardados. Las DLL de FM no se distribuyen.
+
+---
+
 # Continuación actual: evidencia de identidad API de Windows
 
 Leer `documentacion/IDENTIDAD_API_WINDOWS.md`. Actualizador eaece85 validado en Austria; informe API y auditoría de siete guardados conservados. No reinstalar ni repetir pruebas. Siguiente paso: inspección estática de bibliotecas interop generadas, sin ejecutar sus métodos. No hay identidad nativa verificada ni autorización de escritura.

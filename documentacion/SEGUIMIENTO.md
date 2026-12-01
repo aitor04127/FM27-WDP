@@ -124,3 +124,7 @@ Se vincula el resultado verificado a su carrera/año mediante el alta explícita
 ## Alcance robusto y diagnóstico de API de identidad (base 956da4d)
 
 750 pruebas Python (25 nuevas), perfiles y calendarios contrastados; lectura A/B/C sin alterar las partidas. Actualización reversible acumulada lista para compilar en Windows y obtener metadatos de API, sin escritor. Ver `ALCANCE_ROBUSTO_IDENTIDAD_API.md`. No se acredita identidad nativa, alcance automático ni producción.
+
+
+## Observación de eventos de guardado
+Ver `OBSERVADOR_GUARDADOS_1_0.md`. 759 pruebas Python; se conserva el bloqueo de producción. Pendiente prueba única en Windows de carga A, guardar como copia nueva y carga B.

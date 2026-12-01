@@ -37,7 +37,7 @@ def main():
     payload=stage_sources(out)
     with tempfile.TemporaryDirectory(prefix='wdp-ui-build-') as td:
         build=Path(td)
-        for n in ('Menu.cs','History.cs','Menu.csproj'):shutil.copy2(CS/n,build/n)
+        for n in ('Menu.cs','History.cs','SaveTrace.cs','Menu.csproj'):shutil.copy2(CS/n,build/n)
         with (out/'build.log').open('x',encoding='utf-8') as log:
             r=subprocess.run(['dotnet','build',str(build/'Menu.csproj'),'-c','Release',f'-p:GameDir={game}'],stdout=log,stderr=subprocess.STDOUT,timeout=600)
         if r.returncode:raise ValueError('Compilacion fallida; ver build.log. Instalacion intacta.')

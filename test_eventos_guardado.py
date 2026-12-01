@@ -1,0 +1,36 @@
+import json,unittest
+from pathlib import Path
+from analizar_eventos_guardado import analyze,name_hash,FLAGS
+ROOT=Path(__file__).parent
+class Observer(unittest.TestCase):
+    expected=[('LOAD','WDP_MODO_A.fm'),('SAVE','WDP_DIAG_EVENTOS_A.fm'),('LOAD','WDP_MODO_B.fm')]
+    def events(self):
+        rows=[]
+        def add(kind,detail):rows.append(dict(schema=1,run='a'*32,pid=42,seq=len(rows)+1,utc=10+len(rows),kind=kind,detail=detail,**FLAGS))
+        add('OBSERVER_ATTACHED',{'hooks':4})
+        for op,n in self.expected:
+            add(op+'_REQUEST',{'status':'RECORD_OBSERVED','fields':[{'value':{'evidence':{'kind':'fm_name_hash','sha256':name_hash(n)}}}]})
+            add(op+'_COMPLETED_EVENT',{'id':10 if op=='LOAD' else 15})
+        return rows
+    def test_exact(self):
+        r=analyze(self.events(),self.expected);self.assertEqual(r['status'],'EXPECTED_EVENT_SEQUENCE_OBSERVED');self.assertFalse(r['native_save_identity_verified']);self.assertFalse(r['write_authorized'])
+    def test_missing_completion(self):self.assertEqual(analyze(self.events()[:-1],self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_wrong_name(self):
+        rows=self.events();rows[1]['detail']['fields'][0]['value']['evidence']['sha256']='f'*64;self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_wrong_event_id(self):
+        rows=self.events();rows[2]['detail']['id']=15;self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_reject_approval(self):
+        rows=self.events();rows[1]['write_authorized']=True
+        with self.assertRaises(ValueError):analyze(rows,self.expected)
+    def test_reject_gap(self):
+        rows=self.events();rows[2]['seq']=5
+        with self.assertRaises(ValueError):analyze(rows,self.expected)
+    def test_reject_pid(self):
+        rows=self.events();rows[2]['pid']=43
+        with self.assertRaises(ValueError):analyze(rows,self.expected)
+    def test_blocked(self):
+        rows=self.events()[:1];rows[0]['kind']='OBSERVER_BLOCKED';self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVER_BLOCKED')
+    def test_pins_match_evidence(self):
+        x=json.loads((ROOT/'evidencia/interop_identidad_estatica.json').read_text());source=(ROOT/'codigo/menu_1_0/SaveTrace.cs').read_text();self.assertEqual(x['events'],{'EventFmxLoadGame':8,'EventFmxLoadedSaveGame':10,'EventFmxSaveGame':14,'EventFmxSaveGameCompleted':15})
+        for n,v in x['assemblies'].items():self.assertIn(f'("{n}","{v["sha256"]}")',source)
+        self.assertIn('if(!File.Exists(marker))return;',source);self.assertNotIn('SendEvent(',source)

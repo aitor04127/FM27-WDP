@@ -1,0 +1,132 @@
+{
+  "schema": 1,
+  "kind": "STATIC_METADATA_ONLY",
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0,
+  "assemblies": {
+    "FM.UI.dll": {
+      "sha256": "f36d0fc718ed3bbfacb65b567fd6ddeb8b36be9c56f7c12c1d53b5369fb6250b",
+      "type_count": 2741,
+      "methods": [
+        {
+          "type": "FM.UI.SaveGameEvent",
+          "name": "get_SaveGameRecord",
+          "flags": 2182,
+          "sig": "20001281d9"
+        },
+        {
+          "type": "FM.UI.SaveGameEvent",
+          "name": "get_IsSaveAs",
+          "flags": 2182,
+          "sig": "200002"
+        },
+        {
+          "type": "FM.UI.LoadGameHandlerModule",
+          "name": "StartLoadingSave",
+          "flags": 134,
+          "sig": "2001011281d9"
+        },
+        {
+          "type": "FM.UI.SaveGameHandlerModule",
+          "name": "SaveGameCallback",
+          "flags": 134,
+          "sig": "2001011297ac"
+        },
+        {
+          "type": "FM.UI.SaveGameHandlerModule",
+          "name": "DoSaveGame",
+          "flags": 150,
+          "sig": "0001011281d9"
+        },
+        {
+          "type": "FM.UI.SaveGameHandlerModule",
+          "name": "_Init_b__10_0",
+          "flags": 134,
+          "sig": "200101128139"
+        },
+        {
+          "type": "FM.UI.LoadGameHandlerModule+__c__DisplayClass28_0",
+          "name": "_Init_b__4",
+          "flags": 134,
+          "sig": "200101128139"
+        }
+      ]
+    },
+    "SI.Core.dll": {
+      "sha256": "4e65a83278e805d28d44c67ea2f65bcafc6aae0d3dcfb099ca0580f22133211e",
+      "type_count": 630,
+      "methods": [
+        {
+          "type": "SI.Core.TypedValue",
+          "name": "get_DataType",
+          "flags": 2502,
+          "sig": "20001279"
+        },
+        {
+          "type": "SI.Core.TypedValue",
+          "name": "AsString",
+          "flags": 454,
+          "sig": "20000e"
+        },
+        {
+          "type": "SI.Core.TypedValue",
+          "name": "Get",
+          "flags": 454,
+          "sig": "2000123d"
+        },
+        {
+          "type": "SI.Core.TypedValue",
+          "name": "Get",
+          "flags": 454,
+          "sig": "3001001e00"
+        }
+      ]
+    },
+    "SI.Interop.dll": {
+      "sha256": "5a7aaf90e90c37bd6cb417098b42b131df5c31ffc37ee908711779cb42f644c6",
+      "type_count": 9,
+      "methods": [
+        {
+          "type": "SI.Interop.EventFromPlugin",
+          "name": "get_ID",
+          "flags": 2182,
+          "sig": "200009"
+        },
+        {
+          "type": "SI.Interop.EventFromPlugin",
+          "name": "get_Value",
+          "flags": 2182,
+          "sig": "20001205"
+        }
+      ]
+    },
+    "SI.Bindable.dll": {
+      "sha256": "ed588014aec3c0316697d32d9b5ac1cba33a1aecab83621ae8572eac53c7bb7a",
+      "type_count": 1208,
+      "methods": []
+    },
+    "SI.Bindable.Reference.Core.dll": {
+      "sha256": "6d3326ded810193e60e74b3a01975881cef4e27b8d0eaf4ca1a9288a3c5dd48b",
+      "type_count": 25,
+      "methods": []
+    },
+    "FM.GamePlugin.dll": {
+      "sha256": "ec17bc1233bbfb326ea58e7e69747d4da9083a8b338a8fb46279c7f654084ffa",
+      "type_count": 140,
+      "methods": []
+    },
+    "FM.GameSimulation.dll": {
+      "sha256": "7d6763b9f9a0772b245ff4b35ddbec6e94cabd37f8f43b999a92281d0550d3b1",
+      "type_count": 21,
+      "methods": []
+    }
+  },
+  "events": {
+    "EventFmxLoadGame": 8,
+    "EventFmxLoadedSaveGame": 10,
+    "EventFmxSaveGame": 14,
+    "EventFmxSaveGameCompleted": 15
+  }
+}

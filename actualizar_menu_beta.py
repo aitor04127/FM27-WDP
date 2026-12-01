@@ -181,7 +181,8 @@ def _restore_locked(game,closed):
 
 def main():
     import importlib.util
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--game',type=Path,default=stage.DEFAULT);p.add_argument('--restore',action='store_true');a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--game',type=Path,default=stage.DEFAULT);p.add_argument('--restore',action='store_true');p.add_argument('--observe-save-events',action='store_true');a=p.parse_args()
+    require(not (a.restore and a.observe_save_events),'Opciones incompatibles')
     require(os.name=='nt','Solo Windows');game=plain(a.game.absolute());plugin,_,_=paths(game)
     spec=importlib.util.spec_from_file_location('legacy',stage.ROOT/'codigo/base_0949/instalar.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.require_closed()
     if a.restore:
@@ -196,6 +197,14 @@ def main():
         old.verify_stage(folder,with_native=True)
         if input('Escribe ACTUALIZAR MENU para instalar menu y preflight de solo lectura: ').strip()!='ACTUALIZAR MENU':return 0
         result=upgrade(game,folder,m.require_closed)
+        if a.observe_save_events:
+            m.require_closed()
+            marker=plain(plugin/'wdp_observar_guardados.flag')
+            text='DIAGNOSTIC_ONLY:'+stage.sha(plain(plugin/DLL))+'\n'
+            with tempfile.TemporaryDirectory(prefix='wdp_observer_opt_in_') as td:
+                src=Path(td)/'marker';src.write_text(text,encoding='utf-8')
+                old.atomic_copy(src,marker)
+            result['save_event_observer_opt_in']=True
     print(json.dumps(result,indent=2));return 0
 if __name__=='__main__':
     try:raise SystemExit(main())

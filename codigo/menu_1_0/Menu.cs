@@ -283,7 +283,7 @@ namespace WorldwideDynamicPotentialMenu {
             if(!fresh){long age=Now()-s.GetProperty("observed_utc").GetInt64();b.Insert(0,Diagnostic(code)+" · "+age+" s\nDatos anteriores, no confirmados ahora.\n");}
             details.text=b.ToString().TrimEnd();toggle.text=!fresh?"Preferencia en espera":enabled?"Desactivar preferencia":"Activar preferencia";
         }
-        public void Update(){if(DateTime.UtcNow<next)return;next=DateTime.UtcNow.AddSeconds(3);try{Session();StartWorker();CaptureIdentityMetadata();Attach();Refresh();}catch(Exception e){LogError(e);if(toggle!=null)toggle.SetEnabled(false);}}
+        public void Update(){if(DateTime.UtcNow<next)return;next=DateTime.UtcNow.AddSeconds(3);try{SaveTrace.TryInstall(Folder);Session();StartWorker();CaptureIdentityMetadata();Attach();Refresh();}catch(Exception e){LogError(e);if(toggle!=null)toggle.SetEnabled(false);}}
         public void OnDestroy(){try{File.Delete(P("menu_sesion.json"));if(worker!=null&&!worker.HasExited)worker.Kill(true);}catch{}}
         private static List<VisualElement> CollectRoots(StringBuilder sb)
         {
