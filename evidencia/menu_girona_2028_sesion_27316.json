@@ -1,0 +1,75 @@
+{
+  "source": "menu_estado.json y wdp_0978_etapas.log instalados",
+  "direct_probe": "WinError 5 al consultar el proceso desde Work",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "date": 20280621,
+  "evaluated": 3567,
+  "crosschecked": 3567,
+  "metrics": {
+    "delta_ca": {
+      "distribution": {
+        "up": 0,
+        "same": 3567,
+        "down": 0
+      },
+      "net": 0,
+      "mean": 0.0
+    },
+    "delta_pa": {
+      "distribution": {
+        "up": 163,
+        "same": 3359,
+        "down": 45
+      },
+      "net": 410,
+      "mean": 0.11494
+    }
+  },
+  "write_authorized": false,
+  "completed_cycles": [
+    {
+      "start_utc": 1796142039,
+      "end_utc": 1796142135,
+      "cycle_seconds": 96,
+      "engine_seconds": 61,
+      "gates": [
+        "REGISTERED_POPULATION_CANDIDATE",
+        "REGISTERED_POPULATION_CANDIDATE",
+        "REGISTERED_POPULATION_CANDIDATE"
+      ],
+      "live_read_counts": [
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327
+      ]
+    },
+    {
+      "start_utc": 1796142195,
+      "end_utc": 1796142217,
+      "cycle_seconds": 22,
+      "engine_seconds": 1,
+      "gates": [
+        "REGISTERED_POPULATION_CANDIDATE",
+        "REGISTERED_POPULATION_CANDIDATE",
+        "REGISTERED_POPULATION_CANDIDATE"
+      ],
+      "live_read_counts": [
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327,
+        64327
+      ]
+    }
+  ]
+}

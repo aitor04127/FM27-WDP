@@ -20,3 +20,7 @@ Se corrigió una prueba de empaquetado que dejaba conexiones SQLite abiertas en 
 ## Pendiente
 
 El fallo intermitente no apareció en el motor offline. El registro histórico contiene un TypeError truncado, otra salida sin stderr visible y un ciclo STATE_OR_FILES_CHANGED. No hay un par de capturas simultáneas a esos eventos para reconstruirlos. Para continuar, comparar lecturas autorizadas de la misma sesión de Girona en pausa con el lector existente, sin instalar la copia de desarrollo. Después contrastar la caché del menú y conservar el traceback si vuelve a fallar. El cierre oficial de competiciones y la identidad de carreras nuevas siguen sin verificar.
+
+## Sesión en pausa de Girona 2028
+
+El menú instalado publicó 3567 evaluados y contrastados con lectura en vivo, 163 subidas, 45 bajadas, 3359 neutros y +410 PA propuesto. Los dos primeros ciclos completos registrados tardaron 96 s y 22 s, incluidos 61 s y 1 s respectivamente dentro del motor. El estado, la sesión y el checkpoint coincidían. Los controles de estabilidad del menú aceptaron sus lecturas consecutivas. Work recibió WinError 5 al consultar directamente el proceso, por lo que la evidencia procede del menú instalado. No se reprodujeron los fallos históricos en esos dos ciclos. Resumen verificable en evidencia/menu_girona_2028_sesion_27316.json.
