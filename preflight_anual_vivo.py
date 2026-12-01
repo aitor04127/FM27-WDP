@@ -47,7 +47,7 @@ def check_native(receipt,plan):
         all(receipt.get(k) is False for k in ('native_save_identity_verified','permanent_write_authorized','write_authorized')),
         'Recibo nativo no coincide con el plan')
 
-def run(report):
+def run(report, consumer=None):
     require(os.name=='nt','Este ensayo en vivo requiere Windows.')
     require((MENU/'puente_preflight_anual.py').is_file() and (MOTOR/'integrado_0969.py').is_file(),
             'Coloca los dos archivos del lanzador en la raiz del proyecto 490ecea ya compilado.')
@@ -119,7 +119,9 @@ def run(report):
         final=probe(exe,pid);guard()
         require((first['game_date'],first['build'],first['saves_loaded'])==(final['game_date'],final['build'],final['saves_loaded'])
                 and population(first)==population(final),'Poblacion o sesion cambiada durante el ensayo')
-    report.update(stage='complete',status='ANNUAL_LIVE_PREFLIGHT_MATCH',population_stable=True)
+        report.update(stage='complete',status='ANNUAL_LIVE_PREFLIGHT_MATCH',population_stable=True)
+        if consumer is not None:
+            return consumer(report, plan, first, ch, exe, native, base, cur, guard)
     return 0
 
 def main():

@@ -1,0 +1,165 @@
+"""One fixed, explicitly authorized disposable Girona integration trial.
+Not an installer, automatic update, production writer or career identity proof.
+"""
+import copy
+import json
+import os
+import subprocess
+import sys
+from pathlib import Path
+from contextlib import closing
+import preflight_anual_vivo as pf
+
+sys.path.insert(0,str(pf.MOTOR))
+from registro_diario_nativo import NativeStagingLedger, checked_plan
+from transaccion_anual import native_digest, population, apply_expected
+
+REFERENCE='0501a2c00e955cc98a3a61f553989e809c041f4a30314673d434b13eefc8495e'
+SUCCESS='BETA_COPY_PERSISTENCE_VERIFIED'
+TRIAL_POPULATION=64327
+TRIAL_TARGETS=184
+
+
+def require(ok,msg):
+    if not ok: raise ValueError(msg)
+
+
+def rebase(plan,loads):
+    checked_plan(plan)
+    require(type(loads) is int and loads>plan['loads'],'Debe cargar una copia en una nueva sesion')
+    raw=copy.deepcopy(plan);raw.pop('plan_sha');raw['loads']=1
+    require(native_digest(raw)==REFERENCE,'No coincide con el plan real ya verificado; no escribir')
+    raw['loads']=loads;raw['plan_sha']=native_digest(raw)
+    checked_plan(raw);return raw
+
+
+def save_json(path,value):
+    with path.open('x',encoding='utf-8') as f:
+        json.dump(value,f,ensure_ascii=False,allow_nan=False,indent=2)
+        f.flush();os.fsync(f.fileno())
+
+
+def compact(snapshot):
+    return {u:(p['dateOfBirth'],p['currentAbility'],p['potentialAbility']) for u,p in population(snapshot).items()}
+
+
+def confirm(text,token):
+    require(input(text+'\nEscribe '+token+': ').strip()==token,'Cancelado por operador')
+
+
+def fresh_result(path,work,protected):
+    p=path.resolve(strict=True)
+    require(p.parent==work.resolve() and p.suffix.lower()=='.fm' and p.is_file(),'Selecciona el resultado .fm en la carpeta de ensayo')
+    require(p not in {x.resolve() for x in protected},'No es un resultado nuevo')
+    require(not any(p.samefile(x) for x in protected),'El resultado es un alias de un archivo protegido')
+    return p
+
+
+def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
+    from menu_core import challenge_valid,session,single_game,now
+    from automatizacion import probe
+    from registro import sha_file
+    from ensayo_pa_0973 import new_load,copy_exclusive
+    from lote_pa_0976 import check_disk
+    from extraer_temporada import read_save
+    # The archived reader is the same version used by the prior preflight.
+    sys.path.insert(0,str(pf.ROOT/'dependencias'/'fmsave_01410'))
+    report.update(status='BLOCKED_BEFORE_WRITE',stage='copy_prepare')
+    before=population(first)
+    require(len(before)==TRIAL_POPULATION and len(plan['changes'])==TRIAL_TARGETS,'Poblacion u objetivos distintos')
+    rebase(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
+    original_session=session(ch);native_sha=sha_file(native)[0]
+    dest=work/'WDP_BETA_COPY.fm';result_hint=work/'WDP_BETA_RESULT.fm'
+    protected=(base,cur,dest)
+    def files_ok(copy_exists=True):
+        require(sha_file(base)[0]==pf.BASE and sha_file(cur)[0]==pf.CURRENT and sha_file(exe)[0]==pf.READER_SHA and sha_file(native)[0]==native_sha,'Original o ejecutable distinto')
+        if copy_exists:require(sha_file(dest)[0]==pf.CURRENT,'Copia inicial distinta')
+    def challenge():
+        c=pf.read(pf.PLUGIN/'menu_sesion.json')
+        require(challenge_valid(c,now()) and single_game(c['pid']),'Sesion no disponible: vuelve a FM y abre WDP')
+        require(not (pf.PLUGIN/'menu_preferencia.json').exists(),'Preferencia pendiente')
+        return c
+    def live(expected):
+        c=challenge();require(session(c)==expected,'Sesion cambiada');p=probe(exe,c['pid'])
+        require(session(challenge())==expected and p['saves_loaded']==c['loads'] and p['game_date']==plan['date'],'Sesion/poblacion obsoleta')
+        return p
+    guard();files_ok(False);copy_exclusive(cur,dest,pf.CURRENT);files_ok()
+    report['copy']=str(dest)
+    print('\nDESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.',flush=True)
+    confirm('Carga mediante Cargar partida (NO Guardar como) esta copia exacta:\n'+str(dest)+'\nVerifica el nombre en FM y abre WDP.', 'COPIA CARGADA')
+    c=challenge();current=session(c);require(new_load(original_session,current),'No consta exactamente una nueva carga de la copia')
+    p=live(current);require(population(p)==before,'Poblacion de la copia distinta');files_ok()
+    plan=rebase(plan,c['loads']);report.update(plan_sha=plan['plan_sha'],stage='copy_preflight')
+    mp=work/'plan.json';pre=work/'preflight.json';journal=work/'native.jsonl';save_json(mp,plan)
+    def command(*extra):
+        return [str(native),'--pid',str(c['pid']),'--input',str(mp),*extra]
+    def run_native(args,log):
+        with log.open('x',encoding='utf-8') as f:
+            r=subprocess.run(args,stdout=f,stderr=subprocess.STDOUT,timeout=300)
+        require(r.returncode==0,'Componente nativo bloqueado; consulta '+str(log))
+    run_native(command('--journal',str(pre)),work/'preflight.log')
+    receipt=pf.read(pre);pf.check_native(receipt,plan);files_ok()
+    require(population(live(current))==before,'Poblacion cambiada tras preflight')
+    print('\nSOLO COPIA DESECHABLE. Se proponen 184 cambios de PA y cero de CA. El original NO se debe guardar.',flush=True)
+    confirm('Confirma que esta cargada exactamente '+str(dest)+' y que autorizas modificar exclusivamente esa copia.', 'SOLO COPIA GIRONA 2028')
+    files_ok();require(population(live(current))==before and not result_hint.exists(),'Estado distinto antes de escribir')
+    with closing(NativeStagingLedger(work/'native_annual_staging.sqlite3')) as ledger:
+        reservation=ledger.reserve(plan,receipt)
+        require(reservation['status']=='RESERVED_STAGING_ONLY','Operacion ya reservada; no repetir')
+        reservation_path=work/'reservation.json';save_json(reservation_path,reservation)
+        report.update(status='DO_NOT_SAVE_UNVERIFIED',stage='native_write',writer_started=True,game_writes=None)
+        save_json(work/'intent_report.json',report)
+        # No retry on timeout, error or interruption. Ledger stays reserved.
+        try:
+            run_native(command('--journal',str(journal),'--trial-original',str(cur),'--trial-copy',str(dest),'--trial-confirm','SOLO_COPIA_GIRONA_2028','--trial-reservation',str(reservation_path)),work/'writer.log')
+        finally:
+            if journal.is_file():
+                rows=[json.loads(line) for line in journal.read_text(encoding='utf-8').splitlines()]
+                if rows:
+                    report['ledger']=ledger.record_journal(plan,rows)
+        require(report.get('ledger',{}).get('status')=='HELD_PENDING_PERSISTENCE','Diario no confirma retencion; no guardar')
+        expected=apply_expected(before,plan['changes']);require(population(live(current))==expected,'Poblacion posterior distinta; no guardar')
+        files_ok();report.update(stage='held',status='HELD_PENDING_PERSISTENCE',game_writes=TRIAL_TARGETS)
+        require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
+        print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
+        result=fresh_result(Path(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ').strip().strip('"')),work,protected)
+        files_ok();result_sha=sha_file(result)[0];require(result_sha!=pf.CURRENT,'Resultado identico al original')
+        report.update(stage='disk',result_path=str(result),result_sha=result_sha)
+        report['disk']=check_disk(read_save(cur,False),read_save(result,False),plan['changes'])
+        files_ok();require(sha_file(result)[0]==result_sha,'Resultado cambiado durante lectura')
+        report['status']='DISK_VERIFIED_ONLY'
+        confirm('Carga mediante Cargar partida el RESULTADO nuevo (sin guardar ni avanzar):\n'+str(result),'RESULTADO RECARGADO')
+        c2=challenge();after_session=session(c2);require(new_load(current,after_session),'No consta exactamente una recarga del resultado')
+        post=live(after_session)
+        want={u:(p['dateOfBirth'],p['currentAbility'],p['potentialAbility']) for u,p in expected.items()}
+        require(compact(post)==want,'CA/PA/nacimiento tras recarga distintos')
+        files_ok();require(sha_file(result)[0]==result_sha,'Resultado cambiado durante recarga')
+        # This is deliberately not APPLIED in a real career ledger. The fixed
+        # workspace and staging row remain blocked even after success.
+        require(ledger.reserve(plan,receipt)['status']=='BLOCKED_EXISTING_UNRESOLVED_TRANSACTION','No se bloqueo la repeticion')
+        report.update(stage='complete',status=SUCCESS,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,production_eligible=False)
+    return 0
+
+
+def main():
+    report=dict(schema=1,tool='WDP beta candidate disposable Girona',status='BLOCKED_BEFORE_WRITE',stage='start',writer_started=False,game_writes=0,write_authorized=False,permanent_write_authorized=False,native_save_identity_verified=False)
+    if os.name!='nt':print('Solo Windows.');return 1
+    work=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_copia_girona_2028'
+    try:
+        # Fixed workspace survives extraction of another release; never retry automatically.
+        work.parent.mkdir(parents=True,exist_ok=True);work.mkdir(exist_ok=False)
+    except OSError as e:
+        print('Ya existe o no se pudo crear el directorio de ensayo. No repetir. '+str(e));return 1
+    out=work/'beta_report.json'
+    try:
+        rc=pf.run(report,lambda *a:trial(*a,work))
+    except (Exception,KeyboardInterrupt) as e:
+        report['error']=str(e)[:3000];rc=1
+        if report['status']=='ANNUAL_LIVE_PREFLIGHT_MATCH':report['status']='BLOCKED_BEFORE_WRITE'
+    save_json(out,report)
+    print('\n'+report['status']+'\nInforme: '+str(out),flush=True)
+    if rc!=0:print('NO guardes ni avances. Si hubo una escritura, no repitas: cierra sin guardar y conserva el diario. '+report.get('error',''),flush=True)
+    else:print('Ensayo en copia verificado. NO se ha habilitado el uso en carreras reales.',flush=True)
+    return rc
+
+if __name__=='__main__':raise SystemExit(main())

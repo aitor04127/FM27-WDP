@@ -1,7 +1,5 @@
-//! Development-only annual PA transaction core. No CLI route, writable process
-//! opening, authorization, save operation or applied-ledger promotion is provided.
-//! A future coordinator must establish those independently. The preflight CLI
-//! remains read-only. Uses the same validated plan and full-population audits.
+//! Annual PA transaction core. The parent CLI exposes only a fixed, explicitly
+//! confirmed disposable Girona trial; no production authorization or save operation.
 use super::{BUILD, Plan, Row, birthday, index, pair, same, sha, validate};
 use anyhow::{Context, Result, ensure};
 use fmlibre_core::{Entity, Field, Session, Target};
@@ -22,7 +20,7 @@ impl Journal for File {
     }
 }
 #[derive(Debug, PartialEq, Eq)]
-enum Outcome { HeldNotPersisted, RestoredVerified, RecoveryRequired }
+pub(super) enum Outcome { HeldNotPersisted, RestoredVerified, RecoveryRequired }
 
 /// The backend cannot be reached through the preflight command. The only
 /// mutation primitive accepts expected PA; there is no CA write operation.
@@ -71,7 +69,7 @@ fn execute(raw: Value, backend: &mut impl Backend, journal: &mut impl Journal) -
     Ok(if restored {Outcome::RestoredVerified}else{Outcome::RecoveryRequired})
 }
 
-/// Real session adapter, compiled but NOT exposed or constructed by any CLI.
+/// Real session adapter, constructed only by the fixed disposable trial.
 /// No process is opened here. The future authorized caller supplies a Session.
 struct NativeBackend<'a> {
     session: &'a Session, plan: &'a Plan, ca: Field, pa: Field, targets: BTreeMap<u32,Target>,
@@ -98,8 +96,8 @@ impl<'a> NativeBackend<'a> {
     }
     fn check(&self)->Result<()> {ensure!(same(self.session,self.plan),"session changed");Ok(())}
 }
-/// Future integration point. Deliberately unreachable from the preflight CLI.
-fn run_native(raw:Value, session:&Session, journal:&mut File)->Result<Outcome>{
+/// Only the fixed disposable trial caller may construct the writable session.
+pub(super) fn run_native(raw:Value, session:&Session, journal:&mut File)->Result<Outcome>{
     let (plan,before)=validate(raw.clone())?;
     let mut backend=NativeBackend::new(session,&plan,&before)?;
     execute(raw,&mut backend,journal)

@@ -1,4 +1,4 @@
-//! General annual PA preflight. Standalone executable; no write command or writable process handle.
+//! General annual PA preflight. Optional, explicitly confirmed, fixed Girona disposable trial only.
 use anyhow::{Context, Result, ensure};
 use clap::Parser;
 use fmlibre_core::{ArraySource, Entity, FmDate, Session, find_game};
@@ -11,6 +11,9 @@ use std::{collections::{BTreeMap, HashSet}, fs::{File, OpenOptions}, io::Write, 
 #[allow(dead_code)]
 mod annual_write;
 
+#[cfg(feature="disposable-trial")]
+mod disposable_trial;
+
 const BUILD: &str = "size of image 0x1849a000, link timestamp 0x6aff57a2";
 const LIMIT: usize = 256;
 
@@ -20,6 +23,10 @@ struct Cli {
     #[arg(long)] journal: PathBuf,
     /// Omit for an entirely offline contract check.
     #[arg(long)] pid: Option<u32>,
+    #[arg(long)] trial_original: Option<PathBuf>,
+    #[arg(long)] trial_copy: Option<PathBuf>,
+    #[arg(long)] trial_confirm: Option<String>,
+    #[arg(long)] trial_reservation: Option<PathBuf>,
 }
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -128,7 +135,13 @@ fn live(pid:u32,m:&Plan,before:&BTreeMap<u32,Value>)->Result<()> {
 fn main()->Result<()> {
     let cli=Cli::parse();
     let raw:Value=serde_json::from_reader(File::open(&cli.input)?)?;
-    let (m,before)=validate(raw)?;
+    let (m,before)=validate(raw.clone())?;
+    if cli.trial_original.is_some() || cli.trial_copy.is_some() || cli.trial_confirm.is_some() || cli.trial_reservation.is_some() {
+        #[cfg(feature="disposable-trial")]
+        return disposable_trial::run(&cli,raw,&m,&before);
+        #[cfg(not(feature="disposable-trial"))]
+        anyhow::bail!("this build is read-only; disposable trial feature is disabled");
+    }
     if let Some(pid)=cli.pid { live(pid,&m,&before)?; }
     let mut out=OpenOptions::new().create_new(true).write(true).open(cli.journal)?;
     serde_json::to_writer(&mut out,&json!({"status":if cli.pid.is_some(){"ANNUAL_LIVE_PREFLIGHT_MATCH"}else{"ANNUAL_CONTRACT_VALIDATED_OFFLINE"},
@@ -151,6 +164,8 @@ mod tests {
     #[test] fn tampered_plan(){let mut v=fixture();v["date"]=json!(20310626);assert!(validate(v).is_err());}
     #[test] fn rejects_ca(){let mut v=fixture();v["changes"][0]["new_ca"]=json!(101);sign(&mut v);assert!(validate(v).is_err());}
     #[test] fn rejects_bad_birth(){let mut v=fixture();v["changes"][0]["birth"]=json!(20000102);sign(&mut v);assert!(validate(v).is_err());}
+    #[cfg(feature="disposable-trial")]
+    #[test] fn trial_rejects_generic_valid_plan(){let v=fixture();let(m,b)=validate(v.clone()).unwrap();assert!(disposable_trial::trial_plan(&v,&m,&b).is_err());}
     #[test] fn rejects_authorization(){let mut v=fixture();v["write_authorized"]=json!(true);sign(&mut v);assert!(validate(v).is_err());}
     #[test] fn rejects_wrong_expected(){let mut v=fixture();v["expected_sha"]=json!("b".repeat(64));sign(&mut v);assert!(validate(v).is_err());}
 }

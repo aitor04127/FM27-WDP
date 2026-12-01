@@ -1,3 +1,7 @@
+# Última continuación: candidata técnica WDP 1.0 en copia
+
+Leer `documentacion/CANDIDATA_BETA_COPIA.md`. Ejecutar exclusivamente `PROBAR_CANDIDATA_BETA.cmd` para la prueba nueva en Windows. No es una beta para jugar ni un instalador. No realizar escrituras en carreras reales.
+
 # WDP — traspaso a ChatGPT Work
 Fecha de traspaso: 1 de diciembre de 2026. Punto de partida: v0.9.82.
 Este paquete es un espacio de desarrollo y archivo, NO una nueva versión del mod ni un instalador que haya que ejecutar. No reinstalar el mod por abrir este paquete.
