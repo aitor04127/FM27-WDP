@@ -46,3 +46,7 @@ país y con cambio inverso sería necesaria antes de habilitar una regla general
 
 Para continuar enviar el JSON del análisis (y la evidencia de configuración);
 no hacen falta las tres partidas completas si el JSON resulta suficiente.
+
+## Lanzador opcional
+
+`COMPARAR_MODALIDAD.cmd` en la raíz ejecuta el mismo comparador para Austria (755), con los tres nombres anteriores. Busca los archivos en la carpeta habitual; si faltan, solicita sus rutas. Usa `py -3.14`, no instala dependencias ni sobrescribe informes. Si ese intérprete no está registrado, usa el comando manual anterior. El lanzador se ha revisado estáticamente, no ejecutado en Windows.
