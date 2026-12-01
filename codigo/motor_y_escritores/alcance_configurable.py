@@ -59,9 +59,12 @@ def resolve(cur,inventory,selection,start,end):
     return members,diagnostics
 
 
-def scoped_preview(old,cur,inventory,selection,original):
+def scoped_preview(old,cur,inventory,selection,original, *, nations=None):
     start,end=map(date,(old['game_date'],cur['game_date']))
-    members,diag=resolve(cur,inventory,selection,start,end)
+    if nations is None:members,diag=resolve(cur,inventory,selection,start,end)
+    else:
+        from alcance_anual import resolve_annual
+        members,diag=resolve_annual(cur,inventory,selection,start,end,nations)
     data,coverage=preview_rows(old,cur,members,diag,original)
     for r in data['rows']:
         r['season_start']=diag[r['competition']]['season_start']
@@ -82,13 +85,14 @@ def output_catalog(inventory,path):
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('baseline',type=Path);p.add_argument('current',type=Path);a=p.parse_args();verify_motor()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('baseline',type=Path);p.add_argument('current',type=Path);p.add_argument('--career');p.add_argument('--profile-output',type=Path);a=p.parse_args();verify_motor()
+    if (a.career is None)!=(a.profile_output is None):raise ValueError('Perfil requiere carrera y salida')
     if a.baseline.resolve()==a.current.resolve():raise ValueError('Necesitas dos guardados distintos')
     old,cur=read_save(a.baseline,False),read_save(a.current,True)
     selection=known_selection(old,cur)
     if selection is None and input('Confirma que ambos guardados son de la misma carrera (SI): ').strip()!='SI':raise ValueError('Carrera no confirmada')
     original,_,report=prepare(old,cur)
-    tables,teams,comps,w=read_catalog_metadata(a.current)
+    tables,teams,comps,w=read_catalog_metadata(a.current,annual_identity=selection is None)
     inventory=catalog(cur,tables,teams,comps,original,date(old['game_date']),date(cur['game_date']))
     root=Path(__file__).resolve().parent;stamp=dt.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
     if selection is None:
@@ -100,11 +104,20 @@ def main():
         if input('Confirmas que TODAS son masculinas, seleccionadas (jugables o Solo ver) y del periodo elegido (SI): ').strip()!='SI':raise ValueError('Alcance no confirmado')
         source='manual_confirmation_current_pair'
     else:source='known_girona_exact_pair'
-    preview=scoped_preview(old,cur,inventory,selection,original)
+    from alcance_anual import selected_settings
+    settings=selected_settings(a.current) if source=='manual_confirmation_current_pair' else None
+    preview=scoped_preview(old,cur,inventory,selection,original,nations={r['nation_code'] for r in settings} if settings is not None else None)
+    if a.profile_output is not None:
+        if settings is None:raise ValueError('Perfil requiere confirmacion manual, no el ensayo Girona')
+        from perfil_alcance_anual import create_profile
+        profile=create_profile(a.career,settings,inventory,selection)
     for path,s in ((a.baseline,old),(a.current,cur)):
         if sha(path)!=s['sha']:raise ValueError('Guardado modificado durante lectura')
-    result=dict(schema=1,tool='WDP 0.9.68 configurable scope',scope_source=source,selected=selection,extraction=report,metadata_warnings=w,preview=preview,automatic_playable_detection=False,playable_mode_verified=False,season_closure_verified=False,native_save_identity_verified=False,write_authorized=False,limitations=['User-declared scope only; no automatic mode or gender evidence.','Exact Girona pair may reuse prior confirmation; all other pairs require explicit confirmation.','Complete directed double round-robin only; other formats held.','Local peers and active rows only; archive, history, advanced metrics and tier fallback disabled in generalized preview.','Existing integrated Girona preview remains unchanged.','No game or mod writes.'])
+    result=dict(schema=1,tool='WDP 0.9.68 configurable scope',scope_source=source,selected=selection,extraction=report,metadata_warnings=w,preview=preview,automatic_playable_detection=False,playable_mode_verified=False,season_closure_verified=False,native_save_identity_verified=False,write_authorized=False,limitations=['Manual division confirmation; generic previews additionally cross-check reader-derived club gender and selected male nation.','Exact Girona pair may reuse prior confirmation; all other pairs require explicit confirmation.','Generic preview requires coherent scheduled double round-robin and table membership; competition need not have finished.','Local peers and active rows only; archive, history, advanced metrics and tier fallback disabled in generalized preview.','Existing integrated Girona preview remains unchanged.','No game or mod writes.'])
     out=root/('alcance_configurable_'+stamp+'.json')
     with out.open('x',encoding='utf-8') as f:json.dump(result,f,ensure_ascii=False,indent=2,allow_nan=False)
+    if a.profile_output is not None:
+        if a.profile_output.suffix.lower()!='.json':raise ValueError('Salida perfil JSON requerida')
+        with a.profile_output.open('x',encoding='utf-8') as f:json.dump(profile,f,ensure_ascii=False,indent=2,allow_nan=False)
     print('Informe creado:',out,flush=True)
 if __name__=='__main__':main()

@@ -21,7 +21,7 @@ def registered_path(files, sha):
     paths=sorted(x['path'] for x in files if x['status']=='REGISTERED_FILE' and x['sha']==sha)
     return Path(paths[0]) if paths else None
 
-def choose_baseline(c,state,files):
+def choose_baseline(c,state,files,*,annual=False):
     chain=ancestors(c,state['checkpoint']); cur=chain[0]
     if cur['career']!=state['career'] or cur['date']!=state['date'] or cur['count']!=state['count']:
         raise ValueError('Estado no corresponde al registro')
@@ -31,7 +31,7 @@ def choose_baseline(c,state,files):
             raise ValueError('Cadena de ascendencia incompatible')
         previous=r['date']; days=(day(cur['date'])-day(r['date'])).days
         p=registered_path(files,r['sha'])
-        if 240<=days<=450 and p is not None: candidates.append((-r['date'],index,r['sha'],p))
+        if 240<=days<=450 and p is not None: candidates.append((abs(days-365) if annual else -r['date'],index,r['sha'],p))
     if not candidates:return None
     _,_,h,p=min(candidates);return h,p
 

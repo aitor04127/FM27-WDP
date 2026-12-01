@@ -4,6 +4,7 @@ No writes to game, no preview reservations, no import of disposable history.
 from collections import Counter, defaultdict
 from pathlib import Path
 import datetime as dt
+import sys
 from registro import ancestors
 from registro_anual import history_year
 from registro_0980 import load_evidence, ORIGINAL, RESULT, SCOPE
@@ -35,7 +36,7 @@ def assess(reg,state,result,trial):
             historical[hstatus]+=1;reasons.append(hstatus)
         evidence=comp['status'];source=r.get('source','unknown');sources[source]+=1
         if source!='active':reasons.append('NON_ACTIVE_STATISTICS')
-        if evidence!='round_robin_and_table':reasons.append('INSUFFICIENT_REGULAR_TABLE_EVIDENCE')
+        if evidence not in ('round_robin_and_table','annual_membership_candidate'):reasons.append('INSUFFICIENT_REGULAR_TABLE_EVIDENCE')
         if not -5<=r['delta_pa']<=8:reasons.append('NATIVE_TRIAL_DELTA_LIMIT')
         # The disposable batch is NOT an applied event in the real career registry.
         t=trial_index.get(u)
@@ -47,8 +48,9 @@ def assess(reg,state,result,trial):
 
 class UnifiedWorker(Worker):
     def __init__(self,root):
-        super().__init__(root); self.trial=None
+        super().__init__(root); self.trial=None; self.annual_plan=None
     def __call__(self,reg,folder,watcher,read,state):
+        self.annual_plan=None
         projection=super().__call__(reg,folder,watcher,read,state)
         projection['annual_schedule']=assess_date(reg,state,self.root/'fecha_anual.json')
         if projection['status']!='PREVIEW_CACHED':return projection
@@ -57,4 +59,20 @@ class UnifiedWorker(Worker):
             projection['safety_0982']=assess(reg,state,self.cached[1],self.trial)
         except Exception as e:
             projection['safety_0982']=dict(schema=1,version='0.9.82',status='BLOCKED_SAFETY_ERROR',error=str(e)[:300],production_eligible=0,**FLAGS)
+        # Only a fresh preview and due cycle may prepare a diagnostic native plan.
+        if self.preflight_inputs is not None and projection['annual_schedule']['status']=='DATE_REACHED_READ_ONLY':
+            try:
+                from puente_preflight_anual import prepare
+                engine=self.root
+                if str(engine) not in sys.path:sys.path.append(str(engine))
+                from contrato_nativo_anual import compact_plan
+                first,current,baseline=self.preflight_inputs
+                report=prepare(reg,state,first,read(),self.cached[1],self.root/'fecha_anual.json',current,baseline,make_plan=compact_plan)
+                self.annual_plan=report['plan']
+                # Do not publish the full player population in menu_estado.json.
+                projection['annual_preflight']={k:v for k,v in report.items() if k!='plan'}
+                if self.annual_plan:projection['annual_preflight']['plan_sha']=self.annual_plan['plan_sha']
+            except Exception as e:
+                self.annual_plan=None
+                projection['annual_preflight']=dict(status='BLOCKED_PREFLIGHT_ERROR',error=str(e)[:300],**FLAGS)
         return projection

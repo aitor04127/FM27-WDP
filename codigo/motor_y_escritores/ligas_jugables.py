@@ -76,18 +76,24 @@ def scoped(cur, prepared, catalog_rows, selection):
     return dict(rows=admitted,inactivity_candidates=[]),dict(status='USER_DECLARED_SCOPE_EXPERIMENTAL',selected_keys=sorted(selection),exclusive_statuses=dict(counts),undecoded_or_invalid=len(cur['players'])-len(players),candidate_count=len(admitted),playable_mode_verified=False,write_authorized=False)
 
 
-def read_catalog_metadata(path):
+def read_catalog_metadata(path, *, annual_identity=False):
     import fmsave
     with warnings.catch_warnings(record=True) as w:
         warnings.simplefilter('always')
         with fmsave.open(path,strict=True) as s:
             if s.info.game!='FM27' or s.info.build!=BUILD:raise ValueError('Build incompatible')
             comps={c.id:dict(database_id=c.database_id,name=c.name) for c in s.competitions()}
+            nation_map={}
+            if annual_identity:
+                pairs=[(n.nation_id,n.database_id) for n in s.nations()]
+                nation_map=dict(pairs)
+                if len(nation_map)!=len(pairs) or len(set(nation_map.values()))!=len(pairs):raise ValueError('Mapa de paises ambiguo')
             teams=collections.defaultdict(list)
             for c in s.clubs():
                 for t in c.teams:
                     if not t.is_affiliate:
                         item=dict(name=c.name,club_uid=c.uid,slot=t.slot,nation_id=c.nation_id)
+                        if annual_identity:item.update(nation_code=nation_map.get(c.nation_id),gender=c.gender.label.name if c.gender else None)
                         if item not in teams[t.team_id]:teams[t.team_id].append(item)
             tables=[dict(competition=t.competition_id,rows=[dict(team=r.team_id,club=r.club_name,played=r.played,points=r.points,position=r.position) for r in t.rows]) for t in s.league_tables()]
     return tables,dict(teams),comps,dict(collections.Counter(x.category.__name__ for x in w))

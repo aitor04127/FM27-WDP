@@ -49,3 +49,12 @@ class TestWorker(unittest.TestCase):
  def test_reloaded_old(self):
   self.go();self.snap['game_date']=20270721;d,b,p,n=snapshot_state(self.snap);self.reg.execute('update checkpoint set population=? where sha=?',(p,self.ah));self.reg.commit();self.assertEqual(self.go()['status'],'WAITING_REGISTERED_BASELINE')
 if __name__=='__main__':unittest.main()
+
+class AnnualBaseline(unittest.TestCase):
+ def test_nearest_anniversary(self):
+  from unittest.mock import patch
+  chain=[dict(career='x',date=20280621,count=10,build='b',sha='c'),dict(career='x',date=20271021,count=10,build='b',sha='recent'),dict(career='x',date=20270621,count=10,build='b',sha='annual')]
+  state=dict(career='x',date=20280621,count=10,checkpoint='c')
+  with patch('coordinador_temporada.ancestors',return_value=chain),patch('coordinador_temporada.registered_path',side_effect=lambda files,sha:sha):
+   self.assertEqual(choose_baseline(None,state,[],annual=True),('annual','annual'))
+   self.assertEqual(choose_baseline(None,state,[]),('recent','recent'))

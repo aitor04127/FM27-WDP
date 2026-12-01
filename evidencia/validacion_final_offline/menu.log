@@ -1,0 +1,18 @@
+.................................................................................................................................................................................................../usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc0c7da0a90>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc0c77e76a0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/unittest/mock.py:2247: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fc0c75f54e0>
+  def __init__(self, name, parent):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..........
+----------------------------------------------------------------------
+Ran 205 tests in 2.155s
+
+OK
+WDP 0.9.78: lector actualizado. DLL, partidas, escritor y bases de datos intactos.
+Parche ya instalado.
+Puente original restaurado. Respaldo conservado.
+WDP 0.9.78: lector actualizado. DLL, partidas, escritor y bases de datos intactos.

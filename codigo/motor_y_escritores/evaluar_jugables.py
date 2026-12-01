@@ -59,6 +59,7 @@ def preview_rows(old,cur,members,diagnostics,original):
         elif len(rs)!=1:status='multiple_rows' if rs else 'no_active_row'
         elif rs[0]['team']!=p['team'] or rs[0]['slot']!=0:status='team_or_slot_mismatch'
         elif not valid_row(rs[0]) or rs[0]['apps']>2*(diagnostics[c]['expected_teams']-1):status='invalid_or_insufficient_sample'
+        elif 'played_by_team' in diagnostics[c] and (rs[0]['apps']>diagnostics[c]['played_by_team'].get(p['team'],0) or rs[0]['minutes']>90*diagnostics[c]['played_by_team'].get(p['team'],0)):status='active_sample_exceeds_observed_matches'
         else:
             r=rs[0]; b=date(p['birth']); prior=prev[u]; status='original_candidate' if u in old_ids else 'recovered_candidate'
             rows.append(dict(uid=u,name=p['name'],birth=p['birth'],ca=p['ca'],pa=p['pa'],start_ca=prior['ca'],age=age(b,end),age_start=age(b,start),position=p['position'],season=end.year,competition=c,season_start=2027,fixture_count=2*(diagnostics[c]['expected_teams']-1),league_rating=r['rating'],league_matches=r['rated'],league_minutes=r['minutes'],goals90=r['goals']*90/r['minutes'],assists90=r['assists']*90/r['minutes'],advanced=r['advanced'],major_injury=p['reader'] in injured,prior_comparable=[],competition_confirmed=False,season_closed=False,identity_verified=False,write_authorized=False))

@@ -27,9 +27,10 @@ def validate(result, state, baseline, snapshot):
     return dict(status='PREVIEW_CACHED',evaluated=len(rows),metrics=stats(rows),motor='0.9.69',mode=result['mode'],crosschecked=native['matched'],write_authorized=False,season_closure_verified=False,native_save_identity_verified=False)
 
 class Worker:
-    def __init__(self,root):self.root=root;self.cached=None
+    def __init__(self,root):self.root=root;self.cached=None;self.preflight_inputs=None
     def __call__(self,reg,folder,watcher,read,state):
-        files=watcher.scan(reg,folder);h=state['checkpoint'];current=registered_path(files,h)
+        self.preflight_inputs=None
+        files=watcher.scan(reg,folder);h=state['checkpoint'];current=registered_path(files,h);profile=False
         if current is None:return blocked('WAITING_REGISTERED_FILE')
         if h==CURRENT:
             chain=ancestors(reg,h)
@@ -38,10 +39,22 @@ class Worker:
             if b is None or baseline is None:return blocked('WAITING_EXACT_BASELINE')
             base=BASE;selection=None;selection_hash=None
         else:
-            chosen=choose_baseline(reg,dict(state,count=state['count']),files)
+            chosen=choose_baseline(reg,dict(state,count=state['count']),files,annual=True)
             if chosen is None:return blocked('WAITING_REGISTERED_BASELINE')
             base,baseline=chosen;selection=self.root/'alcance_confirmado.json'
-            if not selection.is_file():
+            # Prefer a matching explicit pair, otherwise a profile for this registered career.
+            try:
+                e=json.loads(selection.read_text(encoding='utf-8-sig'))['extraction']
+                pair_valid=(e['baseline'],e['checkpoint'])==(base,h)
+            except (OSError,ValueError,KeyError,TypeError):pair_valid=False
+            if not pair_valid:
+                import uuid
+                cid=state.get('career')
+                try:profile=bool(cid and str(uuid.UUID(cid))==cid)
+                except (ValueError,TypeError,AttributeError):profile=False
+                if profile:selection=self.root/('alcance_perfil_'+cid+'.json');profile=selection.is_file()
+                if not profile:selection=None
+            if selection is None:
                 pending = blocked('WAITING_MANUAL_SCOPE')
                 try:
                     from alcance_resumen import read_summary
@@ -54,14 +67,19 @@ class Worker:
                 return pending
             selection_hash=hashlib.sha256(selection.read_bytes()).hexdigest()
             try:
-                s=json.loads(selection.read_text(encoding='utf-8-sig'));e=s['extraction']
-                if (e['baseline'],e['checkpoint'])!=(base,h):return blocked('WAITING_MANUAL_SCOPE')
+                s=json.loads(selection.read_text(encoding='utf-8-sig'))
+                if profile:
+                    if s.get('career')!=state['career'] or s.get('write_authorized') is not False:return blocked('WAITING_MANUAL_SCOPE')
+                else:
+                    e=s['extraction']
+                    if (e['baseline'],e['checkpoint'])!=(base,h):return blocked('WAITING_MANUAL_SCOPE')
             except (OSError,ValueError,KeyError,TypeError):return blocked('WAITING_MANUAL_SCOPE')
-        check_hash(baseline,base);check_hash(current,h);key=(base,h,selection_hash)
+        check_hash(baseline,base);check_hash(current,h);key=(base,h,selection_hash,profile)
         if self.cached is None or self.cached[0]!=key:
             with tempfile.TemporaryDirectory() as tmp:
                 out=Path(tmp)/'result.json';cmd=[sys.executable,str(self.root/'integrado_0969.py'),str(baseline),str(current),str(out)]
-                if selection:cmd+=['--selection-report',str(selection)]
+                if profile:cmd+=['--scope-profile',str(selection),'--career',state['career']]
+                elif selection:cmd+=['--selection-report',str(selection)]
                 proc=subprocess.run(cmd,capture_output=True,timeout=600,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
                 if proc.returncode or not out.is_file():
                     detail = proc.stderr.decode('utf-8', errors='replace').strip()
@@ -72,4 +90,5 @@ class Worker:
         check_hash(baseline,base);check_hash(current,h)
         if selection and hashlib.sha256(selection.read_bytes()).hexdigest()!=selection_hash:raise ValueError('Alcance cambiado durante lectura')
         self.cached=(key,result)
+        self.preflight_inputs=(snapshot,current,baseline)
         return projection

@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "file": "WDP_MODO_A.fm",
+      "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+      "selected_male_nations": [
+        755,
+        796
+      ],
+      "competition_local_id": 293,
+      "database_id": 136543,
+      "club_gender_values": [
+        "MEN",
+        "WOMEN"
+      ]
+    },
+    {
+      "file": "WDP_MODO_B.fm",
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "selected_male_nations": [
+        755,
+        796
+      ],
+      "competition_local_id": 293,
+      "database_id": 136543,
+      "club_gender_values": [
+        "MEN",
+        "WOMEN"
+      ]
+    },
+    {
+      "file": "WDP_MODO_C.fm",
+      "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "selected_male_nations": [
+        755,
+        796
+      ],
+      "competition_local_id": 293,
+      "database_id": 136543,
+      "club_gender_values": [
+        "MEN",
+        "WOMEN"
+      ]
+    }
+  ],
+  "limitations": [
+    "Metadata extraction only; not annual evaluation or universal ID stability."
+  ],
+  "game_writes": 0
+}
