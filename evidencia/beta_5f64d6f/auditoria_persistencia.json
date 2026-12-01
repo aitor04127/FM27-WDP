@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "status": "DISPOSABLE_PERSISTENCE_AUDITED",
+  "career": "fa9aeba8-7eac-5abc-adb3-7f614495edc7",
+  "cycle_year": 2028,
+  "plan_sha": "7b5b0aba758e3ba156f75488f8945a0753f8d95d557fa5a0d5efb0cc6589b7aa",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "result_sha": "6c95d865e6d79ae8e5cade0ad0f6333e2e175dd14f01cf980d4660f9948efbe2",
+  "disk": {
+    "matched": 63516,
+    "native_players": 64327,
+    "native_not_decoded": 811,
+    "changed": 184,
+    "ca_changes": 0,
+    "up": 144,
+    "down": 40,
+    "net_pa": 363,
+    "warnings": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "preflight_sha": "b49670a1ced1cef5ceb8b8b78478b5ef4e91b376d58521ff3856c56542f50cac",
+  "journal_sha": "7554f246ac881e735c3fb1c928aba98d663cfda1ab22d63bb145703081d67f4d",
+  "report_sha": "92eadc4fb0b6534b4c54e27e9b29680607a0ffe974e847357e14510e9aae0a94",
+  "live_reload_reported": true,
+  "native_save_identity_verified": false,
+  "production_eligible": false,
+  "applied": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

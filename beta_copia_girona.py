@@ -7,7 +7,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from contextlib import closing
+from contextlib import closing, ExitStack
 import preflight_anual_vivo as pf
 
 sys.path.insert(0,str(pf.MOTOR))
@@ -33,6 +33,13 @@ def rebase(plan,loads):
     checked_plan(raw);return raw
 
 
+def rebase_registered(plan,loads):
+    checked_plan(plan)
+    require(type(loads) is int and loads==plan['loads']+1,'Se requiere una sola carga nueva')
+    raw=copy.deepcopy(plan);raw.pop('plan_sha');raw['loads']=loads;raw['plan_sha']=native_digest(raw)
+    checked_plan(raw);return raw
+
+
 def save_json(path,value):
     with path.open('x',encoding='utf-8') as f:
         json.dump(value,f,ensure_ascii=False,allow_nan=False,indent=2)
@@ -55,7 +62,7 @@ def fresh_result(path,work,protected):
     return p
 
 
-def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
+def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None):
     from menu_core import challenge_valid,session,single_game,now
     from automatizacion import probe
     from registro import sha_file
@@ -66,30 +73,41 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
     sys.path.insert(0,str(pf.ROOT/'dependencias'/'fmsave_01410'))
     report.update(status='BLOCKED_BEFORE_WRITE',stage='copy_prepare')
     before=population(first)
-    require(len(before)==TRIAL_POPULATION and len(plan['changes'])==TRIAL_TARGETS,'Poblacion u objetivos distintos')
-    rebase(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
+    if registered is None:
+        require(len(before)==TRIAL_POPULATION and len(plan['changes'])==TRIAL_TARGETS,'Poblacion u objetivos distintos')
+        rebase_plan=rebase; base_sha,current_sha=pf.BASE,pf.CURRENT; plugin=pf.PLUGIN
+        token,trial_token='SOLO COPIA GIRONA 2028','SOLO_COPIA_GIRONA_2028'
+        target_count=TRIAL_TARGETS
+    else:
+        require(registered['plan_sha']==plan['plan_sha'] and registered['checkpoint']==plan['checkpoint'] and registered['career']==plan['career'],'Plan registrado distinto')
+        require(len(before)==len(plan['baseline']) and before=={p['uid']:p for p in plan['baseline']},'Poblacion inicial distinta')
+        rebase_plan=rebase_registered;base_sha,current_sha=registered['baseline'],plan['checkpoint'];plugin=registered['plugin']
+        token,trial_token='SOLO COPIA REGISTRADA','SOLO_COPIA_REGISTRADA'
+        target_count=len(plan['changes'])
+    rebase_plan(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
     original_session=session(ch);native_sha=sha_file(native)[0]
     dest=work/'WDP_BETA_COPY.fm';result_hint=work/'WDP_BETA_RESULT.fm'
     protected=(base,cur,dest)
     def files_ok(copy_exists=True):
-        require(sha_file(base)[0]==pf.BASE and sha_file(cur)[0]==pf.CURRENT and sha_file(exe)[0]==pf.READER_SHA and sha_file(native)[0]==native_sha,'Original o ejecutable distinto')
-        if copy_exists:require(sha_file(dest)[0]==pf.CURRENT,'Copia inicial distinta')
+        require(sha_file(base)[0]==base_sha and sha_file(cur)[0]==current_sha and sha_file(exe)[0]==pf.READER_SHA and sha_file(native)[0]==native_sha,'Original o ejecutable distinto')
+        if registered is not None:registered['files_guard']()
+        if copy_exists:require(sha_file(dest)[0]==current_sha and not dest.samefile(cur),'Copia inicial distinta')
     def challenge():
-        c=pf.read(pf.PLUGIN/'menu_sesion.json')
+        c=pf.read(plugin/'menu_sesion.json')
         require(challenge_valid(c,now()) and single_game(c['pid']),'Sesion no disponible: vuelve a FM y abre WDP')
-        require(not (pf.PLUGIN/'menu_preferencia.json').exists(),'Preferencia pendiente')
+        require(not (plugin/'menu_preferencia.json').exists(),'Preferencia pendiente')
         return c
     def live(expected):
         c=challenge();require(session(c)==expected,'Sesion cambiada');p=probe(exe,c['pid'])
         require(session(challenge())==expected and p['saves_loaded']==c['loads'] and p['game_date']==plan['date'],'Sesion/poblacion obsoleta')
         return p
-    guard();files_ok(False);copy_exclusive(cur,dest,pf.CURRENT);files_ok()
+    guard();files_ok(False);copy_exclusive(cur,dest,current_sha);files_ok()
     report['copy']=str(dest)
     print('\nDESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.',flush=True)
     confirm('Carga mediante Cargar partida (NO Guardar como) esta copia exacta:\n'+str(dest)+'\nVerifica el nombre en FM y abre WDP.', 'COPIA CARGADA')
     c=challenge();current=session(c);require(new_load(original_session,current),'No consta exactamente una nueva carga de la copia')
     p=live(current);require(population(p)==before,'Poblacion de la copia distinta');files_ok()
-    plan=rebase(plan,c['loads']);report.update(plan_sha=plan['plan_sha'],stage='copy_preflight')
+    plan=rebase_plan(plan,c['loads']);report.update(plan_sha=plan['plan_sha'],stage='copy_preflight')
     mp=work/'plan.json';pre=work/'preflight.json';journal=work/'native.jsonl';save_json(mp,plan)
     def command(*extra):
         return [str(native),'--pid',str(c['pid']),'--input',str(mp),*extra]
@@ -99,19 +117,26 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
         require(r.returncode==0,'Componente nativo bloqueado; consulta '+str(log))
     run_native(command('--journal',str(pre)),work/'preflight.log')
     receipt=pf.read(pre);pf.check_native(receipt,plan);files_ok()
+    if registered is not None:report['copy_preflight']=receipt
     require(population(live(current))==before,'Poblacion cambiada tras preflight')
-    print('\nSOLO COPIA DESECHABLE. Se proponen 184 cambios de PA y cero de CA. El original NO se debe guardar.',flush=True)
-    confirm('Confirma que esta cargada exactamente '+str(dest)+' y que autorizas modificar exclusivamente esa copia.', 'SOLO COPIA GIRONA 2028')
+    print(f'\nSOLO COPIA DESECHABLE. Se proponen {target_count} cambios de PA y cero de CA. El original NO se debe guardar.',flush=True)
+    confirm('Confirma que esta cargada exactamente '+str(dest)+' y que autorizas modificar exclusivamente esa copia.', token)
     files_ok();require(population(live(current))==before and not result_hint.exists(),'Estado distinto antes de escribir')
-    with closing(NativeStagingLedger(work/'native_annual_staging.sqlite3')) as ledger:
-        reservation=ledger.reserve(plan,receipt)
+    with ExitStack() as stack:
+        if registered is None:
+            ledger=stack.enter_context(closing(NativeStagingLedger(work/'native_annual_staging.sqlite3')))
+            reservation=ledger.reserve(plan,receipt)
+        else:
+            from registro_copia_anual import CopyCycleLedger
+            ledger=stack.enter_context(closing(CopyCycleLedger(registered['ledger_path'])))
+            reservation=ledger.reserve(plan,receipt,registered['registry'])
         require(reservation['status']=='RESERVED_STAGING_ONLY','Operacion ya reservada; no repetir')
         reservation_path=work/'reservation.json';save_json(reservation_path,reservation)
         report.update(status='DO_NOT_SAVE_UNVERIFIED',stage='native_write',writer_started=True,game_writes=None)
         save_json(work/'intent_report.json',report)
         # No retry on timeout, error or interruption. Ledger stays reserved.
         try:
-            run_native(command('--journal',str(journal),'--trial-original',str(cur),'--trial-copy',str(dest),'--trial-confirm','SOLO_COPIA_GIRONA_2028','--trial-reservation',str(reservation_path)),work/'writer.log')
+            run_native(command('--journal',str(journal),'--trial-original',str(cur),'--trial-copy',str(dest),'--trial-confirm',trial_token,'--trial-reservation',str(reservation_path),*(['--registered-copy'] if registered is not None else [])),work/'writer.log')
         finally:
             if journal.is_file():
                 rows=[json.loads(line) for line in journal.read_text(encoding='utf-8').splitlines()]
@@ -119,13 +144,18 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
                     report['ledger']=ledger.record_journal(plan,rows)
         require(report.get('ledger',{}).get('status')=='HELD_PENDING_PERSISTENCE','Diario no confirma retencion; no guardar')
         expected=apply_expected(before,plan['changes']);require(population(live(current))==expected,'Poblacion posterior distinta; no guardar')
-        files_ok();report.update(stage='held',status='HELD_PENDING_PERSISTENCE',game_writes=TRIAL_TARGETS)
+        files_ok();report.update(stage='held',status='HELD_PENDING_PERSISTENCE',game_writes=target_count)
         require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
         print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
         result=fresh_result(Path(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ').strip().strip('"')),work,protected)
-        files_ok();result_sha=sha_file(result)[0];require(result_sha!=pf.CURRENT,'Resultado identico al original')
+        files_ok();result_sha=sha_file(result)[0];require(result_sha!=current_sha,'Resultado identico al original')
         report.update(stage='disk',result_path=str(result),result_sha=result_sha)
-        report['disk']=check_disk(read_save(cur,False),read_save(result,False),plan['changes'])
+        if registered is None:
+            report['disk']=check_disk(read_save(cur,False),read_save(result,False),plan['changes'])
+        else:
+            from persistencia_anual import disk_audit
+            decoded_before,decoded_result=read_save(cur,False),read_save(result,False)
+            report['disk']=disk_audit(plan,decoded_before,decoded_result)
         files_ok();require(sha_file(result)[0]==result_sha,'Resultado cambiado durante lectura')
         report['status']='DISK_VERIFIED_ONLY'
         confirm('Carga mediante Cargar partida el RESULTADO nuevo (sin guardar ni avanzar):\n'+str(result),'RESULTADO RECARGADO')
@@ -136,8 +166,18 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work):
         files_ok();require(sha_file(result)[0]==result_sha,'Resultado cambiado durante recarga')
         # This is deliberately not APPLIED in a real career ledger. The fixed
         # workspace and staging row remain blocked even after success.
-        require(ledger.reserve(plan,receipt)['status']=='BLOCKED_EXISTING_UNRESOLVED_TRANSACTION','No se bloqueo la repeticion')
-        report.update(stage='complete',status=SUCCESS,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,production_eligible=False)
+        if registered is None:
+            require(ledger.reserve(plan,receipt)['status']=='BLOCKED_EXISTING_UNRESOLVED_TRANSACTION','No se bloqueo la repeticion')
+            status=SUCCESS
+        else:
+            # Use the already decoded files, but rehash them and verify the full
+            # post-load population in the durable ledger before completion.
+            report['verified_copy']=ledger.verify_copy(plan,rows,cur,result,post,readback_confirmed=True,
+                reader=lambda path,full:decoded_before if path==cur else decoded_result)
+            files_ok();require(compact(live(after_session))==want,'Sesion posterior distinta; revisar copia verificada')
+            require(ledger.reserve(plan,receipt,registered['registry'])['status']=='BLOCKED_CYCLE_ALREADY_VERIFIED','No se bloqueo la repeticion')
+            status='REGISTERED_COPY_PERSISTENCE_VERIFIED'
+        report.update(stage='complete',status=status,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,production_eligible=False)
     return 0
 
 

@@ -1,0 +1,47 @@
+{
+  "beta_report.json": {
+    "sha256": "c8f5f0e59f1de7f58e438b56343e0e2b3e088bc42cdb5435747e06ee87f5a530",
+    "bytes": 3426,
+    "included": true
+  },
+  "intent_report.json": {
+    "sha256": "a5c3f1bae479ba442a3f5ee821f80094d42b1c9647df79976082849c12a94011",
+    "bytes": 2589,
+    "included": true
+  },
+  "native.jsonl": {
+    "sha256": "17ad436f4d793b9e8c7a774f2e911c8522f5813b8fc401e4762f1a6c64770e84",
+    "bytes": 13294,
+    "included": true
+  },
+  "native_annual_staging.sqlite3": {
+    "sha256": "470bddd1bfb641a171c2d32dc13b3ab5dc775098b29ad2ecee6f4bed25be4e3f",
+    "bytes": 41234432,
+    "included": false
+  },
+  "plan.json": {
+    "sha256": "f11392a3ac1a6cd3aa60182326cba5d6ac30dc2bcd96495b21438a7e0485a56e",
+    "bytes": 35297977,
+    "included": false
+  },
+  "preflight.json": {
+    "sha256": "5fb507eb71cafceb21d9930e4d745d0eca2e9ed7af7f1d94e61a57dcff26bb4e",
+    "bytes": 270,
+    "included": true
+  },
+  "reservation.json": {
+    "sha256": "76c545e97687b54dfc8b5848177b029fe81dc29710a44d064c0004902d54d5be",
+    "bytes": 225,
+    "included": true
+  },
+  "WDP_BETA_COPY.fm": {
+    "sha256": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "bytes": 171370454,
+    "included": false
+  },
+  "WDP_BETA_RESULT.fm": {
+    "sha256": "6c95d865e6d79ae8e5cade0ad0f6333e2e175dd14f01cf980d4660f9948efbe2",
+    "bytes": 171262839,
+    "included": false
+  }
+}

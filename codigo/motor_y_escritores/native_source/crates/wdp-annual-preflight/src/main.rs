@@ -27,6 +27,8 @@ struct Cli {
     #[arg(long)] trial_copy: Option<PathBuf>,
     #[arg(long)] trial_confirm: Option<String>,
     #[arg(long)] trial_reservation: Option<PathBuf>,
+    /// Explicit registered COPY trial; never a production write.
+    #[arg(long)] registered_copy: bool,
 }
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -136,7 +138,7 @@ fn main()->Result<()> {
     let cli=Cli::parse();
     let raw:Value=serde_json::from_reader(File::open(&cli.input)?)?;
     let (m,before)=validate(raw.clone())?;
-    if cli.trial_original.is_some() || cli.trial_copy.is_some() || cli.trial_confirm.is_some() || cli.trial_reservation.is_some() {
+    if cli.registered_copy || cli.trial_original.is_some() || cli.trial_copy.is_some() || cli.trial_confirm.is_some() || cli.trial_reservation.is_some() {
         #[cfg(feature="disposable-trial")]
         return disposable_trial::run(&cli,raw,&m,&before);
         #[cfg(not(feature="disposable-trial"))]

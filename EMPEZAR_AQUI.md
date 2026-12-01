@@ -1,3 +1,9 @@
+# Continuación actual: candidata universal supervisada
+
+Leer primero `documentacion/BETA_UNIVERSAL_SUPERVISADA.md`. El ensayo fijo de Girona 5f64d6f ya se verificó con archivos reales: no repetirlo. La nueva vía de copia aún requiere compilación Windows y prueba con otra carrera; no es instalador ni versión automática.
+
+---
+
 # Última continuación: candidata técnica WDP 1.0 en copia
 
 Leer `documentacion/CANDIDATA_BETA_COPIA.md`. Ejecutar exclusivamente `PROBAR_CANDIDATA_BETA.cmd` para la prueba nueva en Windows. No es una beta para jugar ni un instalador. No realizar escrituras en carreras reales.

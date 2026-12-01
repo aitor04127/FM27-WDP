@@ -2,6 +2,7 @@ import copy
 import json
 import tempfile
 import hashlib
+import sqlite3
 import types
 import sys
 from contextlib import ExitStack
@@ -11,6 +12,8 @@ from unittest.mock import patch
 import beta_copia_girona as beta
 from test_registro_diario_nativo import data
 from transaccion_anual import native_digest
+from registro_copia_anual import CopyCycleLedger
+from persistencia_anual import SAVE_BUILD
 
 class BetaCopy(unittest.TestCase):
     def test_native_write_entry_is_feature_gated(self):
@@ -59,7 +62,7 @@ class BetaCopy(unittest.TestCase):
             with self.assertRaises(FileExistsError):beta.save_json(p,{'x':2})
             self.assertEqual(json.loads(p.read_text()),{'x':1})
 
-    def exercise(self, cancel=False, fail_writer=False):
+    def exercise(self, cancel=False, fail_writer=False, registered=False):
         from test_transaccion_anual import fixture
         from contrato_nativo_anual import compact_plan
         from transaccion_anual import apply_expected, population, ordered
@@ -69,11 +72,19 @@ class BetaCopy(unittest.TestCase):
             root=Path(td);work=root/'trial';work.mkdir();base=root/'base.fm';cur=root/'cur.fm';exe=root/'reader.exe';native=root/'native.exe'
             for i,f in enumerate((base,cur,exe,native)):f.write_bytes(bytes([i]))
             def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+            policy=None
+            if registered:
+                plan['career']='11111111-2222-4333-8444-555555555555';plan['checkpoint']=sha(cur)
+                plan.pop('plan_sha');plan['plan_sha']=native_digest(plan)
+                reg=stack.enter_context(beta.closing(sqlite3.connect(':memory:')))
+                reg.executescript('CREATE TABLE career(id,enabled); CREATE TABLE checkpoint(sha,career,parent,date,build,count);')
+                reg.execute('INSERT INTO career VALUES(?,1)',(plan['career'],));reg.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?)',(plan['checkpoint'],plan['career'],None,plan['date'],plan['build'],3))
+                policy=dict(plan_sha=plan['plan_sha'],checkpoint=plan['checkpoint'],career=plan['career'],baseline=sha(base),plugin=root,ledger_path=root/'registered_copy_cycles.sqlite3',registry=reg,files_guard=lambda:None)
             ch={'pid':7,'nonce':'a','loads':1};current=copy.deepcopy(snap);calls=[]
             def session(c):return c['pid'],c['nonce'],c['loads']
             def new_load(a,b):return a[0]==b[0] and a[1]!=b[1] and a[2]+1==b[2]
             def confirm(text,token):
-                if token=='SOLO COPIA GIRONA 2028':
+                if token in ('SOLO COPIA GIRONA 2028','SOLO COPIA REGISTRADA'):
                     if cancel:raise ValueError('cancelled')
                     return
                 ch['loads']+=1;ch['nonce']+= 'a';current['saves_loaded']=ch['loads']
@@ -95,13 +106,15 @@ class BetaCopy(unittest.TestCase):
                     journal.write_text('\n'.join(json.dumps(x) for x in [start,*intents,end]))
                     current['players']=ordered(apply_expected(population(current),payload['changes']))
                 return types.SimpleNamespace(returncode=0)
+            def decoded(path,full):
+                return dict(sha=sha(path),build=SAVE_BUILD,game_date='2028-06-25',warnings={},players=[dict(uid=i,birth='2000-01-01',ca=100,pa=150 if path==cur else 151,reader=i) for i in range(1,4)])
             fake_modules={
                 'menu_core':types.SimpleNamespace(challenge_valid=lambda c,t:True,session=session,single_game=lambda p:True,now=lambda:0),
                 'automatizacion':types.SimpleNamespace(probe=lambda e,p:copy.deepcopy(current)),
                 'registro':types.SimpleNamespace(sha_file=lambda f:(sha(f),None)),
                 'ensayo_pa_0973':types.SimpleNamespace(new_load=new_load,copy_exclusive=lambda a,b,h:b.write_bytes(a.read_bytes())),
                 'lote_pa_0976':types.SimpleNamespace(check_disk=lambda a,b,c:{'changed':len(c)}),
-                'extraer_temporada':types.SimpleNamespace(read_save=lambda p,f:{}),
+                'extraer_temporada':types.SimpleNamespace(read_save=decoded if registered else lambda p,f:{}),
             }
             stack.enter_context(patch.dict(sys.modules,fake_modules))
             stack.enter_context(patch.object(beta,'REFERENCE',plan['plan_sha']))
@@ -110,20 +123,24 @@ class BetaCopy(unittest.TestCase):
             stack.enter_context(patch.object(beta,'confirm',confirm));stack.enter_context(patch('builtins.input',fake_input));stack.enter_context(patch.object(beta.subprocess,'run',runner))
             report={}
             if cancel or fail_writer:
-                with self.assertRaises(ValueError):beta.trial(report,plan,snap,dict(ch),exe,native,base,cur,lambda:None,work)
+                with self.assertRaises(ValueError):beta.trial(report,plan,snap,dict(ch),exe,native,base,cur,lambda:None,work,registered=policy)
                 self.assertEqual(len(calls),1 if cancel else 2)
                 if fail_writer:
                     self.assertEqual(report['status'],'DO_NOT_SAVE_UNVERIFIED')
-                    with beta.closing(beta.NativeStagingLedger(work/'native_annual_staging.sqlite3')) as ledger:
-                        self.assertEqual(ledger.db.execute('select state from native_annual_staging').fetchone()[0],'RESERVED')
-                else:self.assertFalse((work/'native_annual_staging.sqlite3').exists())
+                    with beta.closing(CopyCycleLedger(policy['ledger_path']) if registered else beta.NativeStagingLedger(work/'native_annual_staging.sqlite3')) as ledger:
+                        self.assertEqual(ledger.db.execute('select state from '+('registered_copy_cycles' if registered else 'native_annual_staging')).fetchone()[0],'RESERVED')
+                else:self.assertFalse((policy['ledger_path'] if registered else work/'native_annual_staging.sqlite3').exists())
             else:
-                self.assertEqual(beta.trial(report,plan,snap,dict(ch),exe,native,base,cur,lambda:None,work),0)
-                self.assertTrue(report['duplicate_blocked']);self.assertEqual(report['status'],beta.SUCCESS)
+                self.assertEqual(beta.trial(report,plan,snap,dict(ch),exe,native,base,cur,lambda:None,work,registered=policy),0)
+                self.assertTrue(report['duplicate_blocked']);self.assertEqual(report['status'],'REGISTERED_COPY_PERSISTENCE_VERIFIED' if registered else beta.SUCCESS)
+                if registered:self.assertEqual(report['verified_copy']['status'],'COPY_VERIFIED');self.assertIn('--registered-copy',calls[1])
                 self.assertFalse(report['production_eligible']);self.assertEqual(len(calls),2)
             self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual((work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
     def test_simulated_full_flow(self):self.exercise()
     def test_cancel_before_reserving_or_writing(self):self.exercise(cancel=True)
     def test_failed_native_run_keeps_pending(self):self.exercise(fail_writer=True)
+    def test_registered_full_flow(self):self.exercise(registered=True)
+    def test_registered_cancel(self):self.exercise(registered=True,cancel=True)
+    def test_registered_failed_write(self):self.exercise(registered=True,fail_writer=True)
 
 if __name__=='__main__':unittest.main()
