@@ -2,6 +2,9 @@
 Fecha de traspaso: 1 de diciembre de 2026. Punto de partida: v0.9.82.
 Este paquete es un espacio de desarrollo y archivo, NO una nueva versión del mod ni un instalador que haya que ejecutar. No reinstalar el mod por abrir este paquete.
 
+## Decisión actual de alcance
+Incluir ligas masculinas seleccionadas, jugables y solo visualizables. Ver `documentacion/ALCANCE_SELECCIONADO.md` y el último apartado de `documentacion/SEGUIMIENTO.md`. El paquete sigue siendo código de desarrollo, no instalador.
+
 ## Inicio
 1. Extraer todo el ZIP a una única carpeta local, por ejemplo `C:\WDP_Desarrollo`. No extraer encima de Steam ni de la carpeta de ensayos existente.
 2. En la app de escritorio de ChatGPT, elegir ChatGPT > Work; abrir la carpeta local del paquete o iniciar Work dentro del proyecto Aitor y proporcionar esa carpeta, si la opción está disponible. Conceder únicamente los permisos necesarios. Work web puede recibir el ZIP, pero no accede directamente al FM de Windows.

@@ -46,6 +46,9 @@ class Worker:
                 try:
                     from alcance_resumen import read_summary
                     pending['league_settings'] = read_summary(current)
+                    from alcance_seleccionado import selected_male_settings, POLICY
+                    pending['scope_policy'] = POLICY
+                    pending['selected_male_settings'] = selected_male_settings(pending['league_settings'])
                 except (ImportError, OSError, ValueError, RuntimeError) as error:
                     pending['league_settings_error'] = str(error)
                 return pending

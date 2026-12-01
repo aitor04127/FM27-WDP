@@ -73,7 +73,7 @@ def scoped_preview(old,cur,inventory,selection,original):
 
 def output_catalog(inventory,path):
     with path.open('x',encoding='utf-8') as f:
-        f.write('CANDIDATOS NO VERIFICADOS: pueden ser copas, juveniles, femenino o Solo ver.\n')
+        f.write('CANDIDATOS NO VERIFICADOS: pueden ser copas, juveniles, femenino o ligas no seleccionadas.\n')
         f.write('No selecciones nada que no puedas confirmar en la configuracion de FM.\n')
         for r in inventory:
             names=sorted({c.get('name') or '?' for t in r['teams'] for c in t['clubs']})
@@ -94,10 +94,10 @@ def main():
     if selection is None:
         catfile=root/('catalogo_configurable_'+stamp+'.txt');output_catalog(inventory,catfile)
         print('Catalogo:',catfile,flush=True)
-        print('Abre el catalogo y selecciona SOLO ligas masculinas jugables confirmadas en FM.\nFormato: competicion:temporada:equipos, separados por comas. Ejemplo: 7:2027:20. Los IDs no son universales.',flush=True)
+        print('Abre el catalogo y selecciona SOLO ligas masculinas seleccionadas en FM (jugables o Solo ver).\nFormato: competicion:temporada:equipos, separados por comas. Ejemplo: 7:2027:20. Los IDs no son universales.',flush=True)
         selection=parse_selection(input('Seleccion (vacio para salir): '),inventory)
         print('Seleccion:',selection,flush=True)
-        if input('Confirmas que TODAS son masculinas, jugables y del periodo elegido (SI): ').strip()!='SI':raise ValueError('Alcance no confirmado')
+        if input('Confirmas que TODAS son masculinas, seleccionadas (jugables o Solo ver) y del periodo elegido (SI): ').strip()!='SI':raise ValueError('Alcance no confirmado')
         source='manual_confirmation_current_pair'
     else:source='known_girona_exact_pair'
     preview=scoped_preview(old,cur,inventory,selection,original)

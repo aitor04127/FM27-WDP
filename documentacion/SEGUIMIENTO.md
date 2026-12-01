@@ -70,3 +70,8 @@ escrituras de producción.
 
 Procedimiento de adquisición y uso: `documentacion/PRUEBA_MODALIDAD.md`.
 No repetir las pruebas individuales/colectivas de PA ni simular temporadas.
+
+## Cambio de alcance autorizado en Chat
+
+La modalidad deja de ser criterio de inclusión: ligas masculinas seleccionadas, jugables o Solo ver. Ver ALCANCE_SELECCIONADO.md. Se conserva el contraste A/B/C como evidencia histórica, pero no se seguirá investigando el flag de modalidad. Se añadió el catálogo diagnóstico y se actualizaron los mensajes del flujo manual y la proyección de espera del adaptador. No se cambia el motor deportivo ni se habilita el escritor. Pruebas iniciales de alcance, resumen, adaptador y comparador: 33/33. Se extrajeron cuatro guardados reales con el lector archivado y adaptador zstd local Linux, con SHA-256 estable; dos advertencias UnknownBuildWarning por guardado. No se ejecutó FM27 ni el menú instalado. No existe aún prueba de evaluación completa ampliada: faltan el par temporal exacto y el mapeo de divisiones/temporadas. No es una nueva entrega instalable.
+Se añadieron dos pruebas que contrastan los informes de las partidas reales y se repitieron las regresiones: 35/35 del menú y alcance, 325/325 del motor. El documento técnico y el prompt de continuidad sustituyen el requisito anterior de solo jugables. El ZIP de desarrollo no incluye las partidas ni el adaptador Linux temporal. No instalar directamente.

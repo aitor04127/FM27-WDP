@@ -21,3 +21,8 @@ Pop-Location
 ```
 
 En Linux usar `:` como separador PYTHONPATH. En el entorno de migración se usó Python 3.13.5 y lz4 ya instalado. El entorno de FM observado es Python 3.14. No asumir compatibilidad de dependencias ni instalar una versión distinta sin reproducir el error. No ejecutar los CMD históricos que manipulan memoria o archivos del juego. Repetir pruebas ante cambios de código relevantes; no repetir ensayos reales sin una razón concreta y autorización. Los logs anteriores de distribución son referencia, no resultado de una prueba nueva.
+
+## Regresión del cambio de alcance
+- `codigo/menu_0982`: `python -B -m unittest test_alcance_seleccionado test_alcance_resumen test_menu_adapter test_comparar_modalidad` — 35/35, incluidos dos contrastes contra los cuatro informes reales.
+- `codigo/motor_y_escritores`: `python -B -m unittest discover` — 325/325. Logs `evidencia/regresion_*_alcance_seleccionado.log`.
+- Extracciones de cuatro archivos FM con las dependencias archivadas y un adaptador Linux local de libzstd (solo de laboratorio, no forma parte del mod), no con el entorno Windows. Sin cambios en las huellas de los guardados. Las advertencias de build se conservan. No se repitieron pruebas de escritura ni se evaluó el motor sobre el alcance ampliado.

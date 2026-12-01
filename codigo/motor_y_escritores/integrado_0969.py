@@ -40,7 +40,7 @@ def evaluate_pair(baseline,current,selection_report=None):
     verify_motor();old=read_save(baseline,True);cur=read_save(current,True)
     exact=known_selection(old,cur) is not None
     if exact and (len(old['players']),len(cur['players']))!=(SAVES[0][3],SAVES[2][3]):raise ValueError('Poblacion de referencia incompatible')
-    if not exact and selection_report is None:raise ValueError('Alcance masculino jugable pendiente de confirmar')
+    if not exact and selection_report is None:raise ValueError('Alcance de ligas masculinas seleccionadas pendiente de confirmar')
     original,_,report=prepare(old,cur);tables,teams,comps,w=read_catalog_metadata(current);start,end=map(date,(old['game_date'],cur['game_date']))
     inventory=catalog(cur,tables,teams,comps,original,start,end)
     if exact:
