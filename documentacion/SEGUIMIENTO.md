@@ -24,3 +24,7 @@ El fallo intermitente no apareció en el motor offline. El registro histórico c
 ## Sesión en pausa de Girona 2028
 
 El menú instalado publicó 3567 evaluados y contrastados con lectura en vivo, 163 subidas, 45 bajadas, 3359 neutros y +410 PA propuesto. Los dos primeros ciclos completos registrados tardaron 96 s y 22 s, incluidos 61 s y 1 s respectivamente dentro del motor. El estado, la sesión y el checkpoint coincidían. Los controles de estabilidad del menú aceptaron sus lecturas consecutivas. Work recibió WinError 5 al consultar directamente el proceso, por lo que la evidencia procede del menú instalado. No se reprodujeron los fallos históricos en esos dos ciclos. Resumen verificable en evidencia/menu_girona_2028_sesion_27316.json.
+
+## Alcance y cierre en Girona
+
+Se ejecutaron extract de extraer_calendario y review de cierre_competiciones sobre el checkpoint Girona 2028 autorizado, verificando SHA-256 antes y después. Se conservaron los estados de los 17 grupos del alcance de referencia para la temporada 2027/28 en evidencia/cierre_girona_2028.json. En diez grupos el calendario regular cuadra con la tabla; ninguno acredita un cierre oficial. En los otros siete hay tres con fases múltiples o desconocidas, dos con tabla ausente o ambigua, uno con formato no admitido y otro dentro del plazo de espera. Para carreras nuevas el motor existente requiere selección manual asociada al par de guardados. Queda pendiente identificar en los datos del juego la configuración de modalidad y la evidencia del cierre de todas las fases de cada competición.

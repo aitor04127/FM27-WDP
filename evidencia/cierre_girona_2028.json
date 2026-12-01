@@ -1,0 +1,181 @@
+{
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "date": "2028-06-21",
+  "warnings": {
+    "UnknownBuildWarning": 2
+  },
+  "season_closure_verified": false,
+  "write_authorized": false,
+  "groups": [
+    {
+      "competition": 0,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "UNSUPPORTED_TABLE_SHAPE",
+      "first": "2027-08-06",
+      "last": "2028-05-20"
+    },
+    {
+      "competition": 7,
+      "season_start": 2027,
+      "observed": 380,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-08-06",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 8,
+      "season_start": 2027,
+      "observed": 559,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "MULTIPLE_OR_UNKNOWN_STAGES",
+      "first": "2027-08-14",
+      "last": "2028-05-20"
+    },
+    {
+      "competition": 11,
+      "season_start": 2027,
+      "observed": 308,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "TABLE_MISSING_OR_AMBIGUOUS",
+      "first": "2027-08-14",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 16,
+      "season_start": 2027,
+      "observed": 308,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "TABLE_MISSING_OR_AMBIGUOUS",
+      "first": "2027-08-21",
+      "last": "2028-05-22"
+    },
+    {
+      "competition": 20,
+      "season_start": 2027,
+      "observed": 321,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "MULTIPLE_OR_UNKNOWN_STAGES",
+      "first": "2027-08-07",
+      "last": "2028-05-28"
+    },
+    {
+      "competition": 22,
+      "season_start": 2027,
+      "observed": 380,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-08-21",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 45,
+      "season_start": 2027,
+      "observed": 308,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "MULTIPLE_OR_UNKNOWN_STAGES",
+      "first": "2027-08-06",
+      "last": "2028-05-27"
+    },
+    {
+      "competition": 51,
+      "season_start": 2027,
+      "observed": 380,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-08-13",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 52,
+      "season_start": 2027,
+      "observed": 468,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "WAITING_SETTLEMENT",
+      "first": "2027-08-13",
+      "last": "2028-06-18"
+    },
+    {
+      "competition": 6026,
+      "season_start": 2027,
+      "observed": 380,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-08-29",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 6027,
+      "season_start": 2027,
+      "observed": 380,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-08-29",
+      "last": "2028-05-21"
+    },
+    {
+      "competition": 6400,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-09-04",
+      "last": "2028-05-07"
+    },
+    {
+      "competition": 6401,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-09-04",
+      "last": "2028-05-07"
+    },
+    {
+      "competition": 6402,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-09-04",
+      "last": "2028-05-07"
+    },
+    {
+      "competition": 6403,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-09-04",
+      "last": "2028-05-07"
+    },
+    {
+      "competition": 6404,
+      "season_start": 2027,
+      "observed": 306,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "status": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+      "first": "2027-09-04",
+      "last": "2028-05-07"
+    }
+  ]
+}
