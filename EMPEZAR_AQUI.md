@@ -1,3 +1,9 @@
+# Continuación actual: evidencia de identidad API de Windows
+
+Leer `documentacion/IDENTIDAD_API_WINDOWS.md`. Actualizador eaece85 validado en Austria; informe API y auditoría de siete guardados conservados. No reinstalar ni repetir pruebas. Siguiente paso: inspección estática de bibliotecas interop generadas, sin ejecutar sus métodos. No hay identidad nativa verificada ni autorización de escritura.
+
+---
+
 # Continuación actual: alcance robusto y diagnóstico de identidad API
 
 Leer `documentacion/ALCANCE_ROBUSTO_IDENTIDAD_API.md`. 750 Python, 17 Rust previas. Actualización reversible acumulada pendiente de Windows: `ACTUALIZAR_MENU_BETA.cmd`, no reinstalar; confirmar solo lectura y obtener `wdp_identidad_api.json` de FM. No ejecutar escritor ni repetir Girona.

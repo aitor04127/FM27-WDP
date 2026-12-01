@@ -1,0 +1,228 @@
+{
+  "status": "METADATA_AND_DISK_EVIDENCE_ONLY",
+  "api_candidates": 20,
+  "pid": 32024,
+  "loads": 1,
+  "utc_difference": 32,
+  "state": "KNOWN_STATE_READ_ONLY",
+  "population": 15941,
+  "checkpoint_match": true,
+  "files": {
+    "WDP_MODO_A.fm": {
+      "sha256": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+      "game_date": "2026-07-13",
+      "save_name": "WDP_MODO_A",
+      "summary_count": 32,
+      "summary_sha256": "b78c1eae9a3afc03801af0a35c0ec31c1cdd4e41ca898021605c84af854e5e5f",
+      "game_info_size": 7359,
+      "game_info_sha256": "9cfe35f4d06502e02933d5fafd7cb01fa138977085f0b60c3e9442d000cfc120"
+    },
+    "WDP_MODO_B.fm": {
+      "sha256": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "game_date": "2026-07-13",
+      "save_name": "WDP_MODO_B",
+      "summary_count": 32,
+      "summary_sha256": "b78c1eae9a3afc03801af0a35c0ec31c1cdd4e41ca898021605c84af854e5e5f",
+      "game_info_size": 7359,
+      "game_info_sha256": "892360d2a86e2d012cb8d1e120033b328b94a867568a0489cef31ae7b3818630"
+    },
+    "WDP_MODO_C.fm": {
+      "sha256": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "game_date": "2026-07-13",
+      "save_name": "WDP_MODO_C",
+      "summary_count": 32,
+      "summary_sha256": "b78c1eae9a3afc03801af0a35c0ec31c1cdd4e41ca898021605c84af854e5e5f",
+      "game_info_size": 7359,
+      "game_info_sha256": "942cd857aeb65842134d895f1530781bec9f211ddd9e4833fb25e16c24e18313"
+    },
+    "WDP_BETA_COPY.fm": {
+      "sha256": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "game_date": "2028-06-21",
+      "save_name": "GIRONA_TEST_2028v086",
+      "summary_count": 54,
+      "summary_sha256": "f542958c77b13276768c865f28a6ac032d6b0f8bb630c8516e00e6b2832be625",
+      "game_info_size": 7359,
+      "game_info_sha256": "d8a6521a1efd9d9d3fb11139bdfcef68d82b52cb11ac51b8c234490c39231c4b"
+    },
+    "WDP_BETA_RESULT.fm": {
+      "sha256": "6c95d865e6d79ae8e5cade0ad0f6333e2e175dd14f01cf980d4660f9948efbe2",
+      "game_date": "2028-06-21",
+      "save_name": "WDP_BETA_RESULT",
+      "summary_count": 54,
+      "summary_sha256": "84be6ffa71b7efb9b068f5b05523ea3538db27ff384439214a69b28d53ea3340",
+      "game_info_size": 7359,
+      "game_info_sha256": "17a35fce62cfea4c5ec9bae5e4d8d889af4ace10ed952c77b9302d1752733731"
+    },
+    "WDP_ORIGEN_0976_2026120.fm": {
+      "sha256": "3678576bcad57755a8442948ef67d3f8676dcc50c9c88215e2042f17e05400a2",
+      "game_date": "2028-06-21",
+      "save_name": "WDP_ORIGEN_0976_2026120",
+      "summary_count": 54,
+      "summary_sha256": "84be6ffa71b7efb9b068f5b05523ea3538db27ff384439214a69b28d53ea3340",
+      "game_info_size": 7359,
+      "game_info_sha256": "583b29bba0a8c4112ff15a51090c20a9daa44db1cdca69c0e29796ff51fbef6b"
+    },
+    "WDP_RESULTADO_0974.fm": {
+      "sha256": "fd885e44cfb9c4a6a3475da71819ff033690650888028fd5bbe388336fad86b7",
+      "game_date": "2028-06-21",
+      "save_name": "WDP_RESULTADO_0974",
+      "summary_count": 54,
+      "summary_sha256": "84be6ffa71b7efb9b068f5b05523ea3538db27ff384439214a69b28d53ea3340",
+      "game_info_size": 7359,
+      "game_info_sha256": "d854a2ddc8139cdd78e4c0be98af43a4fdc9c6763ca866159c417ec1e8b78c19"
+    }
+  },
+  "comparisons": [
+    {
+      "a": "WDP_MODO_A.fm",
+      "b": "WDP_MODO_B.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        36,
+        37,
+        38,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "a": "WDP_MODO_A.fm",
+      "b": "WDP_MODO_C.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        36,
+        37,
+        38,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "a": "WDP_MODO_B.fm",
+      "b": "WDP_MODO_C.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        36,
+        37,
+        38,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ]
+    },
+    {
+      "a": "WDP_BETA_COPY.fm",
+      "b": "WDP_BETA_RESULT.fm",
+      "summary_equal": false,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        46,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "a": "WDP_BETA_COPY.fm",
+      "b": "WDP_ORIGEN_0976_2026120.fm",
+      "summary_equal": false,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        46,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "a": "WDP_BETA_COPY.fm",
+      "b": "WDP_RESULTADO_0974.fm",
+      "summary_equal": false,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        46,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "a": "WDP_BETA_RESULT.fm",
+      "b": "WDP_ORIGEN_0976_2026120.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "a": "WDP_BETA_RESULT.fm",
+      "b": "WDP_RESULTADO_0974.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    },
+    {
+      "a": "WDP_ORIGEN_0976_2026120.fm",
+      "b": "WDP_RESULTADO_0974.fm",
+      "summary_equal": true,
+      "game_info_equal": false,
+      "game_info_differing_offsets": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ]
+    }
+  ],
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}
