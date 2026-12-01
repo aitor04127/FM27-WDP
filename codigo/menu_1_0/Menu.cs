@@ -40,6 +40,7 @@ namespace WorldwideDynamicPotentialMenu {
         private bool expanded=false;
         private string lastError="";
         private Process? worker;
+        private bool identityMetadataDone=false;
         private static string P(string name)=>Path.Combine(Folder,name);
         private static long Now()=>DateTimeOffset.UtcNow.ToUnixTimeSeconds();
         private void Publish(string name,object value){var path=P(name);File.WriteAllText(path+".tmp",JsonSerializer.Serialize(value));File.Move(path+".tmp",path,true);}
@@ -50,6 +51,41 @@ namespace WorldwideDynamicPotentialMenu {
             // A sharing collision publishing the heartbeat is not a native session change.
             try{Publish("menu_sesion.json",new {schema=1,pid=Environment.ProcessId,nonce,loads=current!.Value.loads,utc=Now()});}
             catch(Exception e){LogError(e);}
+        }
+        // Candidate API metadata ONLY. No native getter, method invocation, field
+        // value, patch, or game save/load operation. This cannot identify a career.
+        private void CaptureIdentityMetadata(){
+            if(identityMetadataDone||current==null)return;
+            var assemblies=AppDomain.CurrentDomain.GetAssemblies().Where(a=>{
+                var n=a.GetName().Name??"";
+                return n.StartsWith("FM.",StringComparison.Ordinal)||n.StartsWith("SI.",StringComparison.Ordinal);
+            }).OrderBy(a=>a.GetName().Name).ToArray();
+            if(!assemblies.Any(a=>a.GetName().Name=="FM.UI"))return;
+            identityMetadataDone=true;
+            try{
+                var matches=new List<Type>();var errors=new List<string>();
+                foreach(var a in assemblies){
+                    Type[] types;
+                    try{types=a.GetTypes();}
+                    catch(ReflectionTypeLoadException e){types=e.Types.OfType<Type>().ToArray();errors.Add((a.GetName().Name??"")+": partial metadata");}
+                    catch(Exception){errors.Add((a.GetName().Name??"")+": metadata unavailable");continue;}
+                    matches.AddRange(types.Where(t=>Has(t.Name,"SaveGame","GameSave","SaveLoad","LoadSave","LoadGame","GameLoad","SaveFile","GameFile","AutoSave","CareerSession","CareerManager","GameSession")));
+                }
+                const int maxTypes=150,maxMembers=100;
+                var entries=new List<object>();
+                foreach(var t in matches.OrderBy(x=>x.FullName).Take(maxTypes)){
+                    try{
+                        var members=t.GetMembers(Flags|BindingFlags.DeclaredOnly).Where(m=>
+                            (m is PropertyInfo||m is MethodInfo||m is FieldInfo||m is EventInfo)&&!m.Name.StartsWith("Native",StringComparison.Ordinal)).OrderBy(m=>m.Name).ToArray();
+                        var items=members.Take(maxMembers).Select(m=>{var sig=Clean(m.ToString());return new {kind=m.MemberType.ToString(),name=m.Name,signature=sig.Substring(0,Math.Min(sig.Length,600))};}).ToArray();
+                        entries.Add(new {assembly=t.Assembly.GetName().Name,type=t.FullName,member_count=members.Length,truncated=members.Length>maxMembers,members=items});
+                    }catch(Exception){errors.Add((t.FullName??t.Name)+": member metadata unavailable");}
+                }
+                Publish("wdp_identidad_api.json",new {schema=1,status="API_METADATA_ONLY",pid=Environment.ProcessId,utc=Now(),loads=current.Value.loads,
+                    assemblies=assemblies.Select(a=>new {name=a.GetName().Name,version=a.GetName().Version?.ToString()}).ToArray(),
+                    candidates_found=matches.Count,truncated=matches.Count>maxTypes,candidates=entries,errors,
+                    native_save_identity_verified=false,native_lineage_verified=false,write_authorized=false,game_writes=0});
+            }catch(Exception e){LogError(e);}
         }
         private void StartWorker(){
             if(current==null||DateTime.UtcNow<nextStart)return;
@@ -207,6 +243,10 @@ namespace WorldwideDynamicPotentialMenu {
                                 b.AppendLine("Calendario contrastado: "+(CountOrZero(annual,"NEW_PREVIEW_RESERVATION")+CountOrZero(annual,"SAME_PREVIEW")));
                                 b.AppendLine("Pendientes calendario: "+CountOrZero(annual,"WAITING_CALENDAR"));
                             }
+                            if(evaluation.TryGetProperty("scope_coverage",out var scope)&&scope.ValueKind==JsonValueKind.Object){
+                                b.AppendLine("Divisiones con datos: "+Number(scope,"available")+" / "+Number(scope,"selected"));
+                                if(scope.GetProperty("status").GetString()=="SCOPE_PARTIAL_OR_UNAVAILABLE")b.AppendLine("Alcance parcial; datos pendientes");
+                            }
                             b.AppendLine("Sin aplicar cambios");
                         }else if(es=="DISABLED")b.AppendLine("Evaluación desactivada");
                         else if(es=="ALREADY_APPLIED_HISTORY")b.AppendLine("Temporada ya registrada");
@@ -243,7 +283,7 @@ namespace WorldwideDynamicPotentialMenu {
             if(!fresh){long age=Now()-s.GetProperty("observed_utc").GetInt64();b.Insert(0,Diagnostic(code)+" · "+age+" s\nDatos anteriores, no confirmados ahora.\n");}
             details.text=b.ToString().TrimEnd();toggle.text=!fresh?"Preferencia en espera":enabled?"Desactivar preferencia":"Activar preferencia";
         }
-        public void Update(){if(DateTime.UtcNow<next)return;next=DateTime.UtcNow.AddSeconds(3);try{Session();StartWorker();Attach();Refresh();}catch(Exception e){LogError(e);if(toggle!=null)toggle.SetEnabled(false);}}
+        public void Update(){if(DateTime.UtcNow<next)return;next=DateTime.UtcNow.AddSeconds(3);try{Session();StartWorker();CaptureIdentityMetadata();Attach();Refresh();}catch(Exception e){LogError(e);if(toggle!=null)toggle.SetEnabled(false);}}
         public void OnDestroy(){try{File.Delete(P("menu_sesion.json"));if(worker!=null&&!worker.HasExited)worker.Kill(true);}catch{}}
         private static List<VisualElement> CollectRoots(StringBuilder sb)
         {

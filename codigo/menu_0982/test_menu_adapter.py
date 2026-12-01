@@ -30,6 +30,15 @@ class Adapter(unittest.TestCase):
     def test_limit(self):
         self.row.update(new_pa=140,delta_pa=10)
         with self.assertRaises(ValueError):validate(self.res,self.state,'a',self.native)
+    def test_partial_scope_visible(self):
+        cov=dict(status='SCOPE_PARTIAL_OR_UNAVAILABLE',selected=2,available=1,held=1,division_scope_verified=False,rolling_period_verified=False,write_authorized=False)
+        self.res['scope_coverage']=cov;self.assertEqual(validate(self.res,self.state,'a',self.native)['scope_coverage'],cov)
+    def test_scope_claim_rejected(self):
+        self.res['scope_coverage']=dict(status='SCOPE_CANDIDATES_COVER_CONFIRMED_PROFILE',selected=1,available=1,held=0,division_scope_verified=True,rolling_period_verified=False,write_authorized=False)
+        with self.assertRaises(ValueError):validate(self.res,self.state,'a',self.native)
+    def test_scope_count_rejected(self):
+        self.res['scope_coverage']=dict(status='SCOPE_PARTIAL_OR_UNAVAILABLE',selected=1,available=1,held=1,division_scope_verified=False,rolling_period_verified=False,write_authorized=False)
+        with self.assertRaises(ValueError):validate(self.res,self.state,'a',self.native)
     def test_summary(self):
         self.res['annual']['summary']['evaluated']=0
         with self.assertRaises(ValueError):validate(self.res,self.state,'a',self.native)

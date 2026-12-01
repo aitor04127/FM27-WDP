@@ -38,6 +38,18 @@ def make_result(report, annual, rows, scope, **extra):
         out.append(dict(r,birth=x['birth'],season_start=x['season_start'],name=x.get('name')))
     return dict(schema=1,version='0.9.69',extraction=report,scope={str(k):v for k,v in scope.items()},annual=dict(annual,rows=out),**extra,**FLAGS)
 
+def scope_coverage(settings, selection, diagnostics, profile_held):
+    """Report incomplete scope explicitly. This is not proof of native selection."""
+    expected={r['nation_code'] for r in settings}
+    active=[d for d in diagnostics.values() if d['status']=='annual_membership_candidate']
+    held=[dict(competition=c,reason=d['status']) for c,d in diagnostics.items() if d['status']!='annual_membership_candidate']
+    missing=sorted(expected-{d['nation_code'] for d in active})
+    return dict(status='SCOPE_PARTIAL_OR_UNAVAILABLE' if held or profile_held or missing else 'SCOPE_CANDIDATES_COVER_CONFIRMED_PROFILE',
+                selected=len(selection)+len(profile_held),available=len(active),held=len(held)+len(profile_held),
+                held_competitions=held,unresolved_profile=profile_held,missing_country_candidates=missing,
+                division_scope_verified=False,rolling_period_verified=False,write_authorized=False)
+
+
 def evaluate_pair(baseline,current,selection_report=None, *, scope_profile=None, career=None):
     verify_motor();old=read_save(baseline,True);cur=read_save(current,True)
     exact=known_selection(old,cur) is not None
@@ -66,7 +78,7 @@ def evaluate_pair(baseline,current,selection_report=None, *, scope_profile=None,
         for r in data['rows']:
             r['season_start']=diag[r['competition']]['season_start'];r['advanced']={}
         rows=enrich(data,old,cur)['rows'];proposals,held=decisions(rows,False);annual=annual_preview(rows,proposals,diag)
-        result=make_result(report,annual,rows,diag,mode='profile_active_local_only' if scope_profile is not None else 'manual_active_local_only',coverage=coverage,held=held,profile_held=profile_held,warnings=dict(metadata=w))
+        result=make_result(report,annual,rows,diag,mode='profile_active_local_only' if scope_profile is not None else 'manual_active_local_only',coverage=coverage,held=held,profile_held=profile_held,scope_coverage=scope_coverage(settings,selection,diag,profile_held),warnings=dict(metadata=w))
     if sha(baseline)!=old['sha'] or sha(current)!=cur['sha']:raise ValueError('Guardado modificado durante lectura')
     result['limitations']=['Solo lectura; no autoriza escrituras.', 'Girona: historia y archivo experimentales; medicina, desarrollo, contexto y movilidad solo diagnosticos.', 'Otras carreras: filas activas y pares locales; alcance manual por pareja o perfil previamente confirmado; temporadas abiertas admisibles con calendario y tabla concordantes; ventana movil completa no acreditada.', 'Identidad nativa y equilibrio longitudinal no verificados; cierre oficial no exigido.']
     return result

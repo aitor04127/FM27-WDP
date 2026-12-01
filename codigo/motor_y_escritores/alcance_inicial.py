@@ -23,8 +23,10 @@ def shortlist(settings, fixtures, tables, teams, comps, current):
         table_index[table['competition']].append(table['rows'])
     candidates=[];held=collections.Counter();nations={r['nation_code'] for r in settings}
     for (c,y),fs in sorted(groups.items()):
+        if any(type(f.get(k)) is not int or f[k]<0 for f in fs for k in ('home','away')) or any(f['home']==f['away'] or type(f.get('played')) is not bool for f in fs):
+            held['INVALID_FIXTURE_IDENTITY_OR_STATUS']+=1;continue
         ids={f[k] for f in fs for k in ('home','away')}
-        if any(type(t) is not int or t<0 for t in ids) or not 4<=len(ids)<=64:
+        if not 4<=len(ids)<=64:
             held['INVALID_OR_SMALL_GROUP']+=1;continue
         row=dict(key=f'{c}:{y}',database_id_candidate=comps.get(c,{}).get('database_id'),
                  name_candidate=comps.get(c,{}).get('name'),teams=[dict(team=t,clubs=teams.get(t,[])) for t in sorted(ids)])
@@ -35,12 +37,19 @@ def shortlist(settings, fixtures, tables, teams, comps, current):
         days=[date(f['date']) for f in fs]
         if min(days)<previous_year(current) or min(days)>current+dt.timedelta(days=90) or max(days)<current:
             held['OTHER_SEASON']+=1;continue
+        if len({(f['home'],f['away'],f['date']) for f in fs})!=len(fs):
+            held['DUPLICATE_FIXTURE_EVENT']+=1;continue
+        if any(f['played'] is True and day>current for f,day in zip(fs,days)):
+            held['FUTURE_FIXTURE_MARKED_PLAYED']+=1;continue
         pairs=collections.Counter((f['home'],f['away']) for f in fs)
         if any((a,b) not in pairs for a in ids for b in ids if a!=b) or any(a==b for a,b in pairs):
             held['ROUND_ROBIN_NOT_DEMONSTRATED']+=1;continue
-        exact_tables=[{t['team'] for t in tb} for tb in table_index[c] if len(tb)==len(ids)]
-        if exact_tables and any(t!=ids for t in exact_tables):
+        exact_tables=[tb for tb in table_index[c] if len(tb)==len(ids)]
+        if exact_tables and any({t['team'] for t in tb}!=ids for tb in exact_tables):
             held['TABLE_MEMBERSHIP_CONFLICT']+=1;continue
+        played=collections.Counter(t for f in fs if f['played'] for t in (f['home'],f['away']))
+        if any(type(t.get('played')) is not int or t['played']!=played.get(t['team'],0) for tb in exact_tables for t in tb):
+            held['TABLE_PLAYED_COUNT_MISMATCH']+=1;continue
         # A preseason schedule can be complete before a table exists. Keep it as a
         # user-review candidate only; the annual resolver still requires a table.
         table_status='TABLE_MEMBERSHIP_CANDIDATE' if exact_tables else 'TABLE_PENDING_ANNUAL_CHECK'

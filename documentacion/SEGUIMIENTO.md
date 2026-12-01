@@ -119,3 +119,8 @@ Menú 15032df instalado y validado visualmente. Control de ciclos de copia antes
 
 ## Vínculo de copia y actualizador (base 771be4e)
 Se vincula el resultado verificado a su carrera/año mediante el alta explícita por huella y dos lecturas; `verified_copy_link` y checkpoint atómicos; el coordinador y la reserva posterior exigen ese vínculo. No se marca APPLIED ni se toca el historial de producción. Nuevo actualizador reversible del menú existente, con preflight compilado sin features de ensayo, respaldo, comprobación de archivos y restauración. 725 pruebas Python, 27 nuevas; adaptador local libzstd, Rust/C# sin validación nueva en Windows. Sin escrituras en FM ni cambios en la instalación. Ver `documentacion/VINCULO_COPIA_ACTUALIZADOR_1_0.md`.
+
+
+## Alcance robusto y diagnóstico de API de identidad (base 956da4d)
+
+750 pruebas Python (25 nuevas), perfiles y calendarios contrastados; lectura A/B/C sin alterar las partidas. Actualización reversible acumulada lista para compilar en Windows y obtener metadatos de API, sin escritor. Ver `ALCANCE_ROBUSTO_IDENTIDAD_API.md`. No se acredita identidad nativa, alcance automático ni producción.

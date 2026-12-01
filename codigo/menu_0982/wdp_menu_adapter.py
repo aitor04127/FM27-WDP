@@ -24,7 +24,13 @@ def validate(result, state, baseline, snapshot):
     if stats(rows)['delta_pa']!=a['summary']['delta_pa'] or a['summary']['evaluated']!=len(rows):raise ValueError('Resumen incoherente')
     native=contrast(dict(rows=[dict(uid=r['uid'],birth=r['birth'],ca=r['ca_before'],pa=r['pa_before']) for r in rows],inactivity_candidates=[]),e,snapshot)
     if native['status']!='CANDIDATES_MATCH':raise ValueError('Candidatos no coinciden con la lectura nativa')
-    return dict(status='PREVIEW_CACHED',evaluated=len(rows),metrics=stats(rows),motor='0.9.69',mode=result['mode'],crosschecked=native['matched'],write_authorized=False,season_closure_verified=False,native_save_identity_verified=False)
+    projection=dict(status='PREVIEW_CACHED',evaluated=len(rows),metrics=stats(rows),motor='0.9.69',mode=result['mode'],crosschecked=native['matched'],write_authorized=False,season_closure_verified=False,native_save_identity_verified=False)
+    cov=result.get('scope_coverage')
+    if cov is not None:
+        if not isinstance(cov,dict) or cov.get('status') not in ('SCOPE_PARTIAL_OR_UNAVAILABLE','SCOPE_CANDIDATES_COVER_CONFIRMED_PROFILE') or any(cov.get(k) is not False for k in ('division_scope_verified','rolling_period_verified','write_authorized')) or any(type(cov.get(k)) is not int or cov[k]<0 for k in ('selected','available','held')) or cov['selected']!=cov['available']+cov['held']:
+            raise ValueError('Cobertura de alcance incoherente')
+        projection['scope_coverage']=cov
+    return projection
 
 def profile_for(career,root,profile_dir=None):
     if not isinstance(career,str) or str(uuid.UUID(career))!=career:raise ValueError('UUID de carrera invalido')

@@ -26,6 +26,18 @@ class TestScoped(unittest.TestCase):
     def test_recover(self):
         p=player(1,10,2);p['position']='ST';r=row(10,team=2);r['advanced']={};old={'players':[p],'game_date':'2027-06-21'};cur={'players':[p],'league':[r],'injuries':[],'game_date':'2028-06-21'}
         data,summary=preview_rows(old,cur,{2:{7}},{7:{'expected_teams':20}},{'rows':[]});self.assertEqual(len(data['rows']),1);self.assertEqual(summary['exclusive_statuses']['recovered_candidate'],1);self.assertFalse(data['rows'][0]['write_authorized'])
+    def generic_preview(self,played,apps=20,minutes=1500):
+        p=player(1,10,2);r=row(10,team=2,apps=apps,minutes=minutes);r['advanced']={}
+        old={'players':[p],'game_date':'2027-06-21'};cur={'players':[p],'league':[r],'injuries':[],'game_date':'2028-06-21'}
+        return preview_rows(old,cur,{2:{7}},{7:{'expected_teams':12,'played_by_team':{2:played}}},{'rows':[]})
+    def test_generic_fixture_bound(self):
+        d,_=self.generic_preview(25);self.assertEqual(d['rows'][0]['fixture_count'],25)
+    def test_generic_split_league_verified_count(self):
+        d,_=self.generic_preview(32,apps=26);self.assertEqual(len(d['rows']),1)
+    def test_generic_overplayed_matches(self):
+        d,s=self.generic_preview(19);self.assertFalse(d['rows']);self.assertEqual(s['exclusive_statuses']['active_sample_exceeds_observed_matches'],1)
+    def test_generic_overplayed_minutes(self):
+        d,_=self.generic_preview(20,minutes=1801);self.assertFalse(d['rows'])
     def test_no_outside(self):
         p=player(1,10,2);old={'players':[p],'game_date':'2027-06-21'};cur={'players':[p],'league':[],'injuries':[],'game_date':'2028-06-21'};data,_=preview_rows(old,cur,{}, {}, {'rows':[]});self.assertFalse(data['rows'])
 if __name__=='__main__':unittest.main()

@@ -1,3 +1,9 @@
+# Continuación actual: alcance robusto y diagnóstico de identidad API
+
+Leer `documentacion/ALCANCE_ROBUSTO_IDENTIDAD_API.md`. 750 Python, 17 Rust previas. Actualización reversible acumulada pendiente de Windows: `ACTUALIZAR_MENU_BETA.cmd`, no reinstalar; confirmar solo lectura y obtener `wdp_identidad_api.json` de FM. No ejecutar escritor ni repetir Girona.
+
+---
+
 # Continuación actual: vínculo de copia y actualizador reversible
 
 Leer `documentacion/VINCULO_COPIA_ACTUALIZADOR_1_0.md`. 725 pruebas Python. Registro de resultado experimental ligado a la carrera; actualizador de solo lectura preparado y no desplegado. No repetir Girona/Austria inicial ni instalar por ahora. No habilitar escrituras automáticas.

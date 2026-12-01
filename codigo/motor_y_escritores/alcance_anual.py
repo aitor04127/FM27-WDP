@@ -35,6 +35,11 @@ def resolve_annual(cur, inventory, selection, start, end, nations):
     Scheduled (not necessarily played) round robin is a conservative membership test.
     No playoffs or completion requirement. Ambiguity is held, never inferred as safe.
     """
+    if any(not isinstance(key,str) or len(key.split(':'))!=2 for key in selection):
+        raise ValueError('Clave de division invalida')
+    comps=[int(key.split(':')[0]) for key in selection]
+    if len(comps)!=len(set(comps)):
+        raise ValueError('Varias temporadas de la misma competicion')
     groups = defaultdict(list)
     for f in cur['fixtures']:
         groups[f.get('comp'), f.get('season')].append(f)
@@ -51,7 +56,12 @@ def resolve_annual(cur, inventory, selection, start, end, nations):
         if not row or not fs: continue
         if any(not f.get('date') for f in fs):
             d['status']='undated_fixture'; continue
-        pairs=Counter((f['home'],f['away']) for f in fs if type(f.get('home')) is int and type(f.get('away')) is int and f['home']>=0 and f['away']>=0 and f['home']!=f['away'])
+        if any(type(f.get('home')) is not int or type(f.get('away')) is not int or f['home']<0 or f['away']<0 or f['home']==f['away'] or type(f.get('played')) is not bool for f in fs):
+            d['status']='invalid_fixture_identity_or_status'; continue
+        events={(f['home'],f['away'],f['date']) for f in fs}
+        if len(events)!=len(fs):
+            d['status']='duplicate_fixture_event'; continue
+        pairs=Counter((f['home'],f['away']) for f in fs)
         all_teams={t for p in pairs for t in p}
         # Avoid mixing split/knockout phases or other groups into a candidate.
         if len(all_teams)!=n or any((a,b) not in pairs for a in all_teams for b in all_teams if a!=b):
@@ -64,8 +74,8 @@ def resolve_annual(cur, inventory, selection, start, end, nations):
         if any(x.get('gender')!='MEN' or x.get('slot')!=0 for x in clubs) or len(countries)!=1 or not countries<=nations:
             d['status']='male_selected_nation_unproven'; continue
         # All full-size candidate tables must agree, not just one convenient table.
-        tables=[{t['team'] for t in tb['teams']} for tb in row['table_candidates'] if tb['team_count']==n]
-        if not tables or any(ts!=all_teams for ts in tables):
+        tables=[tb['teams'] for tb in row['table_candidates'] if tb['team_count']==n]
+        if not tables or any(len(ts)!=n or {t['team'] for t in ts}!=all_teams for ts in tables):
             d['status']='table_membership_unproven'; continue
         dates=[dt.date.fromisoformat(f['date']) for f in fs]
         played=Counter()
@@ -76,10 +86,13 @@ def resolve_annual(cur, inventory, selection, start, end, nations):
         for f,day in zip(fs,dates):
             if f['played'] is True and lower<=day<=end:
                 played.update((f['home'],f['away']))
+        if any(type(t.get('played')) is not int or t['played']!=played.get(t['team'],0) for table in tables for t in table):
+            d['status']='table_played_count_mismatch'; continue
         if not played:
             d['status']='no_observed_matches'; continue
         d.update(status='annual_membership_candidate',regular_teams=n,
                  nation_code=next(iter(countries)),played_by_team=dict(played),
+                 table_played_counts_match=True,
                  observed_start=min(dates).isoformat(),observed_end=end.isoformat(),
                  scheduled_end=max(dates).isoformat(),
                  open_schedule=any(f['played'] is not True for f in fs))

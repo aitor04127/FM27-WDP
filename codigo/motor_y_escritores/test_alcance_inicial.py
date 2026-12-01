@@ -31,7 +31,15 @@ class InitialScope(unittest.TestCase):
     def test_table_conflict(self):
         self.tables=[dict(competition=1,rows=[dict(team=t) for t in (0,1,2,9)])];self.assertFalse(self.go()['candidates'])
     def test_exact_table(self):
-        self.tables=[dict(competition=1,rows=[dict(team=t) for t in range(4)])];self.assertEqual(self.go()['candidates'][0]['table_status'],'TABLE_MEMBERSHIP_CANDIDATE')
+        self.tables=[dict(competition=1,rows=[dict(team=t,played=0) for t in range(4)])];self.assertEqual(self.go()['candidates'][0]['table_status'],'TABLE_MEMBERSHIP_CANDIDATE')
+    def test_duplicate_fixture(self):
+        self.fs.append(dict(self.fs[0]));r=self.go();self.assertFalse(r['candidates']);self.assertEqual(r['held']['DUPLICATE_FIXTURE_EVENT'],1)
+    def test_future_marked_played(self):
+        self.fs[0]['played']=True;self.assertFalse(self.go()['candidates'])
+    def test_unknown_played(self):
+        self.fs[0]['played']=None;self.assertFalse(self.go()['candidates'])
+    def test_table_played_conflict(self):
+        self.tables=[dict(competition=1,rows=[dict(team=t,played=1) for t in range(4)])];r=self.go();self.assertFalse(r['candidates']);self.assertEqual(r['held']['TABLE_PLAYED_COUNT_MISMATCH'],1)
     def test_db_collision(self):
         self.fs+= [dict(f,comp=2) for f in self.fs];self.comps[2]=self.comps[1];r=self.go();self.assertFalse(r['candidates']);self.assertEqual(r['held']['AMBIGUOUS_DATABASE_ID'],2)
     def test_invalid_key(self):self.assertRaises(ValueError,confirmed_profile,self.cid,self.go(),['1:2026','1:2026'],True)

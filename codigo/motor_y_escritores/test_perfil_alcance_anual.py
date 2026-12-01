@@ -23,6 +23,16 @@ class Profiles(unittest.TestCase):
     def test_missing_db(self):
         self.row['database_id_candidate']=None
         with self.assertRaises(ValueError):create_profile(self.cid,self.settings,[self.row],{'901:2030':('Bundesliga',4)})
+    def test_missing_country_create(self):
+        self.settings.append(dict(nation_code=796,division_label='LaLiga',raw_values=[0,0]))
+        with self.assertRaises(ValueError):create_profile(self.cid,self.settings,[self.row],{'901:2030':('Bundesliga',4)})
+    def test_missing_country_reuse(self):
+        self.settings.append(dict(nation_code=796,division_label='LaLiga',raw_values=[0,0]))
+        with self.assertRaises(ValueError):reuse_profile(self.profile,self.cid,self.settings,[self.row])
+    def test_two_db_ids_same_local_comp(self):
+        other=copy.deepcopy(self.row);other.update(key='901:2031',database_id_candidate=136544)
+        self.profile['divisions'].append(dict(self.profile['divisions'][0],database_id=136544))
+        with self.assertRaises(ValueError):reuse_profile(self.profile,self.cid,self.settings,[self.row,other])
     def test_no_authorization(self):
         self.assertFalse(self.profile['write_authorized']);self.profile['write_authorized']=True
         with self.assertRaises(ValueError):reuse_profile(self.profile,self.cid,self.settings,[self.row])
