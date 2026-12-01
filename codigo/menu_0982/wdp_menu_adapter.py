@@ -1,5 +1,5 @@
 """Read-only WDP 0.9.69 bridge, intentionally separate from stable Python imports."""
-import json, sys, subprocess, tempfile, hashlib
+import json, sys, subprocess, tempfile, hashlib, os, uuid
 from pathlib import Path
 from coordinador_temporada import choose_baseline, registered_path, check_hash
 from registro import ancestors
@@ -26,8 +26,15 @@ def validate(result, state, baseline, snapshot):
     if native['status']!='CANDIDATES_MATCH':raise ValueError('Candidatos no coinciden con la lectura nativa')
     return dict(status='PREVIEW_CACHED',evaluated=len(rows),metrics=stats(rows),motor='0.9.69',mode=result['mode'],crosschecked=native['matched'],write_authorized=False,season_closure_verified=False,native_save_identity_verified=False)
 
+def profile_for(career,root,profile_dir=None):
+    if not isinstance(career,str) or str(uuid.UUID(career))!=career:raise ValueError('UUID de carrera invalido')
+    name='alcance_perfil_'+career+'.json'
+    paths=([profile_dir/name] if profile_dir is not None else [])+[root/name]
+    return next((p for p in paths if p.is_file()),None)
+
 class Worker:
-    def __init__(self,root):self.root=root;self.cached=None;self.preflight_inputs=None
+    def __init__(self,root,*,profile_dir=None,config_root=None):
+        self.root=root;self.config_root=config_root or root;self.profile_dir=profile_dir;self.cached=None;self.preflight_inputs=None
     def __call__(self,reg,folder,watcher,read,state):
         self.preflight_inputs=None
         files=watcher.scan(reg,folder);h=state['checkpoint'];current=registered_path(files,h);profile=False
@@ -41,19 +48,17 @@ class Worker:
         else:
             chosen=choose_baseline(reg,dict(state,count=state['count']),files,annual=True)
             if chosen is None:return blocked('WAITING_REGISTERED_BASELINE')
-            base,baseline=chosen;selection=self.root/'alcance_confirmado.json'
-            # Prefer a matching explicit pair, otherwise a profile for this registered career.
+            base,baseline=chosen
             try:
-                e=json.loads(selection.read_text(encoding='utf-8-sig'))['extraction']
-                pair_valid=(e['baseline'],e['checkpoint'])==(base,h)
-            except (OSError,ValueError,KeyError,TypeError):pair_valid=False
-            if not pair_valid:
-                import uuid
-                cid=state.get('career')
-                try:profile=bool(cid and str(uuid.UUID(cid))==cid)
-                except (ValueError,TypeError,AttributeError):profile=False
-                if profile:selection=self.root/('alcance_perfil_'+cid+'.json');profile=selection.is_file()
-                if not profile:selection=None
+                selection=profile_for(state.get('career'),self.config_root,self.profile_dir)
+            except (TypeError,ValueError,AttributeError):return blocked('WAITING_MANUAL_SCOPE')
+            profile=selection is not None
+            if not profile:
+                pair=self.config_root/'alcance_confirmado.json'
+                try:
+                    e=json.loads(pair.read_text(encoding='utf-8-sig'))['extraction']
+                    if (e['baseline'],e['checkpoint'])==(base,h):selection=pair
+                except (OSError,ValueError,KeyError,TypeError):pass
             if selection is None:
                 pending = blocked('WAITING_MANUAL_SCOPE')
                 try:
@@ -69,10 +74,10 @@ class Worker:
             try:
                 s=json.loads(selection.read_text(encoding='utf-8-sig'))
                 if profile:
-                    if s.get('career')!=state['career'] or s.get('write_authorized') is not False:return blocked('WAITING_MANUAL_SCOPE')
+                    if s.get('career')!=state['career'] or s.get('write_authorized') is not False or s.get('policy')!='CONFIRMED_SELECTED_MALE_DIVISIONS':return blocked('WAITING_MANUAL_SCOPE')
                 else:
                     e=s['extraction']
-                    if (e['baseline'],e['checkpoint'])!=(base,h):return blocked('WAITING_MANUAL_SCOPE')
+                    if (e['baseline'],e['checkpoint'])!=(base,h) or s.get('write_authorized') is not False:return blocked('WAITING_MANUAL_SCOPE')
             except (OSError,ValueError,KeyError,TypeError):return blocked('WAITING_MANUAL_SCOPE')
         check_hash(baseline,base);check_hash(current,h);key=(base,h,selection_hash,profile)
         if self.cached is None or self.cached[0]!=key:

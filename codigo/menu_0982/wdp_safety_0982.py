@@ -47,12 +47,16 @@ def assess(reg,state,result,trial):
     return dict(schema=1,version='0.9.82',status='BLOCKED_PRODUCTION_READ_ONLY',checkpoint=head['sha'],career=cid,proposal_count=len(changes),legacy_history_matches=dict(historical),source_counts=dict(sources),local_review_counts=dict(counts),historical_trial_scope=SCOPE,exact_disposable_trial_matches=experimental,disposable_result_known=head['sha']==RESULT,season_evidence={k:dict(status=v['status'],season_start=v.get('season_start',2027 if result.get('mode')=='exact_girona_experimental' and head['sha']==ORIGINAL else None)) for k,v in result['scope'].items()},sample=sample,production_eligible=0,**FLAGS)
 
 class UnifiedWorker(Worker):
-    def __init__(self,root):
-        super().__init__(root); self.trial=None; self.annual_plan=None
+    def __init__(self,root,*,profile_dir=None,config_root=None):
+        super().__init__(root,profile_dir=profile_dir,config_root=config_root); self.trial=None; self.annual_plan=None
     def __call__(self,reg,folder,watcher,read,state):
         self.annual_plan=None
+        schedule=assess_date(reg,state,self.config_root/'fecha_anual.json')
+        if schedule['status']!='DATE_REACHED_READ_ONLY':
+            self.preflight_inputs=None
+            return dict(status=schedule['status'],annual_schedule=schedule,**FLAGS)
         projection=super().__call__(reg,folder,watcher,read,state)
-        projection['annual_schedule']=assess_date(reg,state,self.root/'fecha_anual.json')
+        projection['annual_schedule']=schedule
         if projection['status']!='PREVIEW_CACHED':return projection
         try:
             if self.trial is None:self.trial=load_evidence(ROOT/'evidencia_0982'/'escritura.json',ROOT/'evidencia_0982'/'recarga.json')[0]
@@ -67,7 +71,7 @@ class UnifiedWorker(Worker):
                 if str(engine) not in sys.path:sys.path.append(str(engine))
                 from contrato_nativo_anual import compact_plan
                 first,current,baseline=self.preflight_inputs
-                report=prepare(reg,state,first,read(),self.cached[1],self.root/'fecha_anual.json',current,baseline,make_plan=compact_plan)
+                report=prepare(reg,state,first,read(),self.cached[1],self.config_root/'fecha_anual.json',current,baseline,make_plan=compact_plan)
                 self.annual_plan=report['plan']
                 # Do not publish the full player population in menu_estado.json.
                 projection['annual_preflight']={k:v for k,v in report.items() if k!='plan'}

@@ -41,7 +41,7 @@ class WaitingScope(unittest.TestCase):
                 ), patch("wdp_menu_adapter.choose_baseline", return_value=("base", root / "base.fm")), patch(
                     "alcance_resumen.read_summary", return_value=parse_summary(sample()), side_effect=effect
                 ), patch("wdp_menu_adapter.subprocess.run") as engine:
-                    state = Worker(root)(None, root, Mock(), None, {"checkpoint": "new", "count": 1})
+                    state = Worker(root)(None, root, Mock(), None, {"checkpoint": "new", "count": 1, "career": "00000000-0000-4000-8000-000000000001"})
                     self.assertEqual(state["status"], "WAITING_MANUAL_SCOPE")
                     self.assertFalse(state["write_authorized"])
                     self.assertIn("league_settings_error" if effect else "league_settings", state)

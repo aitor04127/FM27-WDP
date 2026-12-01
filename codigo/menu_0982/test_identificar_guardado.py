@@ -24,6 +24,34 @@ class Matching(unittest.TestCase):
    if p.name=='different.fm':x['rows'][0]['pa']=131
    return x
   self.assertEqual(self.go(decode_file=d)['status'],'REGISTERED_POPULATION_CANDIDATE')
+ def extra(self,rows):
+  (self.f.folder/'different.fm').write_bytes(b'different')
+  def d(p):
+   x=self.decoded(p)
+   if p.name=='different.fm':x['rows']=rows(copy.deepcopy(x['rows']))
+   return x
+  return self.go(decode_file=d)
+ def test_different_count_with_contradiction(self):
+  def rows(r):
+   r[0]['pa']=131;r.append(dict(index=2,uid=None,birth=None,ca=None,pa=None,name=None));return r
+  result=self.extra(rows)
+  self.assertEqual(result['status'],'REGISTERED_POPULATION_CANDIDATE')
+  self.assertEqual(result['exclusions'][0]['contradictions'],1)
+  self.assertFalse(result['write_authorized'])
+ def test_different_count_without_contradiction(self):
+  self.assertEqual(self.extra(lambda r:r+[dict(index=2,uid=None,birth=None,ca=None,pa=None,name=None)])['status'],'UNRESOLVED_FILES')
+ def test_empty_decode(self):
+  self.assertEqual(self.extra(lambda r:[])['status'],'UNRESOLVED_FILES')
+ def test_bad_index_cannot_exclude(self):
+  def rows(r):
+   r[0]['pa']=131;return r+[dict(index=1,uid=None,birth=None,ca=None,pa=None,name=None)]
+  self.assertEqual(self.extra(rows)['status'],'UNRESOLVED_FILES')
+ def test_bad_pa_cannot_exclude(self):
+  def rows(r):r[0]['pa']=201;return r
+  self.assertEqual(self.extra(rows)['status'],'UNRESOLVED_FILES')
+ def test_missing_uid_alone_cannot_exclude_short_decode(self):
+  def rows(r):r[0]['uid']=2;return r+[dict(index=2,uid=None,birth=None,ca=None,pa=None,name=None)]
+  self.assertEqual(self.extra(rows)['status'],'UNRESOLVED_FILES')
  def test_missing_identity(self):
   def d(p):
    x=self.decoded(p);x['rows'][0]['birth']=None;return x

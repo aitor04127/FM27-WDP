@@ -1,7 +1,7 @@
 """0.9.47: match a saved population to a stable live snapshot; never native identity."""
 from pathlib import Path
 from collections import defaultdict
-from registro import snapshot_state,sha_file,identify
+from registro import snapshot_state,sha_file,identify,date_valid
 from automatizacion import closed_state
 from lectura_guardado import compare,decode
 import warnings
@@ -36,7 +36,8 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
     def finish(status,**kw):return closed_state(status,registration_authorized=False,native_lineage_verified=False,live_writes=0,**kw)
     try:
         first=read();d,b,p,n=snapshot_state(first);before=scan(folder)
-        candidates=[];uncertain=[];excluded=0
+        candidates=[];uncertain=[];excluded=0; exclusions=[]
+        live={x['uid']:x for x in first['players']}
         for h,paths in sorted(before.items()):
             path=paths[0]
             try:
@@ -45,12 +46,31 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
                 ck=reg.execute('SELECT * FROM checkpoint WHERE sha=?',(h,)).fetchone()
                 decoded=decode_file(path)
                 if decoded['sha']!=h or decoded['date']!=d or decoded['build']!=SAVE_BUILD:raise ValueError('Archivo cambiado o incompatible')
-                # compare raises for either mismatch or insufficient decoding; distinguish only certain mismatches.
-                live={x['uid']:x for x in first['players']}
-                known=[x for x in decoded['rows'] if x['uid'] is not None and x['birth'] is not None]
-                if len({x['uid'] for x in known})!=len(known):raise ValueError('UID decodificado duplicado')
+                # A positively identified contradiction can exclude a different save,
+                # even if its decoded population is smaller. Absence of contradiction
+                # is NOT evidence of a match: retain the original coverage checks.
+                known=[];indices=set();uids=set()
+                for x in decoded['rows']:
+                    i,u,birth=x['index'],x['uid'],x['birth']
+                    if type(i) is not int or not 1<=i<16777216 or i in indices:
+                        raise ValueError('Indice duplicado o invalido')
+                    indices.add(i)
+                    if u is None or birth is None:continue
+                    if type(u) is not int or u<=0 or u in uids:
+                        raise ValueError('UID decodificado invalido o duplicado')
+                    date_valid(birth)
+                    ca,pa=x['ca'],x['pa']
+                    if type(ca) is not int or type(pa) is not int or not 1<=ca<=pa<=200:
+                        raise ValueError('CA/PA decodificados invalidos')
+                    uids.add(u);known.append(x)
                 def pair(q):
                     dob=q['dateOfBirth'];return ((dob['year']*10000+dob['month']*100+dob['day']) if dob else None,q['currentAbility'],q['potentialAbility'])
+                # Prefer contradictions on a shared UID with known birth dates.
+                # A missing UID alone is not enough to exclude a short decode.
+                contradictions=sum(x['uid'] in live and pair(live[x['uid']])[0] is not None and
+                    (x['birth'],x['ca'],x['pa'])!=pair(live[x['uid']]) for x in known)
+                if contradictions:
+                    excluded+=1;exclusions.append(dict(sha=h,reason='KNOWN_PLAYER_CONTRADICTION',contradictions=contradictions,decoded=len(decoded['rows'])));continue
                 if len(decoded['rows'])!=n:raise ValueError('Recuento decodificado diferente; cobertura no demostrada')
                 if any(x['uid'] not in live or (x['birth'],x['ca'],x['pa'])!=pair(live[x['uid']]) for x in known):
                     excluded+=1;continue
@@ -83,7 +103,7 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
                         before=[p.name for p in before.get(digest, [])],
                         after=[p.name for p in after.get(digest, [])]))
             return finish('STATE_OR_FILES_CHANGED', differences=differences)
-        info=dict(date=d,players=n,population=p,loads=first['saves_loaded'],distinct_files=len(before),excluded=excluded,candidates=candidates,uncertain=uncertain,inventory={h:[str(a) for a in paths] for h,paths in before.items()})
+        info=dict(date=d,players=n,population=p,loads=first['saves_loaded'],distinct_files=len(before),excluded=excluded,exclusions=exclusions,candidates=candidates,uncertain=uncertain,inventory={h:[str(a) for a in paths] for h,paths in before.items()})
         if uncertain:return finish('UNRESOLVED_FILES',**info)
         if len(candidates)>1:return finish('AMBIGUOUS_SAVED_POPULATION',**info)
         if not candidates:return finish('NO_SAVED_POPULATION_MATCH',**info)

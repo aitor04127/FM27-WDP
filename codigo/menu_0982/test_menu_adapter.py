@@ -55,3 +55,14 @@ class EngineFailure(unittest.TestCase):
         self.assertIn('exit=1', detail)
         self.assertIn('Traceback (most recent call last)', detail)
         self.assertIn('TypeError: marker-' + 'x' * 400, detail)
+
+class ProfilePaths(unittest.TestCase):
+    def test_shared_precedence_and_no_foreign_path(self):
+        import tempfile,uuid
+        from pathlib import Path
+        from wdp_menu_adapter import profile_for
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);local=root/'local';local.mkdir();cid=str(uuid.uuid4());name='alcance_perfil_'+cid+'.json'
+            self.assertIsNone(profile_for(cid,root,local));(root/name).write_text('{}');self.assertEqual(profile_for(cid,root,local),root/name)
+            (local/name).write_text('{}');self.assertEqual(profile_for(cid,root,local),local/name)
+            with self.assertRaises(ValueError):profile_for('../escape',root,local)

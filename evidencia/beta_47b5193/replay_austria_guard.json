@@ -1,0 +1,67 @@
+{
+  "scope": "OFFLINE_REPLAY_DISK_REFERENCE_NOT_LIVE_FM",
+  "files": {
+    "A": {
+      "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+      "rows": 15941,
+      "date": 20260713,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    },
+    "B": {
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "rows": 15938,
+      "date": 20260713,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    },
+    "C": {
+      "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "rows": 13525,
+      "date": 20260713,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    }
+  },
+  "status": "REGISTERED_POPULATION_CANDIDATE",
+  "players": 15941,
+  "excluded": 2,
+  "exclusions": [
+    {
+      "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "reason": "KNOWN_PLAYER_CONTRADICTION",
+      "contradictions": 2717,
+      "decoded": 13525
+    },
+    {
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "reason": "KNOWN_PLAYER_CONTRADICTION",
+      "contradictions": 3763,
+      "decoded": 15938
+    }
+  ],
+  "matched": 15941,
+  "uncertain": [],
+  "annual_schedule": {
+    "policy": "ANNUAL_GAME_DATE",
+    "status": "WAITING_FIRST_ANNUAL_DATE",
+    "day": 20,
+    "month": 6,
+    "game_date": "2026-07-13",
+    "first_registered_date": "2026-07-13",
+    "cycle_year": null,
+    "due_date": "2027-06-20",
+    "next_due_date": "2027-06-20",
+    "closure_required": false,
+    "applied_ledger_verified": false,
+    "write_authorized": false,
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "production_eligible": 0
+  },
+  "game_writes": 0,
+  "native_save_identity_verified": false
+}

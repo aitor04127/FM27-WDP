@@ -26,6 +26,7 @@ from puente_preflight_anual import prepare
 from fecha_anual import assess_date
 from contrato_nativo_anual import compact_plan
 from transaccion_anual import population
+from wdp_menu_adapter import profile_for
 
 FLAGS=dict(write_authorized=False,permanent_write_authorized=False,native_save_identity_verified=False,production_eligible=False,game_writes=0)
 
@@ -51,9 +52,9 @@ def pick_pair(reg,state,files):
 
 def scope_args(folder,state,base,current,explicit_profile=None):
     if (base,current)==(pf.BASE,pf.CURRENT):return [],None
-    local=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'profiles'/('alcance_perfil_'+state['career']+'.json') if os.name=='nt' and 'LOCALAPPDATA' in os.environ else None
-    profile=explicit_profile or (local if local is not None and local.is_file() else folder/('alcance_perfil_'+state['career']+'.json'))
-    if profile.is_file():
+    local=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'profiles' if os.name=='nt' and 'LOCALAPPDATA' in os.environ else None
+    profile=explicit_profile or profile_for(state['career'],folder,local)
+    if profile is not None and profile.is_file():
         data=pf.read(profile)
         require(data.get('career')==state['career'] and data.get('write_authorized') is False and data.get('policy')=='CONFIRMED_SELECTED_MALE_DIVISIONS','Perfil de otra carrera o incompatible')
         return ['--scope-profile',str(profile),'--career',state['career']],profile

@@ -1,3 +1,9 @@
+# Continuación actual: identificación y menú candidato 1.0
+
+Leer `documentacion/MENU_CANDIDATA_1_0.md`. Austria registrada y reconocida; no repetir alta ni Girona. Corrección offline de A/B/C, calendario y fuente de interfaz. 642 pruebas Python y 17 Rust previas (sin cambios Rust). PREPARAR_MENU_BETA.cmd solo prepara, no instala. No habilitar escrituras automáticas.
+
+---
+
 # Continuación actual: candidata universal supervisada
 
 Leer primero `documentacion/BETA_UNIVERSAL_SUPERVISADA.md`. El ensayo fijo de Girona 5f64d6f ya se verificó con archivos reales: no repetirlo. La nueva vía de copia aún requiere compilación Windows y prueba con otra carrera; no es instalador ni versión automática.

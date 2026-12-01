@@ -29,3 +29,10 @@ class Pipeline(unittest.TestCase):
         with patch.object(Worker,'__call__',return_value={'status':'WAITING_MANUAL_SCOPE','write_authorized':False}):
             self.w(self.f.reg,None,None,None,self.f.state)
         self.assertIsNone(self.w.annual_plan)
+
+    def test_not_due_never_calls_engine(self):
+        self.tick()
+        with patch('wdp_safety_0982.assess_date',return_value={'status':'WAITING_FIRST_ANNUAL_DATE','due_date':'2029-06-20'}),patch.object(Worker,'__call__') as engine:
+            r=self.w(self.f.reg,None,None,None,self.f.state)
+        engine.assert_not_called();self.assertIsNone(self.w.annual_plan);self.assertIsNone(self.w.preflight_inputs)
+        self.assertEqual(r['annual_schedule']['due_date'],'2029-06-20');self.assertFalse(r['write_authorized'])

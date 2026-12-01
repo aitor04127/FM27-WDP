@@ -15,7 +15,8 @@ ROOT=Path(__file__).resolve().parent
 GROUPS=(('motor','codigo/motor_y_escritores',['discover','-p','test_*.py']),
         ('menu','codigo/menu_0982',['discover','-p','test_*.py']),
         ('beta_copia','.',['test_beta_copia_girona']),
-        ('preflight_carrera','.',['test_preflight_carrera']))
+        ('preflight_carrera','.',['test_preflight_carrera']),
+        ('menu_staging','.',['test_preparar_menu_beta']))
 BLOCKERS=('native_windows_build_and_live_preflight','native_career_identity_and_lineage',
           'production_writer_and_real_applied_ledger','automatic_selected_division_mapping',
           'rolling_12_month_stats_and_generic_historical_model','menu_and_installation_end_to_end')
