@@ -70,7 +70,7 @@ def apply_expected(p, ts):
     return after
 
 
-def prepare(schedule, state, snapshot, changes):
+def prepare_core(schedule, state, snapshot, changes):
     """Prepare rehearsal manifests from already screened targets, not a scope proof.
     Caller must eventually establish selected division, period and native identity.
     Reject unsupported deltas instead of silently altering the sports model.
@@ -105,6 +105,12 @@ def prepare(schedule, state, snapshot, changes):
         rows.extend(targets(changes[i:i+LIMIT]))
     require(len({t['uid'] for t in rows}) == len(rows), 'UID repetido entre lotes')
     rows.sort(key=lambda t: t['uid'])
+    return initial, rows, cid, year, ck, latest
+
+
+def prepare(schedule, state, snapshot, changes):
+    """Existing rehearsal protocol: one full population per legacy lot."""
+    initial, rows, cid, year, ck, latest = prepare_core(schedule, state, snapshot, changes)
     current = initial; manifests = []
     for i in range(0, len(rows), LIMIT):
         ts = rows[i:i+LIMIT]

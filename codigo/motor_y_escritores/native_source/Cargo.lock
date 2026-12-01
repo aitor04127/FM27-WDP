@@ -4744,6 +4744,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "wdp-annual-preflight"
+version = "0.5.5"
+dependencies = [
+ "anyhow",
+ "clap",
+ "fmlibre-core",
+ "fmlibre-mem",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "web-sys"
 version = "0.3.107"
 source = "registry+https://github.com/rust-lang/crates.io-index"

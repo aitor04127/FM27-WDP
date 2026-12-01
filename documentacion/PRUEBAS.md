@@ -29,3 +29,6 @@ En Linux usar `:` como separador PYTHONPATH. En el entorno de migración se usó
 
 ## Transacción anual
 `codigo/motor_y_escritores`: `python -B -m unittest -v test_transaccion_anual test_registro_0980 test_coordinador_0981` (48/48). La comparación de población y la recarga son simuladas; el ensayo histórico de 184 cambios se usa solo como fixture de objetivos. No hay compilación Rust ni ejecución FM. Ver TRANSACCION_ANUAL.md.
+
+## Contrato nativo anual
+58/58 pruebas Python offline (10 nuevas, 48 regresiones) en evidencia/regresion_contrato_nativo_anual.log. Siete pruebas Rust añadidas, no ejecutadas por falta de toolchain/entorno nativo compatible. No se ha probado el preflight nuevo en FM ni se ha compilado un ejecutable. Ver CONTRATO_NATIVO_ANUAL.md.
