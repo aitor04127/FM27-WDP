@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "utc": "2026-12-01T18:34:12.494291+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "checks": {
+    "motor": {
+      "exit_code": 0,
+      "tests": 389,
+      "log": "motor.log",
+      "status": "PASS"
+    },
+    "menu": {
+      "exit_code": 0,
+      "tests": 205,
+      "log": "menu.log",
+      "status": "PASS"
+    },
+    "rust_test": {
+      "status": "NOT_RUN",
+      "reason": "Not requested"
+    }
+  },
+  "release_status": "NOT_READY_FOR_PRODUCTION",
+  "remaining": [
+    "native_windows_build_and_live_preflight",
+    "native_career_identity_and_lineage",
+    "production_writer_and_real_applied_ledger",
+    "automatic_selected_division_mapping",
+    "rolling_12_month_stats_and_generic_historical_model",
+    "menu_and_installation_end_to_end"
+  ],
+  "write_authorized": false,
+  "game_writes": 0
+}

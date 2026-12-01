@@ -8,6 +8,9 @@ use serde_json::{Value, json};
 use sha2::{Digest, Sha256};
 use std::{collections::{BTreeMap, HashSet}, fs::{File, OpenOptions}, io::Write, path::PathBuf};
 
+#[allow(dead_code)]
+mod annual_write;
+
 const BUILD: &str = "size of image 0x1849a000, link timestamp 0x6aff57a2";
 const LIMIT: usize = 256;
 

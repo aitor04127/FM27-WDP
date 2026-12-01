@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "utc": "2026-12-01T18:12:06.069577+00:00",
+  "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+  "checks": {
+    "motor": {
+      "exit_code": 0,
+      "tests": 376,
+      "log": "motor.log",
+      "status": "PASS"
+    },
+    "menu": {
+      "exit_code": 0,
+      "tests": 205,
+      "log": "menu.log",
+      "status": "PASS"
+    },
+    "rust_test": {
+      "exit_code": 0,
+      "tests": null,
+      "log": "rust_test.log",
+      "status": "PASS"
+    },
+    "rust_build": {
+      "exit_code": 0,
+      "tests": null,
+      "log": "rust_build.log",
+      "status": "PASS"
+    }
+  },
+  "release_status": "NOT_READY_FOR_PRODUCTION",
+  "remaining": [
+    "native_windows_build_and_live_preflight",
+    "native_career_identity_and_lineage",
+    "production_writer_and_real_applied_ledger",
+    "automatic_selected_division_mapping",
+    "rolling_12_month_stats_and_generic_historical_model",
+    "menu_and_installation_end_to_end"
+  ],
+  "write_authorized": false,
+  "game_writes": 0
+}
