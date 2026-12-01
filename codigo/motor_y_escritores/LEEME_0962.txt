@@ -1,0 +1,11 @@
+WDP 0.9.62 - Inteligencia historica experimental
+SOLO LECTURA. No instala ni modifica el menu, la base de datos WDP ni los guardados FM.
+1. Descomprimir en carpeta nueva.
+2. Ejecutar PROBAR_HISTORIAL.cmd (Python y lector fmsave ya utilizado).
+3. Enviar inteligencia_historica_*.json creado en esa carpeta.
+Usa los dos guardados exactos Girona de junio 2027 y junio 2028, comprobados por SHA-256 antes y despues.
+Conserva alcance masculino jugable declarado y modelo equilibrado de 0.9.61.
+Contrasta temporada 2026/27 entre guardados; requiere coincidencia unica de jugador, equipo, minutos, apariciones con nota, goles, asistencias y media. Excluye competicion desconocida, duplicados y cambios de contexto; no fusiona traspasos. Compara jugadores de la misma competicion y posicion. No inventa datos avanzados archivados.
+CA y edad de final de 2026/27 como aproximacion: no disponemos del CA al inicio de 2026/27. El historial solo se activa en una rama contrafactual del motor existente, nunca como evidencia verificada de produccion. Compara control y experimento sobre identica poblacion; separa modificaciones adicionales y motivos. No activa medicina ni inactividad, ni autoriza escritura.
+138 pruebas unitarias sinteticas superadas, 16 nuevas. Los tres motores originales y todos los archivos de 0.9.61 siguen intactos. No probado con .fm reales en el entorno de desarrollo.
+Conservar ZIP 0.9.49, lector original, guardados, informes y copias de seguridad. Tras verificar este paquete se puede archivar 0.9.61; es acumulativo.

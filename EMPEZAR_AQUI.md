@@ -1,0 +1,25 @@
+# WDP — traspaso a ChatGPT Work
+Fecha de traspaso: 1 de diciembre de 2026. Punto de partida: v0.9.82.
+Este paquete es un espacio de desarrollo y archivo, NO una nueva versión del mod ni un instalador que haya que ejecutar. No reinstalar el mod por abrir este paquete.
+
+## Inicio
+1. Extraer todo el ZIP a una única carpeta local, por ejemplo `C:\WDP_Desarrollo`. No extraer encima de Steam ni de la carpeta de ensayos existente.
+2. En la app de escritorio de ChatGPT, elegir ChatGPT > Work; abrir la carpeta local del paquete o iniciar Work dentro del proyecto Aitor y proporcionar esa carpeta, si la opción está disponible. Conceder únicamente los permisos necesarios. Work web puede recibir el ZIP, pero no accede directamente al FM de Windows.
+3. Enviar el texto de `PROMPT_WORK.txt`. Leer primero `documentacion/TRASPASO_TECNICO.md` y `documentacion/ARCHIVOS_LOCALES.md`.
+4. Mantener la carpeta de desarrollo como única fuente de cambios. Iniciar Git local después de comprobar el inventario; no publicar repositorios ni subir guardados a terceros. Las entregas, evidencias originales y ZIP históricos son referencias inmutables.
+5. Primera tarea: reproducir y corregir el fallo real de v0.9.82, no volver a probar las escrituras de 184 futbolistas. El diagnóstico 0982 está preparado pero todavía no se ha recibido su informe.
+
+## Mapa de carpetas
+- `codigo/menu_0982/`: instantánea extraída del menú Python más reciente, con pruebas; su puente coincide byte a byte con la entrega 0982. Es el punto de partida para depurar el menú.
+- `codigo/menu_0978_referencia/`: referencia del menú previo para comparar y ejecutar regresiones.
+- `codigo/base_0949/`: fuentes C# y Python, proyecto del menú estable, pruebas y wheel del lector.
+- `codigo/motor_y_escritores/`: instantánea acumulada de motor y código de experimentos 0969–0981 (incluye Rust y variantes). Es un árbol de regresión, no una carpeta de instalación. El punto de entrada antiguo del lote se encuentra bloqueado deliberadamente en 0981.
+- `codigo/diagnostico_actual/`: herramienta de diagnóstico 0982 (solo lectura).
+- `entregas/v0982/`: distribución 0982 exacta expandida, instalador y manifiesto, logs históricos. No cambiar las huellas para saltarse validaciones.
+- `historico_zip/`: ZIP disponibles, sin modificar, desde los antecedentes hasta 0982 y diagnóstico.
+- `evidencia/`: informes JSON y logs originales, y logs de las nuevas regresiones realizadas durante el traspaso. Los informes pueden contener rutas locales, nombres de archivos y datos del juego. No compartir públicamente.
+- `dependencias/`: wheel fmsave 0.14.10 original y su extracción para regresiones; no sustituir automáticamente la biblioteca de Windows.
+- `documentacion/`: estado, decisiones, activos locales y procedimiento de pruebas.
+- `INVENTARIO_SHA256.json`: huellas del contenido del paquete (excluye el propio inventario).
+
+El paquete no contiene FM27, guardados .fm, bases SQLite reales ni EXE compilados por el usuario. Esos activos siguen en el PC del usuario. No se garantiza que Work tenga acceso a todos ellos; solicitar permisos puntuales. Los ZIP históricos no se ejecutan indiscriminadamente.

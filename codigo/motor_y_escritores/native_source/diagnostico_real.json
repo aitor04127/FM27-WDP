@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "mode": "read_only_diagnostic",
+  "status": "decoded_not_validated",
+  "sha256": "6b17ea3efe241f4849569845cb1d1b84c0e4542fd25ad3c6fae8fc97c95cc4a6",
+  "write_authorized": false,
+  "season_closure_verified": false,
+  "optional": {
+    "history": {
+      "status": "decoded_unverified",
+      "rows": 52421
+    },
+    "competitions": {
+      "status": "decoded_unverified",
+      "rows": 1982
+    },
+    "fixtures": {
+      "status": "decoded_unverified",
+      "rows": 50873
+    },
+    "injuries": {
+      "status": "decoded_unverified",
+      "rows": 30186
+    },
+    "rules": {
+      "status": "decoded_unverified",
+      "rows": 574
+    }
+  },
+  "fmsave_version": "0.14.10",
+  "game": "FM27",
+  "build": "27.1.1+2511875",
+  "known_build": false,
+  "game_date": "2027-06-21",
+  "players": 62904,
+  "stats_rows": 205509,
+  "counts": {
+    "insufficient_sample": 22638,
+    "single_overall_unverified_scope": 18422,
+    "no_overall": 20218,
+    "multiple_overall_requires_scope_validation": 1626
+  },
+  "kinds": {
+    "LEAGUE": 42071,
+    "OVERALL": 44393,
+    "CALENDAR_YEAR_OVERALL": 44523,
+    "NON_COMPETITIVE": 26916,
+    "CUP": 17777,
+    "CALENDAR_YEAR_INTERNATIONAL": 17767,
+    "CONTINENTAL": 4195,
+    "INTERNATIONAL": 7867
+  },
+  "dani_reference": [
+    {
+      "reader_uid": 2000320995,
+      "unique_id": 2000320997,
+      "name": "Dani Fernández",
+      "club": "Girona F.C.",
+      "ca": 132,
+      "pa": 146,
+      "age": 19,
+      "status": "single_overall_unverified_scope",
+      "rated_matches": 21,
+      "minutes": 1756,
+      "rating": 7.619047619047619,
+      "apps": 21,
+      "goals": 4,
+      "assists": 5,
+      "closed": false,
+      "level": null,
+      "expected": null
+    }
+  ],
+  "warnings": {
+    "UnknownBuildWarning": 2
+  },
+  "crosscheck_csv": {
+    "csv_rows": 62886,
+    "unique_match": 60893,
+    "csv_rating": 32562,
+    "match_stats": 30946,
+    "no_unique_match": 1993,
+    "no_rating": 1616
+  },
+  "missing_game_unique_id": 806,
+  "local_dependency_note": "Local test used system libzstd via a compatibility adapter instead of backports-zstd; no changes to the fmsave package or save.",
+  "patched_launcher_tests": "37 unit tests passed; the actual extraction was run with the original v0.7 script."
+}

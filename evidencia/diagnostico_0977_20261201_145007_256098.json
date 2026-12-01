@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "tool": "WDP diagnostic 0977 (read only)",
+  "game_writes": 0,
+  "menu_changes": 0,
+  "folder": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\BepInEx\\plugins\\FM27WDPMenu",
+  "config": {
+    "python": "C:\\Users\\aitor\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+    "saves": "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games",
+    "probe": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Football Manager 27\\BepInEx\\plugins\\FM27WDPMenu\\fmlibre-probe.exe"
+  },
+  "samples": [
+    {
+      "utc": 1796133007.256935,
+      "state": {
+        "status": "CHECKING",
+        "native_save_identity_verified": false,
+        "season_closure_verified": false,
+        "ui_authorized": false,
+        "write_authorized": false,
+        "schema": 1
+      },
+      "session": {
+        "schema": 1,
+        "pid": 21304,
+        "nonce": "c1a42a6041cb4199b48e02026fa27e34",
+        "loads": 11,
+        "utc": 1796133007
+      },
+      "heartbeat_age_seconds": 0.26,
+      "state_file": {
+        "size": 181,
+        "mtime": 1796129049.9414089
+      },
+      "session_file": {
+        "size": 95,
+        "mtime": 1796133007.0843832
+      },
+      "processes": [
+        [
+          "fm.exe",
+          "21304",
+          "Console",
+          "1",
+          "4.095.080 KB"
+        ],
+        [
+          "python.exe",
+          "20844",
+          "Console",
+          "1",
+          "731.580 KB"
+        ],
+        [
+          "py.exe",
+          "24876",
+          "Console",
+          "1",
+          "17.276 KB"
+        ],
+        [
+          "python.exe",
+          "4404",
+          "Console",
+          "1",
+          "17.208 KB"
+        ]
+      ]
+    },
+    {
+      "utc": 1796133011.4909782,
+      "state": {
+        "status": "CHECKING",
+        "native_save_identity_verified": false,
+        "season_closure_verified": false,
+        "ui_authorized": false,
+        "write_authorized": false,
+        "schema": 1
+      },
+      "session": {
+        "schema": 1,
+        "pid": 21304,
+        "nonce": "c1a42a6041cb4199b48e02026fa27e34",
+        "loads": 11,
+        "utc": 1796133010
+      },
+      "heartbeat_age_seconds": 1.49,
+      "state_file": {
+        "size": 181,
+        "mtime": 1796129049.9414089
+      },
+      "session_file": {
+        "size": 95,
+        "mtime": 1796133010.101145
+      },
+      "processes": [
+        [
+          "fm.exe",
+          "21304",
+          "Console",
+          "1",
+          "4.095.380 KB"
+        ],
+        [
+          "python.exe",
+          "20844",
+          "Console",
+          "1",
+          "731.580 KB"
+        ],
+        [
+          "py.exe",
+          "24876",
+          "Console",
+          "1",
+          "15.528 KB"
+        ],
+        [
+          "python.exe",
+          "4404",
+          "Console",
+          "1",
+          "17.324 KB"
+        ]
+      ]
+    }
+  ],
+  "save_inventory": {
+    "count": 11,
+    "total_bytes": 1975859230,
+    "files": [
+      {
+        "name": " Aitor Flores - Girona Futbol total  (v02).fm",
+        "size": 147794990,
+        "mtime": 1795992871.4555862
+      },
+      {
+        "name": " Aitor Flores - Girona Futbol total  (v03).fm",
+        "size": 147259242,
+        "mtime": 1795992553.0762308
+      },
+      {
+        "name": " Aitor Flores - Girona Futbol total .fm",
+        "size": 146521295,
+        "mtime": 1795994494.4788742
+      },
+      {
+        "name": "Aitor Flores - Racing de Santander.fm",
+        "size": 290471869,
+        "mtime": 1795781347.7762744
+      },
+      {
+        "name": "Aitor Flores - Real Madrid (v02).fm",
+        "size": 201917951,
+        "mtime": 1795805298.7282054
+      },
+      {
+        "name": "Aitor Flores - Real Madrid (v03).fm",
+        "size": 201260974,
+        "mtime": 1795805252.8901074
+      },
+      {
+        "name": "Aitor Flores - Real Madrid.fm",
+        "size": 203207248,
+        "mtime": 1795806028.853019
+      },
+      {
+        "name": "GIRONA_TEST_2028v086.fm",
+        "size": 171370454,
+        "mtime": 1796058762.2513773
+      },
+      {
+        "name": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm",
+        "size": 147184700,
+        "mtime": 1796055344.9394023
+      },
+      {
+        "name": "GIRONA_TEST_MUNDIAL_v086.fm",
+        "size": 146470015,
+        "mtime": 1796052552.642813
+      },
+      {
+        "name": "last save overwrite backup.fm",
+        "size": 172400492,
+        "mtime": 1796058581.459111
+      }
+    ]
+  },
+  "components": {
+    "menu_bridge.py": {
+      "size": 10181,
+      "mtime": 1796125331.6139913,
+      "sha256": "394a7e0eaad4eef4400615f29643db74a5888c008d43faa68a9a2fb7a3ae5b1d"
+    },
+    "menu_core.py": {
+      "size": 3197,
+      "mtime": 1796076492.4471004,
+      "sha256": "df47527c8186150162dfe11036b885f15eecbe1219a5f8c6b9a730e70cd289fa"
+    },
+    "identificar_guardado.py": {
+      "size": 6047,
+      "mtime": 1796076492.4244466,
+      "sha256": "fc09e3f4d5e6c5c625e776df2c238e9785852b95cea6f77e81aeea428be9582e"
+    },
+    "wdp_menu_adapter.py": {
+      "size": 4853,
+      "mtime": 1796125331.621019,
+      "sha256": "0ee9d6feff31a55c23c6b419f37e7a50b32014f1be073aa9896c9c1478ad8c46"
+    }
+  },
+  "preference_pending": false,
+  "error_log_tail": "2026-11-30T22:08:42.9486400Z module unavailable\r\n2026-11-30T22:09:00.9679893Z no valid loaded player array\r\n2026-12-01T09:51:41.0855880Z module unavailable\r\n2026-12-01T09:52:23.1413808Z invalid pointer\r\n2026-12-01T09:52:26.1567869Z no valid loaded player array\r\n2026-12-01T11:42:54.9754373Z module unavailable\r\n2026-12-01T11:43:23.5560751Z invalid pointer\r\n2026-12-01T11:43:26.5840453Z no valid loaded player array\r\n"
+}

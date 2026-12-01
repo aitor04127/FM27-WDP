@@ -1,0 +1,100 @@
+{
+  "individual": {
+    "schema": 1,
+    "tool": "WDP 0.9.81 guarded historical batch entry",
+    "status": "BLOCKED_ALREADY_VERIFIED_DISPOSABLE_ONLY",
+    "writer_started": false,
+    "compile_started": false,
+    "record": "RECORDED_VERIFIED_DISPOSABLE",
+    "duplicate": {
+      "status": "BLOCKED_ALREADY_VERIFIED",
+      "overlap": 184,
+      "batch_id": "e7a5020cd3148c67531b36b3fc4826d0c2e8830e9b408d317e45576a90f83def",
+      "game_writes": 0,
+      "permanent_write_authorized": false,
+      "native_save_identity_verified": false,
+      "season_closure_verified": false
+    },
+    "alternate_checkpoint_overlap": {
+      "status": "BLOCKED_OVERLAPPING_BATCH",
+      "overlap": 184,
+      "batch_id": "fc064c1ae5d88eeeead5f27d96ca8c9365508a1ae698759710aaf429e77fc026",
+      "game_writes": 0,
+      "permanent_write_authorized": false,
+      "native_save_identity_verified": false,
+      "season_closure_verified": false
+    },
+    "file": {
+      "status": "KNOWN_SINGLE_TRIAL_RESULT",
+      "sha256": "fd885e44cfb9c4a6a3475da71819ff033690650888028fd5bbe388336fad86b7",
+      "loaded_identity_verified": false
+    },
+    "season": 2027,
+    "scope": "girona-disposable-0976-only",
+    "closure": {
+      "official_verified": false,
+      "active_round_robin_and_table_targets": 184,
+      "archive_unverified_targets": 24
+    },
+    "reasons": [
+      "Ensayo historico ya verificado",
+      "Identidad nativa del guardado cargado no verificada",
+      "Cierre oficial no verificado",
+      "No se autoriza ninguna nueva escritura"
+    ],
+    "game_writes": 0,
+    "permanent_write_authorized": false,
+    "native_save_identity_verified": false,
+    "season_closure_verified": false
+  },
+  "lote_184": {
+    "schema": 1,
+    "tool": "WDP 0.9.81 guarded historical batch entry",
+    "status": "BLOCKED_ALREADY_VERIFIED_DISPOSABLE_ONLY",
+    "writer_started": false,
+    "compile_started": false,
+    "record": "ALREADY_RECORDED",
+    "duplicate": {
+      "status": "BLOCKED_ALREADY_VERIFIED",
+      "overlap": 184,
+      "batch_id": "e7a5020cd3148c67531b36b3fc4826d0c2e8830e9b408d317e45576a90f83def",
+      "game_writes": 0,
+      "permanent_write_authorized": false,
+      "native_save_identity_verified": false,
+      "season_closure_verified": false
+    },
+    "alternate_checkpoint_overlap": {
+      "status": "BLOCKED_OVERLAPPING_BATCH",
+      "overlap": 184,
+      "batch_id": "fc064c1ae5d88eeeead5f27d96ca8c9365508a1ae698759710aaf429e77fc026",
+      "game_writes": 0,
+      "permanent_write_authorized": false,
+      "native_save_identity_verified": false,
+      "season_closure_verified": false
+    },
+    "file": {
+      "status": "KNOWN_BATCH_TRIAL_RESULT",
+      "sha256": "3678576bcad57755a8442948ef67d3f8676dcc50c9c88215e2042f17e05400a2",
+      "loaded_identity_verified": false
+    },
+    "season": 2027,
+    "scope": "girona-disposable-0976-only",
+    "closure": {
+      "official_verified": false,
+      "active_round_robin_and_table_targets": 184,
+      "archive_unverified_targets": 24
+    },
+    "reasons": [
+      "Ensayo historico ya verificado",
+      "Identidad nativa del guardado cargado no verificada",
+      "Cierre oficial no verificado",
+      "No se autoriza ninguna nueva escritura"
+    ],
+    "game_writes": 0,
+    "permanent_write_authorized": false,
+    "native_save_identity_verified": false,
+    "season_closure_verified": false
+  },
+  "original_reference": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "original_file_available_locally": false
+}

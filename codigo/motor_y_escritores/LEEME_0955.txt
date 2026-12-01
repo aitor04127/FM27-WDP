@@ -1,0 +1,5 @@
+WDP 0.9.55 — Calibracion experimental de ponderaciones
+No instalar. Mantener el menu 0.9.49. Ejecutar CALIBRAR_MOTOR.cmd con los tres guardados de prueba originales en games. Requiere el mismo Python/fmsave que 0.9.54. No modifica FM, guardados ni historial WDP. Escribe solo un JSON nuevo en la carpeta de la herramienta.
+Compara control sin metricas avanzadas, mezcla 0.9.54, mezcla con mitad de peso y correccion centrada en percentil 50 limitada a +/-8 puntos de percentil (no de PA). Son parametros experimentales, no calibrados. Incluye transiciones de PA y ejemplos diversos. No se validan campos, calendarios, historial, lesiones ni identidad nativa. No amplia la poblacion. No activa escrituras.
+Enviar calibracion_*.json. Verificar por separado en FM las estadisticas de jugadores de field_check_samples de la 0.9.54, filtrando la misma temporada y competicion. No avanzar de fecha aun.
+Pruebas: python -m unittest discover -v (49 pruebas sinteticas, no prueba de FM real).

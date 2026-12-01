@@ -1,0 +1,120 @@
+> cargo --version
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+Compilando y comprobando las restricciones del escritor de ensayo...
+> cargo test --locked -p fmlibre-probe wdp_generic::tests::pa_only_gate -- --exact
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.229
+   Compiling windows-link v0.2.1
+   Compiling quote v1.0.47
+   Compiling simd-adler32 v0.3.10
+   Compiling crc32fast v1.5.3
+   Compiling adler2 v2.0.1
+   Compiling zmij v1.0.23
+   Compiling utf8parse v0.2.2
+   Compiling cfg-if v1.0.5
+   Compiling anstyle v1.0.14
+   Compiling once_cell_polyfill v1.70.2
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling colorchoice v1.0.5
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling winnow v1.0.4
+   Compiling strsim v0.11.1
+   Compiling itoa v1.0.18
+   Compiling toml_writer v1.1.3+spec-1.1.0
+   Compiling anyhow v1.0.104
+   Compiling memchr v2.8.3
+   Compiling tinyvec v1.13.3
+   Compiling bitflags v2.13.2
+   Compiling clap_lex v1.1.1
+   Compiling heck v0.5.0
+   Compiling bcdec_rs v0.2.1
+   Compiling lz4_flex v0.14.2
+   Compiling windows-sys v0.61.2
+   Compiling anstyle-parse v1.0.0
+   Compiling miniz_oxide v0.9.1
+   Compiling fdeflate v0.3.7
+   Compiling miniz_oxide v0.8.9
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling unicode-normalization v0.1.26
+   Compiling anstyle-wincon v3.0.11
+   Compiling anstyle-query v1.1.5
+   Compiling fmlibre-mem v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-mem)
+   Compiling anstream v1.0.0
+   Compiling flate2 v1.1.10
+   Compiling clap_builder v4.6.7
+   Compiling syn v3.0.9
+   Compiling png v0.18.1
+   Compiling serde_spanned v1.1.2
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling toml v1.1.8+spec-1.1.0
+   Compiling serde_derive v1.0.229
+   Compiling clap_derive v4.6.7
+   Compiling clap v4.6.7
+   Compiling fmlibre-core v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-core)
+   Compiling fmlibre-probe v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-probe)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 21.24s
+     Running unittests src\main.rs (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\build_0971\debug\build\fmlibre-probe/2eb80f7c6565170f\out\fmlibre_probe-2eb80f7c6565170f.exe)
+
+running 1 test
+test wdp_generic::tests::pa_only_gate ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 0.00s
+
+> cargo build --locked --release -p fmlibre-probe
+   Compiling proc-macro2 v1.0.107
+   Compiling windows-link v0.2.1
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.229
+   Compiling simd-adler32 v0.3.10
+   Compiling crc32fast v1.5.3
+   Compiling adler2 v2.0.1
+   Compiling once_cell_polyfill v1.70.2
+   Compiling cfg-if v1.0.5
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.14
+   Compiling zmij v1.0.23
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling serde_json v1.0.154
+   Compiling winnow v1.0.4
+   Compiling serde v1.0.229
+   Compiling colorchoice v1.0.5
+   Compiling anyhow v1.0.104
+   Compiling toml_writer v1.1.3+spec-1.1.0
+   Compiling strsim v0.11.1
+   Compiling memchr v2.8.3
+   Compiling tinyvec v1.13.3
+   Compiling bitflags v2.13.2
+   Compiling clap_lex v1.1.1
+   Compiling heck v0.5.0
+   Compiling itoa v1.0.18
+   Compiling lz4_flex v0.14.2
+   Compiling bcdec_rs v0.2.1
+   Compiling windows-sys v0.61.2
+   Compiling anstyle-parse v1.0.0
+   Compiling miniz_oxide v0.9.1
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling unicode-normalization v0.1.26
+   Compiling flate2 v1.1.10
+   Compiling png v0.18.1
+   Compiling anstyle-wincon v3.0.11
+   Compiling anstyle-query v1.1.5
+   Compiling fmlibre-mem v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-mem)
+   Compiling syn v3.0.9
+   Compiling anstream v1.0.0
+   Compiling clap_builder v4.6.7
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling serde_spanned v1.1.2
+   Compiling toml v1.1.8+spec-1.1.0
+   Compiling serde_derive v1.0.229
+   Compiling clap_derive v4.6.7
+   Compiling clap v4.6.7
+   Compiling fmlibre-core v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-core)
+   Compiling fmlibre-probe v0.5.5 (C:\Users\aitor\Downloads\FM27_v0.9.71_Preparacion_Escritor_PA\native_source\crates\fmlibre-probe)
+    Finished `release` profile [optimized] target(s) in 1m 35s
+SHA256: 92b43153d3be05ee07ad2587c6665ff104af2b8636ab7a383b3f59d4f10a2474
+BUILD_OK_TEST_ONLY; ejecutable NO ejecutado; ninguna escritura en FM

@@ -1,0 +1,8 @@
+WDP 0.9.61 - Recuperacion experimental de ligas jugables
+SOLO LECTURA. No instala ni modifica el menu, la base de datos WDP ni los guardados FM.
+1. Descomprimir en una carpeta nueva.
+2. Ejecutar RECUPERAR_JUGABLES.cmd (requiere Python y el lector fmsave ya utilizado).
+3. Enviar el informe recuperacion_jugable_*.json creado en esa carpeta.
+Usa exclusivamente los dos guardados Girona exactos de junio de 2027 y junio de 2028, comprobados por SHA-256 antes y despues.
+Tres escenarios: control v0.9.59 (modelo equilibrado), incorporacion experimental de archivo Ligue 1/Bundesliga, y comparacion adicional entre grupos de la misma division espanola (solo si falla la comparacion local). Conserva el umbral original y la fuerza de la competicion local. Los registros archivados no incluyen estadisticas avanzadas; nunca se rellenan con ceros. No se da por verificado el anio de archivo ni se autorizan escrituras. No activa historial ni medicina avanzada.
+Los tres motores originales se conservan sin cambios. Pruebas sinteticas: 122. No probado con los archivos .fm reales en el entorno de desarrollo.

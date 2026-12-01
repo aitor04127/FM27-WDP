@@ -1,0 +1,94 @@
+"""0.9.47: match a saved population to a stable live snapshot; never native identity."""
+from pathlib import Path
+from collections import defaultdict
+from registro import snapshot_state,sha_file,identify
+from automatizacion import closed_state
+from lectura_guardado import compare,decode
+import warnings
+
+SAVE_BUILD='27.1.1+2511875'
+
+def header(path):
+    import fmsave
+    with warnings.catch_warnings():
+        warnings.simplefilter('ignore')
+        with fmsave.open(path,strict=True) as s:
+            i=s.info
+            if i.game!='FM27' or i.build!=SAVE_BUILD or not i.game_date:
+                raise ValueError('Cabecera no compatible')
+            return int(i.game_date.strftime('%Y%m%d'))
+
+def inventory(folder):
+    """All files must be accounted for. Identical bytes are aliases, not separate candidates."""
+    result=defaultdict(list)
+    for p in sorted(folder.iterdir()):
+        if p.suffix.lower()!='.fm':continue
+        if not p.is_file():raise ValueError('Entrada .fm inaccesible')
+        h,_=sha_file(p);result[h].append(p.resolve())
+    return dict(result)
+
+def same(a,b):
+    return (a['saves_loaded']==b['saves_loaded'] and snapshot_state(a)==snapshot_state(b)
+            and sorted(a['players'],key=lambda x:x['uid'])==sorted(b['players'],key=lambda x:x['uid']))
+
+def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=inventory):
+    """A different hash matching the same decoded population is ambiguous, not a save identity."""
+    def finish(status,**kw):return closed_state(status,registration_authorized=False,native_lineage_verified=False,live_writes=0,**kw)
+    try:
+        first=read();d,b,p,n=snapshot_state(first);before=scan(folder)
+        candidates=[];uncertain=[];excluded=0
+        for h,paths in sorted(before.items()):
+            path=paths[0]
+            try:
+                hd=read_header(path)
+                if hd!=d:excluded+=1;continue
+                ck=reg.execute('SELECT * FROM checkpoint WHERE sha=?',(h,)).fetchone()
+                decoded=decode_file(path)
+                if decoded['sha']!=h or decoded['date']!=d or decoded['build']!=SAVE_BUILD:raise ValueError('Archivo cambiado o incompatible')
+                # compare raises for either mismatch or insufficient decoding; distinguish only certain mismatches.
+                live={x['uid']:x for x in first['players']}
+                known=[x for x in decoded['rows'] if x['uid'] is not None and x['birth'] is not None]
+                if len({x['uid'] for x in known})!=len(known):raise ValueError('UID decodificado duplicado')
+                def pair(q):
+                    dob=q['dateOfBirth'];return ((dob['year']*10000+dob['month']*100+dob['day']) if dob else None,q['currentAbility'],q['potentialAbility'])
+                if len(decoded['rows'])!=n:raise ValueError('Recuento decodificado diferente; cobertura no demostrada')
+                if any(x['uid'] not in live or (x['birth'],x['ca'],x['pa'])!=pair(live[x['uid']]) for x in known):
+                    excluded+=1;continue
+                ref=compare(decoded,first,first)
+                registered=bool(ck and (ck['date'],ck['build'],ck['population'],ck['count'])==(d,b,p,n))
+                candidates.append(dict(sha=h,aliases=[str(a) for a in paths],matched=ref['matched'],undecoded=ref['undecoded'],registered=registered,career=ck['career'] if registered else None))
+            except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
+                uncertain.append(dict(sha=h,error=str(e)[:200],aliases=[str(a) for a in paths]))
+        after=scan(folder);last=read()
+        if not same(first,last) or before!=after:return finish('STATE_OR_FILES_CHANGED')
+        info=dict(date=d,players=n,population=p,loads=first['saves_loaded'],distinct_files=len(before),excluded=excluded,candidates=candidates,uncertain=uncertain,inventory={h:[str(a) for a in paths] for h,paths in before.items()})
+        if uncertain:return finish('UNRESOLVED_FILES',**info)
+        if len(candidates)>1:return finish('AMBIGUOUS_SAVED_POPULATION',**info)
+        if not candidates:return finish('NO_SAVED_POPULATION_MATCH',**info)
+        chosen=candidates[0]
+        if not chosen['registered']:
+            if reg.execute('SELECT 1 FROM checkpoint WHERE sha=?',(chosen['sha'],)).fetchone():return finish('REGISTRY_CONFLICT',**info)
+            return finish('UNREGISTERED_POPULATION_CANDIDATE',**info)
+        state=identify(reg,last)
+        if state['status']!='KNOWN_POPULATION_STATE' or state['matches'][0]['sha']!=chosen['sha']:return finish('REGISTRY_CONFLICT',**info)
+        return finish('REGISTERED_POPULATION_CANDIDATE',checkpoint=chosen['sha'],career=chosen['career'],**info)
+    except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
+        return finish('BLOCKED',error=str(e)[:300])
+
+def make_guard(reg,folder,*,decode_file=decode,read_header=header,scan=inventory):
+    """One gate per coordinator cycle; rehash and reread before any annual reservation."""
+    previous=None
+    def guard(read,state):
+        nonlocal previous
+        if state is None:
+            previous=match_registry(reg,folder,read,decode_file=decode_file,read_header=read_header,scan=scan)
+            return previous
+        if previous is None or previous['status']!='REGISTERED_POPULATION_CANDIDATE':return closed_state('FILE_GATE_NOT_ESTABLISHED')
+        try:
+            files={h:[str(a) for a in paths] for h,paths in scan(folder).items()}
+            snap=read();d,b,p,n=snapshot_state(snap)
+            if (state['checkpoint'],state['career'],state['date'],state['players'])!=(previous['checkpoint'],previous['career'],previous['date'],previous['players']) or (d,p,n,snap['saves_loaded'])!=(previous['date'],previous['population'],previous['players'],previous['loads']) or files!=previous['inventory']:
+                return closed_state('FILE_GATE_CHANGED')
+            return previous
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):return closed_state('FILE_GATE_CHANGED')
+    return guard

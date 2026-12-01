@@ -1,0 +1,13 @@
+FM27 Worldwide Dynamic Potential v0.8.3 - prueba experimental de persistencia
+Basado en v0.8.2 (lectura, escritura y restauración en memoria confirmadas por log real).
+1. Mantén intacta tu partida original. Carga una copia local desechable offline del Girona (21/06/2027).
+2. Ejecuta 08_PRUEBA_GUARDADO_DANI.bat y confirma con GUARDADO. Solo escribe UID 2000320997,
+   CA 132 -> 133, PA 146 -> 148. Fecha y build fijados. No avances durante la prueba.
+3. Solo si aparece WRITE AND READBACK OK, guarda como un archivo NUEVO: Girona_TEST_PERSISTENCIA_v083.fm.
+4. Cierra FM completamente, vuelve a abrirlo y carga únicamente ese nuevo archivo. No avances.
+5. Ejecuta 09_VERIFICAR_GUARDADO_DANI.bat y confirma RECARGADA. Es de solo lectura.
+6. Envía ambos registros .log; no continúes jugando con la copia de prueba.
+Si hay un error en la escritura, no guardes y cierra la copia. La restauración es de mejor esfuerzo,
+no sustituye la copia de seguridad. La identificación del archivo cargado y su recarga son manuales.
+No se aplica ninguna temporada, no se cambian otros jugadores, ni se modifica Jonukas/BepInEx.
+Código Rust nuevo aún sin compilar ni ejecutar en Windows; no es una versión final instalable.

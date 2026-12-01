@@ -1,0 +1,22 @@
+{
+  "mode": "CSV simulation only, no UIDs or minutes",
+  "total": 62886,
+  "counts": {
+    "preview_not_applied": 21387,
+    "missing_data": 30324,
+    "insufficient": 11175
+  },
+  "pa_up": 2818,
+  "pa_same": 13942,
+  "pa_down": 4627,
+  "net_ca": -2740,
+  "net_pa": -906,
+  "dani": [
+    [
+      132,
+      146,
+      133,
+      148
+    ]
+  ]
+}

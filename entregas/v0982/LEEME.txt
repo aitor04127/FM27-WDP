@@ -1,0 +1,52 @@
+FM27 Worldwide Dynamic Potential 0.9.82 - INTEGRACION CONSERVADORA
+
+ACTUALIZACION PARA EL MENU EXISTENTE 0.9.49 + MOTOR 0.9.69 + PARCHE 0.9.78.
+NO ES WDP 1.0, NI INSTALADOR LIMPIO, NI ESCRITOR DE PRODUCCION.
+
+1. Cierra completamente FM27 sin guardar los ensayos.
+2. Extrae este ZIP en una carpeta nueva. Ejecuta ACTUALIZAR_WDP.cmd.
+   Si Steam esta en otra carpeta, indica la ruta de FM27.
+   Si el instalador bloquea por hash o permiso, no fuerces la instalacion.
+3. Abre FM27 con GIRONA_TEST_2028v086.fm y WDP > Temporada.
+   No avances fecha ni ejecutes los CMD de ensayo antiguos.
+4. Cuando la previa este completa, envia menu_estado.json de
+   BepInEx/plugins/FM27WDPMenu. Buscamos evaluation.safety_0982.
+   Si se queda en CHECKING, envia tambien wdp_0978_etapas.log.
+   La etiqueta visual sigue 0.9.49 y evaluation.motor sigue 0.9.69.
+5. Si es necesario, cierra FM27 y ejecuta RESTAURAR_MENU_0978.cmd.
+   El puente anterior se conserva fuera de plugins. No se toca la DLL,
+   lector nativo, bases existentes, guardados ni escritor compilado.
+
+NUEVO: UnifiedWorker usa el resultado contrastado del motor 0.9.69 y
+consulta la cadena e historial del registro 0.9.49. Clasifica coincidencias
+por carrera/temporada, rama, conflicto de nacimiento, evidencia de liga y
+estadisticas activas/archivadas. Los recibos reales 0976/0979 se reconocen
+por su hash y se mantienen separados del historial real. No registra
+nuevas evaluaciones como aplicadas y no reserva ni escribe PA. Se muestra
+el diagnostico dentro del JSON; no se alteran los contadores de la previa.
+La coincidencia experimental es solo del checkpoint original exacto.
+
+NUEVO: cache de cabeceras (64) y decodificaciones (2) por SHA256 real.
+Se conservan los hashes completos del inventario y los contrastes en
+memoria; un cambio de hash obliga a leer de nuevo. Se mantienen los
+limites de tiempo, watchdog y manejo de errores de 0.9.78. No hay cache
+persistente. La primera lectura puede seguir tardando. Mejora sin medir
+en Windows; no se garantiza una velocidad concreta.
+
+ARCHIVO_FUENTES: originales ZIP conservados byte a byte; incluye el
+escritor de ensayo y los parches de 0.9.80/81. No ejecutar los CMD de
+pruebas archivados. No se incluyen los EXE compilados por el usuario,
+los guardados .fm ni las bases de datos del usuario. Mantener la carpeta
+local 0.9.71 con los binarios y manifiestos de ensayos. Este ZIP no la
+reemplaza. No se necesita volver a compilar ni repetir los 184 cambios.
+
+PRUEBAS LOCALES: 19 nuevas (incluye 184 objetivos del recibo real con
+registro simulado), 325 regresiones del motor, 143 del menu 0.9.78;
+14 comprobaciones de estabilidad repetidas sobre puente actualizado.
+No se han ejecutado contra Windows/FM27. Las comprobaciones de identidad
+nativa del archivo cargado, cierre oficial, ligas masculinas jugables y
+aplicacion permanente siguen sin autorizacion. Los 24 objetivos de
+archivo quedan excluidos del escritor de ensayo. No se han integrado
+los binarios de escritura en el flujo real; el registro 0.9.80/81 sigue
+limitado al ensayo. No confundir un guardado identificado por huella
+con identidad nativa de carrera. No simulacion larga requerida.

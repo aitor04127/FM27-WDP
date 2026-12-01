@@ -1,0 +1,64 @@
+FM27 Worldwide Dynamic Potential 0.9.49 - BETA ESTABLE DE SOLO LECTURA
+
+ACTUALIZACION de la 0.9.48 (con o sin parche PID). No es instalacion limpia.
+Conserva el motor deportivo 0.9.27, los modulos Python y el arreglo del PID.
+Reutiliza el lector nativo de solo lectura y las bases de datos instaladas.
+No se necesita conservar ni abrir los ZIP anteriores si la instalacion actual
+contiene el lector verificado, registro e indices. No se incluye un ejecutable
+nativo nuevo ni datos de prueba como sustituto del historial existente.
+
+QUE CAMBIA
+- El estado CHECKING puede contener last_read_only: una copia de la ultima
+  observacion, vinculada al mismo PID, nonce y contador de cargas. El menu
+  la muestra como Ultimos datos y explica que esta pendiente de revalidacion.
+- Mientras se comprueba la sesion, el usuario no puede cambiar la preferencia
+  local ni se usa esa copia para decisiones de evaluacion o historial individual.
+  Las cuatro banderas de autorizacion siguen siendo false. No hay escrituras FM.
+- La copia caduca tras 600 segundos desde la observacion original; el estado
+  actual conserva el limite de 180 segundos y la senal de sesion el de 15.
+  No se renuevan los tiempos por leer la copia. Una identidad distinta,
+  un guardado ambiguo, un rechazo de registro o cierre del lector invalidan
+  la copia. Si se pierde la lectura nativa en Unity se invalida la sesion.
+- El lector espera una senal nueva si FM sigue abierto pero deja de emitirla
+  temporalmente (por ejemplo, al perder el foco). Revalida al recuperarla.
+- Se evitan escrituras identicas del JSON y se toleran colisiones breves de
+  acceso a archivos. Diagnostico muestra el motivo del estado.
+- No se ha modificado la regla de identificacion de guardados duplicados.
+
+INSTALACION (Windows, sobre una 0.9.48 funcional)
+1. Cierra completamente FM27. Descomprime este ZIP en una carpeta nueva.
+2. Ejecuta INSTALAR.cmd. Usa Python >=3.12 y fmsave 0.14.10; si falta esta
+   dependencia, ejecuta PREPARAR_DEPENDENCIAS.cmd y vuelve a instalar.
+3. Confirma la carpeta del juego, la carpeta de guardados y el lector que
+   propone el instalador. Se prioriza la copia local instalada y se valida su
+   SHA-256. Si no existe o no coincide, se requiere el lector 0.9.39a original.
+4. Escribe INSTALAR. El SDK .NET compila Menu.cs y History.cs en una carpeta
+   temporal con las referencias de BepInEx/Unity instaladas en tu PC.
+   Si falla, no se sustituye la instalacion. Envia instalacion_0949.log.
+5. El instalador conserva carreras.sqlite3, indices_historial.json y las
+   bases beta_propuestas.sqlite3 y beta_anual.sqlite3, si existen. La carpeta
+   anterior completa queda en BepInEx/WDP-backups/menu-<fecha>.
+   No mueve ni escribe los .fm, ni modifica otros mods.
+6. Abre FM y carga GIRONA_TEST_2028v086.fm. Mantener fuera de games los
+   guardados de prueba ambiguos identificados previamente. No avances fecha.
+7. Abre WDP > Inicio y Temporada. Una vez aparezcan los datos, comprueba
+   durante varios ciclos y alterna Alt+Tab. Durante una comprobacion normal
+   puede verse Ultimos datos / Revalidando, sin perder el resumen. Una nueva
+   partida o un error definitivo debe bloquear los datos anteriores.
+8. Si falla, copia menu_estado.json, menu_sesion.json y menu_error.log (si
+   existe) al escritorio y adjunta las copias. Incluye una captura de WDP.
+
+RECUPERACION
+Cierra FM. Mueve BepInEx/plugins/FM27WDPMenu fuera de plugins y devuelve
+la carpeta menu-<fecha> de WDP-backups a plugins/FM27WDPMenu. No borres
+ningun archivo ni guardado. Guarda el ZIP 0.9.49 para futuras pruebas.
+
+VALIDACION Y LIMITACIONES
+Pruebas Python locales con estados simulados, bases temporales y pruebas
+originales: ver pruebas_0949.log. Motor intacto por SHA-256. No se ha podido
+compilar C# ni ejecutar FM27/Windows aqui; la compilacion se hace localmente
+antes de cambiar la instalacion. La prueba real de Alt+Tab sigue pendiente.
+El historial individual continua sujeto al estado actual, y puede ocultarse
+mientras este pendiente. Identidad nativa y cierre oficial de competiciones
+siguen sin verificarse. La beta no cambia potenciales reales, no habilita
+escrituras y no es una version definitiva ni una instalacion desde cero.

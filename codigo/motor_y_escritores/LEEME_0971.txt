@@ -1,0 +1,26 @@
+WDP 0.9.71 - PREPARACION DEL ESCRITOR NATIVO DE ENSAYO
+NO INSTALAR. NO EJECUTAR EL EXE GENERADO. NO CAMBIA LA PARTIDA.
+
+1. Descomprime en una carpeta nueva. Ejecuta PREPARAR_ESCRITOR.cmd.
+2. Envia compilacion_0971_....log, incluso si falla. No hace falta cerrar FM.
+   No instales dependencias por tu cuenta si falta Cargo o el compilador.
+3. No reemplaces fmlibre-probe.exe ni la DLL ni el puente 0.9.69.
+   El ejecutable de ensayo se crea junto al CMD, nunca en BepInEx.
+
+Se incluye el codigo fuente original FMLibreEditor (GPL-3.0-or-later,
+licencia incluida) y dos cambios en main.rs y wdp_generic.rs. El nuevo
+binario admite unicamente el comando de ensayo reversible con PID explicito
+y confirmacion de copia desechable. Restringido a la fecha del checkpoint
+21/06/2028, 64327 jugadores, un objetivo y PA +1 con CA intacto. No aplica
+ninguna temporada ni habilita otros comandos de escritura. El protocolo
+original contrasta la poblacion completa, verifica lecturas y restaura el
+valor al terminar; no garantiza recuperacion si se interrumpe el proceso.
+El guardado cargado no puede identificarse inequivocamente de forma nativa.
+
+Este paso solo compila y ejecuta una prueba unitaria de restricciones;
+no ejecuta el escritor contra FM. Requiere Rust/Cargo y herramientas de
+compilacion de Windows, y puede necesitar descargar dependencias de Cargo.
+La compilacion real aun no se ha probado aqui. La posterior prueba en el
+juego se hara solo con una copia desechable cargada manualmente. No guardar
+ni avanzar en esa prueba. Si hay un fallo se cierra sin guardar.
+No se cambia el motor ni los archivos de las versiones anteriores.

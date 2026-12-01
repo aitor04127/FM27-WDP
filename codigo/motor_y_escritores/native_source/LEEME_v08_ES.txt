@@ -1,0 +1,44 @@
+FM27 Worldwide Dynamic Potential v0.8 - Worldwide Evolution (preflight)
+=====================================================================
+Proyecto de desarrollo, NO es un plugin ni un ejecutable listo para instalar.
+Conserva el codigo GPL-3.0 de FMLibreEditor y el motor realista v0.6.
+No copiar nada a BepInEx. No reemplazar Jonukas.
+
+Novedades:
+* world_v08.py: une jugadores y estadisticas originales mediante UID del lector;
+  exige OVERALL unico y reconciliacion con LEAGUE/CUP/CONTINENTAL del mismo equipo.
+  Excluye duplicados, muestras insuficientes e identidad ambigua. El UID interno
+  y el UID visible se mantienen separados. Los casos con fichajes, cesiones o
+  varias filas OVERALL no se combinan hasta verificar su semantica.
+* Expectativas por posicion natural y CA relativa a la mediana de la plantilla,
+  con suavizado hacia la media de posicion y sin incluir la nota del jugador.
+  Nivel de competicion uniforme 0.8 solo como HIPOTESIS. No presume cierre de
+  temporada ni lesiones, premios o historial de rendimiento previos. No archiva.
+* preflight_v08.py: cruza UID, fecha de nacimiento, edad, CA y PA con snapshot de
+  FM en ejecucion. Genera un manifiesto de diagnostico no autorizante.
+* dynamic-preflight (Rust): nueva comprobacion nativa de compilacion, fecha,
+  contador de cargas, identidad, limites y relectura de CA/PA. Sin escritura.
+  NO se ha compilado ni probado en Windows; no hay Rust en el entorno de prueba.
+  El comando experimental dynamic-test sigue BLOQUEADO.
+* 51 pruebas Python (37 anteriores + 14 nuevas), superadas localmente.
+
+Prueba local sugerida, siguiente paso (solo lectura):
+1. Extraer el ZIP en una carpeta nueva. No sustituir los archivos de FM27.
+2. Ejecutar 01_COMPILAR.bat. Requiere Rust y MSVC C++ Build Tools.
+3. Si compila, cargar una COPIA de la misma partida (21/06/2027) y no avanzar.
+4. Ejecutar 02_DIAGNOSTICO.bat para obtener snapshot y log. No usar comandos de
+   edicion del editor ni guardar cambios. Este snapshot se necesita para validar
+   la correspondencia real de UID. La lectura no modifica la partida.
+5. Enviar el JSON y el log (revisar antes datos personales si procede).
+
+Opcional, para ejecutar la vista previa local: 03_PREPARAR_EXTRACTOR.bat y
+arrastrar una copia .fm a 05_VISTA_PREVIA_MUNDIAL.bat. No hace falta repetirla
+para la partida ya analizada. El lector fmsave 0.14.10 requiere dependencias
+externas. En el entorno de analisis se empleo una adaptacion local de zstd;
+no se ha distribuido ese adaptador como dependencia oficial.
+
+Bloqueos deliberados: falta validar la compilacion del lector, calendario de
+cada temporada, contexto de competicion, historial real, identidad persistente
+por partida y escritura/guardado/recarga. No hay autorizacion de escritura.
+El proyecto incluye el editor de referencia con sus comandos originales;
+para esta prueba usar EXCLUSIVAMENTE los comandos de diagnostico indicados.

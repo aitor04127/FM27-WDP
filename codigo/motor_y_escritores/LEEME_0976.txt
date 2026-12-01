@@ -1,0 +1,31 @@
+WDP 0.9.76 - Ensayo colectivo desechable (NO instalacion)
+
+Extraer los archivos directamente en FM27_v0.9.71_Preparacion_Escritor_PA,
+con los parches 0973, 0974 y 0975 ya instalados en esa carpeta.
+Conservar el manifiesto del ensayo 0974 verificado por 0975.
+No se cambia el menu, ni el lector estable, ni los escritores anteriores.
+
+1. Cargar GIRONA_TEST_2028v086.fm original sin guardar el resultado anterior.
+2. Abrir Temporada de WDP. Ejecutar PROBAR_LOTE_PA.cmd.
+3. Se compila un escritor separado y se verifica su restriccion nativa.
+4. ORIGINAL CARGADO: confirmar solo al tener el original cargado.
+5. Cargar la copia WDP_ORIGEN_0976.fm de la nueva carpeta WDP_LOTE_... .
+6. COPIA CARGADA: confirmar solo tras cargar dicha copia.
+7. PROBAR LOTE PA: permite el ensayo exclusivamente en la copia desechable.
+8. Solo si el CMD confirma las 184 modificaciones, Guardar como con el nombre
+   unico WDP_RESULTADO_0976_...fm que indica el CMD. No sobrescribir nada.
+9. RESULTADO GUARDADO. Si FM eligio otra carpeta, arrastrar el resultado al CMD.
+10. Cargar original sin guardar; confirmar ORIGINAL RECARGADO.
+11. Cargar resultado; confirmar RESULTADO RECARGADO.
+12. Enviar persistencia_0976_...json. Conservar manifiesto y registro nativo.
+
+No avanzar fecha. No interrumpir escritor. Si falla, no guardar la memoria;
+recargar el original sin guardar. Las copias tienen nombres distintos por intento.
+Se excluyen 24 propuestas de archivos no verificados. Los 184 restantes son
+un ensayo de las propuestas activas, no una autorizacion permanente.
+Identidad nativa del archivo cargado y cierre oficial siguen sin verificarse:
+la confirmacion manual de la copia es imprescindible.
+No se modifican CA ni se autoriza el uso automatico en carreras reales.
+El escritor intenta revertir las escrituras ante un fallo si la sesion sigue
+siendo la misma; no se garantiza rollback si se interrumpe el proceso.
+El nuevo Rust no se ha compilado ni ejecutado aqui en Windows; 10 pruebas Python.

@@ -1,0 +1,8 @@
+WDP 0.9.73 - SINCRONIZACION ANTES DEL ENSAYO REVERSIBLE
+Extraer los archivos en la carpeta de la v0.9.71 ya compilada. No instalar.
+Abrir FM27 offline con GIRONA_TEST_2028v086.fm (original) en Temporada.
+Ejecutar ENSAYAR_PA_0973.cmd. Volver a FM27 en primer plano durante la sincronizacion y calculo. Consultar el CMD para seguir las instrucciones cuando aparezca la copia.
+Se reintenta SOLO la lectura inicial hasta cinco minutos, sin usar datos anteriores ni permitir escrituras si no coincide la sesion vigente. La comprobacion previa se mantiene intacta.
+La copia nueva se llama WDP_ENSAYO_0973.fm. Cargar solo esa copia cuando lo solicite el CMD; confirmar manualmente su nombre. No avanzar ni guardar. No interrumpir una escritura/restauracion.
+Enviar ensayo_0973_....json. Si el escritor se inicio, cerrar FM sin guardar y volver al original.
+No se cambia el ejecutable, el lector ni el menu. Sin autorizacion de escritura permanente, ni identidad nativa de guardado ni cierre oficial verificados.

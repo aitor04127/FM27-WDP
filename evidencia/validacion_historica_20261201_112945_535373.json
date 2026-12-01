@@ -1,0 +1,1493 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.54 archive and sensitivity",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "experiment": {
+    "status": "COUNTERFACTUAL_NOT_VERIFIED",
+    "evaluated": 3062,
+    "with_advanced_weight": 3062,
+    "changed_proposals": 146,
+    "control": {
+      "delta_ca": {
+        "distribution": {
+          "up": 28,
+          "same": 2994,
+          "down": 40
+        },
+        "net": 2,
+        "mean": 0.00065
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 135,
+          "same": 2886,
+          "down": 41
+        },
+        "net": 298,
+        "mean": 0.09732
+      }
+    },
+    "hypothetical": {
+      "delta_ca": {
+        "distribution": {
+          "up": 6,
+          "same": 3035,
+          "down": 21
+        },
+        "net": -12,
+        "mean": -0.00392
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 79,
+          "same": 2963,
+          "down": 20
+        },
+        "net": 91,
+        "mean": 0.02972
+      }
+    },
+    "by_role": {
+      "AMC": {
+        "evaluated": 54,
+        "with_advanced_weight": 54,
+        "changed": 3
+      },
+      "DC": {
+        "evaluated": 685,
+        "with_advanced_weight": 685,
+        "changed": 28
+      },
+      "DM": {
+        "evaluated": 335,
+        "with_advanced_weight": 335,
+        "changed": 16
+      },
+      "FB": {
+        "evaluated": 638,
+        "with_advanced_weight": 638,
+        "changed": 41
+      },
+      "GK": {
+        "evaluated": 101,
+        "with_advanced_weight": 101,
+        "changed": 0
+      },
+      "MC": {
+        "evaluated": 327,
+        "with_advanced_weight": 327,
+        "changed": 13
+      },
+      "STC": {
+        "evaluated": 326,
+        "with_advanced_weight": 326,
+        "changed": 12
+      },
+      "WIDE": {
+        "evaluated": 596,
+        "with_advanced_weight": 596,
+        "changed": 33
+      }
+    },
+    "examples": [
+      {
+        "uid": 16202373,
+        "name": "Dominik Szoboszlai",
+        "position": "MC",
+        "competition": 7,
+        "rating": 7.326666666666667,
+        "control_pa": 4,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "key_passes_per_90": 100.0,
+          "pass_completion_percent": 41.222,
+          "interceptions_per_90": 0,
+          "expected_assists_per_90": 48.733
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.21062300319488816,
+          "expected_assists_per_90": 0.161741214057508,
+          "key_passes_per_90": 3.558306709265176,
+          "tackles_completed_per_90": 1.3298722044728435,
+          "interceptions_per_90": 1.4736421725239617,
+          "headers_won_percent": 47.540983606557376,
+          "pass_completion_percent": 86.96741854636592,
+          "dribbles_per_90": 3.486421725239617,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000013132,
+        "name": "Silas Andersen",
+        "position": "DM",
+        "competition": 45,
+        "rating": 7.192592592592592,
+        "control_pa": 4,
+        "hypothetical_pa": 0,
+        "control_ca": 1,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.34,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 83.794,
+          "interceptions_per_90": 69.399,
+          "pass_completion_percent": 54.952
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.10267605633802818,
+          "expected_assists_per_90": 0.2729577464788732,
+          "key_passes_per_90": 1.0985915492957747,
+          "tackles_completed_per_90": 1.0985915492957747,
+          "interceptions_per_90": 3.295774647887324,
+          "headers_won_percent": 63.013698630136986,
+          "pass_completion_percent": 90.12032932235593,
+          "dribbles_per_90": 0.4225352112676056,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000190193,
+        "name": "Bella Andersson",
+        "position": "DC",
+        "competition": 6653,
+        "rating": 7.127586206896551,
+        "control_pa": 4,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 92.402,
+          "interceptions_per_90": 13.749,
+          "headers_won_percent": 52.991,
+          "pass_completion_percent": 50.326
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.05976699029126214,
+          "expected_assists_per_90": 0.09262135922330098,
+          "key_passes_per_90": 0.20970873786407768,
+          "tackles_completed_per_90": 0.8737864077669902,
+          "interceptions_per_90": 2.796116504854369,
+          "headers_won_percent": 67.16417910447761,
+          "pass_completion_percent": 91.70225747406955,
+          "dribbles_per_90": 0.06990291262135923,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000226476,
+        "name": "Janou Levels",
+        "position": "DL",
+        "competition": 6653,
+        "rating": 7.2625,
+        "control_pa": 4,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 34.89,
+          "interceptions_per_90": 41.913,
+          "key_passes_per_90": 62.705,
+          "expected_assists_per_90": 95.591
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.11633224451703221,
+          "expected_assists_per_90": 0.14405039664022398,
+          "key_passes_per_90": 1.133924405039664,
+          "tackles_completed_per_90": 1.133924405039664,
+          "interceptions_per_90": 3.947736817545497,
+          "headers_won_percent": 43.63636363636363,
+          "pass_completion_percent": 90.83640836408364,
+          "dribbles_per_90": 0.8399440037330844,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28087685,
+        "name": "Josh Cullen",
+        "position": "DM",
+        "competition": 8,
+        "rating": 7.125,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.34,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 58.172,
+          "interceptions_per_90": 14.291,
+          "pass_completion_percent": 0
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.024395429178846663,
+          "expected_assists_per_90": 0.2743289928248738,
+          "key_passes_per_90": 1.4589423332447515,
+          "tackles_completed_per_90": 0.980600584639915,
+          "interceptions_per_90": 2.511294180175392,
+          "headers_won_percent": 44.04761904761905,
+          "pass_completion_percent": 87.23761544920235,
+          "dribbles_per_90": 0.38267339888386925,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28121568,
+        "name": "Anthony Elanga",
+        "position": "AMR",
+        "competition": 7,
+        "rating": 7.280645161290322,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 96.523,
+          "expected_assists_per_90": 28.398,
+          "expected_goals_per_90": 36.243,
+          "key_passes_per_90": 22.821
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.1525720966484801,
+          "expected_assists_per_90": 0.09610288386593921,
+          "key_passes_per_90": 1.8589243959469992,
+          "tackles_completed_per_90": 1.7186282151208105,
+          "interceptions_per_90": 2.1745908028059238,
+          "headers_won_percent": 43.54838709677419,
+          "pass_completion_percent": 87.12534059945504,
+          "dribbles_per_90": 5.717069368667186,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 43500011,
+        "name": "Gabriele Bracaglia",
+        "position": "DL",
+        "competition": 22,
+        "rating": 6.986486486486487,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 53.947,
+          "interceptions_per_90": 22.401,
+          "key_passes_per_90": 64.137,
+          "expected_assists_per_90": 0
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.007067351253397766,
+          "expected_assists_per_90": 0.018483841739655695,
+          "key_passes_per_90": 0.8970099667774086,
+          "tackles_completed_per_90": 1.359106010268801,
+          "interceptions_per_90": 3.5608577469042584,
+          "headers_won_percent": 77.51937984496124,
+          "pass_completion_percent": 88.6682808716707,
+          "dribbles_per_90": 0.4077318030806403,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 49039004,
+        "name": "William Saliba",
+        "position": "DC",
+        "competition": 7,
+        "rating": 7.216216216216216,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 91.998,
+          "interceptions_per_90": 50.501,
+          "headers_won_percent": 27.983,
+          "pass_completion_percent": 64.165
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.03144940747493163,
+          "expected_assists_per_90": 0.05852324521422061,
+          "key_passes_per_90": 0.1640838650865998,
+          "tackles_completed_per_90": 0.6289881494986327,
+          "interceptions_per_90": 3.4184138559708295,
+          "headers_won_percent": 69.62616822429906,
+          "pass_completion_percent": 94.0099833610649,
+          "dribbles_per_90": 0.13673655423883319,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 1
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 62220026,
+        "name": "Strahinja Pavlović",
+        "position": "DC",
+        "competition": 22,
+        "rating": 7.18,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 27.898,
+          "interceptions_per_90": 0,
+          "headers_won_percent": 85.52,
+          "pass_completion_percent": 71.62
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.04609400324149109,
+          "expected_assists_per_90": 0.04113452188006483,
+          "key_passes_per_90": 0.2917341977309562,
+          "tackles_completed_per_90": 0.46677471636953,
+          "interceptions_per_90": 2.858995137763371,
+          "headers_won_percent": 74.87179487179488,
+          "pass_completion_percent": 93.69951534733441,
+          "dribbles_per_90": 0.1458670988654781,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 67260211,
+        "name": "Sergio Cubero",
+        "position": "DR",
+        "competition": 52,
+        "rating": 6.994736842105263,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 32.572,
+          "interceptions_per_90": 100,
+          "key_passes_per_90": 64.178,
+          "expected_assists_per_90": 6.222
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.036717267552182166,
+          "expected_assists_per_90": 0.026470588235294117,
+          "key_passes_per_90": 0.7400379506641366,
+          "tackles_completed_per_90": 1.1669829222011385,
+          "interceptions_per_90": 4.52561669829222,
+          "headers_won_percent": 75.42372881355932,
+          "pass_completion_percent": 88.7511071744907,
+          "dribbles_per_90": 0.4269449715370019,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 67269465,
+        "name": "Roger Brugué",
+        "position": "AMR",
+        "competition": 51,
+        "rating": 7.045945945945946,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 0,
+          "expected_assists_per_90": 50.528,
+          "expected_goals_per_90": 94.734,
+          "key_passes_per_90": 19.254
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.2372093023255814,
+          "expected_assists_per_90": 0.24865116279069766,
+          "key_passes_per_90": 1.6186046511627907,
+          "tackles_completed_per_90": 1.0604651162790697,
+          "interceptions_per_90": 2.1488372093023256,
+          "headers_won_percent": 51.851851851851855,
+          "pass_completion_percent": 79.83739837398375,
+          "dribbles_per_90": 2.344186046511628,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 83105845,
+        "name": "Diogo Dalot",
+        "position": "DR",
+        "competition": 7,
+        "rating": 7.140540540540541,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 32.724,
+          "interceptions_per_90": 65.191,
+          "key_passes_per_90": 49.281,
+          "expected_assists_per_90": 16.056
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.03496240601503759,
+          "expected_assists_per_90": 0.053007518796992475,
+          "key_passes_per_90": 0.8458646616541353,
+          "tackles_completed_per_90": 1.2969924812030076,
+          "interceptions_per_90": 4.398496240601504,
+          "headers_won_percent": 63.3587786259542,
+          "pass_completion_percent": 92.70103092783505,
+          "dribbles_per_90": 0.6203007518796992,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 83228783,
+        "name": "Rodrigo Pinheiro",
+        "position": "DR",
+        "competition": 45,
+        "rating": 7.113333333333333,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 46.154,
+          "interceptions_per_90": 32.574,
+          "key_passes_per_90": 22.298,
+          "expected_assists_per_90": 35.45
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.11107382550335569,
+          "expected_assists_per_90": 0.08825503355704697,
+          "key_passes_per_90": 0.7718120805369127,
+          "tackles_completed_per_90": 1.5100671140939597,
+          "interceptions_per_90": 3.6241610738255035,
+          "headers_won_percent": 65.93406593406593,
+          "pass_completion_percent": 90.52682455292411,
+          "dribbles_per_90": 0.40268456375838924,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 85140284,
+        "name": "Fodé Ballo-Touré",
+        "position": "DL",
+        "competition": 0,
+        "rating": 7.0814814814814815,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 22.389,
+          "interceptions_per_90": 70.168,
+          "key_passes_per_90": 66.205,
+          "expected_assists_per_90": 77.292
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.025021385799828915,
+          "expected_assists_per_90": 0.13088109495295125,
+          "key_passes_per_90": 0.9238665526090676,
+          "tackles_completed_per_90": 1.1933276304533789,
+          "interceptions_per_90": 3.7724550898203595,
+          "headers_won_percent": 70.83333333333333,
+          "pass_completion_percent": 89.6574440052701,
+          "dribbles_per_90": 0.6928999144568007,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 91206026,
+        "name": "Soufiane Messeguem",
+        "position": "DM",
+        "competition": 45,
+        "rating": 7.031034482758621,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.34,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 42.727,
+          "interceptions_per_90": 10.268,
+          "pass_completion_percent": 36.595
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.19724083563263697,
+          "expected_assists_per_90": 0.2135593220338983,
+          "key_passes_per_90": 1.3125739061884114,
+          "tackles_completed_per_90": 0.8513992905005913,
+          "interceptions_per_90": 2.3768230193141506,
+          "headers_won_percent": 28.571428571428573,
+          "pass_completion_percent": 89.19597989949749,
+          "dribbles_per_90": 0.2837997635001971,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000049416,
+        "name": "Diego Almeida",
+        "position": "DC",
+        "competition": 6403,
+        "rating": 7.012903225806451,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 88.856,
+          "interceptions_per_90": 11.144,
+          "headers_won_percent": 0,
+          "pass_completion_percent": 57.277
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.199581589958159,
+          "expected_assists_per_90": 0.26257131989349564,
+          "key_passes_per_90": 0.8216051730696082,
+          "tackles_completed_per_90": 0.8216051730696082,
+          "interceptions_per_90": 2.8413845568657283,
+          "headers_won_percent": 45.45454545454545,
+          "pass_completion_percent": 87.33153638814017,
+          "dribbles_per_90": 0.17116774438950172,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000076401,
+        "name": "Diego Mirapeix",
+        "position": "DC",
+        "competition": 6402,
+        "rating": 7.1454545454545455,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 64.603,
+          "interceptions_per_90": 17.312,
+          "headers_won_percent": 92.819,
+          "pass_completion_percent": 75.108
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.06583892617449665,
+          "expected_assists_per_90": 0.04469798657718121,
+          "key_passes_per_90": 0.30201342281879195,
+          "tackles_completed_per_90": 0.48322147651006714,
+          "interceptions_per_90": 2.838926174496644,
+          "headers_won_percent": 80.57142857142857,
+          "pass_completion_percent": 89.24528301886792,
+          "dribbles_per_90": 0.06040268456375839,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000138835,
+        "name": "Kenan Yıldız",
+        "position": "AML",
+        "competition": 22,
+        "rating": 7.25,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 83.028,
+          "expected_assists_per_90": 96.639,
+          "expected_goals_per_90": 47.519,
+          "key_passes_per_90": 20.305
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.22112676056338026,
+          "expected_assists_per_90": 0.2807511737089202,
+          "key_passes_per_90": 1.8309859154929577,
+          "tackles_completed_per_90": 0.9389671361502347,
+          "interceptions_per_90": 2.2535211267605635,
+          "headers_won_percent": 28.333333333333332,
+          "pass_completion_percent": 85.90947907771135,
+          "dribbles_per_90": 4.882629107981221,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000152208,
+        "name": "Holly McNamara",
+        "position": "AML",
+        "competition": 6443,
+        "rating": 7.291666666666667,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 89.119,
+          "expected_assists_per_90": 94.072,
+          "expected_goals_per_90": 41.627,
+          "key_passes_per_90": 94.992
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.1833496571988247,
+          "expected_assists_per_90": 0.25871694417238,
+          "key_passes_per_90": 2.159647404505387,
+          "tackles_completed_per_90": 1.0137120470127325,
+          "interceptions_per_90": 2.1155729676787463,
+          "headers_won_percent": 34.0,
+          "pass_completion_percent": 85.84392014519057,
+          "dribbles_per_90": 5.729676787463271,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000184837,
+        "name": "Mario Dorgeles",
+        "position": "AMR",
+        "competition": 45,
+        "rating": 7.2407407407407405,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 91.281,
+          "expected_assists_per_90": 85.171,
+          "expected_goals_per_90": 24.124,
+          "key_passes_per_90": 100
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.11518771331058021,
+          "expected_assists_per_90": 0.2852815699658703,
+          "key_passes_per_90": 3.340443686006826,
+          "tackles_completed_per_90": 1.2670648464163823,
+          "interceptions_per_90": 1.689419795221843,
+          "headers_won_percent": 26.666666666666668,
+          "pass_completion_percent": 86.56387665198238,
+          "dribbles_per_90": 4.722696245733788,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000211227,
+        "name": "Juancho",
+        "position": "DC",
+        "competition": 6404,
+        "rating": 6.972727272727273,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 23.942,
+          "interceptions_per_90": 70.111,
+          "headers_won_percent": 54.338,
+          "pass_completion_percent": 47.634
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.04553384508025122,
+          "expected_assists_per_90": 0.10143056524773203,
+          "key_passes_per_90": 0.3768318213538032,
+          "tackles_completed_per_90": 0.4082344731332868,
+          "interceptions_per_90": 3.7369155617585483,
+          "headers_won_percent": 70.0,
+          "pass_completion_percent": 85.61872909698997,
+          "dribbles_per_90": 0.0314026517794836,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000214604,
+        "name": "Pablo Rivera",
+        "position": "DM",
+        "competition": 6027,
+        "rating": 7.05625,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.34,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 17.397,
+          "interceptions_per_90": 19.648,
+          "pass_completion_percent": 46.013
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.13563380281690143,
+          "expected_assists_per_90": 0.17683098591549296,
+          "key_passes_per_90": 1.0140845070422535,
+          "tackles_completed_per_90": 0.7288732394366197,
+          "interceptions_per_90": 2.3767605633802815,
+          "headers_won_percent": 45.45454545454545,
+          "pass_completion_percent": 90.12459621596678,
+          "dribbles_per_90": 0.2852112676056338,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000218410,
+        "name": "Marco Manchón",
+        "position": "MC",
+        "competition": 6026,
+        "rating": 7.033333333333333,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "key_passes_per_90": 92.185,
+          "pass_completion_percent": 24.211,
+          "interceptions_per_90": 13.985,
+          "expected_assists_per_90": 43.928
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.22874388254486133,
+          "expected_assists_per_90": 0.15269168026101143,
+          "key_passes_per_90": 1.761827079934747,
+          "tackles_completed_per_90": 0.9396411092985318,
+          "interceptions_per_90": 1.6443719412724307,
+          "headers_won_percent": 56.43564356435643,
+          "pass_completion_percent": 85.84010840108401,
+          "dribbles_per_90": 3.8466557911908645,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000227983,
+        "name": "Iker Córdoba",
+        "position": "DC",
+        "competition": 6402,
+        "rating": 7.108333333333333,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 2,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.38,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 43.45,
+          "interceptions_per_90": 21.516,
+          "headers_won_percent": 8.953,
+          "pass_completion_percent": 96.141
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.042916666666666665,
+          "expected_assists_per_90": 0.07625000000000001,
+          "key_passes_per_90": 0.3333333333333333,
+          "tackles_completed_per_90": 0.4166666666666667,
+          "interceptions_per_90": 3.1666666666666665,
+          "headers_won_percent": 62.595419847328245,
+          "pass_completion_percent": 91.399416909621,
+          "dribbles_per_90": 0.041666666666666664,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000264074,
+        "name": "Josh Stokes",
+        "position": "AMC",
+        "competition": 8,
+        "rating": 7.057894736842106,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.32,
+        "advanced_percentiles": {
+          "key_passes_per_90": 11.605,
+          "expected_assists_per_90": 32.587,
+          "expected_goals_per_90": 93.573
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.23261882572227402,
+          "expected_assists_per_90": 0.10987884436160297,
+          "key_passes_per_90": 1.3979496738117427,
+          "tackles_completed_per_90": 0.9226467847157502,
+          "interceptions_per_90": 2.152842497670084,
+          "headers_won_percent": 32.846715328467155,
+          "pass_completion_percent": 83.82352941176471,
+          "dribbles_per_90": 2.6561043802423114,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000283330,
+        "name": "Mateo Chávez",
+        "position": "DL",
+        "competition": 20,
+        "rating": 7.028,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 39.084,
+          "interceptions_per_90": 50.68,
+          "key_passes_per_90": 24.57,
+          "expected_assists_per_90": 50.306
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.07580269892973476,
+          "expected_assists_per_90": 0.10093066542577943,
+          "key_passes_per_90": 0.8794788273615635,
+          "tackles_completed_per_90": 1.2145183806421591,
+          "interceptions_per_90": 3.8948348068869243,
+          "headers_won_percent": 41.46341463414634,
+          "pass_completion_percent": 86.74171357098186,
+          "dribbles_per_90": 0.5444392740809679,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000283652,
+        "name": "Hiroki Sekine",
+        "position": "DR",
+        "competition": 51,
+        "rating": 6.953125,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "tackles_completed_per_90": 52.939,
+          "interceptions_per_90": 87.585,
+          "key_passes_per_90": 37.457,
+          "expected_assists_per_90": 24.591
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.03192821368948247,
+          "expected_assists_per_90": 0.06686143572621035,
+          "key_passes_per_90": 0.8263772954924875,
+          "tackles_completed_per_90": 1.9532554257095158,
+          "interceptions_per_90": 4.282136894824708,
+          "headers_won_percent": 68.81720430107526,
+          "pass_completion_percent": 89.12,
+          "dribbles_per_90": 0.41318864774624375,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000283704,
+        "name": "Ryunosuke Sato",
+        "position": "AML",
+        "competition": 51,
+        "rating": 7.208571428571428,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 28.729,
+          "expected_assists_per_90": 41.071,
+          "expected_goals_per_90": 96.688,
+          "key_passes_per_90": 58.994
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.2732693625771076,
+          "expected_assists_per_90": 0.22731322823851952,
+          "key_passes_per_90": 2.2206991089787524,
+          "tackles_completed_per_90": 1.3262508567511995,
+          "interceptions_per_90": 1.6963673749143249,
+          "headers_won_percent": 24.489795918367346,
+          "pass_completion_percent": 85.27418361059766,
+          "dribbles_per_90": 3.2385195339273474,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000309584,
+        "name": "Marc Delgado",
+        "position": "MC",
+        "competition": 6027,
+        "rating": 7.019444444444445,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "key_passes_per_90": 46.266,
+          "pass_completion_percent": 42.691,
+          "interceptions_per_90": 0,
+          "expected_assists_per_90": 59.356
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.15078999341672153,
+          "expected_assists_per_90": 0.17241606319947336,
+          "key_passes_per_90": 1.1553653719552337,
+          "tackles_completed_per_90": 0.859117840684661,
+          "interceptions_per_90": 1.9256089532587228,
+          "headers_won_percent": 39.130434782608695,
+          "pass_completion_percent": 88.96303901437372,
+          "dribbles_per_90": 0.5036208031599737,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000325316,
+        "name": "Pablo López",
+        "position": "AML",
+        "competition": 6402,
+        "rating": 7.1,
+        "control_pa": 3,
+        "hypothetical_pa": 0,
+        "control_ca": 0,
+        "hypothetical_ca": 0,
+        "advanced_weight": 0.36,
+        "advanced_percentiles": {
+          "dribbles_per_90": 26.638,
+          "expected_assists_per_90": 94.367,
+          "expected_goals_per_90": 96.768,
+          "key_passes_per_90": 54.483
+        },
+        "advanced": {
+          "expected_goals_per_90": 0.2637309847878303,
+          "expected_assists_per_90": 0.2536429143314652,
+          "key_passes_per_90": 1.6212970376301041,
+          "tackles_completed_per_90": 0.9727782225780625,
+          "interceptions_per_90": 1.5492393915132106,
+          "headers_won_percent": 20.37037037037037,
+          "pass_completion_percent": 84.68660968660969,
+          "dribbles_per_90": 2.6301040832666134,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "write_authorized": false
+      }
+    ],
+    "field_check_samples": [
+      {
+        "uid": 2000264074,
+        "name": "Josh Stokes",
+        "position": "AMC",
+        "competition_candidate": 8,
+        "rated_appearances": 38,
+        "minutes": 3219,
+        "rating": 7.057894736842106,
+        "goals90": 0.2516309412861137,
+        "assists90": 0.16775396085740912,
+        "advanced": {
+          "expected_goals_per_90": 0.23261882572227402,
+          "expected_assists_per_90": 0.10987884436160297,
+          "key_passes_per_90": 1.3979496738117427,
+          "tackles_completed_per_90": 0.9226467847157502,
+          "interceptions_per_90": 2.152842497670084,
+          "headers_won_percent": 32.846715328467155,
+          "pass_completion_percent": 83.82352941176471,
+          "dribbles_per_90": 2.6561043802423114,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 2000190193,
+        "name": "Bella Andersson",
+        "position": "DC",
+        "competition_candidate": 6653,
+        "rated_appearances": 29,
+        "minutes": 2575,
+        "rating": 7.127586206896551,
+        "goals90": 0.06990291262135923,
+        "assists90": 0.03495145631067961,
+        "advanced": {
+          "expected_goals_per_90": 0.05976699029126214,
+          "expected_assists_per_90": 0.09262135922330098,
+          "key_passes_per_90": 0.20970873786407768,
+          "tackles_completed_per_90": 0.8737864077669902,
+          "interceptions_per_90": 2.796116504854369,
+          "headers_won_percent": 67.16417910447761,
+          "pass_completion_percent": 91.70225747406955,
+          "dribbles_per_90": 0.06990291262135923,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 2000013132,
+        "name": "Silas Andersen",
+        "position": "DM",
+        "competition_candidate": 45,
+        "rated_appearances": 27,
+        "minutes": 2130,
+        "rating": 7.192592592592592,
+        "goals90": 0.1267605633802817,
+        "assists90": 0.4647887323943662,
+        "advanced": {
+          "expected_goals_per_90": 0.10267605633802818,
+          "expected_assists_per_90": 0.2729577464788732,
+          "key_passes_per_90": 1.0985915492957747,
+          "tackles_completed_per_90": 1.0985915492957747,
+          "interceptions_per_90": 3.295774647887324,
+          "headers_won_percent": 63.013698630136986,
+          "pass_completion_percent": 90.12032932235593,
+          "dribbles_per_90": 0.4225352112676056,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 2000226476,
+        "name": "Janou Levels",
+        "position": "DL",
+        "competition_candidate": 6653,
+        "rated_appearances": 24,
+        "minutes": 2143,
+        "rating": 7.2625,
+        "goals90": 0.12599160055996267,
+        "assists90": 0.3359776014932338,
+        "advanced": {
+          "expected_goals_per_90": 0.11633224451703221,
+          "expected_assists_per_90": 0.14405039664022398,
+          "key_passes_per_90": 1.133924405039664,
+          "tackles_completed_per_90": 1.133924405039664,
+          "interceptions_per_90": 3.947736817545497,
+          "headers_won_percent": 43.63636363636363,
+          "pass_completion_percent": 90.83640836408364,
+          "dribbles_per_90": 0.8399440037330844,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 49040526,
+        "name": "Grégoire Coudert",
+        "position": "GK",
+        "competition_candidate": 8,
+        "rated_appearances": 49,
+        "minutes": 4470,
+        "rating": 6.959183673469388,
+        "goals90": 0.0,
+        "assists90": 0.0,
+        "advanced": {
+          "expected_goals_per_90": 0.0,
+          "expected_assists_per_90": 0.0,
+          "key_passes_per_90": 0.020134228187919462,
+          "tackles_completed_per_90": 0.020134228187919462,
+          "interceptions_per_90": 0.020134228187919462,
+          "headers_won_percent": null,
+          "pass_completion_percent": 83.64389233954451,
+          "dribbles_per_90": 0.0,
+          "save_percent": 77.02702702702703,
+          "clean_sheets": 15,
+          "mistakes_leading_to_goal": 1
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 16202373,
+        "name": "Dominik Szoboszlai",
+        "position": "MC",
+        "competition_candidate": 7,
+        "rated_appearances": 30,
+        "minutes": 2504,
+        "rating": 7.326666666666667,
+        "goals90": 0.3953674121405751,
+        "assists90": 0.28753993610223644,
+        "advanced": {
+          "expected_goals_per_90": 0.21062300319488816,
+          "expected_assists_per_90": 0.161741214057508,
+          "key_passes_per_90": 3.558306709265176,
+          "tackles_completed_per_90": 1.3298722044728435,
+          "interceptions_per_90": 1.4736421725239617,
+          "headers_won_percent": 47.540983606557376,
+          "pass_completion_percent": 86.96741854636592,
+          "dribbles_per_90": 3.486421725239617,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 67293621,
+        "name": "Juanmi Latasa",
+        "position": "STC",
+        "competition_candidate": 52,
+        "rated_appearances": 36,
+        "minutes": 3102,
+        "rating": 7.088888888888889,
+        "goals90": 0.6382978723404256,
+        "assists90": 0.058027079303675046,
+        "advanced": {
+          "expected_goals_per_90": 0.3351063829787234,
+          "expected_assists_per_90": 0.11199226305609283,
+          "key_passes_per_90": 0.6963249516441006,
+          "tackles_completed_per_90": 0.2611218568665377,
+          "interceptions_per_90": 1.2475822050290135,
+          "headers_won_percent": 46.996466431095406,
+          "pass_completion_percent": 89.8671096345515,
+          "dribbles_per_90": 0.6092843326885881,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      },
+      {
+        "uid": 67269465,
+        "name": "Roger Brugué",
+        "position": "AMR",
+        "competition_candidate": 51,
+        "rated_appearances": 37,
+        "minutes": 3225,
+        "rating": 7.045945945945946,
+        "goals90": 0.30697674418604654,
+        "assists90": 0.39069767441860465,
+        "advanced": {
+          "expected_goals_per_90": 0.2372093023255814,
+          "expected_assists_per_90": 0.24865116279069766,
+          "key_passes_per_90": 1.6186046511627907,
+          "tackles_completed_per_90": 1.0604651162790697,
+          "interceptions_per_90": 2.1488372093023256,
+          "headers_won_percent": 51.851851851851855,
+          "pass_completion_percent": 79.83739837398375,
+          "dribbles_per_90": 2.344186046511628,
+          "save_percent": null,
+          "clean_sheets": 0,
+          "mistakes_leading_to_goal": 0
+        },
+        "verification": "pending_in_game"
+      }
+    ],
+    "write_authorized": false,
+    "season_closure_verified": false,
+    "native_save_identity_verified": false
+  },
+  "archive": {
+    "status": "ARCHIVE_CANDIDATES_ONLY",
+    "counts": {
+      "rows": 211953,
+      "league_rows": 115812,
+      "league_rows_with_minimum_sample": 33317,
+      "unmatched_rows": 2995
+    },
+    "unique_players": 58731,
+    "unique_league_players": 58731,
+    "candidate_year_counts": {
+      "2026": 144959,
+      "2027": 63746,
+      "2028": 3126,
+      "2025": 122
+    },
+    "kind_counts": {
+      "LEAGUE": 117444,
+      "NON_COMPETITIVE": 49110,
+      "CUP": 28592,
+      "INTERNATIONAL": 8040,
+      "CONTINENTAL": 8767
+    },
+    "samples": [
+      {
+        "uid": 16202373,
+        "name": "Dominik Szoboszlai",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 7,
+            "kind": "LEAGUE",
+            "team_id": 557,
+            "club_name": "Liverpool",
+            "minutes": 1791,
+            "rated_appearances": 23,
+            "rating": 7.1869565217391305,
+            "goals": 5,
+            "assists": 8
+          }
+        ]
+      },
+      {
+        "uid": 49040526,
+        "name": "Grégoire Coudert",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 8,
+            "kind": "LEAGUE",
+            "team_id": 504,
+            "club_name": "Burnley",
+            "minutes": 4050,
+            "rated_appearances": 45,
+            "rating": 6.8933333333333335,
+            "goals": 0,
+            "assists": 0
+          }
+        ]
+      },
+      {
+        "uid": 67269465,
+        "name": "Roger Brugué",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 51,
+            "kind": "LEAGUE",
+            "team_id": 1385,
+            "club_name": "Levante U.D.",
+            "minutes": 2705,
+            "rated_appearances": 34,
+            "rating": 6.864705882352941,
+            "goals": 5,
+            "assists": 2
+          }
+        ]
+      },
+      {
+        "uid": 67293621,
+        "name": "Juanmi Latasa",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 52,
+            "kind": "LEAGUE",
+            "team_id": 1406,
+            "club_name": "Real Valladolid C.F.",
+            "minutes": 2480,
+            "rated_appearances": 29,
+            "rating": 7.010344827586207,
+            "goals": 17,
+            "assists": 4
+          }
+        ]
+      },
+      {
+        "uid": 2000013132,
+        "name": "Silas Andersen",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 45,
+            "kind": "LEAGUE",
+            "team_id": 1210,
+            "club_name": "Sporting Clube de Portugal",
+            "minutes": 2376,
+            "rated_appearances": 29,
+            "rating": 6.9,
+            "goals": 0,
+            "assists": 9
+          }
+        ]
+      },
+      {
+        "uid": 2000190193,
+        "name": "Bella Andersson",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 6653,
+            "kind": "LEAGUE",
+            "team_id": 34657,
+            "club_name": "Real Madrid C.F.",
+            "minutes": 2498,
+            "rated_appearances": 28,
+            "rating": 7.178571428571429,
+            "goals": 1,
+            "assists": 4
+          }
+        ]
+      },
+      {
+        "uid": 2000226476,
+        "name": "Janou Levels",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 6653,
+            "kind": "LEAGUE",
+            "team_id": 34657,
+            "club_name": "Real Madrid C.F.",
+            "minutes": 2210,
+            "rated_appearances": 26,
+            "rating": 7.038461538461538,
+            "goals": 3,
+            "assists": 4
+          }
+        ]
+      },
+      {
+        "uid": 2000264074,
+        "name": "Josh Stokes",
+        "rows": [
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 8,
+            "kind": "LEAGUE",
+            "team_id": 501,
+            "club_name": "Bristol City",
+            "minutes": 0,
+            "rated_appearances": 0,
+            "rating": null,
+            "goals": 0,
+            "assists": 0
+          },
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 9,
+            "kind": "LEAGUE",
+            "team_id": 583,
+            "club_name": "Reading",
+            "minutes": 3989,
+            "rated_appearances": 45,
+            "rating": 6.9911111111111115,
+            "goals": 11,
+            "assists": 8
+          },
+          {
+            "candidate_year": 2026,
+            "candidate_competition": 8,
+            "kind": "LEAGUE",
+            "team_id": 501,
+            "club_name": "Bristol City",
+            "minutes": 0,
+            "rated_appearances": 0,
+            "rating": null,
+            "goals": 0,
+            "assists": 0
+          }
+        ]
+      }
+    ],
+    "year_semantics_verified": false,
+    "competition_mapping_verified": false,
+    "prior_history_enabled": false,
+    "warnings": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "medical_penalties_authorized": false,
+  "limitations": [
+    "Counterfactual only; metric attribution and build warning unresolved.",
+    "Archived year and competition reference not verified; no history fed into motor.",
+    "No expansion of original extraction gates.",
+    "No medical duration or recovery evidence."
+  ]
+}

@@ -1,0 +1,1677 @@
+{"utc": 1796135182, "pid": 17504, "stage": "worker_start"}
+{"utc": 1796135182, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135182, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135182, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135183, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135183, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135184, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135184, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135185, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135185, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135193, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135194, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135194, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135194, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135195, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135195, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135195, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135195, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135196, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135197, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135197, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135197, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135197, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135198, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135198, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135198, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135198, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135199, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135199, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135200, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135201, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135201, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135202, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135202, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135203, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135206, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135206, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135207, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135207, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135208, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135208, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135209, "pid": 17504, "stage": "engine_start"}
+{"utc": 1796135269, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135270, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135270, "pid": 17504, "stage": "engine_result", "status": "PREVIEW_CACHED"}
+{"utc": 1796135270, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135270, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135272, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135272, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135272, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135273, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135273, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135274, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135274, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135274, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135276, "pid": 17504, "stage": "cycle_result", "status": "KNOWN_STATE_READ_ONLY", "evaluation": "PREVIEW_CACHED"}
+{"utc": 1796135336, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135337, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135337, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135337, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135338, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135339, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135339, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135340, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135340, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135348, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135349, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135349, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135349, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135350, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135350, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135350, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135350, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135351, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135351, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135351, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135351, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135352, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135353, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135353, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135353, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135353, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135355, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135355, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135356, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135357, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135357, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135358, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135358, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135359, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135360, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135360, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135361, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135361, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135362, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135363, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135363, "pid": 17504, "stage": "engine_start"}
+{"utc": 1796135364, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135364, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135365, "pid": 17504, "stage": "engine_result", "status": "PREVIEW_CACHED"}
+{"utc": 1796135365, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135365, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135366, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135366, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135367, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135367, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135367, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135368, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135368, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135369, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135371, "pid": 17504, "stage": "cycle_result", "status": "KNOWN_STATE_READ_ONLY", "evaluation": "PREVIEW_CACHED"}
+{"utc": 1796135431, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135431, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135431, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135432, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135432, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135433, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135433, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135434, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135434, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135442, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135443, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135443, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135443, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135444, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135445, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135445, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135445, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135445, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135446, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135447, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135447, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135448, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135448, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135449, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135450, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135450, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135451, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135451, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135452, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135453, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135453, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135455, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135455, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135455, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135456, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135456, "pid": 17504, "stage": "engine_start"}
+{"utc": 1796135457, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135457, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135458, "pid": 17504, "stage": "engine_result", "status": "PREVIEW_CACHED"}
+{"utc": 1796135458, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135458, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135459, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135459, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135460, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135460, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135460, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135461, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135461, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135462, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135464, "pid": 17504, "stage": "cycle_result", "status": "KNOWN_STATE_READ_ONLY", "evaluation": "PREVIEW_CACHED"}
+{"utc": 1796135524, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135524, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135524, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135525, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135525, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135527, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135527, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135527, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135527, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135535, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135536, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135536, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135536, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135537, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135537, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135537, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135537, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135538, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135539, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135540, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135540, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135541, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135541, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135542, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135543, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135543, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135544, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135544, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135545, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135546, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135546, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135548, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135548, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135548, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135549, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135549, "pid": 17504, "stage": "engine_start"}
+{"utc": 1796135550, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135550, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135551, "pid": 17504, "stage": "engine_result", "status": "PREVIEW_CACHED"}
+{"utc": 1796135551, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135551, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135552, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135552, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135553, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135553, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135553, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135554, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135554, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135555, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135557, "pid": 17504, "stage": "cycle_result", "status": "KNOWN_STATE_READ_ONLY", "evaluation": "PREVIEW_CACHED"}
+{"utc": 1796135617, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135617, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135617, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135618, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135618, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135619, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135619, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135620, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135620, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135628, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135629, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135629, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135629, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135630, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135631, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135632, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135632, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135632, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135632, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135633, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135633, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135634, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135634, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135635, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135636, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135636, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135637, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135637, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135638, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135639, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135639, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135640, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135641, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135641, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135642, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135642, "pid": 17504, "stage": "engine_start"}
+{"utc": 1796135643, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135643, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135644, "pid": 17504, "stage": "engine_result", "status": "PREVIEW_CACHED"}
+{"utc": 1796135644, "pid": 17504, "stage": "gate_start", "initial": false}
+{"utc": 1796135644, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135645, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135645, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135646, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135646, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135646, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135647, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135647, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135648, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135650, "pid": 17504, "stage": "cycle_result", "status": "KNOWN_STATE_READ_ONLY", "evaluation": "PREVIEW_CACHED"}
+{"utc": 1796135710, "pid": 17504, "stage": "cycle_start", "loads": 1}
+{"utc": 1796135710, "pid": 17504, "stage": "gate_start", "initial": true}
+{"utc": 1796135710, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135711, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135711, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135713, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135713, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796135713, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135713, "pid": 17504, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796135721, "pid": 17504, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796135722, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796135722, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796135722, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796135723, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796135724, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796135724, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796135724, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796135724, "pid": 17504, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796135725, "pid": 17504, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796135726, "pid": 17504, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796135726, "pid": 17504, "stage": "inventory_start"}
+{"utc": 1796135727, "pid": 17504, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796135727, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796135728, "pid": 17504, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796135729, "pid": 17504, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796135729, "pid": 17504, "stage": "live_read_start"}
+{"utc": 1796136612, "pid": 712, "stage": "worker_start"}
+{"utc": 1796136612, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796136612, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796136612, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136613, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136613, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136615, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136615, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796136615, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136615, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796136623, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136623, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796136624, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796136625, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796136626, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796136626, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796136626, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796136626, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796136627, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796136627, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796136627, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796136627, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136628, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136628, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136629, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136630, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796136630, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796136690, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796136690, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796136690, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136691, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136692, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136693, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136693, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796136693, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136693, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796136701, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136701, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796136702, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796136702, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796136702, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796136702, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796136703, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796136704, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796136705, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796136705, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796136705, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796136705, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136707, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136707, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136707, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136708, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796136708, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796136768, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796136769, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796136769, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136769, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136770, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136771, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136771, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796136772, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136772, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796136780, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136780, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796136780, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796136780, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796136780, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796136780, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796136781, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796136781, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796136781, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796136781, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796136782, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796136783, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796136783, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796136783, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796136783, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796136783, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796136783, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136785, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136785, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136786, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136787, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796136787, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796136847, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796136847, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796136847, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136848, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136848, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136849, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136849, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796136850, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136850, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796136858, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136858, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796136858, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796136858, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796136859, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796136860, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796136860, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796136860, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796136860, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796136861, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796136862, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796136862, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136863, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136863, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136864, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136865, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796136865, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796136925, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796136925, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796136925, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136926, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136926, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136928, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136928, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796136928, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136928, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796136936, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796136936, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796136936, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796136936, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796136937, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796136938, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796136938, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796136938, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796136938, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796136939, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796136940, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796136940, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796136941, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796136941, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796136942, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796136943, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796136943, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137003, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137003, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137003, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137004, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137004, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137006, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137006, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137006, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137006, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137014, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137014, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137014, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137014, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137015, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137015, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137015, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137015, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137016, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137017, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137017, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137017, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137017, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137018, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137018, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137018, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137018, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137019, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137019, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137020, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137021, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137021, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137081, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137081, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137081, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137082, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137083, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137084, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137084, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137084, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137084, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137092, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137092, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137093, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137093, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137093, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137093, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137094, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137095, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137095, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137095, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137095, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137096, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137096, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137096, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137096, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137096, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137096, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137098, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137098, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137098, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137099, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137099, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137160, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137160, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137160, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137160, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137161, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137162, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137162, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137163, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137163, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137171, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137171, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137171, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137171, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137171, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137171, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137172, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137173, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137173, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137173, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137173, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137174, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137174, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137174, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137174, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137174, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137174, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137176, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137176, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137176, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137177, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137177, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137238, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137238, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137238, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137238, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137239, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137240, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137240, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137241, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137241, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137249, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137249, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137249, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137249, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137249, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137249, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137250, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137250, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137250, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137250, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137251, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137252, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137252, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137252, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137252, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137252, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137252, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137254, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137254, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137255, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137256, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137256, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137316, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137316, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137316, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137317, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137317, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137318, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137318, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137319, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137319, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137327, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137327, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137327, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137327, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137328, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137329, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137329, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137329, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137329, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137330, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137331, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137331, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137332, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137332, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137333, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137334, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137334, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137394, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137394, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137394, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137395, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137395, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137397, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137397, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137397, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137397, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137405, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137405, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137406, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137407, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137408, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137408, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137408, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137408, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137409, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137409, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137409, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137409, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137410, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137410, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137411, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137412, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137412, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137472, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137472, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137472, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137473, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137474, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137475, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137475, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137475, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137475, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137483, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137483, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137484, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137485, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137485, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137485, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137485, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137486, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137487, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137487, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137487, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137487, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137489, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137489, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137489, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137490, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137490, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137550, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137551, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137551, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137551, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137552, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137553, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137553, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137554, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137554, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137562, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137562, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137562, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137562, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137562, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137562, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137563, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137563, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137563, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137563, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137564, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137565, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137565, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137565, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137565, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137566, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137566, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137567, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137567, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137568, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137569, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137569, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137629, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137629, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137629, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137630, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137630, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137631, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137631, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137632, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137632, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137640, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137640, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137640, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137640, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137641, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137642, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137643, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137643, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137643, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137643, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137644, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137644, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137645, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137645, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137646, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137647, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137647, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137707, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137707, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137707, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137708, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137708, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137709, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137709, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137710, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137710, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137718, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137718, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137718, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137718, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137719, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137720, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137721, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137721, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137721, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137721, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137722, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137722, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137723, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137723, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137724, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137725, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137725, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137785, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137785, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137785, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137786, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137786, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137787, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137787, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137788, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137788, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137796, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137796, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137796, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137796, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137797, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137797, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137797, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137797, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137798, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137799, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137800, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137800, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137801, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137801, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137802, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137803, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137803, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137863, "pid": 712, "stage": "cycle_start", "loads": 2}
+{"utc": 1796137863, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137863, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137864, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137864, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137866, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137866, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137866, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137866, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137874, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137874, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137875, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137876, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137876, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137876, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137876, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137877, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137878, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137878, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137878, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137878, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137880, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137880, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137880, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137881, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137881, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796137917, "pid": 712, "stage": "cycle_start", "loads": 3}
+{"utc": 1796137918, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137918, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137918, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137919, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137920, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137920, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137920, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137920, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137929, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137929, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137930, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137930, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137930, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137930, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137931, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137931, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137931, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137931, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137932, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137933, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137933, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137933, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137933, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137933, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137933, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137935, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137935, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137936, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137937, "pid": 712, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796137937, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137938, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137938, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137939, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137941, "pid": 712, "stage": "gate_start", "initial": false}
+{"utc": 1796137941, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137943, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137943, "pid": 712, "stage": "gate_result", "status": "FILE_GATE_CHANGED", "uncertain": []}
+{"utc": 1796137943, "pid": 712, "stage": "cycle_result", "status": "FILE_GATE_CHANGED", "evaluation": null}
+{"utc": 1796137945, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796137945, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796137945, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137946, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137946, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137948, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137948, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796137948, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137948, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796137956, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796137956, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796137956, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796137956, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796137957, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796137957, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796137957, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796137957, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796137958, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796137959, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796137959, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796137959, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796137959, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796137960, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796137960, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796137960, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796137960, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796137961, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796137961, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796137962, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796137963, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796137963, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138023, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138023, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138023, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138024, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138024, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138026, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138026, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138026, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138026, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138034, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138034, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138035, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138035, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138035, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138035, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138036, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138037, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138037, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138037, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138037, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138038, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138038, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138038, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138038, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138038, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138038, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138040, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138040, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138041, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138042, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138042, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138102, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138102, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138102, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138103, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138103, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138104, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138104, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138105, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138105, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138113, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138113, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138114, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138115, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138115, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138115, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138115, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138116, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138117, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138117, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138117, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138117, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138119, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138119, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138119, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138120, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138120, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138181, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138181, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138181, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138181, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138182, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138183, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138183, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138184, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138184, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138192, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138192, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138192, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138192, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138192, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138192, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138193, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138193, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138193, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138193, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138194, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138195, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138195, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138195, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138195, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138196, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138196, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138197, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138197, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138198, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138199, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138199, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138259, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138259, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138259, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138260, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138260, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138261, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138261, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138262, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138262, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138270, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138270, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138270, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138270, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138271, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138272, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138272, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138272, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138272, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138273, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138274, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138274, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138275, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138275, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138276, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138277, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138277, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138337, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138337, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138337, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138338, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138338, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138340, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138340, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138340, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138340, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138348, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138348, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138349, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138349, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138349, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138349, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138350, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138350, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138350, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138350, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138351, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138352, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138352, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138352, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138352, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138353, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138353, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138354, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138354, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138355, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138356, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138356, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138416, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138416, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138416, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138417, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138417, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138419, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138419, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138419, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138419, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138427, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138427, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138428, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138429, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138429, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138429, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138429, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138430, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138431, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138431, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138431, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138431, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138432, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138433, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138433, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138434, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138434, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138494, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138494, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138495, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138495, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138496, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138497, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138497, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138497, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138497, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138506, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138506, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138506, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138506, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138506, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138506, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138507, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138507, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138507, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138507, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138508, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138509, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138509, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138509, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138509, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138510, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138510, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138511, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138511, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138512, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138513, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138513, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138573, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138573, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138573, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138574, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138574, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138575, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138575, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138576, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138576, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138584, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138584, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138584, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138584, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138585, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138586, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138586, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138586, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138586, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138587, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138588, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138588, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138589, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138589, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138590, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138591, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138591, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138651, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138651, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138651, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138652, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138652, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138654, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138654, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138654, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138654, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138662, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138662, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138663, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138663, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138663, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138663, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138664, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138665, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138665, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138665, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138665, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138666, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138666, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138666, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138666, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138666, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138666, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138668, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138668, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138668, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138669, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138669, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138730, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138730, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138730, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138730, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138731, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138732, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138732, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138733, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138733, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138741, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138741, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138741, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138741, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138741, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138741, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138742, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138742, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138742, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138742, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138743, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138744, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138744, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138744, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138744, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138744, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138744, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138746, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138746, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138747, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138747, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138747, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138808, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138808, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138808, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138808, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138809, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138810, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138810, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796138811, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138811, "pid": 712, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796138819, "pid": 712, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796138819, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796138819, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796138819, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796138820, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796138821, "pid": 712, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796138822, "pid": 712, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796138822, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796138822, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796138822, "pid": 712, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796138823, "pid": 712, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796138823, "pid": 712, "stage": "inventory_start"}
+{"utc": 1796138824, "pid": 712, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796138824, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796138825, "pid": 712, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796138826, "pid": 712, "stage": "gate_result", "status": "NO_SAVED_POPULATION_MATCH", "uncertain": []}
+{"utc": 1796138826, "pid": 712, "stage": "cycle_result", "status": "NO_SAVED_POPULATION_MATCH", "evaluation": null}
+{"utc": 1796138886, "pid": 712, "stage": "cycle_start", "loads": 4}
+{"utc": 1796138886, "pid": 712, "stage": "gate_start", "initial": true}
+{"utc": 1796138886, "pid": 712, "stage": "live_read_start"}
+{"utc": 1796139201, "pid": 27244, "stage": "worker_start"}
+{"utc": 1796139201, "pid": 27244, "stage": "cycle_start", "loads": 1}
+{"utc": 1796139201, "pid": 27244, "stage": "gate_start", "initial": true}
+{"utc": 1796139201, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139202, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139202, "pid": 27244, "stage": "inventory_start"}
+{"utc": 1796139204, "pid": 27244, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139204, "pid": 27244, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796139204, "pid": 27244, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139204, "pid": 27244, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796139212, "pid": 27244, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139213, "pid": 27244, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796139213, "pid": 27244, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796139214, "pid": 27244, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796139214, "pid": 27244, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796139214, "pid": 27244, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796139214, "pid": 27244, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796139215, "pid": 27244, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796139215, "pid": 27244, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796139215, "pid": 27244, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796139215, "pid": 27244, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796139216, "pid": 27244, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796139216, "pid": 27244, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796139216, "pid": 27244, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796139216, "pid": 27244, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796139217, "pid": 27244, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796139217, "pid": 27244, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796139217, "pid": 27244, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796139217, "pid": 27244, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796139218, "pid": 27244, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796139218, "pid": 27244, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796139218, "pid": 27244, "stage": "inventory_start"}
+{"utc": 1796139219, "pid": 27244, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139220, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139220, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139222, "pid": 27244, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796139222, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139222, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139222, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139223, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139226, "pid": 27244, "stage": "gate_start", "initial": false}
+{"utc": 1796139226, "pid": 27244, "stage": "inventory_start"}
+{"utc": 1796139227, "pid": 27244, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139227, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139228, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139228, "pid": 27244, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796139229, "pid": 27244, "stage": "engine_start"}
+{"utc": 1796139253, "pid": 27244, "stage": "cycle_error", "error": "ValueError", "detail": "Motor integrado: Python\\pythoncore-3.14-64\\Lib\\site-packages\\fmsave\\readers\\span.py\", line 1055, in _collect_table_blocks\r\n    block_end = head + matches_offset + row_bytes * match_count\r\n                ~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~\r\nTypeError: unsupported operand type(s) for +: '"}
+{"utc": 1796139313, "pid": 27244, "stage": "cycle_start", "loads": 1}
+{"utc": 1796139313, "pid": 27244, "stage": "gate_start", "initial": true}
+{"utc": 1796139314, "pid": 27244, "stage": "live_read_start"}
+{"utc": 1796139314, "pid": 27244, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139315, "pid": 27244, "stage": "inventory_start"}
+{"utc": 1796139316, "pid": 27244, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139316, "pid": 27244, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139316, "pid": 27244, "stage": "disk_decode_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139321, "pid": 24740, "stage": "worker_start"}
+{"utc": 1796139321, "pid": 24740, "stage": "cycle_start", "loads": 1}
+{"utc": 1796139321, "pid": 24740, "stage": "gate_start", "initial": true}
+{"utc": 1796139321, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139322, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139322, "pid": 24740, "stage": "inventory_start"}
+{"utc": 1796139324, "pid": 24740, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139324, "pid": 24740, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796139324, "pid": 24740, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139324, "pid": 24740, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796139332, "pid": 24740, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139333, "pid": 24740, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796139334, "pid": 24740, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796139334, "pid": 24740, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796139334, "pid": 24740, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796139334, "pid": 24740, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796139335, "pid": 24740, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796139335, "pid": 24740, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796139335, "pid": 24740, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796139335, "pid": 24740, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796139336, "pid": 24740, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796139336, "pid": 24740, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796139336, "pid": 24740, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796139336, "pid": 24740, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796139337, "pid": 24740, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796139337, "pid": 24740, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796139337, "pid": 24740, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796139337, "pid": 24740, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796139338, "pid": 24740, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796139338, "pid": 24740, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796139338, "pid": 24740, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796139338, "pid": 24740, "stage": "inventory_start"}
+{"utc": 1796139340, "pid": 24740, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139340, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139340, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139342, "pid": 24740, "stage": "gate_result", "status": "REGISTRY_CONFLICT", "uncertain": []}
+{"utc": 1796139342, "pid": 24740, "stage": "cycle_result", "status": "REGISTRY_CONFLICT", "evaluation": null}
+{"utc": 1796139402, "pid": 24740, "stage": "cycle_start", "loads": 1}
+{"utc": 1796139402, "pid": 24740, "stage": "gate_start", "initial": true}
+{"utc": 1796139402, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139403, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139403, "pid": 24740, "stage": "inventory_start"}
+{"utc": 1796139404, "pid": 24740, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139404, "pid": 24740, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139404, "pid": 24740, "stage": "disk_decode_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "last save overwrite backup.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796139405, "pid": 24740, "stage": "inventory_start"}
+{"utc": 1796139407, "pid": 24740, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139407, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139407, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139409, "pid": 24740, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796139409, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139410, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139410, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139410, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139413, "pid": 24740, "stage": "cycle_result", "status": "STATE_CHANGED_DURING_READ", "evaluation": null}
+{"utc": 1796139473, "pid": 24740, "stage": "cycle_start", "loads": 1}
+{"utc": 1796139473, "pid": 24740, "stage": "gate_start", "initial": true}
+{"utc": 1796139473, "pid": 24740, "stage": "live_read_start"}
+{"utc": 1796139474, "pid": 24740, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796139474, "pid": 24740, "stage": "inventory_start"}
+{"utc": 1796139475, "pid": 24740, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796139475, "pid": 24740, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796139475, "pid": 24740, "stage": "disk_decode_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140374, "pid": 27176, "stage": "worker_start"}
+{"utc": 1796140374, "pid": 27176, "stage": "cycle_start", "loads": 1}
+{"utc": 1796140374, "pid": 27176, "stage": "gate_start", "initial": true}
+{"utc": 1796140375, "pid": 27176, "stage": "live_read_start"}
+{"utc": 1796140375, "pid": 27176, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140376, "pid": 27176, "stage": "inventory_start"}
+{"utc": 1796140377, "pid": 27176, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140377, "pid": 27176, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796140377, "pid": 27176, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140378, "pid": 27176, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796140386, "pid": 27176, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140387, "pid": 27176, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796140387, "pid": 27176, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796140387, "pid": 27176, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796140387, "pid": 27176, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796140388, "pid": 27176, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796140388, "pid": 27176, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796140388, "pid": 27176, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796140388, "pid": 27176, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796140389, "pid": 27176, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796140389, "pid": 27176, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796140389, "pid": 27176, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796140389, "pid": 27176, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796140390, "pid": 27176, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796140390, "pid": 27176, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796140390, "pid": 27176, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796140390, "pid": 27176, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796140391, "pid": 27176, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796140391, "pid": 27176, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796140391, "pid": 27176, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796140391, "pid": 27176, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796140392, "pid": 27176, "stage": "inventory_start"}
+{"utc": 1796140393, "pid": 27176, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140393, "pid": 27176, "stage": "live_read_start"}
+{"utc": 1796140394, "pid": 27176, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140395, "pid": 27176, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796140395, "pid": 27176, "stage": "live_read_start"}
+{"utc": 1796140396, "pid": 27176, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140396, "pid": 27176, "stage": "live_read_start"}
+{"utc": 1796140397, "pid": 27176, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140398, "pid": 27176, "stage": "cycle_result", "status": "INVALID_OR_UNSUPPORTED_SNAPSHOT", "evaluation": null}
+{"utc": 1796140459, "pid": 27176, "stage": "cycle_start", "loads": 1}
+{"utc": 1796140459, "pid": 27176, "stage": "gate_start", "initial": true}
+{"utc": 1796140459, "pid": 27176, "stage": "live_read_start"}
+{"utc": 1796140462, "pid": 19556, "stage": "worker_start"}
+{"utc": 1796140462, "pid": 19556, "stage": "cycle_start", "loads": 1}
+{"utc": 1796140462, "pid": 19556, "stage": "gate_start", "initial": true}
+{"utc": 1796140462, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140463, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140464, "pid": 19556, "stage": "inventory_start"}
+{"utc": 1796140465, "pid": 19556, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140465, "pid": 19556, "stage": "disk_header_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 30}
+{"utc": 1796140465, "pid": 19556, "stage": "disk_header_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140465, "pid": 19556, "stage": "disk_decode_start", "file": "GIRONA_TEST_2028v086.fm", "limit": 120}
+{"utc": 1796140473, "pid": 19556, "stage": "disk_decode_ok", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140474, "pid": 19556, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v03).fm", "limit": 30}
+{"utc": 1796140475, "pid": 19556, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796140475, "pid": 19556, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid.fm", "limit": 30}
+{"utc": 1796140475, "pid": 19556, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796140475, "pid": 19556, "stage": "disk_header_start", "file": "last save overwrite backup.fm", "limit": 30}
+{"utc": 1796140476, "pid": 19556, "stage": "disk_header_ok", "file": "last save overwrite backup.fm"}
+{"utc": 1796140476, "pid": 19556, "stage": "disk_header_start", "file": "Aitor Flores - Racing de Santander.fm", "limit": 30}
+{"utc": 1796140476, "pid": 19556, "stage": "disk_header_ok", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796140476, "pid": 19556, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total  (v02).fm", "limit": 30}
+{"utc": 1796140477, "pid": 19556, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796140477, "pid": 19556, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm", "limit": 30}
+{"utc": 1796140477, "pid": 19556, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796140477, "pid": 19556, "stage": "disk_header_start", "file": " Aitor Flores - Girona Futbol total .fm", "limit": 30}
+{"utc": 1796140478, "pid": 19556, "stage": "disk_header_ok", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796140478, "pid": 19556, "stage": "disk_header_start", "file": "GIRONA_TEST_MUNDIAL_v086.fm", "limit": 30}
+{"utc": 1796140478, "pid": 19556, "stage": "disk_header_ok", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796140478, "pid": 19556, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v02).fm", "limit": 30}
+{"utc": 1796140479, "pid": 19556, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796140479, "pid": 19556, "stage": "disk_header_start", "file": "Aitor Flores - Real Madrid (v03).fm", "limit": 30}
+{"utc": 1796140479, "pid": 19556, "stage": "disk_header_ok", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796140479, "pid": 19556, "stage": "inventory_start"}
+{"utc": 1796140481, "pid": 19556, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140481, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140481, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140483, "pid": 19556, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796140483, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140483, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140484, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140484, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140487, "pid": 19556, "stage": "gate_start", "initial": false}
+{"utc": 1796140487, "pid": 19556, "stage": "inventory_start"}
+{"utc": 1796140488, "pid": 19556, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140488, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140489, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140490, "pid": 19556, "stage": "gate_result", "status": "REGISTERED_POPULATION_CANDIDATE", "uncertain": []}
+{"utc": 1796140490, "pid": 19556, "stage": "engine_start"}
+{"utc": 1796140494, "pid": 19556, "stage": "cycle_error", "error": "ValueError", "detail": "Motor integrado: "}
+{"utc": 1796140554, "pid": 19556, "stage": "cycle_start", "loads": 1}
+{"utc": 1796140555, "pid": 19556, "stage": "gate_start", "initial": true}
+{"utc": 1796140555, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140555, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140556, "pid": 19556, "stage": "inventory_start"}
+{"utc": 1796140557, "pid": 19556, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140557, "pid": 19556, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140557, "pid": 19556, "stage": "disk_decode_cache_hit", "file": "GIRONA_TEST_2028v086.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total  (v03).fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "last save overwrite backup.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Racing de Santander.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total  (v02).fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": " Aitor Flores - Girona Futbol total .fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "GIRONA_TEST_MUNDIAL_v086.fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid (v02).fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "disk_header_cache_hit", "file": "Aitor Flores - Real Madrid (v03).fm"}
+{"utc": 1796140558, "pid": 19556, "stage": "inventory_start"}
+{"utc": 1796140559, "pid": 19556, "stage": "inventory_ok", "distinct": 11}
+{"utc": 1796140559, "pid": 19556, "stage": "live_read_start"}
+{"utc": 1796140560, "pid": 19556, "stage": "live_read_ok", "players": 64327}
+{"utc": 1796140561, "pid": 19556, "stage": "gate_result", "status": "STATE_OR_FILES_CHANGED", "uncertain": []}
+{"utc": 1796140561, "pid": 19556, "stage": "cycle_result", "status": "STATE_OR_FILES_CHANGED", "evaluation": null}
+{"utc": 1796140621, "pid": 19556, "stage": "cycle_start", "loads": 1}
+{"utc": 1796140621, "pid": 19556, "stage": "gate_start", "initial": true}
+{"utc": 1796140621, "pid": 19556, "stage": "live_read_start"}

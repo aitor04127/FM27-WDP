@@ -1,0 +1,58 @@
+"""Read-only connection of the existing career history and the validated engine.
+No writes to game, no preview reservations, no import of disposable history.
+"""
+from collections import Counter, defaultdict
+from pathlib import Path
+import datetime as dt
+from registro import ancestors
+from registro_anual import history_year
+from registro_0980 import load_evidence, ORIGINAL, RESULT, SCOPE
+from wdp_menu_adapter import Worker
+
+ROOT=Path(__file__).resolve().parent
+FLAGS=dict(write_authorized=False,native_save_identity_verified=False,season_closure_verified=False,permanent_write_authorized=False,automatic_playable_detection=False)
+
+def assess(reg,state,result,trial):
+    if state.get('status')!='KNOWN_STATE_READ_ONLY' or state.get('local_enabled') is not True:raise ValueError('Estado no vigente')
+    if any(state.get(k) is not False for k in ('write_authorized','native_save_identity_verified','season_closure_verified')):raise ValueError('Estado inseguro')
+    chain=ancestors(reg,state['checkpoint']); head=chain[0];cid=state['career']; ids={x['sha'] for x in chain}
+    if any(x['career']!=cid for x in chain) or (head['date'],head['count'])!=(state['date'],state['count']):raise ValueError('Cadena de carrera incompatible')
+    if result['extraction']['checkpoint']!=head['sha'] or result['extraction']['baseline'] not in ids:raise ValueError('Base fuera de la cadena')
+    if any(result.get(k) is not False for k in ('write_authorized','native_save_identity_verified','season_closure_verified','automatic_playable_detection')):raise ValueError('Resultado inseguro')
+    hist=defaultdict(list)
+    for r in reg.execute('SELECT h.* FROM history h JOIN checkpoint c ON c.sha=h.checkpoint WHERE c.career=?',(cid,)):
+        hist[(history_year(r['season']),r['uid'])].append((r['birth'],r['checkpoint']))
+    trial_index={t['uid']:t for t in trial['targets']}
+    changes=[r for r in result['annual']['rows'] if r['delta_pa']]; counts=Counter(); sources=Counter(); historical=Counter(); seen=set(); sample=[]; experimental=0
+    for r in changes:
+        u,y=r['uid'],r['season_start']; b=int(dt.date.fromisoformat(r['birth']).strftime('%Y%m%d')); comp=result['scope'][str(r['competition'])]
+        if u in seen or type(y) is not int or y!=comp.get('season_start',2027 if result.get('mode')=='exact_girona_experimental' and head['sha']==ORIGINAL else None) or not 1900<=y<=state['date']//10000:raise ValueError('Identidad anual incompatible')
+        seen.add(u)
+        reasons=[]; prev=hist.get((y,u),[])
+        if prev:
+            hstatus='UID_BIRTH_CONFLICT' if any(x[0]!=b for x in prev) else 'LEGACY_HISTORY_ON_CHAIN' if any(x[1] in ids for x in prev) else 'LEGACY_HISTORY_OTHER_BRANCH'
+            historical[hstatus]+=1;reasons.append(hstatus)
+        evidence=comp['status'];source=r.get('source','unknown');sources[source]+=1
+        if source!='active':reasons.append('NON_ACTIVE_STATISTICS')
+        if evidence!='round_robin_and_table':reasons.append('INSUFFICIENT_REGULAR_TABLE_EVIDENCE')
+        if not -5<=r['delta_pa']<=8:reasons.append('NATIVE_TRIAL_DELTA_LIMIT')
+        # The disposable batch is NOT an applied event in the real career registry.
+        t=trial_index.get(u)
+        if head['sha']==ORIGINAL and y==trial['season'] and t and (t['birth'],t['ca'],t['pa'],t['new_pa'])==(b,r['ca_before'],r['pa_before'],r['new_pa']):
+            experimental+=1;reasons.append('HISTORICAL_DISPOSABLE_TRIAL_MATCH')
+        counts.update(set(reasons) or ['NO_ADDITIONAL_LOCAL_BLOCK'])
+        if len(sample)<12:sample.append(dict(uid=u,season=y,competition=r['competition'],reasons=reasons))
+    return dict(schema=1,version='0.9.82',status='BLOCKED_PRODUCTION_READ_ONLY',checkpoint=head['sha'],career=cid,proposal_count=len(changes),legacy_history_matches=dict(historical),source_counts=dict(sources),local_review_counts=dict(counts),historical_trial_scope=SCOPE,exact_disposable_trial_matches=experimental,disposable_result_known=head['sha']==RESULT,season_evidence={k:dict(status=v['status'],season_start=v.get('season_start',2027 if result.get('mode')=='exact_girona_experimental' and head['sha']==ORIGINAL else None)) for k,v in result['scope'].items()},sample=sample,production_eligible=0,**FLAGS)
+
+class UnifiedWorker(Worker):
+    def __init__(self,root):
+        super().__init__(root); self.trial=None
+    def __call__(self,reg,folder,watcher,read,state):
+        projection=super().__call__(reg,folder,watcher,read,state)
+        if projection['status']!='PREVIEW_CACHED':return projection
+        try:
+            if self.trial is None:self.trial=load_evidence(ROOT/'evidencia_0982'/'escritura.json',ROOT/'evidencia_0982'/'recarga.json')[0]
+            projection['safety_0982']=assess(reg,state,self.cached[1],self.trial)
+        except Exception as e:
+            projection['safety_0982']=dict(schema=1,version='0.9.82',status='BLOCKED_SAFETY_ERROR',error=str(e)[:300],production_eligible=0,**FLAGS)
+        return projection

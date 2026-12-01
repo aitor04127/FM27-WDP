@@ -1,0 +1,39 @@
+FM27 WDP 0.9.69 - INTEGRACION EXPERIMENTAL, SOLO LECTURA
+
+Se conserva la DLL, el lector nativo y las bases de datos del menu 0.9.49.
+No se cambia CA ni PA. No se toca ningun .fm. No se registran propuestas como historial aplicado.
+
+PRUEBA (una sola vez, sin avanzar fecha):
+1. Cierra FM27 completamente. Descomprime este ZIP en una carpeta nueva.
+2. Ejecuta INSTALAR_INTEGRACION.cmd. Se exige el puente original 0.9.49 exacto.
+   Si no encuentra Steam, introduce la carpeta que contiene fm.exe.
+   No reinstala BepInEx, no compila DLL, no requiere descargar librerias.
+3. Abre FM y carga GIRONA_TEST_2028v086.fm. Mantener el guardado registrado
+   GIRONA_TEST_MUNDIAL_v086.fm disponible en games como antecesor de la misma carrera.
+   Deja que el menu revalide. WDP > Temporada muestra Previa automatica y PA +/-.
+4. Envia captura de Temporada y, si no aparece el resultado, copia menu_estado.json
+   de BepInEx/plugins/FM27WDPMenu. Comprueba que version del motor sea 0.9.69
+   en evaluation.motor dentro del JSON; la etiqueta visual de la DLL sigue en 0.9.49.
+5. Si no funciona, cierra FM y ejecuta RESTAURAR_MENU_0949.cmd desde este ZIP.
+   Restaura el puente exacto; mantiene copia y archivos auxiliares para diagnostico.
+   No se puede reinstalar encima de una copia previa sin revisar sus archivos.
+
+La integracion utiliza un subproceso Python aislado; cache de una pareja de
+estados en memoria, contrastada de nuevo en cada lectura. No usa el registro
+anual antiguo para reservar las propuestas nuevas. No hay escritura ni autorizacion.
+El motor depende de que ambos guardados esten registrados y disponibles. No
+registra automaticamente nuevas carreras. Si el antecesor exacto falta, bloquea.
+En otras carreras, se exige un informe de alcance v0.9.68 confirmado por el
+usuario, de los mismos dos hashes y fechas. Guardarlo como alcance_confirmado.json
+en BepInEx/plugins/FM27WDPMenu/wdp0969_engine. No se reutiliza en otro par.
+Solo filas activas y comparacion local para esas carreras; no se presupone
+que las ligas sean jugables, masculinas o las mismas que las del Girona.
+
+El Girona usa historia/archivo/metricas avanzadas en modo experimental y
+control anual PA; lesiones, estancamiento, contexto y movilidad son diagnosticos.
+La previa no incorpora los ocho candidatos aislados de movilidad a su resumen.
+El menu solo muestra el resumen de PA; no hay nuevos paneles ni exportacion
+persistente del informe detallado. Los contadores de reserva/calendario antiguos
+no se muestran para este motor. Los 20 anos de simulacion se omiten.
+Cierre oficial, identidad nativa de guardado y deteccion de modo no verificados.
+Pruebas locales sinteticas, no ejecutado en Windows ni FM27.

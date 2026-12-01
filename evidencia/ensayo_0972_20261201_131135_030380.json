@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.72 reversible PA test",
+  "status": "BLOCKED_BEFORE_WRITE",
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "writer_started": false,
+  "error": "Menu de otra sesion"
+}

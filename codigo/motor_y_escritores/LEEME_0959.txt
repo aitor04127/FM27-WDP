@@ -1,0 +1,10 @@
+WDP 0.9.59 - Previsualizacion de ligas jugables (Girona, solo lectura)
+Ejecutar EVALUAR_LIGAS.cmd. Enviar evaluacion_jugable_*.json.
+No instala nada. Conserva v0.9.49. Requiere Python y fmsave ya instalados.
+Seleccion fija de las 12 divisiones masculinas de las capturas del usuario,
+17 grupos internos del guardado exacto 21/06/2028. No incluye ligas femeninas
+hasta contrastar su configuracion. No identifica el modo jugable de forma nativa.
+La fase regular se reconstruye mediante todos los pares dirigidos de equipos,
+contrastando con las tablas si existen. Se retienen casos ambiguos. Las filas
+individuales no tienen ID de competicion verificado: es una prueba experimental.
+No modifica los guardados, el mod ni su historial. No cerrar FM ni avanzar fecha.

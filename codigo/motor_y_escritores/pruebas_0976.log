@@ -1,0 +1,15 @@
+test_ca (test_lote_pa_0976.Tests.test_ca) ... ok
+test_disk (test_lote_pa_0976.Tests.test_disk) ... ok
+test_disk_missing_target (test_lote_pa_0976.Tests.test_disk_missing_target) ... ok
+test_duplicate (test_lote_pa_0976.Tests.test_duplicate) ... ok
+test_expected (test_lote_pa_0976.Tests.test_expected) ... ok
+test_hashes (test_lote_pa_0976.Tests.test_hashes) ... ok
+test_journal (test_lote_pa_0976.Tests.test_journal) ... ok
+test_limits (test_lote_pa_0976.Tests.test_limits) ... ok
+test_scope (test_lote_pa_0976.Tests.test_scope) ... ok
+test_stale (test_lote_pa_0976.Tests.test_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.543s
+
+OK

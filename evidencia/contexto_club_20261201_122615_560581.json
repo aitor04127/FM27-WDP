@@ -1,0 +1,3734 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.65 club context sensitivity",
+  "scope": "male playable only, user declared, exact checkpoint",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive_candidates": {
+    "11": {
+      "roster": 491,
+      "invalid_sample": 163,
+      "candidate": 222,
+      "no_archive": 30,
+      "ambiguous_archive": 63,
+      "wrong_team_or_comp": 13
+    },
+    "16": {
+      "roster": 533,
+      "invalid_sample": 176,
+      "no_archive": 65,
+      "candidate": 226,
+      "ambiguous_archive": 50,
+      "wrong_team_or_comp": 16
+    }
+  },
+  "club_counts": {
+    "small_starting_squad": 10,
+    "club_proxy_available": 316
+  },
+  "clubs": [
+    {
+      "team": 139,
+      "competition": 0,
+      "club_strength_proxy": 118.5,
+      "relative_rank": 0.6470588235294118,
+      "prior_team": 139,
+      "league_clubs": 18,
+      "club": "KAA Gent"
+    },
+    {
+      "team": 140,
+      "competition": 0,
+      "club_strength_proxy": 110.0,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 140,
+      "league_clubs": 18,
+      "club": "RAAL La Louvière"
+    },
+    {
+      "team": 150,
+      "competition": 0,
+      "club_strength_proxy": 110.5,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 150,
+      "league_clubs": 18,
+      "club": "KSV Cercle Brugge"
+    },
+    {
+      "team": 152,
+      "competition": 0,
+      "club_strength_proxy": 127.0,
+      "relative_rank": 1.0,
+      "prior_team": 152,
+      "league_clubs": 18,
+      "club": "Club Brugge KV"
+    },
+    {
+      "team": 159,
+      "competition": 0,
+      "club_strength_proxy": 112.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 159,
+      "league_clubs": 18,
+      "club": "KAS Eupen"
+    },
+    {
+      "team": 164,
+      "competition": 0,
+      "club_strength_proxy": 106.0,
+      "relative_rank": 0.0,
+      "prior_team": 164,
+      "league_clubs": 18,
+      "club": "FCV Dender EH"
+    },
+    {
+      "team": 193,
+      "competition": 0,
+      "club_strength_proxy": 116.0,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 193,
+      "league_clubs": 18,
+      "club": "Yellow Red KV Mechelen"
+    },
+    {
+      "team": 208,
+      "competition": 0,
+      "club_strength_proxy": 120.0,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 208,
+      "league_clubs": 18,
+      "club": "Royal Standard de Liège"
+    },
+    {
+      "team": 213,
+      "competition": 0,
+      "club_strength_proxy": 125.0,
+      "relative_rank": 0.9411764705882353,
+      "prior_team": 213,
+      "league_clubs": 18,
+      "club": "Royal Sporting Club Anderlecht"
+    },
+    {
+      "team": 215,
+      "competition": 0,
+      "club_strength_proxy": 121.0,
+      "relative_rank": 0.8823529411764706,
+      "prior_team": 215,
+      "league_clubs": 18,
+      "club": "K Racing Club Genk"
+    },
+    {
+      "team": 219,
+      "competition": 0,
+      "club_strength_proxy": 117.0,
+      "relative_rank": 0.5588235294117647,
+      "prior_team": 219,
+      "league_clubs": 18,
+      "club": "Royal Antwerp FC"
+    },
+    {
+      "team": 220,
+      "competition": 0,
+      "club_strength_proxy": 117.0,
+      "relative_rank": 0.5588235294117647,
+      "prior_team": 220,
+      "league_clubs": 18,
+      "club": "Royal Charleroi Sporting Club"
+    },
+    {
+      "team": 232,
+      "competition": 0,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 232,
+      "league_clubs": 18,
+      "club": "Koninklijke Sint-Truidense VV"
+    },
+    {
+      "team": 233,
+      "competition": 0,
+      "club_strength_proxy": 116.5,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 233,
+      "league_clubs": 18,
+      "club": "Oud-Heverlee Leuven"
+    },
+    {
+      "team": 239,
+      "competition": 0,
+      "club_strength_proxy": 120.5,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 239,
+      "league_clubs": 18,
+      "club": "Royale Union Saint-Gilloise"
+    },
+    {
+      "team": 240,
+      "competition": 0,
+      "club_strength_proxy": 114.0,
+      "relative_rank": 0.29411764705882354,
+      "prior_team": 240,
+      "league_clubs": 18,
+      "club": "KVC Westerlo"
+    },
+    {
+      "team": 249,
+      "competition": 0,
+      "club_strength_proxy": 114.5,
+      "relative_rank": 0.35294117647058826,
+      "prior_team": 249,
+      "league_clubs": 18,
+      "club": "SV Zulte-Waregem"
+    },
+    {
+      "team": 482,
+      "competition": 7,
+      "club_strength_proxy": 145.0,
+      "relative_rank": 0.5,
+      "prior_team": 482,
+      "league_clubs": 20,
+      "club": "AFC Bournemouth"
+    },
+    {
+      "team": 484,
+      "competition": 7,
+      "club_strength_proxy": 160.0,
+      "relative_rank": 0.9473684210526315,
+      "prior_team": 484,
+      "league_clubs": 20,
+      "club": "Arsenal"
+    },
+    {
+      "team": 485,
+      "competition": 7,
+      "club_strength_proxy": 145.0,
+      "relative_rank": 0.5,
+      "prior_team": 485,
+      "league_clubs": 20,
+      "club": "Aston Villa"
+    },
+    {
+      "team": 491,
+      "competition": 7,
+      "club_strength_proxy": 128.0,
+      "relative_rank": 0.05263157894736842,
+      "prior_team": 491,
+      "league_clubs": 20,
+      "club": "Birmingham City"
+    },
+    {
+      "team": 494,
+      "competition": 8,
+      "club_strength_proxy": 117.0,
+      "relative_rank": 0.21739130434782608,
+      "prior_team": 494,
+      "league_clubs": 24,
+      "club": "Blackburn Rovers"
+    },
+    {
+      "team": 496,
+      "competition": 8,
+      "club_strength_proxy": 116.0,
+      "relative_rank": 0.13043478260869565,
+      "prior_team": 496,
+      "league_clubs": 24,
+      "club": "Bolton Wanderers"
+    },
+    {
+      "team": 499,
+      "competition": 7,
+      "club_strength_proxy": 144.5,
+      "relative_rank": 0.42105263157894735,
+      "prior_team": 499,
+      "league_clubs": 20,
+      "club": "Brentford"
+    },
+    {
+      "team": 500,
+      "competition": 7,
+      "club_strength_proxy": 148.0,
+      "relative_rank": 0.6842105263157895,
+      "prior_team": 500,
+      "league_clubs": 20,
+      "club": "Brighton & Hove Albion"
+    },
+    {
+      "team": 501,
+      "competition": 8,
+      "club_strength_proxy": 122.5,
+      "relative_rank": 0.45652173913043476,
+      "prior_team": 501,
+      "league_clubs": 24,
+      "club": "Bristol City"
+    },
+    {
+      "team": 504,
+      "competition": 8,
+      "club_strength_proxy": 130.0,
+      "relative_rank": 0.8260869565217391,
+      "prior_team": 504,
+      "league_clubs": 24,
+      "club": "Burnley"
+    },
+    {
+      "team": 507,
+      "competition": 8,
+      "club_strength_proxy": 118.0,
+      "relative_rank": 0.2608695652173913,
+      "prior_team": 507,
+      "league_clubs": 24,
+      "club": "Cardiff City"
+    },
+    {
+      "team": 512,
+      "competition": 7,
+      "club_strength_proxy": 152.5,
+      "relative_rank": 0.7894736842105263,
+      "prior_team": 512,
+      "league_clubs": 20,
+      "club": "Chelsea"
+    },
+    {
+      "team": 521,
+      "competition": 8,
+      "club_strength_proxy": 132.0,
+      "relative_rank": 0.8695652173913043,
+      "prior_team": 521,
+      "league_clubs": 24,
+      "club": "Coventry City"
+    },
+    {
+      "team": 524,
+      "competition": 7,
+      "club_strength_proxy": 144.0,
+      "relative_rank": 0.3684210526315789,
+      "prior_team": 524,
+      "league_clubs": 20,
+      "club": "Crystal Palace"
+    },
+    {
+      "team": 527,
+      "competition": 8,
+      "club_strength_proxy": 125.5,
+      "relative_rank": 0.6956521739130435,
+      "prior_team": 527,
+      "league_clubs": 24,
+      "club": "Derby County"
+    },
+    {
+      "team": 531,
+      "competition": 7,
+      "club_strength_proxy": 139.0,
+      "relative_rank": 0.21052631578947367,
+      "prior_team": 531,
+      "league_clubs": 20,
+      "club": "Everton"
+    },
+    {
+      "team": 535,
+      "competition": 7,
+      "club_strength_proxy": 143.0,
+      "relative_rank": 0.3157894736842105,
+      "prior_team": 535,
+      "league_clubs": 20,
+      "club": "Fulham"
+    },
+    {
+      "team": 545,
+      "competition": 8,
+      "club_strength_proxy": 111.5,
+      "relative_rank": 0.043478260869565216,
+      "prior_team": 545,
+      "league_clubs": 24,
+      "club": "Huddersfield Town"
+    },
+    {
+      "team": 546,
+      "competition": 8,
+      "club_strength_proxy": 134.5,
+      "relative_rank": 0.9565217391304348,
+      "prior_team": 546,
+      "league_clubs": 24,
+      "club": "Hull City"
+    },
+    {
+      "team": 548,
+      "competition": 7,
+      "club_strength_proxy": 135.5,
+      "relative_rank": 0.15789473684210525,
+      "prior_team": 548,
+      "league_clubs": 20,
+      "club": "Ipswich Town"
+    },
+    {
+      "team": 552,
+      "competition": 8,
+      "club_strength_proxy": 142.0,
+      "relative_rank": 1.0,
+      "prior_team": 552,
+      "league_clubs": 24,
+      "club": "Leeds United"
+    },
+    {
+      "team": 554,
+      "competition": 8,
+      "club_strength_proxy": 120.5,
+      "relative_rank": 0.30434782608695654,
+      "prior_team": 554,
+      "league_clubs": 24,
+      "club": "Leicester City"
+    },
+    {
+      "team": 556,
+      "competition": 8,
+      "club_strength_proxy": 114.5,
+      "relative_rank": 0.08695652173913043,
+      "prior_team": 556,
+      "league_clubs": 24,
+      "club": "Lincoln City"
+    },
+    {
+      "team": 557,
+      "competition": 7,
+      "club_strength_proxy": 159.5,
+      "relative_rank": 0.8947368421052632,
+      "prior_team": 557,
+      "league_clubs": 20,
+      "club": "Liverpool"
+    },
+    {
+      "team": 560,
+      "competition": 7,
+      "club_strength_proxy": 168.0,
+      "relative_rank": 1.0,
+      "prior_team": 560,
+      "league_clubs": 20,
+      "club": "Manchester City"
+    },
+    {
+      "team": 561,
+      "competition": 7,
+      "club_strength_proxy": 154.0,
+      "relative_rank": 0.8421052631578947,
+      "prior_team": 561,
+      "league_clubs": 20,
+      "club": "Manchester United"
+    },
+    {
+      "team": 566,
+      "competition": 8,
+      "club_strength_proxy": 126.0,
+      "relative_rank": 0.7391304347826086,
+      "prior_team": 566,
+      "league_clubs": 24,
+      "club": "Middlesbrough"
+    },
+    {
+      "team": 569,
+      "competition": 7,
+      "club_strength_proxy": 145.5,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 569,
+      "league_clubs": 20,
+      "club": "Newcastle United"
+    },
+    {
+      "team": 572,
+      "competition": 8,
+      "club_strength_proxy": 123.0,
+      "relative_rank": 0.5652173913043478,
+      "prior_team": 572,
+      "league_clubs": 24,
+      "club": "Norwich City"
+    },
+    {
+      "team": 573,
+      "competition": 7,
+      "club_strength_proxy": 145.5,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 573,
+      "league_clubs": 20,
+      "club": "Nottingham Forest"
+    },
+    {
+      "team": 580,
+      "competition": 8,
+      "club_strength_proxy": 116.5,
+      "relative_rank": 0.17391304347826086,
+      "prior_team": 580,
+      "league_clubs": 24,
+      "club": "Portsmouth"
+    },
+    {
+      "team": 582,
+      "competition": 7,
+      "club_strength_proxy": 126.5,
+      "relative_rank": 0.0,
+      "prior_team": 582,
+      "league_clubs": 20,
+      "club": "Queens Park Rangers"
+    },
+    {
+      "team": 583,
+      "competition": 8,
+      "club_strength_proxy": 110.0,
+      "relative_rank": 0.0,
+      "prior_team": 583,
+      "league_clubs": 24,
+      "club": "Reading"
+    },
+    {
+      "team": 589,
+      "competition": 8,
+      "club_strength_proxy": 121.0,
+      "relative_rank": 0.34782608695652173,
+      "prior_team": 589,
+      "league_clubs": 24,
+      "club": "Sheffield United"
+    },
+    {
+      "team": 594,
+      "competition": 8,
+      "club_strength_proxy": 129.5,
+      "relative_rank": 0.782608695652174,
+      "prior_team": 594,
+      "league_clubs": 24,
+      "club": "Southampton"
+    },
+    {
+      "team": 602,
+      "competition": 8,
+      "club_strength_proxy": 123.5,
+      "relative_rank": 0.6521739130434783,
+      "prior_team": 602,
+      "league_clubs": 24,
+      "club": "Stoke City"
+    },
+    {
+      "team": 603,
+      "competition": 7,
+      "club_strength_proxy": 142.5,
+      "relative_rank": 0.2631578947368421,
+      "prior_team": 603,
+      "league_clubs": 20,
+      "club": "Sunderland"
+    },
+    {
+      "team": 605,
+      "competition": 8,
+      "club_strength_proxy": 123.0,
+      "relative_rank": 0.5652173913043478,
+      "prior_team": 605,
+      "league_clubs": 24,
+      "club": "Swansea City"
+    },
+    {
+      "team": 609,
+      "competition": 7,
+      "club_strength_proxy": 152.0,
+      "relative_rank": 0.7368421052631579,
+      "prior_team": 609,
+      "league_clubs": 20,
+      "club": "Tottenham Hotspur"
+    },
+    {
+      "team": 612,
+      "competition": 8,
+      "club_strength_proxy": 122.5,
+      "relative_rank": 0.45652173913043476,
+      "prior_team": 612,
+      "league_clubs": 24,
+      "club": "Watford"
+    },
+    {
+      "team": 614,
+      "competition": 8,
+      "club_strength_proxy": 122.0,
+      "relative_rank": 0.391304347826087,
+      "prior_team": 614,
+      "league_clubs": 24,
+      "club": "West Bromwich Albion"
+    },
+    {
+      "team": 615,
+      "competition": 8,
+      "club_strength_proxy": 134.0,
+      "relative_rank": 0.9130434782608695,
+      "prior_team": 615,
+      "league_clubs": 24,
+      "club": "West Ham United"
+    },
+    {
+      "team": 620,
+      "competition": 7,
+      "club_strength_proxy": 133.5,
+      "relative_rank": 0.10526315789473684,
+      "prior_team": 620,
+      "league_clubs": 20,
+      "club": "Wolverhampton Wanderers"
+    },
+    {
+      "team": 621,
+      "competition": 8,
+      "club_strength_proxy": 123.0,
+      "relative_rank": 0.5652173913043478,
+      "prior_team": 621,
+      "league_clubs": 24,
+      "club": "Wrexham"
+    },
+    {
+      "team": 694,
+      "competition": 11,
+      "club_strength_proxy": 126.0,
+      "relative_rank": 0.35294117647058826,
+      "prior_team": 694,
+      "league_clubs": 18,
+      "club": "AJ Auxerre"
+    },
+    {
+      "team": 696,
+      "competition": 11,
+      "club_strength_proxy": 135.5,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 696,
+      "league_clubs": 18,
+      "club": "AS Monaco"
+    },
+    {
+      "team": 698,
+      "competition": 11,
+      "club_strength_proxy": 122.0,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 698,
+      "league_clubs": 18,
+      "club": "AS Saint-Étienne"
+    },
+    {
+      "team": 712,
+      "competition": 11,
+      "club_strength_proxy": 118.5,
+      "relative_rank": 0.0,
+      "prior_team": 712,
+      "league_clubs": 18,
+      "club": "FC Nantes"
+    },
+    {
+      "team": 718,
+      "competition": 11,
+      "club_strength_proxy": 125.5,
+      "relative_rank": 0.29411764705882354,
+      "prior_team": 718,
+      "league_clubs": 18,
+      "club": "Havre AC"
+    },
+    {
+      "team": 720,
+      "competition": 11,
+      "club_strength_proxy": 136.5,
+      "relative_rank": 0.8823529411764706,
+      "prior_team": 720,
+      "league_clubs": 18,
+      "club": "LOSC"
+    },
+    {
+      "team": 724,
+      "competition": 11,
+      "club_strength_proxy": 130.5,
+      "relative_rank": 0.5294117647058824,
+      "prior_team": 724,
+      "league_clubs": 18,
+      "club": "OGC Nice"
+    },
+    {
+      "team": 727,
+      "competition": 11,
+      "club_strength_proxy": 133.5,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 727,
+      "league_clubs": 18,
+      "club": "Olympique Lyonnais"
+    },
+    {
+      "team": 728,
+      "competition": 11,
+      "club_strength_proxy": 132.0,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 728,
+      "league_clubs": 18,
+      "club": "Olympique de Marseille"
+    },
+    {
+      "team": 729,
+      "competition": 11,
+      "club_strength_proxy": 132.0,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 729,
+      "league_clubs": 18,
+      "club": "Paris FC"
+    },
+    {
+      "team": 730,
+      "competition": 11,
+      "club_strength_proxy": 168.5,
+      "relative_rank": 1.0,
+      "prior_team": 730,
+      "league_clubs": 18,
+      "club": "Paris Saint-Germain"
+    },
+    {
+      "team": 733,
+      "competition": 11,
+      "club_strength_proxy": 137.5,
+      "relative_rank": 0.9411764705882353,
+      "prior_team": 733,
+      "league_clubs": 18,
+      "club": "RC Lens"
+    },
+    {
+      "team": 734,
+      "competition": 11,
+      "club_strength_proxy": 129.5,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 734,
+      "league_clubs": 18,
+      "club": "RC Strasbourg Alsace"
+    },
+    {
+      "team": 737,
+      "competition": 11,
+      "club_strength_proxy": 122.5,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 737,
+      "league_clubs": 18,
+      "club": "Angers SCO"
+    },
+    {
+      "team": 743,
+      "competition": 11,
+      "club_strength_proxy": 136.0,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 743,
+      "league_clubs": 18,
+      "club": "Stade Rennais FC"
+    },
+    {
+      "team": 745,
+      "competition": 11,
+      "club_strength_proxy": 125.0,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 745,
+      "league_clubs": 18,
+      "club": "Toulouse FC"
+    },
+    {
+      "team": 753,
+      "competition": 16,
+      "club_strength_proxy": 145.0,
+      "relative_rank": 0.8823529411764706,
+      "prior_team": 753,
+      "league_clubs": 18,
+      "club": "Bayer 04 Leverkusen"
+    },
+    {
+      "team": 757,
+      "competition": 16,
+      "club_strength_proxy": 148.5,
+      "relative_rank": 0.9411764705882353,
+      "prior_team": 757,
+      "league_clubs": 18,
+      "club": "Borussia Dortmund"
+    },
+    {
+      "team": 758,
+      "competition": 16,
+      "club_strength_proxy": 131.0,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 758,
+      "league_clubs": 18,
+      "club": "Borussia Mönchengladbach"
+    },
+    {
+      "team": 760,
+      "competition": 16,
+      "club_strength_proxy": 136.5,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 760,
+      "league_clubs": 18,
+      "club": "Eintracht Frankfurt"
+    },
+    {
+      "team": 762,
+      "competition": 16,
+      "club_strength_proxy": 160.5,
+      "relative_rank": 1.0,
+      "prior_team": 762,
+      "league_clubs": 18,
+      "club": "FC Bayern München"
+    },
+    {
+      "team": 764,
+      "competition": 16,
+      "club_strength_proxy": 133.0,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 764,
+      "league_clubs": 18,
+      "club": "1. FSV Mainz 05"
+    },
+    {
+      "team": 766,
+      "competition": 16,
+      "club_strength_proxy": 130.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 766,
+      "league_clubs": 18,
+      "club": "FC Schalke 04"
+    },
+    {
+      "team": 781,
+      "competition": 16,
+      "club_strength_proxy": 138.0,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 781,
+      "league_clubs": 18,
+      "club": "Sport-Club Freiburg"
+    },
+    {
+      "team": 782,
+      "competition": 16,
+      "club_strength_proxy": 122.5,
+      "relative_rank": 0.0,
+      "prior_team": 782,
+      "league_clubs": 18,
+      "club": "1. FC Kaiserslautern"
+    },
+    {
+      "team": 784,
+      "competition": 16,
+      "club_strength_proxy": 131.5,
+      "relative_rank": 0.3235294117647059,
+      "prior_team": 784,
+      "league_clubs": 18,
+      "club": "Hamburger SV"
+    },
+    {
+      "team": 785,
+      "competition": 16,
+      "club_strength_proxy": 132.5,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 785,
+      "league_clubs": 18,
+      "club": "SV Werder Bremen"
+    },
+    {
+      "team": 793,
+      "competition": 16,
+      "club_strength_proxy": 142.5,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 793,
+      "league_clubs": 18,
+      "club": "VfB Stuttgart"
+    },
+    {
+      "team": 794,
+      "competition": 16,
+      "club_strength_proxy": 131.5,
+      "relative_rank": 0.3235294117647059,
+      "prior_team": 794,
+      "league_clubs": 18,
+      "club": "VfL Wolfsburg"
+    },
+    {
+      "team": 816,
+      "competition": 20,
+      "club_strength_proxy": 115.0,
+      "relative_rank": 0.35294117647058826,
+      "prior_team": 816,
+      "league_clubs": 18,
+      "club": "ADO Den Haag"
+    },
+    {
+      "team": 819,
+      "competition": 20,
+      "club_strength_proxy": 130.0,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 819,
+      "league_clubs": 18,
+      "club": "AZ Alkmaar"
+    },
+    {
+      "team": 820,
+      "competition": 20,
+      "club_strength_proxy": 136.0,
+      "relative_rank": 0.9117647058823529,
+      "prior_team": 820,
+      "league_clubs": 18,
+      "club": "AFC Ajax"
+    },
+    {
+      "team": 828,
+      "competition": 20,
+      "club_strength_proxy": 112.0,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 828,
+      "league_clubs": 18,
+      "club": "Excelsior Rotterdam"
+    },
+    {
+      "team": 830,
+      "competition": 20,
+      "club_strength_proxy": 118.0,
+      "relative_rank": 0.5882352941176471,
+      "prior_team": 830,
+      "league_clubs": 18,
+      "club": "FC Groningen"
+    },
+    {
+      "team": 832,
+      "competition": 20,
+      "club_strength_proxy": 124.5,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 832,
+      "league_clubs": 18,
+      "club": "FC Twente"
+    },
+    {
+      "team": 833,
+      "competition": 20,
+      "club_strength_proxy": 122.0,
+      "relative_rank": 0.6470588235294118,
+      "prior_team": 833,
+      "league_clubs": 18,
+      "club": "FC Utrecht"
+    },
+    {
+      "team": 836,
+      "competition": 20,
+      "club_strength_proxy": 136.0,
+      "relative_rank": 0.9117647058823529,
+      "prior_team": 836,
+      "league_clubs": 18,
+      "club": "Feyenoord Rotterdam"
+    },
+    {
+      "team": 837,
+      "competition": 20,
+      "club_strength_proxy": 115.5,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 837,
+      "league_clubs": 18,
+      "club": "Fortuna Sittard"
+    },
+    {
+      "team": 838,
+      "competition": 20,
+      "club_strength_proxy": 116.5,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 838,
+      "league_clubs": 18,
+      "club": "Go Ahead Eagles"
+    },
+    {
+      "team": 846,
+      "competition": 20,
+      "club_strength_proxy": 111.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 846,
+      "league_clubs": 18,
+      "club": "NAC Breda"
+    },
+    {
+      "team": 847,
+      "competition": 20,
+      "club_strength_proxy": 125.0,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 847,
+      "league_clubs": 18,
+      "club": "N.E.C. Nijmegen"
+    },
+    {
+      "team": 850,
+      "competition": 20,
+      "club_strength_proxy": 138.0,
+      "relative_rank": 1.0,
+      "prior_team": 850,
+      "league_clubs": 18,
+      "club": "PSV"
+    },
+    {
+      "team": 854,
+      "competition": 20,
+      "club_strength_proxy": 104.0,
+      "relative_rank": 0.0,
+      "prior_team": 854,
+      "league_clubs": 18,
+      "club": "RKC Waalwijk"
+    },
+    {
+      "team": 857,
+      "competition": 20,
+      "club_strength_proxy": 117.5,
+      "relative_rank": 0.5294117647058824,
+      "prior_team": 857,
+      "league_clubs": 18,
+      "club": "sc Heerenveen"
+    },
+    {
+      "team": 858,
+      "competition": 20,
+      "club_strength_proxy": 109.5,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 858,
+      "league_clubs": 18,
+      "club": "Heracles Almelo"
+    },
+    {
+      "team": 862,
+      "competition": 20,
+      "club_strength_proxy": 106.5,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 862,
+      "league_clubs": 18,
+      "club": "SC Telstar"
+    },
+    {
+      "team": 866,
+      "competition": 20,
+      "club_strength_proxy": 112.5,
+      "relative_rank": 0.29411764705882354,
+      "prior_team": 866,
+      "league_clubs": 18,
+      "club": "Willem II"
+    },
+    {
+      "team": 908,
+      "competition": 22,
+      "club_strength_proxy": 148.5,
+      "relative_rank": 0.8947368421052632,
+      "prior_team": 908,
+      "league_clubs": 20,
+      "club": "A.C. Milan"
+    },
+    {
+      "team": 909,
+      "competition": 22,
+      "club_strength_proxy": 150.0,
+      "relative_rank": 0.9473684210526315,
+      "prior_team": 909,
+      "league_clubs": 20,
+      "club": "A.S. Roma"
+    },
+    {
+      "team": 915,
+      "competition": 22,
+      "club_strength_proxy": 145.0,
+      "relative_rank": 0.6842105263157895,
+      "prior_team": 915,
+      "league_clubs": 20,
+      "club": "Atalanta Bergamasca Calcio"
+    },
+    {
+      "team": 919,
+      "competition": 22,
+      "club_strength_proxy": 135.5,
+      "relative_rank": 0.5263157894736842,
+      "prior_team": 919,
+      "league_clubs": 20,
+      "club": "Bologna F.C. 1909"
+    },
+    {
+      "team": 922,
+      "competition": 22,
+      "club_strength_proxy": 129.0,
+      "relative_rank": 0.21052631578947367,
+      "prior_team": 922,
+      "league_clubs": 20,
+      "club": "Cagliari Calcio"
+    },
+    {
+      "team": 927,
+      "competition": 22,
+      "club_strength_proxy": 115.0,
+      "relative_rank": 0.0,
+      "prior_team": 927,
+      "league_clubs": 20,
+      "club": "U.S. Catanzaro 1929"
+    },
+    {
+      "team": 931,
+      "competition": 22,
+      "club_strength_proxy": 147.0,
+      "relative_rank": 0.7631578947368421,
+      "prior_team": 931,
+      "league_clubs": 20,
+      "club": "Como 1907"
+    },
+    {
+      "team": 933,
+      "competition": 22,
+      "club_strength_proxy": 125.5,
+      "relative_rank": 0.10526315789473684,
+      "prior_team": 933,
+      "league_clubs": 20,
+      "club": "U.S. Cremonese"
+    },
+    {
+      "team": 936,
+      "competition": 22,
+      "club_strength_proxy": 141.0,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 936,
+      "league_clubs": 20,
+      "club": "A.C.F. Fiorentina"
+    },
+    {
+      "team": 939,
+      "competition": 22,
+      "club_strength_proxy": 134.0,
+      "relative_rank": 0.39473684210526316,
+      "prior_team": 939,
+      "league_clubs": 20,
+      "club": "Genoa C.F.C."
+    },
+    {
+      "team": 941,
+      "competition": 22,
+      "club_strength_proxy": 152.5,
+      "relative_rank": 1.0,
+      "prior_team": 941,
+      "league_clubs": 20,
+      "club": "F.C. Internazionale Milano"
+    },
+    {
+      "team": 944,
+      "competition": 22,
+      "club_strength_proxy": 147.5,
+      "relative_rank": 0.8421052631578947,
+      "prior_team": 944,
+      "league_clubs": 20,
+      "club": "Juventus F.C."
+    },
+    {
+      "team": 945,
+      "competition": 22,
+      "club_strength_proxy": 141.0,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 945,
+      "league_clubs": 20,
+      "club": "S.S. Lazio"
+    },
+    {
+      "team": 953,
+      "competition": 22,
+      "club_strength_proxy": 147.0,
+      "relative_rank": 0.7631578947368421,
+      "prior_team": 953,
+      "league_clubs": 20,
+      "club": "S.S.C. Napoli"
+    },
+    {
+      "team": 975,
+      "competition": 22,
+      "club_strength_proxy": 134.0,
+      "relative_rank": 0.39473684210526316,
+      "prior_team": 975,
+      "league_clubs": 20,
+      "club": "Torino F.C."
+    },
+    {
+      "team": 978,
+      "competition": 22,
+      "club_strength_proxy": 135.0,
+      "relative_rank": 0.47368421052631576,
+      "prior_team": 978,
+      "league_clubs": 20,
+      "club": "Udinese Calcio"
+    },
+    {
+      "team": 979,
+      "competition": 22,
+      "club_strength_proxy": 129.5,
+      "relative_rank": 0.2631578947368421,
+      "prior_team": 979,
+      "league_clubs": 20,
+      "club": "Venezia F.C."
+    },
+    {
+      "team": 1200,
+      "competition": 45,
+      "club_strength_proxy": 145.0,
+      "relative_rank": 1.0,
+      "prior_team": 1200,
+      "league_clubs": 18,
+      "club": "Futebol Clube do Porto"
+    },
+    {
+      "team": 1203,
+      "competition": 45,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 1203,
+      "league_clubs": 18,
+      "club": "Gil Vicente Futebol Clube"
+    },
+    {
+      "team": 1208,
+      "competition": 45,
+      "club_strength_proxy": 144.5,
+      "relative_rank": 0.9411764705882353,
+      "prior_team": 1208,
+      "league_clubs": 18,
+      "club": "Sport Lisboa e Benfica"
+    },
+    {
+      "team": 1209,
+      "competition": 45,
+      "club_strength_proxy": 134.0,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 1209,
+      "league_clubs": 18,
+      "club": "Sporting Clube de Braga"
+    },
+    {
+      "team": 1210,
+      "competition": 45,
+      "club_strength_proxy": 143.0,
+      "relative_rank": 0.8823529411764706,
+      "prior_team": 1210,
+      "league_clubs": 18,
+      "club": "Sporting Clube de Portugal"
+    },
+    {
+      "team": 1213,
+      "competition": 45,
+      "club_strength_proxy": 120.5,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 1213,
+      "league_clubs": 18,
+      "club": "Vitória Sport Club"
+    },
+    {
+      "team": 1348,
+      "competition": 6027,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.9473684210526315,
+      "prior_team": 1348,
+      "league_clubs": 20,
+      "club": "Albacete Balompié"
+    },
+    {
+      "team": 1349,
+      "competition": 52,
+      "club_strength_proxy": 125.0,
+      "relative_rank": 0.8095238095238095,
+      "prior_team": 1349,
+      "league_clubs": 22,
+      "club": "U.D. Almería"
+    },
+    {
+      "team": 1352,
+      "competition": 51,
+      "club_strength_proxy": 141.0,
+      "relative_rank": 0.7105263157894737,
+      "prior_team": 1352,
+      "league_clubs": 20,
+      "club": "Athletic Club"
+    },
+    {
+      "team": 1353,
+      "competition": 6026,
+      "club_strength_proxy": 91.5,
+      "relative_rank": 0.16666666666666666,
+      "prior_team": 1353,
+      "league_clubs": 19,
+      "club": "Bilbao Athletic"
+    },
+    {
+      "team": 1354,
+      "competition": 6026,
+      "club_strength_proxy": 103.0,
+      "relative_rank": 0.7777777777777778,
+      "prior_team": 1354,
+      "league_clubs": 19,
+      "club": "Club Atlético de Madrid B"
+    },
+    {
+      "team": 1355,
+      "competition": 6026,
+      "club_strength_proxy": 94.5,
+      "relative_rank": 0.2777777777777778,
+      "prior_team": 1355,
+      "league_clubs": 19,
+      "club": "Barakaldo C.F."
+    },
+    {
+      "team": 1356,
+      "competition": 6027,
+      "club_strength_proxy": 112.0,
+      "relative_rank": 0.8947368421052632,
+      "prior_team": 1356,
+      "league_clubs": 20,
+      "club": "F.C. Barcelona Atlètic"
+    },
+    {
+      "team": 1358,
+      "competition": 52,
+      "club_strength_proxy": 115.0,
+      "relative_rank": 0.38095238095238093,
+      "prior_team": 1358,
+      "league_clubs": 22,
+      "club": "C.E. Sabadell F.C."
+    },
+    {
+      "team": 1359,
+      "competition": 6404,
+      "club_strength_proxy": 99.5,
+      "relative_rank": 0.9411764705882353,
+      "prior_team": 1359,
+      "league_clubs": 18,
+      "club": "C.P. Cacereño"
+    },
+    {
+      "team": 1361,
+      "competition": 52,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.4523809523809524,
+      "prior_team": 1361,
+      "league_clubs": 22,
+      "club": "C.D. Leganés"
+    },
+    {
+      "team": 1363,
+      "competition": 52,
+      "club_strength_proxy": 114.0,
+      "relative_rank": 0.3333333333333333,
+      "prior_team": 1363,
+      "league_clubs": 22,
+      "club": "C.D. Tenerife"
+    },
+    {
+      "team": 1365,
+      "competition": 51,
+      "club_strength_proxy": 122.0,
+      "relative_rank": 0.05263157894736842,
+      "prior_team": 1365,
+      "league_clubs": 20,
+      "club": "Cádiz C.F."
+    },
+    {
+      "team": 1366,
+      "competition": 6403,
+      "club_strength_proxy": 87.0,
+      "relative_rank": 0.4666666666666667,
+      "prior_team": 1366,
+      "league_clubs": 16,
+      "club": "Marbella F.C."
+    },
+    {
+      "team": 1367,
+      "competition": 51,
+      "club_strength_proxy": 135.5,
+      "relative_rank": 0.4473684210526316,
+      "prior_team": 1367,
+      "league_clubs": 20,
+      "club": "Club Atlético Osasuna"
+    },
+    {
+      "team": 1368,
+      "competition": 51,
+      "club_strength_proxy": 157.0,
+      "relative_rank": 0.8947368421052632,
+      "prior_team": 1368,
+      "league_clubs": 20,
+      "club": "Club Atlético de Madrid"
+    },
+    {
+      "team": 1369,
+      "competition": 51,
+      "club_strength_proxy": 131.5,
+      "relative_rank": 0.2631578947368421,
+      "prior_team": 1369,
+      "league_clubs": 20,
+      "club": "Deportivo Alavés"
+    },
+    {
+      "team": 1371,
+      "competition": 52,
+      "club_strength_proxy": 120.5,
+      "relative_rank": 0.5714285714285714,
+      "prior_team": 1371,
+      "league_clubs": 22,
+      "club": "C.D. Castellón"
+    },
+    {
+      "team": 1372,
+      "competition": 52,
+      "club_strength_proxy": 105.0,
+      "relative_rank": 0.07142857142857142,
+      "prior_team": 1372,
+      "league_clubs": 22,
+      "club": "C.D. Lugo"
+    },
+    {
+      "team": 1374,
+      "competition": 6026,
+      "club_strength_proxy": 90.5,
+      "relative_rank": 0.1111111111111111,
+      "prior_team": 1374,
+      "league_clubs": 19,
+      "club": "C.D. Numancia de Soria"
+    },
+    {
+      "team": 1376,
+      "competition": 51,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.0,
+      "prior_team": 1376,
+      "league_clubs": 20,
+      "club": "Córdoba C.F."
+    },
+    {
+      "team": 1377,
+      "competition": 52,
+      "club_strength_proxy": 128.5,
+      "relative_rank": 0.9523809523809523,
+      "prior_team": 1377,
+      "league_clubs": 22,
+      "club": "Real Club Deportivo de A Coruña"
+    },
+    {
+      "team": 1379,
+      "competition": 51,
+      "club_strength_proxy": 128.5,
+      "relative_rank": 0.10526315789473684,
+      "prior_team": 1379,
+      "league_clubs": 20,
+      "club": "Elche C.F."
+    },
+    {
+      "team": 1380,
+      "competition": 51,
+      "club_strength_proxy": 160.5,
+      "relative_rank": 1.0,
+      "prior_team": 1380,
+      "league_clubs": 20,
+      "club": "F.C. Barcelona"
+    },
+    {
+      "team": 1381,
+      "competition": 52,
+      "club_strength_proxy": 113.5,
+      "relative_rank": 0.2857142857142857,
+      "prior_team": 1381,
+      "league_clubs": 22,
+      "club": "F.C. Andorra"
+    },
+    {
+      "team": 1382,
+      "competition": 51,
+      "club_strength_proxy": 134.0,
+      "relative_rank": 0.3684210526315789,
+      "prior_team": 1382,
+      "league_clubs": 20,
+      "club": "Getafe C.F."
+    },
+    {
+      "team": 1383,
+      "competition": 52,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.4523809523809524,
+      "prior_team": 1383,
+      "league_clubs": 22,
+      "club": "Granada C.F."
+    },
+    {
+      "team": 1384,
+      "competition": 6027,
+      "club_strength_proxy": 105.0,
+      "relative_rank": 0.7368421052631579,
+      "prior_team": 1384,
+      "league_clubs": 20,
+      "club": "Hércules de Alicante C.F."
+    },
+    {
+      "team": 1385,
+      "competition": 51,
+      "club_strength_proxy": 132.0,
+      "relative_rank": 0.3157894736842105,
+      "prior_team": 1385,
+      "league_clubs": 20,
+      "club": "Levante U.D."
+    },
+    {
+      "team": 1387,
+      "competition": 6400,
+      "club_strength_proxy": 94.0,
+      "relative_rank": 1.0,
+      "prior_team": 1387,
+      "league_clubs": 16,
+      "club": "Pontevedra C.F."
+    },
+    {
+      "team": 1388,
+      "competition": 51,
+      "club_strength_proxy": 140.0,
+      "relative_rank": 0.631578947368421,
+      "prior_team": 1388,
+      "league_clubs": 20,
+      "club": "R.C. Celta de Vigo"
+    },
+    {
+      "team": 1389,
+      "competition": 51,
+      "club_strength_proxy": 137.0,
+      "relative_rank": 0.5526315789473685,
+      "prior_team": 1389,
+      "league_clubs": 20,
+      "club": "R.C.D. Espanyol de Barcelona"
+    },
+    {
+      "team": 1390,
+      "competition": 52,
+      "club_strength_proxy": 127.0,
+      "relative_rank": 0.9047619047619048,
+      "prior_team": 1390,
+      "league_clubs": 22,
+      "club": "R.C.D. Mallorca"
+    },
+    {
+      "team": 1391,
+      "competition": 6026,
+      "club_strength_proxy": 105.0,
+      "relative_rank": 0.8888888888888888,
+      "prior_team": 1391,
+      "league_clubs": 19,
+      "club": "Racing Club Ferrol"
+    },
+    {
+      "team": 1392,
+      "competition": 52,
+      "club_strength_proxy": 132.5,
+      "relative_rank": 1.0,
+      "prior_team": 1392,
+      "league_clubs": 22,
+      "club": "Real Racing Club de Santander"
+    },
+    {
+      "team": 1393,
+      "competition": 51,
+      "club_strength_proxy": 131.0,
+      "relative_rank": 0.18421052631578946,
+      "prior_team": 1393,
+      "league_clubs": 20,
+      "club": "Rayo Vallecano de Madrid"
+    },
+    {
+      "team": 1394,
+      "competition": 51,
+      "club_strength_proxy": 141.0,
+      "relative_rank": 0.7105263157894737,
+      "prior_team": 1394,
+      "league_clubs": 20,
+      "club": "Real Betis Balompié"
+    },
+    {
+      "team": 1395,
+      "competition": 51,
+      "club_strength_proxy": 160.0,
+      "relative_rank": 0.9473684210526315,
+      "prior_team": 1395,
+      "league_clubs": 20,
+      "club": "Real Madrid C.F."
+    },
+    {
+      "team": 1396,
+      "competition": 6026,
+      "club_strength_proxy": 109.0,
+      "relative_rank": 0.9444444444444444,
+      "prior_team": 1396,
+      "league_clubs": 19,
+      "club": "Real Madrid Castilla C.F."
+    },
+    {
+      "team": 1397,
+      "competition": 6404,
+      "club_strength_proxy": 95.5,
+      "relative_rank": 0.8823529411764706,
+      "prior_team": 1397,
+      "league_clubs": 18,
+      "club": "Real Madrid C.F. C"
+    },
+    {
+      "team": 1398,
+      "competition": 6027,
+      "club_strength_proxy": 104.0,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 1398,
+      "league_clubs": 20,
+      "club": "Real Murcia C.F."
+    },
+    {
+      "team": 1399,
+      "competition": 6400,
+      "club_strength_proxy": 84.0,
+      "relative_rank": 0.5666666666666667,
+      "prior_team": 1399,
+      "league_clubs": 16,
+      "club": "Real Oviedo Vetusta"
+    },
+    {
+      "team": 1400,
+      "competition": 52,
+      "club_strength_proxy": 123.5,
+      "relative_rank": 0.7619047619047619,
+      "prior_team": 1400,
+      "league_clubs": 22,
+      "club": "Real Oviedo"
+    },
+    {
+      "team": 1401,
+      "competition": 51,
+      "club_strength_proxy": 144.0,
+      "relative_rank": 0.7894736842105263,
+      "prior_team": 1401,
+      "league_clubs": 20,
+      "club": "Real Sociedad de Fútbol"
+    },
+    {
+      "team": 1402,
+      "competition": 6026,
+      "club_strength_proxy": 102.5,
+      "relative_rank": 0.7222222222222222,
+      "prior_team": 1402,
+      "league_clubs": 19,
+      "club": "Real Sociedad de Fútbol B"
+    },
+    {
+      "team": 1403,
+      "competition": 52,
+      "club_strength_proxy": 123.0,
+      "relative_rank": 0.7142857142857143,
+      "prior_team": 1403,
+      "league_clubs": 22,
+      "club": "Real Sporting de Gijón"
+    },
+    {
+      "team": 1405,
+      "competition": 6026,
+      "club_strength_proxy": 100.5,
+      "relative_rank": 0.6111111111111112,
+      "prior_team": 1405,
+      "league_clubs": 19,
+      "club": "Real Unión Club"
+    },
+    {
+      "team": 1406,
+      "competition": 52,
+      "club_strength_proxy": 121.0,
+      "relative_rank": 0.6428571428571429,
+      "prior_team": 1406,
+      "league_clubs": 22,
+      "club": "Real Valladolid C.F."
+    },
+    {
+      "team": 1407,
+      "competition": 52,
+      "club_strength_proxy": 111.5,
+      "relative_rank": 0.21428571428571427,
+      "prior_team": 1407,
+      "league_clubs": 22,
+      "club": "Real Zaragoza"
+    },
+    {
+      "team": 1408,
+      "competition": 6401,
+      "club_strength_proxy": 86.0,
+      "relative_rank": 0.4666666666666667,
+      "prior_team": 1408,
+      "league_clubs": 16,
+      "club": "Real Zaragoza Deportivo Aragón"
+    },
+    {
+      "team": 1409,
+      "competition": 6403,
+      "club_strength_proxy": 91.5,
+      "relative_rank": 0.8,
+      "prior_team": 1409,
+      "league_clubs": 16,
+      "club": "R.C. Recreativo de Huelva"
+    },
+    {
+      "team": 1410,
+      "competition": 6400,
+      "club_strength_proxy": 91.0,
+      "relative_rank": 0.9333333333333333,
+      "prior_team": 1410,
+      "league_clubs": 16,
+      "club": "S.D. Compostela"
+    },
+    {
+      "team": 1411,
+      "competition": 52,
+      "club_strength_proxy": 119.5,
+      "relative_rank": 0.5238095238095238,
+      "prior_team": 1411,
+      "league_clubs": 22,
+      "club": "S.D. Eibar"
+    },
+    {
+      "team": 1412,
+      "competition": 51,
+      "club_strength_proxy": 137.0,
+      "relative_rank": 0.5526315789473685,
+      "prior_team": 1412,
+      "league_clubs": 20,
+      "club": "Sevilla F.C."
+    },
+    {
+      "team": 1415,
+      "competition": 6400,
+      "club_strength_proxy": 77.5,
+      "relative_rank": 0.2,
+      "prior_team": 1415,
+      "league_clubs": 16,
+      "club": "U.P. Langreo"
+    },
+    {
+      "team": 1418,
+      "competition": 6027,
+      "club_strength_proxy": 121.0,
+      "relative_rank": 1.0,
+      "prior_team": 1418,
+      "league_clubs": 20,
+      "club": "U.D. Las Palmas"
+    },
+    {
+      "team": 1419,
+      "competition": 51,
+      "club_strength_proxy": 135.5,
+      "relative_rank": 0.4473684210526316,
+      "prior_team": 1419,
+      "league_clubs": 20,
+      "club": "Valencia C.F."
+    },
+    {
+      "team": 1420,
+      "competition": 6402,
+      "club_strength_proxy": 96.5,
+      "relative_rank": 1.0,
+      "prior_team": 1420,
+      "league_clubs": 15,
+      "club": "Valencia C.F. Mestalla"
+    },
+    {
+      "team": 1421,
+      "competition": 51,
+      "club_strength_proxy": 147.0,
+      "relative_rank": 0.8421052631578947,
+      "prior_team": 1421,
+      "league_clubs": 20,
+      "club": "Villarreal C.F."
+    },
+    {
+      "team": 1422,
+      "competition": 6403,
+      "club_strength_proxy": 93.0,
+      "relative_rank": 0.8666666666666667,
+      "prior_team": 1422,
+      "league_clubs": 16,
+      "club": "Xerez"
+    },
+    {
+      "team": 1600,
+      "competition": 11,
+      "club_strength_proxy": 124.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 1600,
+      "league_clubs": 18,
+      "club": "FC Lorient"
+    },
+    {
+      "team": 1649,
+      "competition": 11,
+      "club_strength_proxy": 128.0,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 1649,
+      "league_clubs": 18,
+      "club": "Stade Brestois 29"
+    },
+    {
+      "team": 1674,
+      "competition": 6026,
+      "club_strength_proxy": 103.5,
+      "relative_rank": 0.8333333333333334,
+      "prior_team": 1674,
+      "league_clubs": 19,
+      "club": "R.C. Celta Fortuna"
+    },
+    {
+      "team": 1675,
+      "competition": 6026,
+      "club_strength_proxy": 110.5,
+      "relative_rank": 1.0,
+      "prior_team": 1675,
+      "league_clubs": 19,
+      "club": "Cultural y Deportiva Leonesa"
+    },
+    {
+      "team": 1676,
+      "competition": 6400,
+      "club_strength_proxy": 88.0,
+      "relative_rank": 0.8666666666666667,
+      "prior_team": 1676,
+      "league_clubs": 16,
+      "club": "R.C. Deportivo de La Coruña Fabril"
+    },
+    {
+      "team": 1677,
+      "competition": 6403,
+      "club_strength_proxy": 95.0,
+      "relative_rank": 0.9666666666666667,
+      "prior_team": 1677,
+      "league_clubs": 16,
+      "club": "Real Jaén C.F."
+    },
+    {
+      "team": 1678,
+      "competition": 52,
+      "club_strength_proxy": 126.5,
+      "relative_rank": 0.8571428571428571,
+      "prior_team": 1678,
+      "league_clubs": 22,
+      "club": "Málaga C.F."
+    },
+    {
+      "team": 1679,
+      "competition": 6027,
+      "club_strength_proxy": 97.0,
+      "relative_rank": 0.21052631578947367,
+      "prior_team": 1679,
+      "league_clubs": 20,
+      "club": "R.C.D. Espanyol de Barcelona B"
+    },
+    {
+      "team": 1680,
+      "competition": 6402,
+      "club_strength_proxy": 86.5,
+      "relative_rank": 0.25,
+      "prior_team": 1680,
+      "league_clubs": 15,
+      "club": "R.C.D. Mallorca B"
+    },
+    {
+      "team": 1759,
+      "competition": 22,
+      "club_strength_proxy": 124.5,
+      "relative_rank": 0.05263157894736842,
+      "prior_team": 1759,
+      "league_clubs": 20,
+      "club": "Palermo F.C."
+    },
+    {
+      "team": 1764,
+      "competition": 22,
+      "club_strength_proxy": 128.5,
+      "relative_rank": 0.15789473684210525,
+      "prior_team": 1764,
+      "league_clubs": 20,
+      "club": "Frosinone Calcio"
+    },
+    {
+      "team": 1797,
+      "competition": 16,
+      "club_strength_proxy": 133.5,
+      "relative_rank": 0.5294117647058824,
+      "prior_team": 1797,
+      "league_clubs": 18,
+      "club": "FC Augsburg"
+    },
+    {
+      "team": 1877,
+      "competition": 45,
+      "club_strength_proxy": 117.0,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 1877,
+      "league_clubs": 18,
+      "club": "Rio Ave Futebol Clube"
+    },
+    {
+      "team": 1882,
+      "competition": 45,
+      "club_strength_proxy": 113.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 1882,
+      "league_clubs": 18,
+      "club": "Académico de Viseu Futebol Clube"
+    },
+    {
+      "team": 1883,
+      "competition": 45,
+      "club_strength_proxy": 117.5,
+      "relative_rank": 0.5294117647058824,
+      "prior_team": 1883,
+      "league_clubs": 18,
+      "club": "Moreirense Futebol Clube"
+    },
+    {
+      "team": 1884,
+      "competition": 45,
+      "club_strength_proxy": 116.5,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 1884,
+      "league_clubs": 18,
+      "club": "Estoril Praia Futebol"
+    },
+    {
+      "team": 1885,
+      "competition": 45,
+      "club_strength_proxy": 113.5,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 1885,
+      "league_clubs": 18,
+      "club": "Futebol Clube de Alverca"
+    },
+    {
+      "team": 1891,
+      "competition": 45,
+      "club_strength_proxy": 127.5,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 1891,
+      "league_clubs": 18,
+      "club": "Futebol Clube Famalicão"
+    },
+    {
+      "team": 1897,
+      "competition": 45,
+      "club_strength_proxy": 108.0,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 1897,
+      "league_clubs": 18,
+      "club": "Futebol Clube de Vizela"
+    },
+    {
+      "team": 1927,
+      "competition": 45,
+      "club_strength_proxy": 115.5,
+      "relative_rank": 0.35294117647058826,
+      "prior_team": 1927,
+      "league_clubs": 18,
+      "club": "Clube Desportivo Nacional"
+    },
+    {
+      "team": 1937,
+      "competition": 45,
+      "club_strength_proxy": 112.5,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 1937,
+      "league_clubs": 18,
+      "club": "Casa Pia Atlético Clube"
+    },
+    {
+      "team": 2364,
+      "competition": 6402,
+      "club_strength_proxy": 86.5,
+      "relative_rank": 0.25,
+      "prior_team": 2364,
+      "league_clubs": 15,
+      "club": "Arenas Club de Getxo"
+    },
+    {
+      "team": 2626,
+      "competition": 6026,
+      "club_strength_proxy": 95.0,
+      "relative_rank": 0.3611111111111111,
+      "prior_team": 2626,
+      "league_clubs": 19,
+      "club": "Real Avilés C.F."
+    },
+    {
+      "team": 2627,
+      "competition": 6400,
+      "club_strength_proxy": 78.0,
+      "relative_rank": 0.26666666666666666,
+      "prior_team": 2627,
+      "league_clubs": 16,
+      "club": "Gernika Club"
+    },
+    {
+      "team": 2630,
+      "competition": 6404,
+      "club_strength_proxy": 81.0,
+      "relative_rank": 0.29411764705882354,
+      "prior_team": 2630,
+      "league_clubs": 18,
+      "club": "C.F. Fuenlabrada"
+    },
+    {
+      "team": 2633,
+      "competition": 6401,
+      "club_strength_proxy": 92.0,
+      "relative_rank": 0.9,
+      "prior_team": 2633,
+      "league_clubs": 16,
+      "club": "Terrassa F.C."
+    },
+    {
+      "team": 2746,
+      "competition": 16,
+      "club_strength_proxy": 129.0,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 2746,
+      "league_clubs": 18,
+      "club": "1. FC Union Berlin"
+    },
+    {
+      "team": 2759,
+      "competition": 16,
+      "club_strength_proxy": 123.0,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 2759,
+      "league_clubs": 18,
+      "club": "SC Paderborn 07"
+    },
+    {
+      "team": 5319,
+      "competition": 45,
+      "club_strength_proxy": 119.0,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 5319,
+      "league_clubs": 18,
+      "club": "Futebol Clube de Arouca"
+    },
+    {
+      "team": 5604,
+      "competition": 6027,
+      "club_strength_proxy": 102.5,
+      "relative_rank": 0.47368421052631576,
+      "prior_team": 5604,
+      "league_clubs": 20,
+      "club": "A.D. Alcorcón"
+    },
+    {
+      "team": 5608,
+      "competition": 6027,
+      "club_strength_proxy": 94.5,
+      "relative_rank": 0.15789473684210525,
+      "prior_team": 5608,
+      "league_clubs": 20,
+      "club": "C.D. Atlético Baleares"
+    },
+    {
+      "team": 5632,
+      "competition": 6401,
+      "club_strength_proxy": 86.0,
+      "relative_rank": 0.4666666666666667,
+      "prior_team": 5632,
+      "league_clubs": 16,
+      "club": "U.E. Cornellà"
+    },
+    {
+      "team": 5633,
+      "competition": 51,
+      "club_strength_proxy": 131.0,
+      "relative_rank": 0.18421052631578946,
+      "prior_team": 5633,
+      "league_clubs": 20,
+      "club": "Girona F.C."
+    },
+    {
+      "team": 5634,
+      "competition": 6402,
+      "club_strength_proxy": 91.0,
+      "relative_rank": 0.7142857142857143,
+      "prior_team": 5634,
+      "league_clubs": 15,
+      "club": "Atlético Levante U.D."
+    },
+    {
+      "team": 5642,
+      "competition": 6404,
+      "club_strength_proxy": 84.5,
+      "relative_rank": 0.47058823529411764,
+      "prior_team": 5642,
+      "league_clubs": 18,
+      "club": "C.D.A. Navalcarnero"
+    },
+    {
+      "team": 5666,
+      "competition": 6402,
+      "club_strength_proxy": 88.0,
+      "relative_rank": 0.5,
+      "prior_team": 5666,
+      "league_clubs": 15,
+      "club": "C.D. Castellón B"
+    },
+    {
+      "team": 5669,
+      "competition": 6400,
+      "club_strength_proxy": 80.5,
+      "relative_rank": 0.3333333333333333,
+      "prior_team": 5669,
+      "league_clubs": 16,
+      "club": "Atlético Astorga"
+    },
+    {
+      "team": 5693,
+      "competition": 6027,
+      "club_strength_proxy": 99.5,
+      "relative_rank": 0.2894736842105263,
+      "prior_team": 5693,
+      "league_clubs": 20,
+      "club": "Antequera C.F."
+    },
+    {
+      "team": 5699,
+      "competition": 6027,
+      "club_strength_proxy": 103.5,
+      "relative_rank": 0.5263157894736842,
+      "prior_team": 5699,
+      "league_clubs": 20,
+      "club": "Juventud Torremolinos C.F."
+    },
+    {
+      "team": 5734,
+      "competition": 6404,
+      "club_strength_proxy": 92.0,
+      "relative_rank": 0.7647058823529411,
+      "prior_team": 5734,
+      "league_clubs": 18,
+      "club": "C.D. Coria"
+    },
+    {
+      "team": 5749,
+      "competition": 6404,
+      "club_strength_proxy": 82.5,
+      "relative_rank": 0.4117647058823529,
+      "prior_team": 5749,
+      "league_clubs": 18,
+      "club": "Arnedo"
+    },
+    {
+      "team": 5756,
+      "competition": 6401,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.3,
+      "prior_team": 5756,
+      "league_clubs": 16,
+      "club": "C.D. Ebro"
+    },
+    {
+      "team": 5765,
+      "competition": 6027,
+      "club_strength_proxy": 94.0,
+      "relative_rank": 0.10526315789473684,
+      "prior_team": 5765,
+      "league_clubs": 20,
+      "club": "C.D. Teruel"
+    },
+    {
+      "team": 5772,
+      "competition": 6404,
+      "club_strength_proxy": 76.0,
+      "relative_rank": 0.11764705882352941,
+      "prior_team": 5772,
+      "league_clubs": 18,
+      "club": "Yugo-U.D. Socuéllamos C.F."
+    },
+    {
+      "team": 5774,
+      "competition": 6404,
+      "club_strength_proxy": 89.5,
+      "relative_rank": 0.7058823529411765,
+      "prior_team": 5774,
+      "league_clubs": 18,
+      "club": "C.D. Guadalajara"
+    },
+    {
+      "team": 6055,
+      "competition": 16,
+      "club_strength_proxy": 136.5,
+      "relative_rank": 0.6176470588235294,
+      "prior_team": 6055,
+      "league_clubs": 18,
+      "club": "TSG 1899 Hoffenheim"
+    },
+    {
+      "team": 6956,
+      "competition": 6027,
+      "club_strength_proxy": 90.0,
+      "relative_rank": 0.05263157894736842,
+      "prior_team": 6956,
+      "league_clubs": 20,
+      "club": "Getafe C.F. B"
+    },
+    {
+      "team": 6957,
+      "competition": 6403,
+      "club_strength_proxy": 82.0,
+      "relative_rank": 0.06666666666666667,
+      "prior_team": 6957,
+      "league_clubs": 16,
+      "club": "Cádiz C.F. Mirandilla"
+    },
+    {
+      "team": 7187,
+      "competition": 22,
+      "club_strength_proxy": 133.5,
+      "relative_rank": 0.3157894736842105,
+      "prior_team": 7187,
+      "league_clubs": 20,
+      "club": "U.S. Sassuolo Calcio"
+    },
+    {
+      "team": 7218,
+      "competition": 6404,
+      "club_strength_proxy": 92.5,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 7218,
+      "league_clubs": 18,
+      "club": "U.D. San Sebastián de los Reyes"
+    },
+    {
+      "team": 7223,
+      "competition": 6401,
+      "club_strength_proxy": 87.0,
+      "relative_rank": 0.6666666666666666,
+      "prior_team": 7223,
+      "league_clubs": 16,
+      "club": "Club Atlético Osasuna B"
+    },
+    {
+      "team": 7224,
+      "competition": 52,
+      "club_strength_proxy": 121.0,
+      "relative_rank": 0.6428571428571429,
+      "prior_team": 7224,
+      "league_clubs": 22,
+      "club": "Burgos C.F."
+    },
+    {
+      "team": 7225,
+      "competition": 6400,
+      "club_strength_proxy": 73.0,
+      "relative_rank": 0.1,
+      "prior_team": 7225,
+      "league_clubs": 16,
+      "club": "C.D. Tropezón"
+    },
+    {
+      "team": 7226,
+      "competition": 6401,
+      "club_strength_proxy": 82.5,
+      "relative_rank": 0.1,
+      "prior_team": 7226,
+      "league_clubs": 16,
+      "club": "C.D. Calahorra"
+    },
+    {
+      "team": 7227,
+      "competition": 6404,
+      "club_strength_proxy": 82.0,
+      "relative_rank": 0.35294117647058826,
+      "prior_team": 7227,
+      "league_clubs": 18,
+      "club": "Real Valladolid C.F. Promesas"
+    },
+    {
+      "team": 7228,
+      "competition": 6402,
+      "club_strength_proxy": 91.0,
+      "relative_rank": 0.7142857142857143,
+      "prior_team": 7228,
+      "league_clubs": 15,
+      "club": "U.B. Conquense"
+    },
+    {
+      "team": 7229,
+      "competition": 6403,
+      "club_strength_proxy": 83.5,
+      "relative_rank": 0.16666666666666666,
+      "prior_team": 7229,
+      "league_clubs": 16,
+      "club": "Sevilla Atlético Club"
+    },
+    {
+      "team": 7232,
+      "competition": 52,
+      "club_strength_proxy": 102.5,
+      "relative_rank": 0.0,
+      "prior_team": 7232,
+      "league_clubs": 22,
+      "club": "F.C. Cartagena"
+    },
+    {
+      "team": 7233,
+      "competition": 6027,
+      "club_strength_proxy": 104.5,
+      "relative_rank": 0.6842105263157895,
+      "prior_team": 7233,
+      "league_clubs": 20,
+      "club": "Club Gimnàstic de Tarragona"
+    },
+    {
+      "team": 7237,
+      "competition": 6402,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.07142857142857142,
+      "prior_team": 7237,
+      "league_clubs": 15,
+      "club": "Club Yeclano Deportivo"
+    },
+    {
+      "team": 7238,
+      "competition": 6403,
+      "club_strength_proxy": 95.0,
+      "relative_rank": 0.9666666666666667,
+      "prior_team": 7238,
+      "league_clubs": 16,
+      "club": "Algeciras C.F."
+    },
+    {
+      "team": 7239,
+      "competition": 6027,
+      "club_strength_proxy": 101.5,
+      "relative_rank": 0.42105263157894735,
+      "prior_team": 7239,
+      "league_clubs": 20,
+      "club": "Betis Deportivo Balompié"
+    },
+    {
+      "team": 7250,
+      "competition": 6402,
+      "club_strength_proxy": 87.5,
+      "relative_rank": 0.39285714285714285,
+      "prior_team": 7250,
+      "league_clubs": 15,
+      "club": "Orihuela C.F."
+    },
+    {
+      "team": 7251,
+      "competition": 6027,
+      "club_strength_proxy": 100.5,
+      "relative_rank": 0.3684210526315789,
+      "prior_team": 7251,
+      "league_clubs": 20,
+      "club": "U.E. Sant Andreu"
+    },
+    {
+      "team": 7259,
+      "competition": 6404,
+      "club_strength_proxy": 88.5,
+      "relative_rank": 0.6470588235294118,
+      "prior_team": 7259,
+      "league_clubs": 18,
+      "club": "Real S.D. Alcalá"
+    },
+    {
+      "team": 7260,
+      "competition": 6027,
+      "club_strength_proxy": 106.0,
+      "relative_rank": 0.7894736842105263,
+      "prior_team": 7260,
+      "league_clubs": 20,
+      "club": "U.D. Ibiza"
+    },
+    {
+      "team": 7264,
+      "competition": 52,
+      "club_strength_proxy": 105.0,
+      "relative_rank": 0.07142857142857142,
+      "prior_team": 7264,
+      "league_clubs": 22,
+      "club": "C.D. Mirandés"
+    },
+    {
+      "team": 7267,
+      "competition": 52,
+      "club_strength_proxy": 111.5,
+      "relative_rank": 0.21428571428571427,
+      "prior_team": 7267,
+      "league_clubs": 22,
+      "club": "C.D. Eldense"
+    },
+    {
+      "team": 7275,
+      "competition": 6404,
+      "club_strength_proxy": 102.0,
+      "relative_rank": 1.0,
+      "prior_team": 7275,
+      "league_clubs": 18,
+      "club": "C.F. Rayo Majadahonda"
+    },
+    {
+      "team": 7277,
+      "competition": 6404,
+      "club_strength_proxy": 86.5,
+      "relative_rank": 0.5882352941176471,
+      "prior_team": 7277,
+      "league_clubs": 18,
+      "club": "Salamanca C.F. U.D.S."
+    },
+    {
+      "team": 7278,
+      "competition": 6026,
+      "club_strength_proxy": 97.5,
+      "relative_rank": 0.4444444444444444,
+      "prior_team": 7278,
+      "league_clubs": 19,
+      "club": "Zamora C.F."
+    },
+    {
+      "team": 7279,
+      "competition": 6400,
+      "club_strength_proxy": 84.0,
+      "relative_rank": 0.5666666666666667,
+      "prior_team": 7279,
+      "league_clubs": 16,
+      "club": "Arosa S.C."
+    },
+    {
+      "team": 7292,
+      "competition": 6401,
+      "club_strength_proxy": 86.0,
+      "relative_rank": 0.4666666666666667,
+      "prior_team": 7292,
+      "league_clubs": 16,
+      "club": "U.D. Barbastro"
+    },
+    {
+      "team": 7293,
+      "competition": 6026,
+      "club_strength_proxy": 99.5,
+      "relative_rank": 0.5555555555555556,
+      "prior_team": 7293,
+      "league_clubs": 19,
+      "club": "A.D. Mérida"
+    },
+    {
+      "team": 7294,
+      "competition": 6403,
+      "club_strength_proxy": 84.5,
+      "relative_rank": 0.26666666666666666,
+      "prior_team": 7294,
+      "league_clubs": 16,
+      "club": "C.D. Tenerife B"
+    },
+    {
+      "team": 7296,
+      "competition": 6400,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.6666666666666666,
+      "prior_team": 7296,
+      "league_clubs": 16,
+      "club": "Ourense C.F."
+    },
+    {
+      "team": 7297,
+      "competition": 6027,
+      "club_strength_proxy": 104.0,
+      "relative_rank": 0.6052631578947368,
+      "prior_team": 7297,
+      "league_clubs": 20,
+      "club": "S.D. Huesca"
+    },
+    {
+      "team": 7301,
+      "competition": 6026,
+      "club_strength_proxy": 98.0,
+      "relative_rank": 0.5,
+      "prior_team": 7301,
+      "league_clubs": 19,
+      "club": "S.D. Ponferradina"
+    },
+    {
+      "team": 7303,
+      "competition": 6400,
+      "club_strength_proxy": 82.0,
+      "relative_rank": 0.4666666666666667,
+      "prior_team": 7303,
+      "league_clubs": 16,
+      "club": "Club Marino de Luanco"
+    },
+    {
+      "team": 7325,
+      "competition": 6401,
+      "club_strength_proxy": 94.0,
+      "relative_rank": 1.0,
+      "prior_team": 7325,
+      "league_clubs": 16,
+      "club": "C.E. Europa"
+    },
+    {
+      "team": 7331,
+      "competition": 6401,
+      "club_strength_proxy": 82.5,
+      "relative_rank": 0.1,
+      "prior_team": 7331,
+      "league_clubs": 16,
+      "club": "Peña Sport F.C."
+    },
+    {
+      "team": 7335,
+      "competition": 6404,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.5294117647058824,
+      "prior_team": 7335,
+      "league_clubs": 18,
+      "club": "Real Ávila C.F."
+    },
+    {
+      "team": 9105,
+      "competition": 6400,
+      "club_strength_proxy": 81.0,
+      "relative_rank": 0.4,
+      "prior_team": 9105,
+      "league_clubs": 16,
+      "club": "S.D. Amorebieta"
+    },
+    {
+      "team": 9107,
+      "competition": 6404,
+      "club_strength_proxy": 73.5,
+      "relative_rank": 0.058823529411764705,
+      "prior_team": 9107,
+      "league_clubs": 18,
+      "club": "C.F. Villanovense"
+    },
+    {
+      "team": 9108,
+      "competition": 6400,
+      "club_strength_proxy": 87.0,
+      "relative_rank": 0.7333333333333333,
+      "prior_team": 9108,
+      "league_clubs": 16,
+      "club": "Sestao River Club"
+    },
+    {
+      "team": 9110,
+      "competition": 6403,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.36666666666666664,
+      "prior_team": 9110,
+      "league_clubs": 16,
+      "club": "C.D. Don Benito"
+    },
+    {
+      "team": 9111,
+      "competition": 6401,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.3,
+      "prior_team": 9111,
+      "league_clubs": 16,
+      "club": "C.F. Badalona"
+    },
+    {
+      "team": 9148,
+      "competition": 6400,
+      "club_strength_proxy": 87.5,
+      "relative_rank": 0.8,
+      "prior_team": 9148,
+      "league_clubs": 16,
+      "club": "Bergantiños C.F."
+    },
+    {
+      "team": 9164,
+      "competition": 6404,
+      "club_strength_proxy": 77.0,
+      "relative_rank": 0.17647058823529413,
+      "prior_team": 9164,
+      "league_clubs": 18,
+      "club": "C.D. Guijuelo"
+    },
+    {
+      "team": 9173,
+      "competition": 6403,
+      "club_strength_proxy": 83.5,
+      "relative_rank": 0.16666666666666666,
+      "prior_team": 9173,
+      "league_clubs": 16,
+      "club": "Club Atlético Antoniano"
+    },
+    {
+      "team": 9183,
+      "competition": 6401,
+      "club_strength_proxy": 86.5,
+      "relative_rank": 0.6,
+      "prior_team": 9183,
+      "league_clubs": 16,
+      "club": "C.E. Manresa"
+    },
+    {
+      "team": 9220,
+      "competition": 6027,
+      "club_strength_proxy": 107.0,
+      "relative_rank": 0.8421052631578947,
+      "prior_team": 9220,
+      "league_clubs": 20,
+      "club": "Villarreal C.F. B"
+    },
+    {
+      "team": 10228,
+      "competition": 0,
+      "club_strength_proxy": 113.0,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 10228,
+      "league_clubs": 18,
+      "club": "Lommel SK"
+    },
+    {
+      "team": 25041,
+      "competition": 52,
+      "club_strength_proxy": 111.0,
+      "relative_rank": 0.14285714285714285,
+      "prior_team": 25041,
+      "league_clubs": 22,
+      "club": "Ceuta"
+    },
+    {
+      "team": 25121,
+      "competition": 6403,
+      "club_strength_proxy": 81.0,
+      "relative_rank": 0.0,
+      "prior_team": 25121,
+      "league_clubs": 16,
+      "club": "Club Recreativo Granada"
+    },
+    {
+      "team": 25130,
+      "competition": 6027,
+      "club_strength_proxy": 88.0,
+      "relative_rank": 0.0,
+      "prior_team": 25130,
+      "league_clubs": 20,
+      "club": "C.F. La Nucía"
+    },
+    {
+      "team": 25164,
+      "competition": 6402,
+      "club_strength_proxy": 75.0,
+      "relative_rank": 0.0,
+      "prior_team": 25164,
+      "league_clubs": 15,
+      "club": "S.D. Leioa"
+    },
+    {
+      "team": 25179,
+      "competition": 6400,
+      "club_strength_proxy": 73.0,
+      "relative_rank": 0.1,
+      "prior_team": 25179,
+      "league_clubs": 16,
+      "club": "C.D. Arenteiro"
+    },
+    {
+      "team": 25206,
+      "competition": 6401,
+      "club_strength_proxy": 84.5,
+      "relative_rank": 0.2,
+      "prior_team": 25206,
+      "league_clubs": 16,
+      "club": "S.D. Logroñés"
+    },
+    {
+      "team": 25215,
+      "competition": 6026,
+      "club_strength_proxy": 101.0,
+      "relative_rank": 0.6666666666666666,
+      "prior_team": 25215,
+      "league_clubs": 19,
+      "club": "U.D. Logroñés"
+    },
+    {
+      "team": 25331,
+      "competition": 6401,
+      "club_strength_proxy": 88.0,
+      "relative_rank": 0.7333333333333333,
+      "prior_team": 25331,
+      "league_clubs": 16,
+      "club": "U.E. Olot"
+    },
+    {
+      "team": 25352,
+      "competition": 6026,
+      "club_strength_proxy": 82.0,
+      "relative_rank": 0.0,
+      "prior_team": 25352,
+      "league_clubs": 19,
+      "club": "U.D. Llanera"
+    },
+    {
+      "team": 25390,
+      "competition": 6401,
+      "club_strength_proxy": 92.0,
+      "relative_rank": 0.9,
+      "prior_team": 25390,
+      "league_clubs": 16,
+      "club": "Girona F.C. B"
+    },
+    {
+      "team": 25394,
+      "competition": 6402,
+      "club_strength_proxy": 92.0,
+      "relative_rank": 0.8571428571428571,
+      "prior_team": 25394,
+      "league_clubs": 15,
+      "club": "UCAM Murcia C.F."
+    },
+    {
+      "team": 25396,
+      "competition": 6402,
+      "club_strength_proxy": 96.0,
+      "relative_rank": 0.9285714285714286,
+      "prior_team": 25396,
+      "league_clubs": 15,
+      "club": "Águilas F.C."
+    },
+    {
+      "team": 25424,
+      "competition": 6402,
+      "club_strength_proxy": 91.0,
+      "relative_rank": 0.7142857142857143,
+      "prior_team": 25424,
+      "league_clubs": 15,
+      "club": "C.D. Minera"
+    },
+    {
+      "team": 25425,
+      "competition": 6403,
+      "club_strength_proxy": 87.5,
+      "relative_rank": 0.5333333333333333,
+      "prior_team": 25425,
+      "league_clubs": 16,
+      "club": "C.D. Badajoz"
+    },
+    {
+      "team": 25469,
+      "competition": 6403,
+      "club_strength_proxy": 89.0,
+      "relative_rank": 0.6666666666666666,
+      "prior_team": 25469,
+      "league_clubs": 16,
+      "club": "Ciudad de Lucena"
+    },
+    {
+      "team": 25483,
+      "competition": 6402,
+      "club_strength_proxy": 89.5,
+      "relative_rank": 0.5714285714285714,
+      "prior_team": 25483,
+      "league_clubs": 15,
+      "club": "C.F. Lorca Deportiva"
+    },
+    {
+      "team": 25493,
+      "competition": 6026,
+      "club_strength_proxy": 93.5,
+      "relative_rank": 0.2222222222222222,
+      "prior_team": 25493,
+      "league_clubs": 19,
+      "club": "Unionistas de Salamanca C.F."
+    },
+    {
+      "team": 25542,
+      "competition": 6026,
+      "club_strength_proxy": 89.0,
+      "relative_rank": 0.05555555555555555,
+      "prior_team": 25542,
+      "league_clubs": 19,
+      "club": "U.D. Ourense"
+    },
+    {
+      "team": 25589,
+      "competition": 6027,
+      "club_strength_proxy": 99.5,
+      "relative_rank": 0.2894736842105263,
+      "prior_team": 25589,
+      "league_clubs": 20,
+      "club": "C.F. Intercity"
+    },
+    {
+      "team": 25597,
+      "competition": 6402,
+      "club_strength_proxy": 87.5,
+      "relative_rank": 0.39285714285714285,
+      "prior_team": 25597,
+      "league_clubs": 15,
+      "club": "C.D. Atlético Paso"
+    },
+    {
+      "team": 29626,
+      "competition": 16,
+      "club_strength_proxy": 143.0,
+      "relative_rank": 0.8235294117647058,
+      "prior_team": 29626,
+      "league_clubs": 18,
+      "club": "RasenBallsport Leipzig"
+    },
+    {
+      "team": 31846,
+      "competition": 45,
+      "club_strength_proxy": 114.0,
+      "relative_rank": 0.29411764705882354,
+      "prior_team": 31846,
+      "league_clubs": 18,
+      "club": "Club Football Estrela da Amadora"
+    },
+    {
+      "team": 31886,
+      "competition": 6403,
+      "club_strength_proxy": 88.5,
+      "relative_rank": 0.6,
+      "prior_team": 31886,
+      "league_clubs": 16,
+      "club": "C.D. Estepona"
+    },
+    {
+      "team": 35352,
+      "competition": 6404,
+      "club_strength_proxy": 73.0,
+      "relative_rank": 0.0,
+      "prior_team": 35352,
+      "league_clubs": 18,
+      "club": "Rayo C. Alcobendas"
+    },
+    {
+      "team": 36627,
+      "competition": 45,
+      "club_strength_proxy": 106.0,
+      "relative_rank": 0.0,
+      "prior_team": 36627,
+      "league_clubs": 18,
+      "club": "AVS Futebol SAD"
+    },
+    {
+      "team": 37243,
+      "competition": 6404,
+      "club_strength_proxy": 80.5,
+      "relative_rank": 0.23529411764705882,
+      "prior_team": 37243,
+      "league_clubs": 18,
+      "club": "Burgos C.F. B"
+    },
+    {
+      "team": 37254,
+      "competition": 6402,
+      "club_strength_proxy": 85.5,
+      "relative_rank": 0.14285714285714285,
+      "prior_team": 37254,
+      "league_clubs": 15,
+      "club": "U.D. Castellonense"
+    },
+    {
+      "team": 37323,
+      "competition": 6401,
+      "club_strength_proxy": 88.5,
+      "relative_rank": 0.8,
+      "prior_team": 37323,
+      "league_clubs": 16,
+      "club": "Reus F.C. Reddis"
+    },
+    {
+      "team": 37543,
+      "competition": 6403,
+      "club_strength_proxy": 85.0,
+      "relative_rank": 0.36666666666666664,
+      "prior_team": 37543,
+      "league_clubs": 16,
+      "club": "C.P. Mijas-Las Lagunas"
+    },
+    {
+      "team": 40444,
+      "competition": 6403,
+      "club_strength_proxy": 89.5,
+      "relative_rank": 0.7333333333333333,
+      "prior_team": 40444,
+      "league_clubs": 16,
+      "club": "Club Atlético Central Sevilla"
+    },
+    {
+      "team": 40449,
+      "competition": 6026,
+      "club_strength_proxy": 95.0,
+      "relative_rank": 0.3611111111111111,
+      "prior_team": 40449,
+      "league_clubs": 19,
+      "club": "C.D. Extremadura 1924"
+    },
+    {
+      "team": 40468,
+      "competition": 6400,
+      "club_strength_proxy": 69.5,
+      "relative_rank": 0.0,
+      "prior_team": 40468,
+      "league_clubs": 16,
+      "club": "Atlético Coruña Montañeros"
+    },
+    {
+      "team": 40535,
+      "competition": 6401,
+      "club_strength_proxy": 79.0,
+      "relative_rank": 0.0,
+      "prior_team": 40535,
+      "league_clubs": 16,
+      "club": "Eibar B"
+    }
+  ],
+  "experiment": {
+    "evaluated": 3567,
+    "counts": {
+      "insufficient_context_peers": 2432,
+      "context_comparison_available": 101,
+      "context_unavailable_or_transfer": 1034
+    },
+    "by_competition": {
+      "8": {
+        "insufficient_context_peers": 211,
+        "context_unavailable_or_transfer": 110,
+        "context_comparison_available": 15
+      },
+      "6400": {
+        "insufficient_context_peers": 108,
+        "context_unavailable_or_transfer": 95
+      },
+      "6404": {
+        "insufficient_context_peers": 108,
+        "context_unavailable_or_transfer": 91
+      },
+      "6026": {
+        "insufficient_context_peers": 146,
+        "context_unavailable_or_transfer": 69,
+        "context_comparison_available": 4
+      },
+      "22": {
+        "context_comparison_available": 17,
+        "context_unavailable_or_transfer": 55,
+        "insufficient_context_peers": 171
+      },
+      "45": {
+        "context_unavailable_or_transfer": 36,
+        "insufficient_context_peers": 122,
+        "context_comparison_available": 4
+      },
+      "0": {
+        "context_unavailable_or_transfer": 41,
+        "insufficient_context_peers": 144,
+        "context_comparison_available": 6
+      },
+      "51": {
+        "context_unavailable_or_transfer": 41,
+        "insufficient_context_peers": 177,
+        "context_comparison_available": 13
+      },
+      "7": {
+        "context_unavailable_or_transfer": 36,
+        "insufficient_context_peers": 166,
+        "context_comparison_available": 15
+      },
+      "52": {
+        "context_unavailable_or_transfer": 71,
+        "insufficient_context_peers": 179,
+        "context_comparison_available": 13
+      },
+      "6027": {
+        "insufficient_context_peers": 166,
+        "context_unavailable_or_transfer": 60,
+        "context_comparison_available": 5
+      },
+      "6403": {
+        "insufficient_context_peers": 111,
+        "context_unavailable_or_transfer": 85
+      },
+      "6401": {
+        "context_unavailable_or_transfer": 69,
+        "insufficient_context_peers": 127
+      },
+      "20": {
+        "insufficient_context_peers": 109,
+        "context_unavailable_or_transfer": 46,
+        "context_comparison_available": 2
+      },
+      "6402": {
+        "context_unavailable_or_transfer": 68,
+        "insufficient_context_peers": 116
+      },
+      "11": {
+        "insufficient_context_peers": 127,
+        "context_unavailable_or_transfer": 37
+      },
+      "16": {
+        "insufficient_context_peers": 144,
+        "context_unavailable_or_transfer": 24,
+        "context_comparison_available": 7
+      }
+    },
+    "control": {
+      "delta_ca": {
+        "distribution": {
+          "up": 37,
+          "same": 3487,
+          "down": 43
+        },
+        "net": 19,
+        "mean": 0.00533
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 410,
+        "mean": 0.11494
+      }
+    },
+    "experimental": {
+      "delta_ca": {
+        "distribution": {
+          "up": 37,
+          "same": 3487,
+          "down": 43
+        },
+        "net": 19,
+        "mean": 0.00533
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 410,
+        "mean": 0.11494
+      }
+    },
+    "changed": 0,
+    "increased": 0,
+    "decreased": 0,
+    "changed_examples": [],
+    "largest_context_shifts": [
+      {
+        "uid": 67281886,
+        "name": "Alejandro Francés",
+        "competition": 51,
+        "source": "active",
+        "rating": 6.773333333333333,
+        "club_context": {
+          "competition": 51,
+          "club_strength_proxy": 131.0,
+          "relative_rank": 0.18421052631578946,
+          "prior_team": 5633,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.839531840844073,
+          "context_expected": 6.768213397330065,
+          "control_residual": -0.06619850751073919,
+          "context_residual": 0.005119936003268322,
+          "shift": 0.07131844351400751,
+          "peer_count": 12,
+          "effective_peers": 10.29655392691034,
+          "peer_clubs": 6
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 37073317,
+        "name": "Kenneth Taylor",
+        "competition": 22,
+        "source": "active",
+        "rating": 6.983870967741935,
+        "club_context": {
+          "competition": 22,
+          "club_strength_proxy": 141.0,
+          "relative_rank": 0.6052631578947368,
+          "prior_team": 945,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.849306651504957,
+          "context_expected": 6.908576091758044,
+          "control_residual": 0.13456431623697807,
+          "context_residual": 0.07529487598389117,
+          "shift": -0.05926944025308689,
+          "peer_count": 12,
+          "effective_peers": 10.872782055574628,
+          "peer_clubs": 6
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 28112986,
+        "name": "Callum Hudson-Odoi",
+        "competition": 7,
+        "source": "active",
+        "rating": 6.811111111111111,
+        "club_context": {
+          "competition": 7,
+          "club_strength_proxy": 145.5,
+          "relative_rank": 0.6052631578947368,
+          "prior_team": 573,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 7.004013215930197,
+          "context_expected": 7.0610729182696135,
+          "control_residual": -0.19290210481908598,
+          "context_residual": -0.24996180715850258,
+          "shift": -0.057059702339416596,
+          "peer_count": 16,
+          "effective_peers": 12.158207584591608,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67255218,
+        "name": "Alfon",
+        "competition": 51,
+        "source": "active",
+        "rating": 6.77,
+        "club_context": {
+          "competition": 51,
+          "club_strength_proxy": 137.0,
+          "relative_rank": 0.5526315789473685,
+          "prior_team": 1412,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.81937782815415,
+          "context_expected": 6.8705240259173515,
+          "control_residual": -0.04937782815415037,
+          "context_residual": -0.10052402591735188,
+          "shift": -0.051146197763201506,
+          "peer_count": 13,
+          "effective_peers": 11.236835233934158,
+          "peer_clubs": 7
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000020405,
+        "name": "Philipp Sander",
+        "competition": 16,
+        "source": "archive_unverified",
+        "rating": 6.926923076923077,
+        "club_context": {
+          "competition": 16,
+          "club_strength_proxy": 131.0,
+          "relative_rank": 0.23529411764705882,
+          "prior_team": 758,
+          "league_clubs": 18
+        },
+        "evidence": {
+          "control_expected": 6.857014064211588,
+          "context_expected": 6.8103389763581905,
+          "control_residual": 0.06990901271148875,
+          "context_residual": 0.11658410056488666,
+          "shift": 0.04667508785339791,
+          "peer_count": 12,
+          "effective_peers": 10.575240167458741,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 48044279,
+        "name": "Lilian Brassier",
+        "competition": 16,
+        "source": "archive_unverified",
+        "rating": 6.85625,
+        "club_context": {
+          "competition": 16,
+          "club_strength_proxy": 136.5,
+          "relative_rank": 0.6176470588235294,
+          "prior_team": 760,
+          "league_clubs": 18
+        },
+        "evidence": {
+          "control_expected": 6.9088699414317185,
+          "context_expected": 6.952359791948238,
+          "control_residual": -0.05261994143171833,
+          "context_residual": -0.09610979194823788,
+          "shift": -0.043489850516519546,
+          "peer_count": 14,
+          "effective_peers": 11.915470429262726,
+          "peer_clubs": 7
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 83111384,
+        "name": "Pedro Amaral",
+        "competition": 45,
+        "source": "active",
+        "rating": 6.773529411764706,
+        "club_context": {
+          "competition": 45,
+          "club_strength_proxy": 117.0,
+          "relative_rank": 0.47058823529411764,
+          "prior_team": 1877,
+          "league_clubs": 18
+        },
+        "evidence": {
+          "control_expected": 6.745365986659737,
+          "context_expected": 6.787826691014077,
+          "control_residual": 0.028163425104969164,
+          "context_residual": -0.014297279249371186,
+          "shift": -0.04246070435434035,
+          "peer_count": 13,
+          "effective_peers": 10.79470502115321,
+          "peer_clubs": 7
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000282595,
+        "name": "Eivind Helland",
+        "competition": 22,
+        "source": "active",
+        "rating": 6.7727272727272725,
+        "club_context": {
+          "competition": 22,
+          "club_strength_proxy": 135.5,
+          "relative_rank": 0.5263157894736842,
+          "prior_team": 919,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.841930700389071,
+          "context_expected": 6.884270041816771,
+          "control_residual": -0.06920342766179832,
+          "context_residual": -0.11154276908949878,
+          "shift": -0.04233934142770046,
+          "peer_count": 18,
+          "effective_peers": 12.015268141417078,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 43426047,
+        "name": "Destiny Udogie",
+        "competition": 7,
+        "source": "active",
+        "rating": 6.928125,
+        "club_context": {
+          "competition": 7,
+          "club_strength_proxy": 152.0,
+          "relative_rank": 0.7368421052631579,
+          "prior_team": 609,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.94266857288936,
+          "context_expected": 6.984373841878673,
+          "control_residual": -0.01454357288936059,
+          "context_residual": -0.05624884187867352,
+          "shift": -0.04170526898931293,
+          "peer_count": 13,
+          "effective_peers": 10.95311710501502,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 90087316,
+        "name": "Keven Schlotterbeck",
+        "competition": 8,
+        "source": "active",
+        "rating": 6.971794871794872,
+        "club_context": {
+          "competition": 8,
+          "club_strength_proxy": 129.5,
+          "relative_rank": 0.782608695652174,
+          "prior_team": 594,
+          "league_clubs": 24
+        },
+        "evidence": {
+          "control_expected": 6.9132370922940165,
+          "context_expected": 6.9535221932915485,
+          "control_residual": 0.05855777950085539,
+          "context_residual": 0.01827267850332337,
+          "shift": -0.04028510099753202,
+          "peer_count": 15,
+          "effective_peers": 11.69688867001632,
+          "peer_clubs": 10
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000068498,
+        "name": "Max Rosenfelder",
+        "competition": 16,
+        "source": "archive_unverified",
+        "rating": 6.8826086956521735,
+        "club_context": {
+          "competition": 16,
+          "club_strength_proxy": 138.0,
+          "relative_rank": 0.7058823529411765,
+          "prior_team": 781,
+          "league_clubs": 18
+        },
+        "evidence": {
+          "control_expected": 6.87486103307192,
+          "context_expected": 6.9148644914188875,
+          "control_residual": 0.007747662580253056,
+          "context_residual": -0.032255795766714,
+          "shift": -0.04000345834696706,
+          "peer_count": 15,
+          "effective_peers": 11.160871285039134,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000214886,
+        "name": "Jacobo Ramón",
+        "competition": 22,
+        "source": "active",
+        "rating": 6.93125,
+        "club_context": {
+          "competition": 22,
+          "club_strength_proxy": 147.0,
+          "relative_rank": 0.7631578947368421,
+          "prior_team": 931,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.896445811972238,
+          "context_expected": 6.936170157854222,
+          "control_residual": 0.03480418802776253,
+          "context_residual": -0.004920157854221507,
+          "shift": -0.039724345881984036,
+          "peer_count": 17,
+          "effective_peers": 11.38921685907169,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 27160181,
+        "name": "Rasmus Højlund",
+        "competition": 22,
+        "source": "active",
+        "rating": 7.167741935483871,
+        "club_context": {
+          "competition": 22,
+          "club_strength_proxy": 147.0,
+          "relative_rank": 0.7631578947368421,
+          "prior_team": 953,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.996085983461108,
+          "context_expected": 7.033880523874527,
+          "control_residual": 0.17165595202276318,
+          "context_residual": 0.1338614116093444,
+          "shift": -0.03779454041341879,
+          "peer_count": 12,
+          "effective_peers": 10.0016010013465,
+          "peer_clubs": 7
+        },
+        "control_pa": 6,
+        "experimental_pa": 6,
+        "write_authorized": false
+      },
+      {
+        "uid": 11023165,
+        "name": "Amir Rrahmani",
+        "competition": 22,
+        "source": "active",
+        "rating": 6.890625,
+        "club_context": {
+          "competition": 22,
+          "club_strength_proxy": 147.0,
+          "relative_rank": 0.7631578947368421,
+          "prior_team": 953,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.8910469993938825,
+          "context_expected": 6.928741106655004,
+          "control_residual": -0.00042199939388254393,
+          "context_residual": -0.03811610665500442,
+          "shift": -0.03769410726112188,
+          "peer_count": 15,
+          "effective_peers": 10.095858012472767,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000035036,
+        "name": "Alejandro Garnacho",
+        "competition": 7,
+        "source": "active",
+        "rating": 7.033333333333333,
+        "club_context": {
+          "competition": 7,
+          "club_strength_proxy": 145.0,
+          "relative_rank": 0.5,
+          "prior_team": 485,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.955201044641036,
+          "context_expected": 6.991749093469403,
+          "control_residual": 0.07813228869229683,
+          "context_residual": 0.041584239863929895,
+          "shift": -0.03654804882836693,
+          "peer_count": 12,
+          "effective_peers": 10.458918562016432,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 29226261,
+        "name": "Ryley Towler",
+        "competition": 8,
+        "source": "active",
+        "rating": 6.781818181818182,
+        "club_context": {
+          "competition": 8,
+          "club_strength_proxy": 114.5,
+          "relative_rank": 0.08695652173913043,
+          "prior_team": 556,
+          "league_clubs": 24
+        },
+        "evidence": {
+          "control_expected": 6.812027169964867,
+          "context_expected": 6.776193968389215,
+          "control_residual": -0.03020898814668449,
+          "context_residual": 0.005624213428967018,
+          "shift": 0.03583320157565151,
+          "peer_count": 13,
+          "effective_peers": 11.41314059430916,
+          "peer_clubs": 7
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67262370,
+        "name": "Jon Ander Olasagasti",
+        "competition": 51,
+        "source": "active",
+        "rating": 6.75,
+        "club_context": {
+          "competition": 51,
+          "club_strength_proxy": 132.0,
+          "relative_rank": 0.3157894736842105,
+          "prior_team": 1385,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.822573911175632,
+          "context_expected": 6.790132515249793,
+          "control_residual": -0.07257391117563206,
+          "context_residual": -0.04013251524979289,
+          "shift": 0.03244139592583917,
+          "peer_count": 14,
+          "effective_peers": 12.256460402790081,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000100315,
+        "name": "Estanis Pedrola",
+        "competition": 52,
+        "source": "active",
+        "rating": 6.872727272727273,
+        "club_context": {
+          "competition": 52,
+          "club_strength_proxy": 123.5,
+          "relative_rank": 0.7619047619047619,
+          "prior_team": 1400,
+          "league_clubs": 22
+        },
+        "evidence": {
+          "control_expected": 6.857375365267404,
+          "context_expected": 6.889455563651558,
+          "control_residual": 0.015351907459868919,
+          "context_residual": -0.016728290924285183,
+          "shift": -0.0320801983841541,
+          "peer_count": 13,
+          "effective_peers": 10.747617507723891,
+          "peer_clubs": 9
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 16202375,
+        "name": "David Affengruber",
+        "competition": 7,
+        "source": "active",
+        "rating": 6.816,
+        "club_context": {
+          "competition": 7,
+          "club_strength_proxy": 143.0,
+          "relative_rank": 0.3157894736842105,
+          "prior_team": 535,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.838945260255655,
+          "context_expected": 6.8708076177099375,
+          "control_residual": -0.022945260255655242,
+          "context_residual": -0.054807617709937695,
+          "shift": -0.03186235745428245,
+          "peer_count": 15,
+          "effective_peers": 11.751226987178782,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 37060952,
+        "name": "Quinten Timber",
+        "competition": 7,
+        "source": "active",
+        "rating": 6.882857142857143,
+        "club_context": {
+          "competition": 7,
+          "club_strength_proxy": 144.0,
+          "relative_rank": 0.3684210526315789,
+          "prior_team": 524,
+          "league_clubs": 20
+        },
+        "evidence": {
+          "control_expected": 6.922128790137429,
+          "context_expected": 6.953707680899326,
+          "control_residual": -0.03927164728028654,
+          "context_residual": -0.07085053804218333,
+          "shift": -0.031578890761896794,
+          "peer_count": 14,
+          "effective_peers": 11.590705119674388,
+          "peer_clubs": 8
+        },
+        "control_pa": 0,
+        "experimental_pa": 0,
+        "write_authorized": false
+      }
+    ],
+    "write_authorized": false
+  },
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "old_metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    },
+    "old_archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "automatic_playable_detection": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "limitations": [
+    "Starting squad CA proxy (median of 16 highest CA at June 2027), not reputation or actual club expectations. Club membership at endpoints only; seasonal turnover not verified.",
+    "Ranks among current regular clubs with prior squad mapped; not necessarily same division at start.",
+    "Same division and role, similar squad rank; counterfactual only. No new PA correction from zero, at most one point change, no CA changes.",
+    "Historic CA proxy and archive attribution remain unverified; no medical or inactivity penalties.",
+    "No game or mod writes."
+  ]
+}

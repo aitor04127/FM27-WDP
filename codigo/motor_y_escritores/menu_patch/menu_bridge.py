@@ -1,0 +1,183 @@
+"""0.9.49 single read-only companion: menu, history and season previews.
+No native write command, no inferred career lineage, no trial-history import.
+"""
+import argparse, time, subprocess, json, os, copy
+from pathlib import Path
+from contextlib import closing,contextmanager
+from menu_core import (now,read,challenge_valid,session,single_game,summarize,preference)
+from automatizacion import atomic_json,closed_state,SaveWatcher,resolve,probe
+from registro import connect
+from history_export import publish_history
+from coordinador_temporada import cache_open
+from registro_anual import open_ledger
+from identificar_guardado import make_guard
+from puente_temporada import cycle,menu_projection
+
+
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None):
+    ch=challenge()
+    def fail(status,**extra):return closed_state(status,schema=1,**extra)
+    if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):return fail('WAITING_SESSION')
+    def checked_ch():
+        c=challenge()
+        if not challenge_valid(c,clock()) or session(c)!=session(ch) or not pid_check(ch['pid']):raise ValueError('Sesion cambiada')
+        return c
+    def guarded_read():
+        if pending():raise ValueError('Preferencia pendiente')
+        checked_ch();s=read_live();c=checked_ch()
+        if s.get('saves_loaded')!=c['loads']:raise ValueError('Recarga durante lectura')
+        return s
+    gate=gate_factory(reg,folder)
+    g=gate(guarded_read,None)
+    if g['status']!='REGISTERED_POPULATION_CANDIDATE':return fail(g['status'],**{k:g[k] for k in ('error','uncertain','candidates','distinct_files','excluded') if k in g})
+    watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
+    base=resolve(reg,a,b,files)
+    if base['status']!='KNOWN_STATE_READ_ONLY':return fail(base['status'])
+    target=dict(checkpoint=base['checkpoint'],career=base['career'],date=base['date'],players=base['count'])
+    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':return fail('FILE_GATE_CHANGED')
+    state=summarize(reg,base,checked_ch(),clock())
+    state=publish_history(reg,state,references,history_path)
+    if pending():return state
+    checked_ch();publish(state)
+    if not state['local_enabled']:return state
+    # Reuse the initial full scan only within this cycle; recheck all hashes and live state before reserve.
+    def cycle_gate(reader,s):
+        return g if s is None else gate(reader,s)
+    if advanced_worker is None:
+        worker=cycle(reg,cache,ledger,folder,watcher,guarded_read,checked_ch,pid_check,
+                     clock=clock,file_guard=cycle_gate,**({'extractor':extractor} if extractor else {}))
+    else:
+        worker=advanced_worker(reg,folder,watcher,guarded_read,state)
+    if pending():return state
+    last=checked_ch()
+    # Check again before publication, including preference. A proposal is not applied history.
+    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':return fail('FILE_GATE_CHANGED')
+    base2=resolve(reg,guarded_read(),guarded_read(),watcher.scan(reg,folder))
+    if base2.get('checkpoint')!=base['checkpoint'] or base2.get('career')!=base['career']:return fail('STATE_CHANGED')
+    final=summarize(reg,base2,checked_ch(),clock())
+    if final.get('local_enabled') is not True: return publish_history(reg,final,references,history_path)
+    final['evaluation']=menu_projection(final,worker,last,clock()) if advanced_worker is None else worker
+    final['evaluation_diagnostic']=worker.get('status')
+    return publish_history(reg,final,references,history_path)
+
+
+@contextmanager
+def exclusive_worker(path):
+    # OS lock is released even when the Unity host kills its child.
+    with path.open('a+b') as f:
+        f.seek(0,2)
+        if f.tell()==0:f.write(b'0');f.flush()
+        f.seek(0)
+        if os.name=='nt':
+            import msvcrt
+            msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+        else:
+            import fcntl
+            fcntl.flock(f.fileno(),fcntl.LOCK_EX|fcntl.LOCK_NB)
+        try:yield
+        finally:
+            f.seek(0)
+            if os.name=='nt':msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
+            else:fcntl.flock(f.fileno(),fcntl.LOCK_UN)
+
+
+# The previous snapshot is display-only, never passed to the coordinator or preference.
+DISPLAY_TTL=600
+SAFE_FLAGS=('native_save_identity_verified','season_closure_verified','ui_authorized','write_authorized')
+TRANSIENT=('CHECKING','WAITING_SESSION','WAITING_OR_READ_FAILED')
+
+class StatePublisher:
+    def __init__(self,write,clock=now):
+        self.write=write;self.clock=clock;self.last=None;self.bound=None;self.last_output=None
+    def bind(self,ch):
+        key=session(ch)
+        if key!=self.bound:self.last=None;self.bound=key
+    def publish(self,s):
+        value=copy.deepcopy(s)
+        value.pop('last_read_only',None)
+        status=value.get('status')
+        if status=='KNOWN_STATE_READ_ONLY':
+            if self.bound is None or tuple(value.get(k) for k in ('pid','nonce','loads'))!=self.bound or any(value.get(k) is not False for k in SAFE_FLAGS) or type(value.get('observed_utc')) is not int or not 0<=self.clock()-value['observed_utc']<=180:
+                value=closed_state('SESSION_CHANGED',schema=1);self.last=None
+            else:self.last=copy.deepcopy(value)
+        elif status in TRANSIENT:
+            if self.last is not None and 0<=self.clock()-self.last['observed_utc']<=DISPLAY_TTL:
+                value['last_read_only']=copy.deepcopy(self.last)
+            else:self.last=None
+        else:self.last=None
+        if value!=self.last_output:
+            self.write(value);self.last_output=copy.deepcopy(value)
+        return value
+    def checking(self):return self.publish(closed_state('CHECKING',schema=1))
+    def intermediate(self,s):
+        # Do not replace a complete season preview by an incomplete one during a refresh.
+        # A new checkpoint/identity or changed preference is always published immediately.
+        if self.last is not None and 'evaluation' in self.last and all(self.last.get(k)==s.get(k) for k in ('pid','nonce','loads','checkpoint','career','date','local_enabled')):
+            return self.checking()
+        return self.publish(s)
+
+
+def run(folder,db,save_dir,exe,expected_pid):
+    from wdp_menu_adapter import Worker
+    advanced_worker=Worker(folder/'wdp0969_engine')
+    watcher=SaveWatcher(); challenge=folder/'menu_sesion.json'; out=folder/'menu_estado.json'; req=folder/'menu_preferencia.json'; state=None; next_probe=0; last_session=None; missing_since=None
+    def write(s):
+        # Windows readers may briefly prevent replacement. Retry only the atomic publication.
+        for attempt in range(5):
+            try:atomic_json(out,s);return
+            except PermissionError:
+                if attempt==4:raise
+                time.sleep(.15*(attempt+1))
+    publisher=StatePublisher(write)
+    def publish(s):return publisher.publish(s)
+    def read_ch():
+        # Do not treat a short file replacement/sharing collision as a new game.
+        for attempt in range(3):
+            try:return read(challenge)
+            except (OSError,ValueError):
+                if attempt==2:raise
+                time.sleep(.1)
+    def intermediate(s):
+        nonlocal state
+        state=s;publisher.intermediate(s)
+    with exclusive_worker(folder/'beta_worker.lock'):
+     try:
+        with closing(connect(db)) as reg,closing(cache_open(folder/'beta_propuestas.sqlite3')) as cache,closing(open_ledger(folder/'beta_anual.sqlite3')) as ledger:
+            references=read(folder/'indices_historial.json')
+            while True:
+                t=now()
+                try:ch=read_ch();valid=challenge_valid(ch,t) and ch['pid']==expected_pid
+                except (OSError,ValueError,TypeError):valid=False
+                if not valid:
+                    state=None;last_session=None;publish(closed_state('WAITING_SESSION',schema=1));missing_since=missing_since or t
+                    # Unity can suspend heartbeats when unfocused. Stay alive while the same FM process exists.
+                    if t-missing_since>45:
+                        try:
+                            if not single_game(expected_pid):return
+                        except (OSError,subprocess.SubprocessError):return
+                        missing_since=t
+                    time.sleep(2);continue
+                missing_since=None
+                publisher.bind(ch)
+                if session(ch)!=last_session:
+                    state=None;next_probe=0;last_session=session(ch);publisher.checking()
+                if req.exists():
+                    try:
+                        r=read(req);req.unlink();ch=read_ch()
+                        if state is not None and preference(reg,state,ch,r,now()):
+                            state.pop('evaluation',None);publish(state);next_probe=0
+                    except (OSError,ValueError,TypeError,KeyError):pass
+                if t>=next_probe:
+                    publisher.checking();state=None
+                    try:
+                        state=integrated_tick(reg,cache,ledger,save_dir,watcher,lambda:probe(exe,expected_pid),read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=advanced_worker)
+                        publish(state)
+                    except Exception as e:
+                        state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))
+                    next_probe=now()+60
+                time.sleep(2)
+     finally:
+        publish(closed_state('STOPPED',schema=1))
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,required=True);p.add_argument('--db',type=Path,required=True);p.add_argument('--saves',type=Path,required=True);p.add_argument('--probe',type=Path,required=True);p.add_argument('--pid',type=int,required=True);a=p.parse_args();run(a.folder,a.db,a.saves,a.probe,a.pid)

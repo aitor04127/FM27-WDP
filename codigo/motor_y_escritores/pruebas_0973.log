@@ -1,0 +1,23 @@
+test_copy (test_ensayo_pa_0973.Tests.test_copy) ... ok
+test_journal (test_ensayo_pa_0973.Tests.test_journal) ... ok
+test_no_active (test_ensayo_pa_0973.Tests.test_no_active) ... ok
+test_reload (test_ensayo_pa_0973.Tests.test_reload) ... ok
+test_target (test_ensayo_pa_0973.Tests.test_target) ... ok
+test_disabled (test_sync_0973.Tests.test_disabled) ... ok
+test_flags (test_sync_0973.Tests.test_flags) ... ok
+test_incomplete (test_sync_0973.Tests.test_incomplete) ... ok
+test_other_save (test_sync_0973.Tests.test_other_save) ... ok
+test_other_session (test_sync_0973.Tests.test_other_session) ... ok
+test_race (test_sync_0973.Tests.test_race) ... Sincronizacion solo lectura: SESION_CAMBIANTE. Mantén FM en primer plano, en Temporada.
+ok
+test_stale (test_sync_0973.Tests.test_stale) ... ok
+test_timeout (test_sync_0973.Tests.test_timeout) ... ok
+test_transient (test_sync_0973.Tests.test_transient) ... ok
+test_valid (test_sync_0973.Tests.test_valid) ... ok
+test_wait (test_sync_0973.Tests.test_wait) ... Sincronizacion solo lectura: CHECKING. Mantén FM en primer plano, en Temporada.
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.004s
+
+OK

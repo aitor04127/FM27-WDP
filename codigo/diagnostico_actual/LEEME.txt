@@ -1,0 +1,4 @@
+WDP 0.9.82 - Diagnostico dirigido (solo lectura)
+No instala ni actualiza nada. No toca bases, DLL, guardados ni escritor.
+FM27 abierto con GIRONA_TEST_2028v086.fm y WDP > Temporada. No guardar, avanzar ni cargar otra partida mientras se ejecuta. Ejecutar DIAGNOSTICAR_MOTOR.cmd y volver a FM27 en primer plano.
+El CMD captura las diferencias entre lecturas nativas, el inventario antes/despues, la version de Python/fmsave y la salida completa del motor. El motor usa exclusivamente los dos guardados originales ya contrastados por SHA-256. Solo se crea un informe diagnostico_motor_0982_*.json en la carpeta del CMD y archivos temporales. Enviar el informe incluso si muestra un error. No ejecutar el escritor colectivo.

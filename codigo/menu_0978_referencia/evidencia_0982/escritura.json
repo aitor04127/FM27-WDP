@@ -1,0 +1,2847 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.76 disposable persistence trial",
+  "status": "COPY_PA_HELD_SAVE_NOT_VERIFIED",
+  "writer_started": true,
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "writer_sha": "d6ffb251e7d0036511dacbb4e03647693d9b9333cd9d0a6479a355df92d0ff0f",
+  "compile_ok": true,
+  "sync": {
+    "attempts": 1,
+    "reason": "READY",
+    "menu_status": "KNOWN_STATE_READ_ONLY",
+    "same_pid": true,
+    "same_nonce": true,
+    "same_loads": true
+  },
+  "targets": [
+    {
+      "uid": 222138,
+      "birth": 20011008,
+      "ca": 108,
+      "pa": 123,
+      "new_ca": 108,
+      "new_pa": 121
+    },
+    {
+      "uid": 14222108,
+      "birth": 20030415,
+      "ca": 154,
+      "pa": 161,
+      "new_ca": 154,
+      "new_pa": 165
+    },
+    {
+      "uid": 16202373,
+      "birth": 20001025,
+      "ca": 166,
+      "pa": 175,
+      "new_ca": 166,
+      "new_pa": 179
+    },
+    {
+      "uid": 16279486,
+      "birth": 20020118,
+      "ca": 160,
+      "pa": 160,
+      "new_ca": 160,
+      "new_pa": 163
+    },
+    {
+      "uid": 18115788,
+      "birth": 20040704,
+      "ca": 114,
+      "pa": 131,
+      "new_ca": 114,
+      "new_pa": 134
+    },
+    {
+      "uid": 19404391,
+      "birth": 20020927,
+      "ca": 148,
+      "pa": 155,
+      "new_ca": 148,
+      "new_pa": 157
+    },
+    {
+      "uid": 20048604,
+      "birth": 20030109,
+      "ca": 149,
+      "pa": 155,
+      "new_ca": 149,
+      "new_pa": 159
+    },
+    {
+      "uid": 24050201,
+      "birth": 19960816,
+      "ca": 119,
+      "pa": 128,
+      "new_ca": 119,
+      "new_pa": 127
+    },
+    {
+      "uid": 27139575,
+      "birth": 20001126,
+      "ca": 125,
+      "pa": 127,
+      "new_ca": 125,
+      "new_pa": 132
+    },
+    {
+      "uid": 27160181,
+      "birth": 20030204,
+      "ca": 163,
+      "pa": 163,
+      "new_ca": 163,
+      "new_pa": 169
+    },
+    {
+      "uid": 28087685,
+      "birth": 19960407,
+      "ca": 129,
+      "pa": 140,
+      "new_ca": 129,
+      "new_pa": 142
+    },
+    {
+      "uid": 28109939,
+      "birth": 20000614,
+      "ca": 134,
+      "pa": 138,
+      "new_ca": 134,
+      "new_pa": 137
+    },
+    {
+      "uid": 28115798,
+      "birth": 20010206,
+      "ca": 133,
+      "pa": 141,
+      "new_ca": 133,
+      "new_pa": 145
+    },
+    {
+      "uid": 28121568,
+      "birth": 20020427,
+      "ca": 144,
+      "pa": 146,
+      "new_ca": 144,
+      "new_pa": 149
+    },
+    {
+      "uid": 28124573,
+      "birth": 20030226,
+      "ca": 160,
+      "pa": 169,
+      "new_ca": 160,
+      "new_pa": 168
+    },
+    {
+      "uid": 29156100,
+      "birth": 19971016,
+      "ca": 124,
+      "pa": 134,
+      "new_ca": 124,
+      "new_pa": 133
+    },
+    {
+      "uid": 29188479,
+      "birth": 20000314,
+      "ca": 121,
+      "pa": 125,
+      "new_ca": 121,
+      "new_pa": 128
+    },
+    {
+      "uid": 29218322,
+      "birth": 20011228,
+      "ca": 135,
+      "pa": 140,
+      "new_ca": 135,
+      "new_pa": 144
+    },
+    {
+      "uid": 29221552,
+      "birth": 20010928,
+      "ca": 127,
+      "pa": 135,
+      "new_ca": 127,
+      "new_pa": 138
+    },
+    {
+      "uid": 37060951,
+      "birth": 20010114,
+      "ca": 118,
+      "pa": 135,
+      "new_ca": 118,
+      "new_pa": 134
+    },
+    {
+      "uid": 37071196,
+      "birth": 20010412,
+      "ca": 123,
+      "pa": 130,
+      "new_ca": 123,
+      "new_pa": 133
+    },
+    {
+      "uid": 37072824,
+      "birth": 20010526,
+      "ca": 134,
+      "pa": 139,
+      "new_ca": 134,
+      "new_pa": 142
+    },
+    {
+      "uid": 37073855,
+      "birth": 20000602,
+      "ca": 133,
+      "pa": 139,
+      "new_ca": 133,
+      "new_pa": 135
+    },
+    {
+      "uid": 37088058,
+      "birth": 20030305,
+      "ca": 97,
+      "pa": 112,
+      "new_ca": 97,
+      "new_pa": 111
+    },
+    {
+      "uid": 39046159,
+      "birth": 19980406,
+      "ca": 114,
+      "pa": 130,
+      "new_ca": 114,
+      "new_pa": 132
+    },
+    {
+      "uid": 43124221,
+      "birth": 19950727,
+      "ca": 124,
+      "pa": 144,
+      "new_ca": 124,
+      "new_pa": 143
+    },
+    {
+      "uid": 43143486,
+      "birth": 19970521,
+      "ca": 129,
+      "pa": 131,
+      "new_ca": 129,
+      "new_pa": 129
+    },
+    {
+      "uid": 43270517,
+      "birth": 19990702,
+      "ca": 144,
+      "pa": 152,
+      "new_ca": 144,
+      "new_pa": 150
+    },
+    {
+      "uid": 43500011,
+      "birth": 20030719,
+      "ca": 124,
+      "pa": 141,
+      "new_ca": 124,
+      "new_pa": 143
+    },
+    {
+      "uid": 43500463,
+      "birth": 20020225,
+      "ca": 136,
+      "pa": 144,
+      "new_ca": 136,
+      "new_pa": 147
+    },
+    {
+      "uid": 45111891,
+      "birth": 19970520,
+      "ca": 152,
+      "pa": 160,
+      "new_ca": 152,
+      "new_pa": 161
+    },
+    {
+      "uid": 48036558,
+      "birth": 19980627,
+      "ca": 133,
+      "pa": 140,
+      "new_ca": 133,
+      "new_pa": 138
+    },
+    {
+      "uid": 48036643,
+      "birth": 19961219,
+      "ca": 137,
+      "pa": 148,
+      "new_ca": 137,
+      "new_pa": 151
+    },
+    {
+      "uid": 48042658,
+      "birth": 19990807,
+      "ca": 158,
+      "pa": 161,
+      "new_ca": 158,
+      "new_pa": 163
+    },
+    {
+      "uid": 49038952,
+      "birth": 20010326,
+      "ca": 152,
+      "pa": 160,
+      "new_ca": 152,
+      "new_pa": 163
+    },
+    {
+      "uid": 49039004,
+      "birth": 20010324,
+      "ca": 183,
+      "pa": 184,
+      "new_ca": 183,
+      "new_pa": 187
+    },
+    {
+      "uid": 49048899,
+      "birth": 20010209,
+      "ca": 125,
+      "pa": 132,
+      "new_ca": 125,
+      "new_pa": 131
+    },
+    {
+      "uid": 52097840,
+      "birth": 20010901,
+      "ca": 121,
+      "pa": 128,
+      "new_ca": 121,
+      "new_pa": 127
+    },
+    {
+      "uid": 55079126,
+      "birth": 19950801,
+      "ca": 120,
+      "pa": 126,
+      "new_ca": 120,
+      "new_pa": 129
+    },
+    {
+      "uid": 61078132,
+      "birth": 19990824,
+      "ca": 140,
+      "pa": 146,
+      "new_ca": 140,
+      "new_pa": 149
+    },
+    {
+      "uid": 62220026,
+      "birth": 20010524,
+      "ca": 149,
+      "pa": 155,
+      "new_ca": 149,
+      "new_pa": 158
+    },
+    {
+      "uid": 62248930,
+      "birth": 20020318,
+      "ca": 130,
+      "pa": 149,
+      "new_ca": 130,
+      "new_pa": 152
+    },
+    {
+      "uid": 63038267,
+      "birth": 20020610,
+      "ca": 130,
+      "pa": 140,
+      "new_ca": 130,
+      "new_pa": 144
+    },
+    {
+      "uid": 67200623,
+      "birth": 19940805,
+      "ca": 93,
+      "pa": 97,
+      "new_ca": 93,
+      "new_pa": 100
+    },
+    {
+      "uid": 67200924,
+      "birth": 19970101,
+      "ca": 76,
+      "pa": 104,
+      "new_ca": 76,
+      "new_pa": 103
+    },
+    {
+      "uid": 67200930,
+      "birth": 19960912,
+      "ca": 141,
+      "pa": 145,
+      "new_ca": 141,
+      "new_pa": 143
+    },
+    {
+      "uid": 67216734,
+      "birth": 19981023,
+      "ca": 89,
+      "pa": 105,
+      "new_ca": 89,
+      "new_pa": 106
+    },
+    {
+      "uid": 67216759,
+      "birth": 19970426,
+      "ca": 105,
+      "pa": 105,
+      "new_ca": 105,
+      "new_pa": 108
+    },
+    {
+      "uid": 67233387,
+      "birth": 19970423,
+      "ca": 93,
+      "pa": 104,
+      "new_ca": 93,
+      "new_pa": 107
+    },
+    {
+      "uid": 67245416,
+      "birth": 19990106,
+      "ca": 113,
+      "pa": 127,
+      "new_ca": 113,
+      "new_pa": 126
+    },
+    {
+      "uid": 67245418,
+      "birth": 20000128,
+      "ca": 136,
+      "pa": 151,
+      "new_ca": 136,
+      "new_pa": 154
+    },
+    {
+      "uid": 67257952,
+      "birth": 19990109,
+      "ca": 100,
+      "pa": 121,
+      "new_ca": 100,
+      "new_pa": 124
+    },
+    {
+      "uid": 67260211,
+      "birth": 19990905,
+      "ca": 114,
+      "pa": 130,
+      "new_ca": 114,
+      "new_pa": 133
+    },
+    {
+      "uid": 67269203,
+      "birth": 20020420,
+      "ca": 132,
+      "pa": 139,
+      "new_ca": 132,
+      "new_pa": 142
+    },
+    {
+      "uid": 67269207,
+      "birth": 20000815,
+      "ca": 100,
+      "pa": 112,
+      "new_ca": 100,
+      "new_pa": 111
+    },
+    {
+      "uid": 67269465,
+      "birth": 19961104,
+      "ca": 132,
+      "pa": 137,
+      "new_ca": 132,
+      "new_pa": 140
+    },
+    {
+      "uid": 67272544,
+      "birth": 19971022,
+      "ca": 128,
+      "pa": 140,
+      "new_ca": 128,
+      "new_pa": 143
+    },
+    {
+      "uid": 67277309,
+      "birth": 20010623,
+      "ca": 89,
+      "pa": 123,
+      "new_ca": 89,
+      "new_pa": 126
+    },
+    {
+      "uid": 67277946,
+      "birth": 20000421,
+      "ca": 77,
+      "pa": 102,
+      "new_ca": 77,
+      "new_pa": 101
+    },
+    {
+      "uid": 67293621,
+      "birth": 20010323,
+      "ca": 125,
+      "pa": 147,
+      "new_ca": 125,
+      "new_pa": 150
+    },
+    {
+      "uid": 67295021,
+      "birth": 20020226,
+      "ca": 135,
+      "pa": 143,
+      "new_ca": 135,
+      "new_pa": 146
+    },
+    {
+      "uid": 67296144,
+      "birth": 20030208,
+      "ca": 96,
+      "pa": 122,
+      "new_ca": 96,
+      "new_pa": 126
+    },
+    {
+      "uid": 71099066,
+      "birth": 19970621,
+      "ca": 142,
+      "pa": 150,
+      "new_ca": 142,
+      "new_pa": 154
+    },
+    {
+      "uid": 73201859,
+      "birth": 20020211,
+      "ca": 140,
+      "pa": 140,
+      "new_ca": 140,
+      "new_pa": 143
+    },
+    {
+      "uid": 83105845,
+      "birth": 19990318,
+      "ca": 150,
+      "pa": 155,
+      "new_ca": 150,
+      "new_pa": 157
+    },
+    {
+      "uid": 83228783,
+      "birth": 20020828,
+      "ca": 137,
+      "pa": 138,
+      "new_ca": 137,
+      "new_pa": 140
+    },
+    {
+      "uid": 83261123,
+      "birth": 20020424,
+      "ca": 96,
+      "pa": 110,
+      "new_ca": 96,
+      "new_pa": 112
+    },
+    {
+      "uid": 85140284,
+      "birth": 19970103,
+      "ca": 108,
+      "pa": 128,
+      "new_ca": 108,
+      "new_pa": 131
+    },
+    {
+      "uid": 89065344,
+      "birth": 20010702,
+      "ca": 135,
+      "pa": 153,
+      "new_ca": 135,
+      "new_pa": 156
+    },
+    {
+      "uid": 91132290,
+      "birth": 19970219,
+      "ca": 122,
+      "pa": 130,
+      "new_ca": 122,
+      "new_pa": 133
+    },
+    {
+      "uid": 91184426,
+      "birth": 20010404,
+      "ca": 159,
+      "pa": 162,
+      "new_ca": 159,
+      "new_pa": 165
+    },
+    {
+      "uid": 91206026,
+      "birth": 20010205,
+      "ca": 124,
+      "pa": 124,
+      "new_ca": 124,
+      "new_pa": 125
+    },
+    {
+      "uid": 93084711,
+      "birth": 20000410,
+      "ca": 135,
+      "pa": 138,
+      "new_ca": 135,
+      "new_pa": 141
+    },
+    {
+      "uid": 93144119,
+      "birth": 20020622,
+      "ca": 130,
+      "pa": 137,
+      "new_ca": 130,
+      "new_pa": 140
+    },
+    {
+      "uid": 95081596,
+      "birth": 20020521,
+      "ca": 125,
+      "pa": 132,
+      "new_ca": 125,
+      "new_pa": 135
+    },
+    {
+      "uid": 292380030,
+      "birth": 20030725,
+      "ca": 133,
+      "pa": 139,
+      "new_ca": 133,
+      "new_pa": 141
+    },
+    {
+      "uid": 2000006159,
+      "birth": 20031106,
+      "ca": 127,
+      "pa": 135,
+      "new_ca": 127,
+      "new_pa": 138
+    },
+    {
+      "uid": 2000009606,
+      "birth": 20031222,
+      "ca": 128,
+      "pa": 137,
+      "new_ca": 128,
+      "new_pa": 140
+    },
+    {
+      "uid": 2000013132,
+      "birth": 20040613,
+      "ca": 143,
+      "pa": 150,
+      "new_ca": 143,
+      "new_pa": 154
+    },
+    {
+      "uid": 2000024341,
+      "birth": 20030114,
+      "ca": 151,
+      "pa": 159,
+      "new_ca": 151,
+      "new_pa": 161
+    },
+    {
+      "uid": 2000024616,
+      "birth": 20000819,
+      "ca": 107,
+      "pa": 115,
+      "new_ca": 107,
+      "new_pa": 118
+    },
+    {
+      "uid": 2000049416,
+      "birth": 20040212,
+      "ca": 88,
+      "pa": 101,
+      "new_ca": 88,
+      "new_pa": 104
+    },
+    {
+      "uid": 2000049419,
+      "birth": 20040515,
+      "ca": 134,
+      "pa": 135,
+      "new_ca": 134,
+      "new_pa": 138
+    },
+    {
+      "uid": 2000051372,
+      "birth": 20020101,
+      "ca": 100,
+      "pa": 118,
+      "new_ca": 100,
+      "new_pa": 120
+    },
+    {
+      "uid": 2000053060,
+      "birth": 20020831,
+      "ca": 91,
+      "pa": 110,
+      "new_ca": 91,
+      "new_pa": 113
+    },
+    {
+      "uid": 2000053187,
+      "birth": 20010719,
+      "ca": 77,
+      "pa": 104,
+      "new_ca": 77,
+      "new_pa": 103
+    },
+    {
+      "uid": 2000054498,
+      "birth": 20040601,
+      "ca": 147,
+      "pa": 158,
+      "new_ca": 147,
+      "new_pa": 161
+    },
+    {
+      "uid": 2000054549,
+      "birth": 20010329,
+      "ca": 82,
+      "pa": 93,
+      "new_ca": 82,
+      "new_pa": 92
+    },
+    {
+      "uid": 2000058330,
+      "birth": 20010320,
+      "ca": 144,
+      "pa": 145,
+      "new_ca": 144,
+      "new_pa": 148
+    },
+    {
+      "uid": 2000062512,
+      "birth": 20030524,
+      "ca": 139,
+      "pa": 155,
+      "new_ca": 139,
+      "new_pa": 158
+    },
+    {
+      "uid": 2000062901,
+      "birth": 19990601,
+      "ca": 129,
+      "pa": 130,
+      "new_ca": 129,
+      "new_pa": 131
+    },
+    {
+      "uid": 2000063180,
+      "birth": 20020110,
+      "ca": 114,
+      "pa": 125,
+      "new_ca": 114,
+      "new_pa": 128
+    },
+    {
+      "uid": 2000065659,
+      "birth": 20020225,
+      "ca": 87,
+      "pa": 107,
+      "new_ca": 87,
+      "new_pa": 108
+    },
+    {
+      "uid": 2000076169,
+      "birth": 20020404,
+      "ca": 87,
+      "pa": 130,
+      "new_ca": 87,
+      "new_pa": 133
+    },
+    {
+      "uid": 2000076401,
+      "birth": 20000515,
+      "ca": 98,
+      "pa": 118,
+      "new_ca": 98,
+      "new_pa": 121
+    },
+    {
+      "uid": 2000082085,
+      "birth": 20001105,
+      "ca": 91,
+      "pa": 103,
+      "new_ca": 91,
+      "new_pa": 106
+    },
+    {
+      "uid": 2000082098,
+      "birth": 20040425,
+      "ca": 149,
+      "pa": 157,
+      "new_ca": 149,
+      "new_pa": 160
+    },
+    {
+      "uid": 2000082259,
+      "birth": 20011213,
+      "ca": 109,
+      "pa": 124,
+      "new_ca": 109,
+      "new_pa": 127
+    },
+    {
+      "uid": 2000103295,
+      "birth": 19990929,
+      "ca": 85,
+      "pa": 105,
+      "new_ca": 85,
+      "new_pa": 104
+    },
+    {
+      "uid": 2000105114,
+      "birth": 20020508,
+      "ca": 101,
+      "pa": 118,
+      "new_ca": 101,
+      "new_pa": 119
+    },
+    {
+      "uid": 2000112744,
+      "birth": 20060627,
+      "ca": 98,
+      "pa": 125,
+      "new_ca": 98,
+      "new_pa": 129
+    },
+    {
+      "uid": 2000115294,
+      "birth": 20020410,
+      "ca": 91,
+      "pa": 115,
+      "new_ca": 91,
+      "new_pa": 117
+    },
+    {
+      "uid": 2000125403,
+      "birth": 19970203,
+      "ca": 74,
+      "pa": 82,
+      "new_ca": 74,
+      "new_pa": 80
+    },
+    {
+      "uid": 2000125688,
+      "birth": 20030120,
+      "ca": 91,
+      "pa": 109,
+      "new_ca": 91,
+      "new_pa": 112
+    },
+    {
+      "uid": 2000126441,
+      "birth": 20030217,
+      "ca": 94,
+      "pa": 125,
+      "new_ca": 94,
+      "new_pa": 128
+    },
+    {
+      "uid": 2000130568,
+      "birth": 20050603,
+      "ca": 119,
+      "pa": 140,
+      "new_ca": 119,
+      "new_pa": 143
+    },
+    {
+      "uid": 2000131404,
+      "birth": 20020420,
+      "ca": 116,
+      "pa": 140,
+      "new_ca": 116,
+      "new_pa": 139
+    },
+    {
+      "uid": 2000138835,
+      "birth": 20050504,
+      "ca": 170,
+      "pa": 170,
+      "new_ca": 170,
+      "new_pa": 173
+    },
+    {
+      "uid": 2000161759,
+      "birth": 20030821,
+      "ca": 131,
+      "pa": 144,
+      "new_ca": 131,
+      "new_pa": 147
+    },
+    {
+      "uid": 2000168143,
+      "birth": 20001010,
+      "ca": 121,
+      "pa": 130,
+      "new_ca": 121,
+      "new_pa": 133
+    },
+    {
+      "uid": 2000182742,
+      "birth": 20040316,
+      "ca": 83,
+      "pa": 110,
+      "new_ca": 83,
+      "new_pa": 113
+    },
+    {
+      "uid": 2000184837,
+      "birth": 20040807,
+      "ca": 142,
+      "pa": 146,
+      "new_ca": 142,
+      "new_pa": 150
+    },
+    {
+      "uid": 2000205352,
+      "birth": 20040727,
+      "ca": 111,
+      "pa": 130,
+      "new_ca": 111,
+      "new_pa": 129
+    },
+    {
+      "uid": 2000211227,
+      "birth": 20030114,
+      "ca": 85,
+      "pa": 104,
+      "new_ca": 85,
+      "new_pa": 107
+    },
+    {
+      "uid": 2000211978,
+      "birth": 20040320,
+      "ca": 91,
+      "pa": 104,
+      "new_ca": 91,
+      "new_pa": 106
+    },
+    {
+      "uid": 2000213900,
+      "birth": 20060305,
+      "ca": 86,
+      "pa": 104,
+      "new_ca": 86,
+      "new_pa": 107
+    },
+    {
+      "uid": 2000214604,
+      "birth": 20040111,
+      "ca": 114,
+      "pa": 135,
+      "new_ca": 114,
+      "new_pa": 138
+    },
+    {
+      "uid": 2000218410,
+      "birth": 20030708,
+      "ca": 99,
+      "pa": 119,
+      "new_ca": 99,
+      "new_pa": 121
+    },
+    {
+      "uid": 2000219705,
+      "birth": 20051007,
+      "ca": 133,
+      "pa": 150,
+      "new_ca": 133,
+      "new_pa": 149
+    },
+    {
+      "uid": 2000221078,
+      "birth": 20051202,
+      "ca": 100,
+      "pa": 100,
+      "new_ca": 100,
+      "new_pa": 103
+    },
+    {
+      "uid": 2000221749,
+      "birth": 20040914,
+      "ca": 96,
+      "pa": 121,
+      "new_ca": 96,
+      "new_pa": 124
+    },
+    {
+      "uid": 2000227983,
+      "birth": 20051111,
+      "ca": 104,
+      "pa": 135,
+      "new_ca": 104,
+      "new_pa": 137
+    },
+    {
+      "uid": 2000255862,
+      "birth": 20030103,
+      "ca": 79,
+      "pa": 95,
+      "new_ca": 79,
+      "new_pa": 98
+    },
+    {
+      "uid": 2000264074,
+      "birth": 20040430,
+      "ca": 126,
+      "pa": 140,
+      "new_ca": 126,
+      "new_pa": 142
+    },
+    {
+      "uid": 2000266200,
+      "birth": 20041020,
+      "ca": 99,
+      "pa": 119,
+      "new_ca": 99,
+      "new_pa": 122
+    },
+    {
+      "uid": 2000272843,
+      "birth": 20030804,
+      "ca": 87,
+      "pa": 110,
+      "new_ca": 87,
+      "new_pa": 113
+    },
+    {
+      "uid": 2000273419,
+      "birth": 20020807,
+      "ca": 90,
+      "pa": 105,
+      "new_ca": 90,
+      "new_pa": 108
+    },
+    {
+      "uid": 2000283330,
+      "birth": 20040512,
+      "ca": 143,
+      "pa": 143,
+      "new_ca": 143,
+      "new_pa": 144
+    },
+    {
+      "uid": 2000283652,
+      "birth": 20020811,
+      "ca": 128,
+      "pa": 135,
+      "new_ca": 128,
+      "new_pa": 138
+    },
+    {
+      "uid": 2000283704,
+      "birth": 20061016,
+      "ca": 155,
+      "pa": 164,
+      "new_ca": 155,
+      "new_pa": 168
+    },
+    {
+      "uid": 2000288426,
+      "birth": 20041226,
+      "ca": 148,
+      "pa": 159,
+      "new_ca": 148,
+      "new_pa": 162
+    },
+    {
+      "uid": 2000291390,
+      "birth": 20071012,
+      "ca": 91,
+      "pa": 113,
+      "new_ca": 91,
+      "new_pa": 112
+    },
+    {
+      "uid": 2000291539,
+      "birth": 20071108,
+      "ca": 90,
+      "pa": 132,
+      "new_ca": 90,
+      "new_pa": 133
+    },
+    {
+      "uid": 2000294079,
+      "birth": 20050722,
+      "ca": 107,
+      "pa": 130,
+      "new_ca": 107,
+      "new_pa": 134
+    },
+    {
+      "uid": 2000294396,
+      "birth": 20030914,
+      "ca": 122,
+      "pa": 130,
+      "new_ca": 122,
+      "new_pa": 133
+    },
+    {
+      "uid": 2000295462,
+      "birth": 20050911,
+      "ca": 114,
+      "pa": 135,
+      "new_ca": 114,
+      "new_pa": 136
+    },
+    {
+      "uid": 2000297380,
+      "birth": 20040711,
+      "ca": 79,
+      "pa": 98,
+      "new_ca": 79,
+      "new_pa": 99
+    },
+    {
+      "uid": 2000297428,
+      "birth": 20060209,
+      "ca": 124,
+      "pa": 141,
+      "new_ca": 124,
+      "new_pa": 144
+    },
+    {
+      "uid": 2000300668,
+      "birth": 20051028,
+      "ca": 129,
+      "pa": 139,
+      "new_ca": 129,
+      "new_pa": 142
+    },
+    {
+      "uid": 2000303227,
+      "birth": 19951010,
+      "ca": 81,
+      "pa": 110,
+      "new_ca": 81,
+      "new_pa": 113
+    },
+    {
+      "uid": 2000309584,
+      "birth": 20050618,
+      "ca": 102,
+      "pa": 118,
+      "new_ca": 102,
+      "new_pa": 121
+    },
+    {
+      "uid": 2000310436,
+      "birth": 20040920,
+      "ca": 88,
+      "pa": 110,
+      "new_ca": 88,
+      "new_pa": 109
+    },
+    {
+      "uid": 2000310437,
+      "birth": 20050807,
+      "ca": 90,
+      "pa": 128,
+      "new_ca": 90,
+      "new_pa": 131
+    },
+    {
+      "uid": 2000310928,
+      "birth": 20070803,
+      "ca": 108,
+      "pa": 142,
+      "new_ca": 108,
+      "new_pa": 145
+    },
+    {
+      "uid": 2000325316,
+      "birth": 20060327,
+      "ca": 108,
+      "pa": 140,
+      "new_ca": 108,
+      "new_pa": 143
+    },
+    {
+      "uid": 2000333106,
+      "birth": 19990822,
+      "ca": 90,
+      "pa": 93,
+      "new_ca": 90,
+      "new_pa": 96
+    },
+    {
+      "uid": 2000335346,
+      "birth": 20050825,
+      "ca": 95,
+      "pa": 112,
+      "new_ca": 95,
+      "new_pa": 111
+    },
+    {
+      "uid": 2000347484,
+      "birth": 20070320,
+      "ca": 84,
+      "pa": 100,
+      "new_ca": 84,
+      "new_pa": 103
+    },
+    {
+      "uid": 2000359694,
+      "birth": 20060228,
+      "ca": 100,
+      "pa": 118,
+      "new_ca": 100,
+      "new_pa": 122
+    },
+    {
+      "uid": 2000371301,
+      "birth": 20061210,
+      "ca": 70,
+      "pa": 90,
+      "new_ca": 70,
+      "new_pa": 89
+    },
+    {
+      "uid": 2000371574,
+      "birth": 20040624,
+      "ca": 88,
+      "pa": 105,
+      "new_ca": 88,
+      "new_pa": 104
+    },
+    {
+      "uid": 2000372206,
+      "birth": 20050105,
+      "ca": 75,
+      "pa": 91,
+      "new_ca": 75,
+      "new_pa": 90
+    },
+    {
+      "uid": 2000372207,
+      "birth": 20061203,
+      "ca": 81,
+      "pa": 109,
+      "new_ca": 81,
+      "new_pa": 107
+    },
+    {
+      "uid": 2000380189,
+      "birth": 20080215,
+      "ca": 79,
+      "pa": 107,
+      "new_ca": 79,
+      "new_pa": 106
+    },
+    {
+      "uid": 2000395283,
+      "birth": 20070310,
+      "ca": 111,
+      "pa": 115,
+      "new_ca": 111,
+      "new_pa": 114
+    },
+    {
+      "uid": 2000395725,
+      "birth": 20060416,
+      "ca": 90,
+      "pa": 114,
+      "new_ca": 90,
+      "new_pa": 117
+    },
+    {
+      "uid": 2000402904,
+      "birth": 20060726,
+      "ca": 130,
+      "pa": 153,
+      "new_ca": 130,
+      "new_pa": 156
+    },
+    {
+      "uid": 2000405956,
+      "birth": 20070226,
+      "ca": 106,
+      "pa": 143,
+      "new_ca": 106,
+      "new_pa": 147
+    },
+    {
+      "uid": 2000411098,
+      "birth": 20080403,
+      "ca": 95,
+      "pa": 115,
+      "new_ca": 95,
+      "new_pa": 118
+    },
+    {
+      "uid": 2000412892,
+      "birth": 20080506,
+      "ca": 133,
+      "pa": 147,
+      "new_ca": 133,
+      "new_pa": 145
+    },
+    {
+      "uid": 2000416598,
+      "birth": 20080624,
+      "ca": 139,
+      "pa": 169,
+      "new_ca": 139,
+      "new_pa": 172
+    },
+    {
+      "uid": 2000423326,
+      "birth": 20050505,
+      "ca": 96,
+      "pa": 109,
+      "new_ca": 96,
+      "new_pa": 108
+    },
+    {
+      "uid": 2000424587,
+      "birth": 20060813,
+      "ca": 86,
+      "pa": 121,
+      "new_ca": 86,
+      "new_pa": 120
+    },
+    {
+      "uid": 2000429289,
+      "birth": 20000102,
+      "ca": 92,
+      "pa": 94,
+      "new_ca": 92,
+      "new_pa": 97
+    },
+    {
+      "uid": 2000437007,
+      "birth": 20040308,
+      "ca": 79,
+      "pa": 90,
+      "new_ca": 79,
+      "new_pa": 93
+    },
+    {
+      "uid": 2000438016,
+      "birth": 20050405,
+      "ca": 83,
+      "pa": 87,
+      "new_ca": 83,
+      "new_pa": 90
+    },
+    {
+      "uid": 2000461498,
+      "birth": 20061103,
+      "ca": 92,
+      "pa": 109,
+      "new_ca": 92,
+      "new_pa": 112
+    },
+    {
+      "uid": 2000464689,
+      "birth": 20080204,
+      "ca": 89,
+      "pa": 118,
+      "new_ca": 89,
+      "new_pa": 121
+    },
+    {
+      "uid": 2000467103,
+      "birth": 20070310,
+      "ca": 74,
+      "pa": 90,
+      "new_ca": 74,
+      "new_pa": 89
+    },
+    {
+      "uid": 2000471620,
+      "birth": 20060909,
+      "ca": 90,
+      "pa": 98,
+      "new_ca": 90,
+      "new_pa": 101
+    },
+    {
+      "uid": 2000476261,
+      "birth": 20090227,
+      "ca": 131,
+      "pa": 141,
+      "new_ca": 131,
+      "new_pa": 144
+    },
+    {
+      "uid": 2000476859,
+      "birth": 20050626,
+      "ca": 83,
+      "pa": 95,
+      "new_ca": 83,
+      "new_pa": 98
+    },
+    {
+      "uid": 2000478082,
+      "birth": 20080305,
+      "ca": 88,
+      "pa": 100,
+      "new_ca": 88,
+      "new_pa": 103
+    },
+    {
+      "uid": 2000485930,
+      "birth": 20020713,
+      "ca": 82,
+      "pa": 97,
+      "new_ca": 82,
+      "new_pa": 100
+    },
+    {
+      "uid": 2000485932,
+      "birth": 20030509,
+      "ca": 80,
+      "pa": 95,
+      "new_ca": 80,
+      "new_pa": 98
+    },
+    {
+      "uid": 2000496741,
+      "birth": 20080215,
+      "ca": 90,
+      "pa": 105,
+      "new_ca": 90,
+      "new_pa": 106
+    },
+    {
+      "uid": 2000497021,
+      "birth": 20070526,
+      "ca": 108,
+      "pa": 129,
+      "new_ca": 108,
+      "new_pa": 132
+    },
+    {
+      "uid": 2000512426,
+      "birth": 20061124,
+      "ca": 76,
+      "pa": 90,
+      "new_ca": 76,
+      "new_pa": 89
+    },
+    {
+      "uid": 2000512665,
+      "birth": 20050621,
+      "ca": 83,
+      "pa": 111,
+      "new_ca": 83,
+      "new_pa": 114
+    },
+    {
+      "uid": 2000525831,
+      "birth": 20050112,
+      "ca": 93,
+      "pa": 120,
+      "new_ca": 93,
+      "new_pa": 123
+    },
+    {
+      "uid": 2000529246,
+      "birth": 20090302,
+      "ca": 116,
+      "pa": 137,
+      "new_ca": 116,
+      "new_pa": 141
+    },
+    {
+      "uid": 2000550636,
+      "birth": 20040418,
+      "ca": 90,
+      "pa": 106,
+      "new_ca": 90,
+      "new_pa": 109
+    },
+    {
+      "uid": 2000560354,
+      "birth": 20031125,
+      "ca": 88,
+      "pa": 100,
+      "new_ca": 88,
+      "new_pa": 104
+    },
+    {
+      "uid": 2000574528,
+      "birth": 20050320,
+      "ca": 97,
+      "pa": 115,
+      "new_ca": 97,
+      "new_pa": 116
+    }
+  ],
+  "held_archive": [
+    12093893,
+    14247304,
+    19380090,
+    26038808,
+    28127164,
+    48037362,
+    53170352,
+    73201428,
+    91124147,
+    91175719,
+    91178611,
+    91184491,
+    91208079,
+    92065838,
+    2000016527,
+    2000028585,
+    2000036575,
+    2000058381,
+    2000130977,
+    2000131124,
+    2000146948,
+    2000193961,
+    2000199186,
+    2000297063
+  ],
+  "target_count": 184,
+  "up": 144,
+  "down": 40,
+  "copy": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_LOTE_20261201_153011_147004\\WDP_ORIGEN_0976.fm",
+  "result_path": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_LOTE_20261201_153011_147004\\WDP_RESULTADO_0976_20261201_153011_147004.fm",
+  "preflight": {
+    "native_save_identity_verified": false,
+    "permanent_write_authorized": false,
+    "plan_sha": "4fd483eacb823b2edb4fe0ec91afb8c4b61b600cd89eb405675eb9afa220e451",
+    "players": 64327,
+    "season_closure_verified": false,
+    "status": "PREFLIGHT_MATCH",
+    "targets": 184,
+    "writes": 0
+  },
+  "native_exit": 0,
+  "native_output": "DISPOSABLE PA TRIAL HELD: 184 fields; full population verified\n\n",
+  "native": [
+    {
+      "native_save_identity_verified": false,
+      "permanent_write_authorized": false,
+      "plan_sha": "4fd483eacb823b2edb4fe0ec91afb8c4b61b600cd89eb405675eb9afa220e451",
+      "players": 64327,
+      "season_closure_verified": false,
+      "status": "PREFLIGHT_MATCH",
+      "targets": 184,
+      "writes": 0
+    },
+    {
+      "status": "PERSISTENCE_TRIAL_STARTED",
+      "warning": "Only disposable copy; no continue. Reload original without saving on error."
+    },
+    {
+      "field": "pa",
+      "new": 121,
+      "old": 123,
+      "status": "INTENT",
+      "uid": 222138
+    },
+    {
+      "field": "pa",
+      "new": 165,
+      "old": 161,
+      "status": "INTENT",
+      "uid": 14222108
+    },
+    {
+      "field": "pa",
+      "new": 179,
+      "old": 175,
+      "status": "INTENT",
+      "uid": 16202373
+    },
+    {
+      "field": "pa",
+      "new": 163,
+      "old": 160,
+      "status": "INTENT",
+      "uid": 16279486
+    },
+    {
+      "field": "pa",
+      "new": 134,
+      "old": 131,
+      "status": "INTENT",
+      "uid": 18115788
+    },
+    {
+      "field": "pa",
+      "new": 157,
+      "old": 155,
+      "status": "INTENT",
+      "uid": 19404391
+    },
+    {
+      "field": "pa",
+      "new": 159,
+      "old": 155,
+      "status": "INTENT",
+      "uid": 20048604
+    },
+    {
+      "field": "pa",
+      "new": 127,
+      "old": 128,
+      "status": "INTENT",
+      "uid": 24050201
+    },
+    {
+      "field": "pa",
+      "new": 132,
+      "old": 127,
+      "status": "INTENT",
+      "uid": 27139575
+    },
+    {
+      "field": "pa",
+      "new": 169,
+      "old": 163,
+      "status": "INTENT",
+      "uid": 27160181
+    },
+    {
+      "field": "pa",
+      "new": 142,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 28087685
+    },
+    {
+      "field": "pa",
+      "new": 137,
+      "old": 138,
+      "status": "INTENT",
+      "uid": 28109939
+    },
+    {
+      "field": "pa",
+      "new": 145,
+      "old": 141,
+      "status": "INTENT",
+      "uid": 28115798
+    },
+    {
+      "field": "pa",
+      "new": 149,
+      "old": 146,
+      "status": "INTENT",
+      "uid": 28121568
+    },
+    {
+      "field": "pa",
+      "new": 168,
+      "old": 169,
+      "status": "INTENT",
+      "uid": 28124573
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 134,
+      "status": "INTENT",
+      "uid": 29156100
+    },
+    {
+      "field": "pa",
+      "new": 128,
+      "old": 125,
+      "status": "INTENT",
+      "uid": 29188479
+    },
+    {
+      "field": "pa",
+      "new": 144,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 29218322
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 29221552
+    },
+    {
+      "field": "pa",
+      "new": 134,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 37060951
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 37071196
+    },
+    {
+      "field": "pa",
+      "new": 142,
+      "old": 139,
+      "status": "INTENT",
+      "uid": 37072824
+    },
+    {
+      "field": "pa",
+      "new": 135,
+      "old": 139,
+      "status": "INTENT",
+      "uid": 37073855
+    },
+    {
+      "field": "pa",
+      "new": 111,
+      "old": 112,
+      "status": "INTENT",
+      "uid": 37088058
+    },
+    {
+      "field": "pa",
+      "new": 132,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 39046159
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 144,
+      "status": "INTENT",
+      "uid": 43124221
+    },
+    {
+      "field": "pa",
+      "new": 129,
+      "old": 131,
+      "status": "INTENT",
+      "uid": 43143486
+    },
+    {
+      "field": "pa",
+      "new": 150,
+      "old": 152,
+      "status": "INTENT",
+      "uid": 43270517
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 141,
+      "status": "INTENT",
+      "uid": 43500011
+    },
+    {
+      "field": "pa",
+      "new": 147,
+      "old": 144,
+      "status": "INTENT",
+      "uid": 43500463
+    },
+    {
+      "field": "pa",
+      "new": 161,
+      "old": 160,
+      "status": "INTENT",
+      "uid": 45111891
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 48036558
+    },
+    {
+      "field": "pa",
+      "new": 151,
+      "old": 148,
+      "status": "INTENT",
+      "uid": 48036643
+    },
+    {
+      "field": "pa",
+      "new": 163,
+      "old": 161,
+      "status": "INTENT",
+      "uid": 48042658
+    },
+    {
+      "field": "pa",
+      "new": 163,
+      "old": 160,
+      "status": "INTENT",
+      "uid": 49038952
+    },
+    {
+      "field": "pa",
+      "new": 187,
+      "old": 184,
+      "status": "INTENT",
+      "uid": 49039004
+    },
+    {
+      "field": "pa",
+      "new": 131,
+      "old": 132,
+      "status": "INTENT",
+      "uid": 49048899
+    },
+    {
+      "field": "pa",
+      "new": 127,
+      "old": 128,
+      "status": "INTENT",
+      "uid": 52097840
+    },
+    {
+      "field": "pa",
+      "new": 129,
+      "old": 126,
+      "status": "INTENT",
+      "uid": 55079126
+    },
+    {
+      "field": "pa",
+      "new": 149,
+      "old": 146,
+      "status": "INTENT",
+      "uid": 61078132
+    },
+    {
+      "field": "pa",
+      "new": 158,
+      "old": 155,
+      "status": "INTENT",
+      "uid": 62220026
+    },
+    {
+      "field": "pa",
+      "new": 152,
+      "old": 149,
+      "status": "INTENT",
+      "uid": 62248930
+    },
+    {
+      "field": "pa",
+      "new": 144,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 63038267
+    },
+    {
+      "field": "pa",
+      "new": 100,
+      "old": 97,
+      "status": "INTENT",
+      "uid": 67200623
+    },
+    {
+      "field": "pa",
+      "new": 103,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 67200924
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 145,
+      "status": "INTENT",
+      "uid": 67200930
+    },
+    {
+      "field": "pa",
+      "new": 106,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 67216734
+    },
+    {
+      "field": "pa",
+      "new": 108,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 67216759
+    },
+    {
+      "field": "pa",
+      "new": 107,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 67233387
+    },
+    {
+      "field": "pa",
+      "new": 126,
+      "old": 127,
+      "status": "INTENT",
+      "uid": 67245416
+    },
+    {
+      "field": "pa",
+      "new": 154,
+      "old": 151,
+      "status": "INTENT",
+      "uid": 67245418
+    },
+    {
+      "field": "pa",
+      "new": 124,
+      "old": 121,
+      "status": "INTENT",
+      "uid": 67257952
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 67260211
+    },
+    {
+      "field": "pa",
+      "new": 142,
+      "old": 139,
+      "status": "INTENT",
+      "uid": 67269203
+    },
+    {
+      "field": "pa",
+      "new": 111,
+      "old": 112,
+      "status": "INTENT",
+      "uid": 67269207
+    },
+    {
+      "field": "pa",
+      "new": 140,
+      "old": 137,
+      "status": "INTENT",
+      "uid": 67269465
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 67272544
+    },
+    {
+      "field": "pa",
+      "new": 126,
+      "old": 123,
+      "status": "INTENT",
+      "uid": 67277309
+    },
+    {
+      "field": "pa",
+      "new": 101,
+      "old": 102,
+      "status": "INTENT",
+      "uid": 67277946
+    },
+    {
+      "field": "pa",
+      "new": 150,
+      "old": 147,
+      "status": "INTENT",
+      "uid": 67293621
+    },
+    {
+      "field": "pa",
+      "new": 146,
+      "old": 143,
+      "status": "INTENT",
+      "uid": 67295021
+    },
+    {
+      "field": "pa",
+      "new": 126,
+      "old": 122,
+      "status": "INTENT",
+      "uid": 67296144
+    },
+    {
+      "field": "pa",
+      "new": 154,
+      "old": 150,
+      "status": "INTENT",
+      "uid": 71099066
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 73201859
+    },
+    {
+      "field": "pa",
+      "new": 157,
+      "old": 155,
+      "status": "INTENT",
+      "uid": 83105845
+    },
+    {
+      "field": "pa",
+      "new": 140,
+      "old": 138,
+      "status": "INTENT",
+      "uid": 83228783
+    },
+    {
+      "field": "pa",
+      "new": 112,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 83261123
+    },
+    {
+      "field": "pa",
+      "new": 131,
+      "old": 128,
+      "status": "INTENT",
+      "uid": 85140284
+    },
+    {
+      "field": "pa",
+      "new": 156,
+      "old": 153,
+      "status": "INTENT",
+      "uid": 89065344
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 91132290
+    },
+    {
+      "field": "pa",
+      "new": 165,
+      "old": 162,
+      "status": "INTENT",
+      "uid": 91184426
+    },
+    {
+      "field": "pa",
+      "new": 125,
+      "old": 124,
+      "status": "INTENT",
+      "uid": 91206026
+    },
+    {
+      "field": "pa",
+      "new": 141,
+      "old": 138,
+      "status": "INTENT",
+      "uid": 93084711
+    },
+    {
+      "field": "pa",
+      "new": 140,
+      "old": 137,
+      "status": "INTENT",
+      "uid": 93144119
+    },
+    {
+      "field": "pa",
+      "new": 135,
+      "old": 132,
+      "status": "INTENT",
+      "uid": 95081596
+    },
+    {
+      "field": "pa",
+      "new": 141,
+      "old": 139,
+      "status": "INTENT",
+      "uid": 292380030
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000006159
+    },
+    {
+      "field": "pa",
+      "new": 140,
+      "old": 137,
+      "status": "INTENT",
+      "uid": 2000009606
+    },
+    {
+      "field": "pa",
+      "new": 154,
+      "old": 150,
+      "status": "INTENT",
+      "uid": 2000013132
+    },
+    {
+      "field": "pa",
+      "new": 161,
+      "old": 159,
+      "status": "INTENT",
+      "uid": 2000024341
+    },
+    {
+      "field": "pa",
+      "new": 118,
+      "old": 115,
+      "status": "INTENT",
+      "uid": 2000024616
+    },
+    {
+      "field": "pa",
+      "new": 104,
+      "old": 101,
+      "status": "INTENT",
+      "uid": 2000049416
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000049419
+    },
+    {
+      "field": "pa",
+      "new": 120,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000051372
+    },
+    {
+      "field": "pa",
+      "new": 113,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 2000053060
+    },
+    {
+      "field": "pa",
+      "new": 103,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 2000053187
+    },
+    {
+      "field": "pa",
+      "new": 161,
+      "old": 158,
+      "status": "INTENT",
+      "uid": 2000054498
+    },
+    {
+      "field": "pa",
+      "new": 92,
+      "old": 93,
+      "status": "INTENT",
+      "uid": 2000054549
+    },
+    {
+      "field": "pa",
+      "new": 148,
+      "old": 145,
+      "status": "INTENT",
+      "uid": 2000058330
+    },
+    {
+      "field": "pa",
+      "new": 158,
+      "old": 155,
+      "status": "INTENT",
+      "uid": 2000062512
+    },
+    {
+      "field": "pa",
+      "new": 131,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000062901
+    },
+    {
+      "field": "pa",
+      "new": 128,
+      "old": 125,
+      "status": "INTENT",
+      "uid": 2000063180
+    },
+    {
+      "field": "pa",
+      "new": 108,
+      "old": 107,
+      "status": "INTENT",
+      "uid": 2000065659
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000076169
+    },
+    {
+      "field": "pa",
+      "new": 121,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000076401
+    },
+    {
+      "field": "pa",
+      "new": 106,
+      "old": 103,
+      "status": "INTENT",
+      "uid": 2000082085
+    },
+    {
+      "field": "pa",
+      "new": 160,
+      "old": 157,
+      "status": "INTENT",
+      "uid": 2000082098
+    },
+    {
+      "field": "pa",
+      "new": 127,
+      "old": 124,
+      "status": "INTENT",
+      "uid": 2000082259
+    },
+    {
+      "field": "pa",
+      "new": 104,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 2000103295
+    },
+    {
+      "field": "pa",
+      "new": 119,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000105114
+    },
+    {
+      "field": "pa",
+      "new": 129,
+      "old": 125,
+      "status": "INTENT",
+      "uid": 2000112744
+    },
+    {
+      "field": "pa",
+      "new": 117,
+      "old": 115,
+      "status": "INTENT",
+      "uid": 2000115294
+    },
+    {
+      "field": "pa",
+      "new": 80,
+      "old": 82,
+      "status": "INTENT",
+      "uid": 2000125403
+    },
+    {
+      "field": "pa",
+      "new": 112,
+      "old": 109,
+      "status": "INTENT",
+      "uid": 2000125688
+    },
+    {
+      "field": "pa",
+      "new": 128,
+      "old": 125,
+      "status": "INTENT",
+      "uid": 2000126441
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 2000130568
+    },
+    {
+      "field": "pa",
+      "new": 139,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 2000131404
+    },
+    {
+      "field": "pa",
+      "new": 173,
+      "old": 170,
+      "status": "INTENT",
+      "uid": 2000138835
+    },
+    {
+      "field": "pa",
+      "new": 147,
+      "old": 144,
+      "status": "INTENT",
+      "uid": 2000161759
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000168143
+    },
+    {
+      "field": "pa",
+      "new": 113,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 2000182742
+    },
+    {
+      "field": "pa",
+      "new": 150,
+      "old": 146,
+      "status": "INTENT",
+      "uid": 2000184837
+    },
+    {
+      "field": "pa",
+      "new": 129,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000205352
+    },
+    {
+      "field": "pa",
+      "new": 107,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 2000211227
+    },
+    {
+      "field": "pa",
+      "new": 106,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 2000211978
+    },
+    {
+      "field": "pa",
+      "new": 107,
+      "old": 104,
+      "status": "INTENT",
+      "uid": 2000213900
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000214604
+    },
+    {
+      "field": "pa",
+      "new": 121,
+      "old": 119,
+      "status": "INTENT",
+      "uid": 2000218410
+    },
+    {
+      "field": "pa",
+      "new": 149,
+      "old": 150,
+      "status": "INTENT",
+      "uid": 2000219705
+    },
+    {
+      "field": "pa",
+      "new": 103,
+      "old": 100,
+      "status": "INTENT",
+      "uid": 2000221078
+    },
+    {
+      "field": "pa",
+      "new": 124,
+      "old": 121,
+      "status": "INTENT",
+      "uid": 2000221749
+    },
+    {
+      "field": "pa",
+      "new": 137,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000227983
+    },
+    {
+      "field": "pa",
+      "new": 98,
+      "old": 95,
+      "status": "INTENT",
+      "uid": 2000255862
+    },
+    {
+      "field": "pa",
+      "new": 142,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 2000264074
+    },
+    {
+      "field": "pa",
+      "new": 122,
+      "old": 119,
+      "status": "INTENT",
+      "uid": 2000266200
+    },
+    {
+      "field": "pa",
+      "new": 113,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 2000272843
+    },
+    {
+      "field": "pa",
+      "new": 108,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 2000273419
+    },
+    {
+      "field": "pa",
+      "new": 144,
+      "old": 143,
+      "status": "INTENT",
+      "uid": 2000283330
+    },
+    {
+      "field": "pa",
+      "new": 138,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000283652
+    },
+    {
+      "field": "pa",
+      "new": 168,
+      "old": 164,
+      "status": "INTENT",
+      "uid": 2000283704
+    },
+    {
+      "field": "pa",
+      "new": 162,
+      "old": 159,
+      "status": "INTENT",
+      "uid": 2000288426
+    },
+    {
+      "field": "pa",
+      "new": 112,
+      "old": 113,
+      "status": "INTENT",
+      "uid": 2000291390
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 132,
+      "status": "INTENT",
+      "uid": 2000291539
+    },
+    {
+      "field": "pa",
+      "new": 134,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000294079
+    },
+    {
+      "field": "pa",
+      "new": 133,
+      "old": 130,
+      "status": "INTENT",
+      "uid": 2000294396
+    },
+    {
+      "field": "pa",
+      "new": 136,
+      "old": 135,
+      "status": "INTENT",
+      "uid": 2000295462
+    },
+    {
+      "field": "pa",
+      "new": 99,
+      "old": 98,
+      "status": "INTENT",
+      "uid": 2000297380
+    },
+    {
+      "field": "pa",
+      "new": 144,
+      "old": 141,
+      "status": "INTENT",
+      "uid": 2000297428
+    },
+    {
+      "field": "pa",
+      "new": 142,
+      "old": 139,
+      "status": "INTENT",
+      "uid": 2000300668
+    },
+    {
+      "field": "pa",
+      "new": 113,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 2000303227
+    },
+    {
+      "field": "pa",
+      "new": 121,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000309584
+    },
+    {
+      "field": "pa",
+      "new": 109,
+      "old": 110,
+      "status": "INTENT",
+      "uid": 2000310436
+    },
+    {
+      "field": "pa",
+      "new": 131,
+      "old": 128,
+      "status": "INTENT",
+      "uid": 2000310437
+    },
+    {
+      "field": "pa",
+      "new": 145,
+      "old": 142,
+      "status": "INTENT",
+      "uid": 2000310928
+    },
+    {
+      "field": "pa",
+      "new": 143,
+      "old": 140,
+      "status": "INTENT",
+      "uid": 2000325316
+    },
+    {
+      "field": "pa",
+      "new": 96,
+      "old": 93,
+      "status": "INTENT",
+      "uid": 2000333106
+    },
+    {
+      "field": "pa",
+      "new": 111,
+      "old": 112,
+      "status": "INTENT",
+      "uid": 2000335346
+    },
+    {
+      "field": "pa",
+      "new": 103,
+      "old": 100,
+      "status": "INTENT",
+      "uid": 2000347484
+    },
+    {
+      "field": "pa",
+      "new": 122,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000359694
+    },
+    {
+      "field": "pa",
+      "new": 89,
+      "old": 90,
+      "status": "INTENT",
+      "uid": 2000371301
+    },
+    {
+      "field": "pa",
+      "new": 104,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 2000371574
+    },
+    {
+      "field": "pa",
+      "new": 90,
+      "old": 91,
+      "status": "INTENT",
+      "uid": 2000372206
+    },
+    {
+      "field": "pa",
+      "new": 107,
+      "old": 109,
+      "status": "INTENT",
+      "uid": 2000372207
+    },
+    {
+      "field": "pa",
+      "new": 106,
+      "old": 107,
+      "status": "INTENT",
+      "uid": 2000380189
+    },
+    {
+      "field": "pa",
+      "new": 114,
+      "old": 115,
+      "status": "INTENT",
+      "uid": 2000395283
+    },
+    {
+      "field": "pa",
+      "new": 117,
+      "old": 114,
+      "status": "INTENT",
+      "uid": 2000395725
+    },
+    {
+      "field": "pa",
+      "new": 156,
+      "old": 153,
+      "status": "INTENT",
+      "uid": 2000402904
+    },
+    {
+      "field": "pa",
+      "new": 147,
+      "old": 143,
+      "status": "INTENT",
+      "uid": 2000405956
+    },
+    {
+      "field": "pa",
+      "new": 118,
+      "old": 115,
+      "status": "INTENT",
+      "uid": 2000411098
+    },
+    {
+      "field": "pa",
+      "new": 145,
+      "old": 147,
+      "status": "INTENT",
+      "uid": 2000412892
+    },
+    {
+      "field": "pa",
+      "new": 172,
+      "old": 169,
+      "status": "INTENT",
+      "uid": 2000416598
+    },
+    {
+      "field": "pa",
+      "new": 108,
+      "old": 109,
+      "status": "INTENT",
+      "uid": 2000423326
+    },
+    {
+      "field": "pa",
+      "new": 120,
+      "old": 121,
+      "status": "INTENT",
+      "uid": 2000424587
+    },
+    {
+      "field": "pa",
+      "new": 97,
+      "old": 94,
+      "status": "INTENT",
+      "uid": 2000429289
+    },
+    {
+      "field": "pa",
+      "new": 93,
+      "old": 90,
+      "status": "INTENT",
+      "uid": 2000437007
+    },
+    {
+      "field": "pa",
+      "new": 90,
+      "old": 87,
+      "status": "INTENT",
+      "uid": 2000438016
+    },
+    {
+      "field": "pa",
+      "new": 112,
+      "old": 109,
+      "status": "INTENT",
+      "uid": 2000461498
+    },
+    {
+      "field": "pa",
+      "new": 121,
+      "old": 118,
+      "status": "INTENT",
+      "uid": 2000464689
+    },
+    {
+      "field": "pa",
+      "new": 89,
+      "old": 90,
+      "status": "INTENT",
+      "uid": 2000467103
+    },
+    {
+      "field": "pa",
+      "new": 101,
+      "old": 98,
+      "status": "INTENT",
+      "uid": 2000471620
+    },
+    {
+      "field": "pa",
+      "new": 144,
+      "old": 141,
+      "status": "INTENT",
+      "uid": 2000476261
+    },
+    {
+      "field": "pa",
+      "new": 98,
+      "old": 95,
+      "status": "INTENT",
+      "uid": 2000476859
+    },
+    {
+      "field": "pa",
+      "new": 103,
+      "old": 100,
+      "status": "INTENT",
+      "uid": 2000478082
+    },
+    {
+      "field": "pa",
+      "new": 100,
+      "old": 97,
+      "status": "INTENT",
+      "uid": 2000485930
+    },
+    {
+      "field": "pa",
+      "new": 98,
+      "old": 95,
+      "status": "INTENT",
+      "uid": 2000485932
+    },
+    {
+      "field": "pa",
+      "new": 106,
+      "old": 105,
+      "status": "INTENT",
+      "uid": 2000496741
+    },
+    {
+      "field": "pa",
+      "new": 132,
+      "old": 129,
+      "status": "INTENT",
+      "uid": 2000497021
+    },
+    {
+      "field": "pa",
+      "new": 89,
+      "old": 90,
+      "status": "INTENT",
+      "uid": 2000512426
+    },
+    {
+      "field": "pa",
+      "new": 114,
+      "old": 111,
+      "status": "INTENT",
+      "uid": 2000512665
+    },
+    {
+      "field": "pa",
+      "new": 123,
+      "old": 120,
+      "status": "INTENT",
+      "uid": 2000525831
+    },
+    {
+      "field": "pa",
+      "new": 141,
+      "old": 137,
+      "status": "INTENT",
+      "uid": 2000529246
+    },
+    {
+      "field": "pa",
+      "new": 109,
+      "old": 106,
+      "status": "INTENT",
+      "uid": 2000550636
+    },
+    {
+      "field": "pa",
+      "new": 104,
+      "old": 100,
+      "status": "INTENT",
+      "uid": 2000560354
+    },
+    {
+      "field": "pa",
+      "new": 116,
+      "old": 115,
+      "status": "INTENT",
+      "uid": 2000574528
+    },
+    {
+      "permanent_write_authorized": false,
+      "players": 64327,
+      "status": "PERSISTENCE_TRIAL_HELD_VERIFIED",
+      "writes": 184
+    }
+  ],
+  "error": "Resultado distinto"
+}

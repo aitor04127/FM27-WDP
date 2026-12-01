@@ -1,0 +1,70 @@
+import copy, unittest
+import test_coordinador_temporada as fixtures
+from identificar_guardado import match_registry, inventory
+from registro import sha_file
+
+class Matching(unittest.TestCase):
+ def setUp(self):
+  self.f=fixtures.TestWorker();self.f.setUp();self.addCleanup(self.f.doCleanups)
+ def header(self,p):return 20270721 if p.name=='old.fm' else 20280621
+ def decoded(self,p):return dict(sha=sha_file(p)[0],date=20280621,build='27.1.1+2511875',rows=[dict(index=1,uid=1,birth=20000101,ca=110,pa=130,name='Test')])
+ def go(self,**kw):return match_registry(self.f.reg,self.f.folder,kw.pop('read',self.f.read),decode_file=kw.pop('decode_file',self.decoded),read_header=kw.pop('read_header',self.header),**kw)
+ def test_match(self):
+  r=self.go();self.assertEqual(r['status'],'REGISTERED_POPULATION_CANDIDATE');self.assertEqual(r['checkpoint'],self.f.bh);self.assertFalse(r['native_save_identity_verified']);self.assertFalse(r['registration_authorized']);self.assertFalse(r['write_authorized'])
+ def test_alias(self):
+  (self.f.folder/'copy.fm').write_bytes(b'new');r=self.go();self.assertEqual(r['status'],'REGISTERED_POPULATION_CANDIDATE');self.assertEqual(len(r['candidates'][0]['aliases']),2)
+ def test_ambiguous(self):
+  (self.f.folder/'different.fm').write_bytes(b'different');self.assertEqual(self.go()['status'],'AMBIGUOUS_SAVED_POPULATION')
+ def test_unknown(self):
+  self.f.b.write_bytes(b'unknown');self.assertEqual(self.go()['status'],'UNREGISTERED_POPULATION_CANDIDATE');self.assertEqual(self.f.reg.execute('select count(*) from checkpoint').fetchone()[0],2)
+ def test_same_day_mismatch(self):
+  (self.f.folder/'different.fm').write_bytes(b'different')
+  def d(p):
+   x=self.decoded(p)
+   if p.name=='different.fm':x['rows'][0]['pa']=131
+   return x
+  self.assertEqual(self.go(decode_file=d)['status'],'REGISTERED_POPULATION_CANDIDATE')
+ def test_missing_identity(self):
+  def d(p):
+   x=self.decoded(p);x['rows'][0]['birth']=None;return x
+  self.assertEqual(self.go(decode_file=d)['status'],'UNRESOLVED_FILES')
+ def test_bad_header(self):
+  def h(p):raise ValueError('unknown header')
+  self.assertEqual(self.go(read_header=h)['status'],'UNRESOLVED_FILES')
+ def test_changed_during_read(self):
+  def d(p):
+   x=self.decoded(p);self.f.a.write_bytes(b'newer');return x
+  self.assertEqual(self.go(decode_file=d)['status'],'STATE_OR_FILES_CHANGED')
+ def test_load_changed(self):
+  def read():
+   x=self.f.read();x['saves_loaded']=self.f.reads;return x
+  self.assertEqual(self.go(read=read)['status'],'STATE_OR_FILES_CHANGED')
+ def test_no_match(self):
+  self.f.snap['players'][0]['potentialAbility']=131;self.assertEqual(self.go()['status'],'NO_SAVED_POPULATION_MATCH')
+ def test_registry_conflict(self):
+  self.f.reg.execute('update checkpoint set population=? where sha=?',('f'*64,self.f.bh));self.f.reg.commit();self.assertEqual(self.go()['status'],'REGISTRY_CONFLICT')
+
+
+class GuardedCoordinator(unittest.TestCase):
+ header=Matching.header
+ decoded=Matching.decoded
+ def setUp(self):
+  Matching.setUp(self)
+  from registro_anual import open_ledger
+  self.ledger=open_ledger(self.f.root/'annual.sqlite3');self.addCleanup(self.ledger.close)
+ def cycle(self,extractor=None):
+  from identificar_guardado import make_guard
+  from puente_temporada import cycle
+  ch=dict(schema=1,pid=1,nonce='a'*32,loads=1,utc=100)
+  return cycle(self.f.reg,self.f.cache,self.ledger,self.f.folder,self.f.w,self.f.read,lambda:ch,lambda p:True,extractor=extractor or self.f.extract,clock=lambda:100,file_guard=make_guard(self.f.reg,self.f.folder,decode_file=self.decoded,read_header=self.header))
+ def reservations(self):return self.ledger.execute('select count(*) from annual_preview').fetchone()[0]
+ def test_valid_gate(self):
+  r=self.cycle();self.assertEqual(r['status'],'PREVIEW_READY');self.assertEqual(self.reservations(),1);self.assertEqual(self.cycle()['status'],'PREVIEW_CACHED');self.assertEqual(self.reservations(),1)
+ def test_block_before_extraction(self):
+  (self.f.folder/'other.fm').write_bytes(b'another');self.assertEqual(self.cycle()['status'],'AMBIGUOUS_SAVED_POPULATION');self.assertEqual(self.f.count,0);self.assertEqual(self.reservations(),0)
+ def test_new_file_during_extraction(self):
+  def e(a,b):
+   (self.f.folder/'other.fm').write_bytes(b'another');return self.f.extract(a,b)
+  self.assertEqual(self.cycle(e)['status'],'FILE_GATE_CHANGED');self.assertEqual(self.reservations(),0)
+
+if __name__=='__main__':unittest.main()

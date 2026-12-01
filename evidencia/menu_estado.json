@@ -1,0 +1,34 @@
+{
+  "status": "AMBIGUOUS_SAVED_POPULATION",
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "ui_authorized": false,
+  "write_authorized": false,
+  "schema": 1,
+  "uncertain": [],
+  "candidates": [
+    {
+      "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "aliases": [
+        "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games\\GIRONA_TEST_2028v086.fm",
+        "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games\\GIRONA_TEST_REVERSIBLE_0940.fm"
+      ],
+      "matched": 63516,
+      "undecoded": 811,
+      "registered": true,
+      "career": "fa9aeba8-7eac-5abc-adb3-7f614495edc7"
+    },
+    {
+      "sha": "860c736c4cfb3f729c2945a357345cecf88221f4dd2ea25b265bd4bf8bf96527",
+      "aliases": [
+        "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games\\GIRONA_WDP_Prueba.fm"
+      ],
+      "matched": 63516,
+      "undecoded": 811,
+      "registered": false,
+      "career": null
+    }
+  ],
+  "distinct_files": 19,
+  "excluded": 17
+}

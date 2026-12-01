@@ -1,0 +1,28 @@
+FM27 WDP 0.9.70 - PREFLIGHT NATIVO DE PA, SOLO LECTURA
+
+No es un escritor permanente. No instala nada, no altera el menu, la DLL,
+la base de datos ni los guardados. Se mantiene la integracion 0.9.69.
+
+1. Con FM27 abierto y GIRONA_TEST_2028v086.fm (21/06/2028) cargado,
+   y la previa 0.9.69 visible en Temporada, descomprime el ZIP en otra carpeta.
+2. Ejecuta COMPROBAR_PA.cmd. Si no encuentra Steam, indica la carpeta de fm.exe.
+   No avances de fecha, no guardes ni cambies de partida durante esta prueba.
+3. Envia preflight_0970_....json aunque el estado sea BLOCKED.
+   No se necesita enviar el manifiesto completo ni capturas.
+
+Recalcula la previa desde los dos guardados exactos registrados, comprueba los
+3.567 candidatos contra el menu y la poblacion nativa fresca, y construye un
+manifiesto PA-only de los objetivos no neutros. Utiliza exclusivamente el probe
+solo lectura con SHA256 fijado por el instalador 0.9.49. Invoca dynamic-potential
+y wdp-preflight, nunca wdp-reversible ni otros comandos de escritura.
+El comando nativo original admite hasta 256 objetivos y reducciones de -5;
+si existe una propuesta de -6 se reporta retenida, sin modificarla. Un segundo
+snapshot verifica que la poblacion no haya cambiado. El JSON contiene el
+resultado y las evidencias por competicion, no una autorizacion.
+
+DIRECT_FIELDS_MATCH_READ_ONLY prueba la lectura directa y estabilidad de la
+poblacion en el intervalo observado. No identifica inequivocamente el archivo
+cargado, ni certifica cierre oficial ni capacidad de escribir/restaurar. Si el
+probe no admite el comando, falla sin sustituir el ejecutable. El archivo JSON
+no se utiliza como token para escribir. No hay simulacion de 20 temporadas.
+Pruebas locales sinteticas; no se ha ejecutado en Windows ni FM27 aqui.

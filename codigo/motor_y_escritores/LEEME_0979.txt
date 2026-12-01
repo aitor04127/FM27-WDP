@@ -1,0 +1,6 @@
+WDP 0.9.79 - Verificar lote 0976 sin escribir.
+Extraer dentro de la carpeta 0971 con todos los parches anteriores.
+Conservar WDP_LOTE_20261201_153011_147004 (manifest.json, native.jsonl y copia inicial) y WDP_PERSISTENCIA_20261201_133126_227805.
+Ejecutar VERIFICAR_LOTE_PA.cmd con FM abierto. Arrastrar el resultado enviado (WDP_ORIGEN_0976_2026120.fm); cualquier nombre es aceptado si el SHA256 coincide exactamente con los bytes ya auditados. No seleccionar WDP_ORIGEN_0976.fm de la carpeta de ensayo ni el guardado original.
+Seguir instrucciones de carga, no guardar ni avanzar. Enviar verificacion_lote_0979_*.json.
+No instala ni compila ni invoca escritor. No autoriza escritura permanente. Prueba especifica Girona, no version definitiva. No se ha ejecutado en Windows en el entorno de desarrollo.

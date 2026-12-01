@@ -1,0 +1,632 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.57 coverage",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "audit": {
+    "population": 64327,
+    "decoded_unique": 63516,
+    "undecoded_or_invalid": 811,
+    "exclusive_statuses": {
+      "valid_sample_calendar_or_other_gate": 13265,
+      "no_valid_league_sample": 14818,
+      "no_active_league_row": 29583,
+      "original_comparative_candidate": 4416,
+      "valid_sample_other_team_or_slot": 392,
+      "valid_sample_multiple_rows_need_attribution": 967,
+      "valid_sample_no_baseline": 75
+    },
+    "overlapping_flags": {
+      "explicit_zero_observed_activity_not_verified": 11143,
+      "positive_other_official_activity_possible": 2368,
+      "valid_row_outside_current_first_team": 788,
+      "multiple_active_league_rows": 1477,
+      "no_baseline_identity": 6269
+    },
+    "potential_recovery_by_fixture_evidence": {
+      "valid_sample_calendar_or_other_gate / multiple_or_no_fixture_candidates": 13020,
+      "valid_sample_other_team_or_slot / unique_observed_fixture_candidate": 46,
+      "valid_sample_calendar_or_other_gate / unique_observed_fixture_candidate": 245,
+      "valid_sample_multiple_rows_need_attribution / multiple_or_no_fixture_candidates": 811,
+      "valid_sample_other_team_or_slot / multiple_or_no_fixture_candidates": 346,
+      "valid_sample_multiple_rows_need_attribution / unique_observed_fixture_candidate": 156,
+      "valid_sample_no_baseline / multiple_or_no_fixture_candidates": 74,
+      "valid_sample_no_baseline / unique_observed_fixture_candidate": 1
+    },
+    "examples": {
+      "valid_sample_calendar_or_other_gate": [
+        {
+          "uid": 12315,
+          "name": "Toni Micevski",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 31577,
+              "slot": 0,
+              "minutes": 1620,
+              "rated": 18,
+              "rating": 7.038888888888889,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 209851,
+          "name": "Dan Sweeney",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 7737,
+              "slot": 0,
+              "minutes": 4073,
+              "rated": 46,
+              "rating": 6.8826086956521735,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 210609,
+          "name": "Raphael Sallinger",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 1280,
+              "slot": 0,
+              "minutes": 3150,
+              "rated": 35,
+              "rating": 6.857142857142857,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 211519,
+          "name": "Maxime Do Couto",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 750,
+              "slot": 0,
+              "minutes": 1350,
+              "rated": 15,
+              "rating": 7.213333333333333,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 215508,
+          "name": "Marcus Dinanga",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 16131,
+              "slot": 0,
+              "minutes": 3221,
+              "rated": 42,
+              "rating": 7.195238095238095,
+              "fixture_candidates": []
+            }
+          ]
+        }
+      ],
+      "valid_sample_other_team_or_slot": [
+        {
+          "uid": 8601160,
+          "name": "Alex McCarthy",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 44638,
+              "slot": 1,
+              "minutes": 1276,
+              "rated": 15,
+              "rating": 6.62,
+              "fixture_candidates": [
+                [
+                  6978,
+                  2027,
+                  20
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "uid": 19030933,
+          "name": "Neto",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 21952,
+              "slot": 1,
+              "minutes": 2970,
+              "rated": 33,
+              "rating": 6.933333333333334,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 28062969,
+          "name": "Devante Cole",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 44646,
+              "slot": 1,
+              "minutes": 1951,
+              "rated": 31,
+              "rating": 6.838709677419355,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 43058979,
+          "name": "Marco Sportiello",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 36988,
+              "slot": 1,
+              "minutes": 1530,
+              "rated": 17,
+              "rating": 7.129411764705883,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 43424882,
+          "name": "Giorgio Cittadini",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 36988,
+              "slot": 1,
+              "minutes": 3295,
+              "rated": 37,
+              "rating": 7.091891891891892,
+              "fixture_candidates": []
+            }
+          ]
+        }
+      ],
+      "valid_sample_multiple_rows_need_attribution": [
+        {
+          "uid": 12093317,
+          "name": "Timothy Ouma",
+          "active_rows": 2,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 3448,
+              "slot": 1,
+              "minutes": 1898,
+              "rated": 21,
+              "rating": 6.580952380952381,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 12095276,
+          "name": "Rachide Ouédraogo",
+          "active_rows": 2,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 35109,
+              "slot": 0,
+              "minutes": 2120,
+              "rated": 25,
+              "rating": 7.024,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 13191520,
+          "name": "Danel Dongmo",
+          "active_rows": 2,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 34224,
+              "slot": 0,
+              "minutes": 1971,
+              "rated": 22,
+              "rating": 6.872727272727273,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 18114977,
+          "name": "Michel-Ange Balikwisha",
+          "active_rows": 2,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 33617,
+              "slot": 1,
+              "minutes": 1710,
+              "rated": 19,
+              "rating": 7.342105263157895,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 28028358,
+          "name": "Nathan Byrne",
+          "active_rows": 2,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 34399,
+              "slot": 0,
+              "minutes": 1440,
+              "rated": 16,
+              "rating": 7.0375,
+              "fixture_candidates": []
+            }
+          ]
+        }
+      ],
+      "valid_sample_no_baseline": [
+        {
+          "uid": 2000391212,
+          "name": "Ditmir Hoxha",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 1017,
+              "slot": 0,
+              "minutes": 1316,
+              "rated": 16,
+              "rating": 6.85625,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 2002114206,
+          "name": "Miguel Medina",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 7332,
+              "slot": 0,
+              "minutes": 2158,
+              "rated": 23,
+              "rating": 6.895652173913043,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 2002114207,
+          "name": "Daniel Astiz",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 5785,
+              "slot": 0,
+              "minutes": 2426,
+              "rated": 27,
+              "rating": 7.059259259259259,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 2002114208,
+          "name": "José Manuel Munuera",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 5785,
+              "slot": 0,
+              "minutes": 2509,
+              "rated": 28,
+              "rating": 7.2,
+              "fixture_candidates": []
+            }
+          ]
+        },
+        {
+          "uid": 2002114209,
+          "name": "Kevin Hernández",
+          "active_rows": 1,
+          "valid_rows": 1,
+          "rows": [
+            {
+              "team": 7332,
+              "slot": 0,
+              "minutes": 2359,
+              "rated": 26,
+              "rating": 7.123076923076923,
+              "fixture_candidates": []
+            }
+          ]
+        }
+      ]
+    },
+    "historical_overlap": {
+      "same_team_competition_year_candidate": 1785,
+      "different_candidate_competition": 635,
+      "no_crossmatched_prior": 1557,
+      "different_team": 102,
+      "unknown_prior_competition": 331,
+      "year_not_consecutive_candidate": 1,
+      "multiple_crossmatched_prior_rows": 5
+    },
+    "trend_summary": {
+      "count": 1785,
+      "up": 650,
+      "down": 554,
+      "stable": 581
+    },
+    "trend_examples": [
+      {
+        "uid": 29232937,
+        "name": "Jude Bellingham",
+        "competition": 51,
+        "previous_rating": 7.04074074074074,
+        "current_rating": 7.5777777777777775,
+        "previous_minutes": 2078,
+        "current_minutes": 2267,
+        "rating_delta": 0.537
+      },
+      {
+        "uid": 2000009606,
+        "name": "Junior Tchamadeu",
+        "competition": 8,
+        "previous_rating": 6.475,
+        "current_rating": 6.9743589743589745,
+        "previous_minutes": 1391,
+        "current_minutes": 3400,
+        "rating_delta": 0.4994
+      },
+      {
+        "uid": 45104608,
+        "name": "Takefusa Kubo",
+        "competition": 51,
+        "previous_rating": 6.896,
+        "current_rating": 7.385714285714286,
+        "previous_minutes": 1947,
+        "current_minutes": 2272,
+        "rating_delta": 0.4897
+      },
+      {
+        "uid": 2000485930,
+        "name": "Álvaro Novials",
+        "competition": 6401,
+        "previous_rating": 6.647826086956521,
+        "current_rating": 7.075862068965518,
+        "previous_minutes": 1519,
+        "current_minutes": 2432,
+        "rating_delta": 0.428
+      },
+      {
+        "uid": 28120042,
+        "name": "Cole Palmer",
+        "competition": 7,
+        "previous_rating": 7.015625,
+        "current_rating": 7.429411764705883,
+        "previous_minutes": 2696,
+        "current_minutes": 2946,
+        "rating_delta": 0.4138
+      },
+      {
+        "uid": 2000283704,
+        "name": "Ryunosuke Sato",
+        "competition": 51,
+        "previous_rating": 6.8,
+        "current_rating": 7.208571428571428,
+        "previous_minutes": 1443,
+        "current_minutes": 2918,
+        "rating_delta": 0.4086
+      },
+      {
+        "uid": 2000283330,
+        "name": "Mateo Chávez",
+        "competition": 20,
+        "previous_rating": 6.655,
+        "current_rating": 7.028,
+        "previous_minutes": 1559,
+        "current_minutes": 2149,
+        "rating_delta": 0.373
+      },
+      {
+        "uid": 2000209436,
+        "name": "Elisa Senß",
+        "competition": 6653,
+        "previous_rating": 7.009090909090909,
+        "current_rating": 7.375862068965517,
+        "previous_minutes": 1776,
+        "current_minutes": 2515,
+        "rating_delta": 0.3668
+      },
+      {
+        "uid": 2000102633,
+        "name": "Erin Cuthbert",
+        "competition": 6443,
+        "previous_rating": 6.86875,
+        "current_rating": 7.225,
+        "previous_minutes": 1140,
+        "current_minutes": 1742,
+        "rating_delta": 0.3562
+      },
+      {
+        "uid": 67296144,
+        "name": "Kensly Vázquez",
+        "competition": 6404,
+        "previous_rating": 6.803448275862069,
+        "current_rating": 7.159259259259259,
+        "previous_minutes": 2547,
+        "current_minutes": 2329,
+        "rating_delta": 0.3558
+      },
+      {
+        "uid": 19304926,
+        "name": "Bernardo Schappo",
+        "competition": 45,
+        "previous_rating": 6.96875,
+        "current_rating": 6.616666666666666,
+        "previous_minutes": 1440,
+        "current_minutes": 1551,
+        "rating_delta": -0.3521
+      },
+      {
+        "uid": 29156396,
+        "name": "Josh Tymon",
+        "competition": 8,
+        "previous_rating": 6.932558139534883,
+        "current_rating": 6.586111111111111,
+        "previous_minutes": 3864,
+        "current_minutes": 1692,
+        "rating_delta": -0.3464
+      },
+      {
+        "uid": 2000237241,
+        "name": "Clare Wheeler",
+        "competition": 6443,
+        "previous_rating": 7.09,
+        "current_rating": 6.747619047619048,
+        "previous_minutes": 1776,
+        "current_minutes": 1634,
+        "rating_delta": -0.3424
+      },
+      {
+        "uid": 67256514,
+        "name": "César Gelabert",
+        "competition": 52,
+        "previous_rating": 7.158064516129032,
+        "current_rating": 6.824324324324325,
+        "previous_minutes": 2606,
+        "current_minutes": 2979,
+        "rating_delta": -0.3337
+      },
+      {
+        "uid": 2000197966,
+        "name": "Javi Llabrés",
+        "competition": 52,
+        "previous_rating": 7.036111111111111,
+        "current_rating": 6.714705882352941,
+        "previous_minutes": 2593,
+        "current_minutes": 2069,
+        "rating_delta": -0.3214
+      },
+      {
+        "uid": 83282870,
+        "name": "Leo Kokubo",
+        "competition": 0,
+        "previous_rating": 6.985294117647059,
+        "current_rating": 6.66875,
+        "previous_minutes": 3033,
+        "current_minutes": 2857,
+        "rating_delta": -0.3165
+      },
+      {
+        "uid": 2000040347,
+        "name": "Pablo Torre",
+        "competition": 52,
+        "previous_rating": 7.128571428571429,
+        "current_rating": 6.816666666666666,
+        "previous_minutes": 3101,
+        "current_minutes": 2673,
+        "rating_delta": -0.3119
+      },
+      {
+        "uid": 28054565,
+        "name": "Jordan Pickford",
+        "competition": 7,
+        "previous_rating": 7.111111111111111,
+        "current_rating": 6.808333333333334,
+        "previous_minutes": 3240,
+        "current_minutes": 3240,
+        "rating_delta": -0.3028
+      },
+      {
+        "uid": 91182849,
+        "name": "Lazar Samardžić",
+        "competition": 22,
+        "previous_rating": 6.873333333333333,
+        "current_rating": 6.573913043478261,
+        "previous_minutes": 1969,
+        "current_minutes": 949,
+        "rating_delta": -0.2994
+      },
+      {
+        "uid": 43390159,
+        "name": "Federico Bonini",
+        "competition": 52,
+        "previous_rating": 7.1567567567567565,
+        "current_rating": 6.858974358974359,
+        "previous_minutes": 3305,
+        "current_minutes": 3324,
+        "rating_delta": -0.2978
+      }
+    ],
+    "prior_history_enabled": false,
+    "write_authorized": false
+  },
+  "archive_warnings": {
+    "UnknownBuildWarning": 2
+  },
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "limitations": [
+    "Potential recovery counts are not evaluated players.",
+    "Fixture candidates are not verified leagues or season closure.",
+    "Historical trends are descriptive only; no prior season start CA or verified historical peer score.",
+    "No automatic merging of transfers or duplicate rows.",
+    "No writes to game or mod."
+  ]
+}

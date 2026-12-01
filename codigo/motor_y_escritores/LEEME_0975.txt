@@ -1,0 +1,4 @@
+WDP 0.9.75: reanudacion SOLO LECTURA de la prueba 0974.
+Extraer en carpeta 0971, conservando subcarpeta WDP_PERSISTENCIA_20261201_133126_227805 y su manifest.json y copia inicial. No recompila ni ejecuta escritor.
+Ejecutar VERIFICAR_PERSISTENCIA.cmd y seleccionar el archivo de resultado exacto enviado a ChatGPT. Se verifica su SHA256, el original, copia inicial, manifiesto, los campos decodificados en disco y dos lecturas completas en memoria tras cargar original y resultado. No guardar ni avanzar. Enviar verificacion_0975_*.json. Al terminar recargar original sin guardar.
+Limitaciones: especifico de este ensayo; requiere los archivos anteriores intactos; no autoriza escrituras permanentes, no prueba cierre de competiciones ni identidad nativa de guardado.

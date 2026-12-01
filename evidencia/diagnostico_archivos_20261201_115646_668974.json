@@ -1,0 +1,1024 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.60 archive and peer audit",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "scope": "male playable only, user declared, exact checkpoint",
+  "competitions": {
+    "0": {
+      "label": "Belgica - Primera Division",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "7": {
+      "label": "Premier League",
+      "expected_teams": 20,
+      "regular_teams": 20,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "8": {
+      "label": "Championship",
+      "expected_teams": 24,
+      "regular_teams": 24,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "11": {
+      "label": "Ligue 1",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "observed_regular_round_robin",
+      "excluded_fixture_teams": [
+        697
+      ],
+      "season_closure_verified": false
+    },
+    "16": {
+      "label": "Bundesliga",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "observed_regular_round_robin",
+      "excluded_fixture_teams": [
+        1802
+      ],
+      "season_closure_verified": false
+    },
+    "20": {
+      "label": "Eredivisie",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [
+        821,
+        834,
+        840,
+        860,
+        863,
+        865
+      ],
+      "season_closure_verified": false
+    },
+    "22": {
+      "label": "Serie A",
+      "expected_teams": 20,
+      "regular_teams": 20,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "45": {
+      "label": "Liga Portugal",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [
+        1199
+      ],
+      "season_closure_verified": false
+    },
+    "51": {
+      "label": "LaLiga",
+      "expected_teams": 20,
+      "regular_teams": 20,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "52": {
+      "label": "LaLiga 2",
+      "expected_teams": 22,
+      "regular_teams": 22,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6026": {
+      "label": "Primera Federacion grupo 1",
+      "expected_teams": 20,
+      "regular_teams": 20,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6027": {
+      "label": "Primera Federacion grupo 2",
+      "expected_teams": 20,
+      "regular_teams": 20,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6400": {
+      "label": "Segunda Federacion grupo 1",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6401": {
+      "label": "Segunda Federacion grupo 2",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6402": {
+      "label": "Segunda Federacion grupo 3",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6403": {
+      "label": "Segunda Federacion grupo 4",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    },
+    "6404": {
+      "label": "Segunda Federacion grupo 5",
+      "expected_teams": 18,
+      "regular_teams": 18,
+      "status": "round_robin_and_table",
+      "excluded_fixture_teams": [],
+      "season_closure_verified": false
+    }
+  },
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive": {
+    "by_competition": {
+      "20": {
+        "roster": 505,
+        "active_league_row": 482,
+        "no_active_league_row": 23,
+        "no_2027_archive_candidate": 23,
+        "other_positive_activity": 6
+      },
+      "51": {
+        "roster": 535,
+        "active_league_row": 508,
+        "no_active_league_row": 27,
+        "other_positive_activity": 13,
+        "no_2027_archive_candidate": 27
+      },
+      "11": {
+        "roster": 491,
+        "no_active_league_row": 491,
+        "no_2027_archive_candidate": 262,
+        "unique_year_and_comp_candidate": 229,
+        "other_positive_activity": 17
+      },
+      "8": {
+        "roster": 722,
+        "active_league_row": 623,
+        "no_active_league_row": 99,
+        "no_2027_archive_candidate": 99,
+        "other_positive_activity": 25,
+        "prior_snapshot_matching_rows": 1
+      },
+      "7": {
+        "roster": 606,
+        "active_league_row": 498,
+        "no_active_league_row": 108,
+        "no_2027_archive_candidate": 108,
+        "other_positive_activity": 40,
+        "prior_snapshot_matching_rows": 2
+      },
+      "6400": {
+        "roster": 389,
+        "active_league_row": 366,
+        "no_active_league_row": 23,
+        "no_2027_archive_candidate": 23,
+        "other_positive_activity": 1
+      },
+      "6404": {
+        "roster": 400,
+        "active_league_row": 375,
+        "no_active_league_row": 25,
+        "no_2027_archive_candidate": 25
+      },
+      "6026": {
+        "roster": 456,
+        "active_league_row": 431,
+        "no_active_league_row": 25,
+        "no_2027_archive_candidate": 25,
+        "other_positive_activity": 1
+      },
+      "22": {
+        "roster": 724,
+        "active_league_row": 556,
+        "no_active_league_row": 168,
+        "other_positive_activity": 34,
+        "no_2027_archive_candidate": 168,
+        "prior_snapshot_matching_rows": 1
+      },
+      "45": {
+        "roster": 479,
+        "active_league_row": 463,
+        "no_active_league_row": 16,
+        "other_positive_activity": 3,
+        "no_2027_archive_candidate": 16
+      },
+      "0": {
+        "roster": 481,
+        "active_league_row": 455,
+        "no_active_league_row": 26,
+        "no_2027_archive_candidate": 26,
+        "other_positive_activity": 8,
+        "prior_snapshot_matching_rows": 1
+      },
+      "16": {
+        "roster": 533,
+        "no_active_league_row": 533,
+        "no_2027_archive_candidate": 299,
+        "unique_year_and_comp_candidate": 234,
+        "other_positive_activity": 23
+      },
+      "6027": {
+        "roster": 491,
+        "active_league_row": 458,
+        "no_active_league_row": 33,
+        "no_2027_archive_candidate": 33,
+        "prior_snapshot_matching_rows": 1,
+        "other_positive_activity": 5
+      },
+      "6403": {
+        "roster": 370,
+        "active_league_row": 349,
+        "no_active_league_row": 21,
+        "prior_snapshot_matching_rows": 5,
+        "no_2027_archive_candidate": 21
+      },
+      "52": {
+        "roster": 558,
+        "active_league_row": 546,
+        "no_active_league_row": 12,
+        "no_2027_archive_candidate": 12,
+        "other_positive_activity": 3
+      },
+      "6401": {
+        "roster": 408,
+        "active_league_row": 343,
+        "no_active_league_row": 65,
+        "no_2027_archive_candidate": 65,
+        "prior_snapshot_matching_rows": 5,
+        "other_positive_activity": 1
+      },
+      "6402": {
+        "roster": 375,
+        "active_league_row": 351,
+        "no_active_league_row": 24,
+        "prior_snapshot_matching_rows": 1,
+        "no_2027_archive_candidate": 24,
+        "other_positive_activity": 1
+      }
+    },
+    "archive_year_comp_rows": {
+      "11": {
+        "2026:11": 176,
+        "2027:11": 229,
+        "2026:12": 21
+      },
+      "16": {
+        "2026:16": 180,
+        "2027:16": 234,
+        "2026:17": 14
+      },
+      "6401": {
+        "2026:65535": 4
+      }
+    },
+    "examples": {
+      "11": [
+        {
+          "uid": 12079011,
+          "name": "Formose Mendy",
+          "team": 1600,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1600,
+              "minutes": 2598,
+              "rated": 29,
+              "goals": 3,
+              "assists": 1,
+              "rating": 6.910344827586207
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 12088460,
+          "name": "Kamory Doumbia",
+          "team": 1649,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1649,
+              "minutes": 2205,
+              "rated": 32,
+              "goals": 12,
+              "assists": 3,
+              "rating": 6.9375
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 12092877,
+          "name": "Pape Demba Diop",
+          "team": 734,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 734,
+              "minutes": 1692,
+              "rated": 25,
+              "goals": 1,
+              "assists": 2,
+              "rating": 6.736
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 12093352,
+          "name": "Oumar Diakité",
+          "team": 694,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 694,
+              "minutes": 2604,
+              "rated": 31,
+              "goals": 11,
+              "assists": 0,
+              "rating": 6.825806451612904
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 12093893,
+          "name": "Pathé Mboup",
+          "team": 1649,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1649,
+              "minutes": 2497,
+              "rated": 30,
+              "goals": 5,
+              "assists": 8,
+              "rating": 7.0633333333333335
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 12094970,
+          "name": "Luck Zogbé",
+          "team": 1649,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1649,
+              "minutes": 2139,
+              "rated": 32,
+              "goals": 1,
+              "assists": 2,
+              "rating": 6.7625
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13167102,
+          "name": "Marshall Munetsi",
+          "team": 729,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 729,
+              "minutes": 2581,
+              "rated": 30,
+              "goals": 9,
+              "assists": 4,
+              "rating": 6.883333333333334
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13198535,
+          "name": "Montassar Talbi",
+          "team": 1600,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1600,
+              "minutes": 2970,
+              "rated": 33,
+              "goals": 0,
+              "assists": 3,
+              "rating": 6.945454545454545
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13199286,
+          "name": "Nayef Aguerd",
+          "team": 728,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 728,
+              "minutes": 2329,
+              "rated": 26,
+              "goals": 3,
+              "assists": 0,
+              "rating": 6.95
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13220325,
+          "name": "Nathaniel Adjei",
+          "team": 1600,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 1600,
+              "minutes": 2305,
+              "rated": 26,
+              "goals": 0,
+              "assists": 0,
+              "rating": 6.707692307692308
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13220365,
+          "name": "Augustine Boakye",
+          "team": 745,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 745,
+              "minutes": 1114,
+              "rated": 18,
+              "goals": 5,
+              "assists": 3,
+              "rating": 6.894444444444445
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 13227048,
+          "name": "Hicham Boudaoui",
+          "team": 724,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 11,
+              "team": 724,
+              "minutes": 2491,
+              "rated": 31,
+              "goals": 1,
+              "assists": 3,
+              "rating": 6.767741935483871
+            }
+          ],
+          "write_authorized": false
+        }
+      ],
+      "22": [],
+      "16": [
+        {
+          "uid": 13196616,
+          "name": "Edmond Tapsoba",
+          "team": 753,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 753,
+              "minutes": 2970,
+              "rated": 33,
+              "goals": 0,
+              "assists": 6,
+              "rating": 7.118181818181818
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 14247304,
+          "name": "Equi Fernández",
+          "team": 29626,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 29626,
+              "minutes": 2430,
+              "rated": 28,
+              "goals": 1,
+              "assists": 11,
+              "rating": 7.110714285714286
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16045721,
+          "name": "Marcel Sabitzer",
+          "team": 757,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 757,
+              "minutes": 1313,
+              "rated": 19,
+              "goals": 1,
+              "assists": 4,
+              "rating": 6.931578947368421
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16130398,
+          "name": "Philipp Lienhart",
+          "team": 781,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 781,
+              "minutes": 1604,
+              "rated": 20,
+              "goals": 0,
+              "assists": 3,
+              "rating": 6.925
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16147386,
+          "name": "Stefan Posch",
+          "team": 764,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 764,
+              "minutes": 2642,
+              "rated": 30,
+              "goals": 0,
+              "assists": 1,
+              "rating": 6.86
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16147659,
+          "name": "Konrad Laimer",
+          "team": 762,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 762,
+              "minutes": 2091,
+              "rated": 27,
+              "goals": 0,
+              "assists": 4,
+              "rating": 6.95925925925926
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16147700,
+          "name": "Maximilian Wöber",
+          "team": 766,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 766,
+              "minutes": 1983,
+              "rated": 25,
+              "goals": 0,
+              "assists": 2,
+              "rating": 6.816
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16182894,
+          "name": "Dayot Upamecano",
+          "team": 762,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 762,
+              "minutes": 2307,
+              "rated": 26,
+              "goals": 1,
+              "assists": 3,
+              "rating": 7.084615384615384
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16184707,
+          "name": "Christoph Baumgartner",
+          "team": 29626,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 29626,
+              "minutes": 2018,
+              "rated": 24,
+              "goals": 9,
+              "assists": 2,
+              "rating": 6.983333333333333
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16191724,
+          "name": "Nicolas Seiwald",
+          "team": 757,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 757,
+              "minutes": 2069,
+              "rated": 26,
+              "goals": 1,
+              "assists": 3,
+              "rating": 6.923076923076923
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16195163,
+          "name": "Marco Grüll",
+          "team": 785,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 785,
+              "minutes": 2589,
+              "rated": 32,
+              "goals": 5,
+              "assists": 6,
+              "rating": 6.9625
+            }
+          ],
+          "write_authorized": false
+        },
+        {
+          "uid": 16253898,
+          "name": "Patrick Wimmer",
+          "team": 6055,
+          "status": "unique_year_and_comp_candidate",
+          "rows": [
+            {
+              "year": 2027,
+              "comp": 16,
+              "team": 6055,
+              "minutes": 2157,
+              "rated": 31,
+              "goals": 4,
+              "assists": 2,
+              "rating": 6.861290322580645
+            }
+          ],
+          "write_authorized": false
+        }
+      ],
+      "51": [],
+      "8": [],
+      "20": [],
+      "7": [],
+      "0": [],
+      "45": [],
+      "52": [],
+      "6026": [],
+      "6400": [],
+      "6403": [],
+      "6401": [],
+      "6027": [],
+      "6402": [],
+      "6404": []
+    },
+    "historical_year_verified": false,
+    "write_authorized": false
+  },
+  "peer_coverage": {
+    "counts": {
+      "insufficient_age_role_ca_peers": 728,
+      "evaluated": 2856
+    },
+    "by_competition": {
+      "51": {
+        "insufficient_age_role_ca_peers": 54,
+        "evaluated": 231
+      },
+      "8": {
+        "evaluated": 336,
+        "insufficient_age_role_ca_peers": 12
+      },
+      "6400": {
+        "evaluated": 148,
+        "insufficient_age_role_ca_peers": 56
+      },
+      "6404": {
+        "insufficient_age_role_ca_peers": 48,
+        "evaluated": 156
+      },
+      "6026": {
+        "evaluated": 175,
+        "insufficient_age_role_ca_peers": 57
+      },
+      "20": {
+        "insufficient_age_role_ca_peers": 53,
+        "evaluated": 157
+      },
+      "22": {
+        "evaluated": 243,
+        "insufficient_age_role_ca_peers": 33
+      },
+      "45": {
+        "evaluated": 162,
+        "insufficient_age_role_ca_peers": 57
+      },
+      "0": {
+        "evaluated": 191,
+        "insufficient_age_role_ca_peers": 35
+      },
+      "7": {
+        "evaluated": 217,
+        "insufficient_age_role_ca_peers": 47
+      },
+      "52": {
+        "evaluated": 263,
+        "insufficient_age_role_ca_peers": 33
+      },
+      "6027": {
+        "evaluated": 177,
+        "insufficient_age_role_ca_peers": 63
+      },
+      "6403": {
+        "evaluated": 154,
+        "insufficient_age_role_ca_peers": 44
+      },
+      "6401": {
+        "evaluated": 138,
+        "insufficient_age_role_ca_peers": 59
+      },
+      "6402": {
+        "insufficient_age_role_ca_peers": 77,
+        "evaluated": 108
+      }
+    }
+  },
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "write_authorized": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "limitations": [
+    "Archived year and competition references are candidates, not verified season attribution.",
+    "No archive row is used in proposals.",
+    "No female or view-only competitions included in the audited roster.",
+    "No automated scope detection; no game writes."
+  ]
+}

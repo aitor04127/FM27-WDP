@@ -1,0 +1,1131 @@
+{
+  "schema": 1,
+  "tool": "WDP season audit 0.9.51",
+  "captured_utc": "2026-12-01T09:54:05+00:00",
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "errors": {},
+  "worker_status": "KNOWN_STATE_READ_ONLY",
+  "worker_detail": {},
+  "view": "CURRENT_READ_ONLY",
+  "snapshot": {
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "career": "fa9aeba8-7eac-5abc-adb3-7f614495edc7",
+    "label": "Girona — prueba (no autorizada)",
+    "date": 20280621,
+    "count": 64327,
+    "local_enabled": true,
+    "history_count": 17599,
+    "history_visible": 15686,
+    "seasons": [
+      {
+        "season": "2026/27",
+        "evaluated": 17599,
+        "ca_up": 2607,
+        "ca_down": 4552,
+        "ca_same": 10440,
+        "pa_up": 2321,
+        "pa_down": 3846,
+        "pa_same": 11432
+      }
+    ],
+    "preview": [
+      {
+        "season": "2027/28",
+        "motor": "0.9.27"
+      }
+    ],
+    "evaluation": {
+      "status": "WAITING_GENERIC_PREVIEW",
+      "write_authorized": false
+    },
+    "evaluation_diagnostic": "STATE_OR_SETTING_CHANGED",
+    "observed_utc": 1796118817
+  },
+  "registry_enabled": true,
+  "registered_history_by_season": [
+    {
+      "season": "2026/27",
+      "records": 17599
+    }
+  ],
+  "save_files": [
+    " Aitor Flores - Girona Futbol total  (v02).fm",
+    " Aitor Flores - Girona Futbol total  (v03).fm",
+    " Aitor Flores - Girona Futbol total .fm",
+    "Aitor Flores - Racing de Santander.fm",
+    "Aitor Flores - Real Madrid (v02).fm",
+    "Aitor Flores - Real Madrid (v03).fm",
+    "Aitor Flores - Real Madrid.fm",
+    "GIRONA_TEST_2028v086.fm",
+    "last save overwrite backup.fm"
+  ],
+  "registered_chain": [
+    {
+      "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "name": "GIRONA_TEST_2028v086.fm",
+      "date": 20280621,
+      "count": 64327,
+      "provenance": "user_declared_test_descendant",
+      "days_before_current": 0,
+      "eligible_baseline_date": false,
+      "named_file_present": true,
+      "named_file_hash_matches": true
+    },
+    {
+      "sha": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "name": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm",
+      "date": 20270721,
+      "count": 61891,
+      "provenance": "user_declared_test_descendant",
+      "days_before_current": 336,
+      "eligible_baseline_date": true,
+      "named_file_present": false
+    },
+    {
+      "sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "name": "GIRONA_TEST_MUNDIAL_v086.fm",
+      "date": 20270621,
+      "count": 62904,
+      "provenance": "verified_test_write",
+      "days_before_current": 366,
+      "eligible_baseline_date": true,
+      "named_file_present": false
+    },
+    {
+      "sha": "6b17ea3efe241f4849569845cb1d1b84c0e4542fd25ad3c6fae8fc97c95cc4a6",
+      "name": "Aitor Flores - Girona Futbol total .fm",
+      "date": 20270621,
+      "count": 62904,
+      "provenance": "known_original_test",
+      "days_before_current": 366,
+      "eligible_baseline_date": true,
+      "named_file_present": false
+    }
+  ],
+  "cached_previews": [
+    {
+      "baseline": "6b17ea3efe241f4849569845cb1d1b84c0e4542fd25ad3c6fae8fc97c95cc4a6",
+      "version": "0.9.43",
+      "status": "CACHED_PREVIEW_ONLY",
+      "report": {
+        "baseline": "6b17ea3efe241f4849569845cb1d1b84c0e4542fd25ad3c6fae8fc97c95cc4a6",
+        "baseline_matches": 57247,
+        "calendar_candidates": 130,
+        "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+        "comparative_candidates": 4416,
+        "decoded_unique": 63516,
+        "end": "2028-06-21",
+        "evaluated": 3065,
+        "fixtures": 67418,
+        "held": {
+          "ambiguous_or_incomplete_calendar": 13265,
+          "insufficient_or_invalid_stats": 10871,
+          "multiple_league_rows": 1441,
+          "no_active_league_row": 24705,
+          "no_baseline_identity": 6269,
+          "not_current_first_team_slot": 2549
+        },
+        "inactivity_candidates": 11091,
+        "inactivity_held": 11091,
+        "injuries": 61485,
+        "metrics": {
+          "delta_ca": {
+            "distribution": {
+              "down": 38,
+              "same": 2999,
+              "up": 28
+            },
+            "mean": 0.00163,
+            "net": 5
+          },
+          "delta_pa": {
+            "distribution": {
+              "down": 42,
+              "same": 2891,
+              "up": 132
+            },
+            "mean": 0.09462,
+            "net": 290
+          }
+        },
+        "native_save_identity_verified": false,
+        "players": 64327,
+        "season_closure_verified": false,
+        "start": "2027-06-21",
+        "stats_rows": 224863,
+        "warnings": {
+          "UnknownBuildWarning": 2
+        },
+        "write_authorized": false
+      },
+      "coverage": {
+        "population": 64327,
+        "comparative_candidates": 4416,
+        "evaluated": 3065,
+        "held_comparison": 1351,
+        "inactivity_candidates": 11091,
+        "inactivity_statuses": {
+          "held_inactivity_unverified": 11091
+        },
+        "outside_candidates": 48820,
+        "coverage_pct": 4.76,
+        "crosschecked": 1851,
+        "waiting_calendar": 1214,
+        "missing_ability_fields": 0,
+        "evidence": {
+          "MULTIPLE_OR_UNKNOWN_STAGES": 753,
+          "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED": 1851,
+          "UNSUPPORTED_TABLE_SHAPE": 192,
+          "WAITING_SETTLEMENT": 263,
+          "TABLE_MISSING_OR_AMBIGUOUS": 6
+        },
+        "overall": {
+          "evaluated": 3065,
+          "ca": {
+            "up": 28,
+            "down": 38,
+            "same": 2999,
+            "net": 5,
+            "mean": 0.00163
+          },
+          "pa": {
+            "up": 132,
+            "down": 42,
+            "same": 2891,
+            "net": 290,
+            "mean": 0.09462
+          }
+        },
+        "crosschecked_only": {
+          "evaluated": 1851,
+          "ca": {
+            "up": 20,
+            "down": 26,
+            "same": 1805,
+            "net": 2,
+            "mean": 0.00108
+          },
+          "pa": {
+            "up": 85,
+            "down": 28,
+            "same": 1738,
+            "net": 191,
+            "mean": 0.10319
+          }
+        },
+        "by_age": {
+          "14-18": {
+            "evaluated": 46,
+            "ca": {
+              "up": 0,
+              "down": 0,
+              "same": 46,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 4,
+              "down": 0,
+              "same": 42,
+              "net": 10,
+              "mean": 0.21739
+            }
+          },
+          "19-23": {
+            "evaluated": 1053,
+            "ca": {
+              "up": 10,
+              "down": 17,
+              "same": 1026,
+              "net": -3,
+              "mean": -0.00285
+            },
+            "pa": {
+              "up": 54,
+              "down": 12,
+              "same": 987,
+              "net": 129,
+              "mean": 0.12251
+            }
+          },
+          "24-28": {
+            "evaluated": 1468,
+            "ca": {
+              "up": 13,
+              "down": 17,
+              "same": 1438,
+              "net": 5,
+              "mean": 0.00341
+            },
+            "pa": {
+              "up": 64,
+              "down": 20,
+              "same": 1384,
+              "net": 137,
+              "mean": 0.09332
+            }
+          },
+          "29-33": {
+            "evaluated": 486,
+            "ca": {
+              "up": 5,
+              "down": 4,
+              "same": 477,
+              "net": 3,
+              "mean": 0.00617
+            },
+            "pa": {
+              "up": 10,
+              "down": 10,
+              "same": 466,
+              "net": 14,
+              "mean": 0.02881
+            }
+          },
+          "34-65": {
+            "evaluated": 12,
+            "ca": {
+              "up": 0,
+              "down": 0,
+              "same": 12,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 0,
+              "down": 0,
+              "same": 12,
+              "net": 0,
+              "mean": 0.0
+            }
+          }
+        },
+        "by_position": {
+          "AMC": {
+            "evaluated": 54,
+            "ca": {
+              "up": 1,
+              "down": 0,
+              "same": 53,
+              "net": 1,
+              "mean": 0.01852
+            },
+            "pa": {
+              "up": 3,
+              "down": 0,
+              "same": 51,
+              "net": 9,
+              "mean": 0.16667
+            }
+          },
+          "AML": {
+            "evaluated": 307,
+            "ca": {
+              "up": 4,
+              "down": 2,
+              "same": 301,
+              "net": 6,
+              "mean": 0.01954
+            },
+            "pa": {
+              "up": 12,
+              "down": 2,
+              "same": 293,
+              "net": 28,
+              "mean": 0.09121
+            }
+          },
+          "AMR": {
+            "evaluated": 253,
+            "ca": {
+              "up": 4,
+              "down": 2,
+              "same": 247,
+              "net": 6,
+              "mean": 0.02372
+            },
+            "pa": {
+              "up": 23,
+              "down": 2,
+              "same": 228,
+              "net": 45,
+              "mean": 0.17787
+            }
+          },
+          "DC": {
+            "evaluated": 684,
+            "ca": {
+              "up": 3,
+              "down": 9,
+              "same": 672,
+              "net": -4,
+              "mean": -0.00585
+            },
+            "pa": {
+              "up": 23,
+              "down": 9,
+              "same": 652,
+              "net": 53,
+              "mean": 0.07749
+            }
+          },
+          "DL": {
+            "evaluated": 291,
+            "ca": {
+              "up": 2,
+              "down": 5,
+              "same": 284,
+              "net": -3,
+              "mean": -0.01031
+            },
+            "pa": {
+              "up": 10,
+              "down": 6,
+              "same": 275,
+              "net": 19,
+              "mean": 0.06529
+            }
+          },
+          "DM": {
+            "evaluated": 337,
+            "ca": {
+              "up": 2,
+              "down": 6,
+              "same": 329,
+              "net": -4,
+              "mean": -0.01187
+            },
+            "pa": {
+              "up": 13,
+              "down": 6,
+              "same": 318,
+              "net": 28,
+              "mean": 0.08309
+            }
+          },
+          "DR": {
+            "evaluated": 298,
+            "ca": {
+              "up": 5,
+              "down": 1,
+              "same": 292,
+              "net": 8,
+              "mean": 0.02685
+            },
+            "pa": {
+              "up": 20,
+              "down": 3,
+              "same": 275,
+              "net": 53,
+              "mean": 0.17785
+            }
+          },
+          "GK": {
+            "evaluated": 100,
+            "ca": {
+              "up": 1,
+              "down": 2,
+              "same": 97,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 1,
+              "down": 2,
+              "same": 97,
+              "net": 0,
+              "mean": 0.0
+            }
+          },
+          "MC": {
+            "evaluated": 328,
+            "ca": {
+              "up": 3,
+              "down": 2,
+              "same": 323,
+              "net": 1,
+              "mean": 0.00305
+            },
+            "pa": {
+              "up": 9,
+              "down": 3,
+              "same": 316,
+              "net": 22,
+              "mean": 0.06707
+            }
+          },
+          "ML": {
+            "evaluated": 18,
+            "ca": {
+              "up": 0,
+              "down": 1,
+              "same": 17,
+              "net": -1,
+              "mean": -0.05556
+            },
+            "pa": {
+              "up": 0,
+              "down": 1,
+              "same": 17,
+              "net": -2,
+              "mean": -0.11111
+            }
+          },
+          "MR": {
+            "evaluated": 18,
+            "ca": {
+              "up": 0,
+              "down": 1,
+              "same": 17,
+              "net": -1,
+              "mean": -0.05556
+            },
+            "pa": {
+              "up": 1,
+              "down": 1,
+              "same": 16,
+              "net": 2,
+              "mean": 0.11111
+            }
+          },
+          "STC": {
+            "evaluated": 327,
+            "ca": {
+              "up": 3,
+              "down": 6,
+              "same": 318,
+              "net": -3,
+              "mean": -0.00917
+            },
+            "pa": {
+              "up": 16,
+              "down": 6,
+              "same": 305,
+              "net": 32,
+              "mean": 0.09786
+            }
+          },
+          "WBL": {
+            "evaluated": 21,
+            "ca": {
+              "up": 0,
+              "down": 1,
+              "same": 20,
+              "net": -1,
+              "mean": -0.04762
+            },
+            "pa": {
+              "up": 0,
+              "down": 1,
+              "same": 20,
+              "net": -2,
+              "mean": -0.09524
+            }
+          },
+          "WBR": {
+            "evaluated": 29,
+            "ca": {
+              "up": 0,
+              "down": 0,
+              "same": 29,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 1,
+              "down": 0,
+              "same": 28,
+              "net": 3,
+              "mean": 0.10345
+            }
+          }
+        },
+        "by_competition": [
+          {
+            "competition": 0,
+            "season_start": 2027,
+            "calendar_evidence": "UNSUPPORTED_TABLE_SHAPE",
+            "evaluated": 192,
+            "ca": {
+              "up": 1,
+              "down": 0,
+              "same": 191,
+              "net": 2,
+              "mean": 0.01042
+            },
+            "pa": {
+              "up": 5,
+              "down": 1,
+              "same": 186,
+              "net": 14,
+              "mean": 0.07292
+            }
+          },
+          {
+            "competition": 7,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 218,
+            "ca": {
+              "up": 1,
+              "down": 5,
+              "same": 212,
+              "net": -6,
+              "mean": -0.02752
+            },
+            "pa": {
+              "up": 7,
+              "down": 4,
+              "same": 207,
+              "net": 14,
+              "mean": 0.06422
+            }
+          },
+          {
+            "competition": 8,
+            "season_start": 2027,
+            "calendar_evidence": "MULTIPLE_OR_UNKNOWN_STAGES",
+            "evaluated": 345,
+            "ca": {
+              "up": 1,
+              "down": 9,
+              "same": 335,
+              "net": -7,
+              "mean": -0.02029
+            },
+            "pa": {
+              "up": 14,
+              "down": 8,
+              "same": 323,
+              "net": 25,
+              "mean": 0.07246
+            }
+          },
+          {
+            "competition": 20,
+            "season_start": 2027,
+            "calendar_evidence": "MULTIPLE_OR_UNKNOWN_STAGES",
+            "evaluated": 172,
+            "ca": {
+              "up": 1,
+              "down": 0,
+              "same": 171,
+              "net": 2,
+              "mean": 0.01163
+            },
+            "pa": {
+              "up": 9,
+              "down": 1,
+              "same": 162,
+              "net": 22,
+              "mean": 0.12791
+            }
+          },
+          {
+            "competition": 22,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 244,
+            "ca": {
+              "up": 2,
+              "down": 4,
+              "same": 238,
+              "net": -3,
+              "mean": -0.0123
+            },
+            "pa": {
+              "up": 12,
+              "down": 5,
+              "same": 227,
+              "net": 23,
+              "mean": 0.09426
+            }
+          },
+          {
+            "competition": 45,
+            "season_start": 2027,
+            "calendar_evidence": "MULTIPLE_OR_UNKNOWN_STAGES",
+            "evaluated": 162,
+            "ca": {
+              "up": 3,
+              "down": 1,
+              "same": 158,
+              "net": 4,
+              "mean": 0.02469
+            },
+            "pa": {
+              "up": 9,
+              "down": 0,
+              "same": 153,
+              "net": 22,
+              "mean": 0.1358
+            }
+          },
+          {
+            "competition": 51,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 231,
+            "ca": {
+              "up": 5,
+              "down": 1,
+              "same": 225,
+              "net": 7,
+              "mean": 0.0303
+            },
+            "pa": {
+              "up": 11,
+              "down": 2,
+              "same": 218,
+              "net": 32,
+              "mean": 0.13853
+            }
+          },
+          {
+            "competition": 52,
+            "season_start": 2027,
+            "calendar_evidence": "WAITING_SETTLEMENT",
+            "evaluated": 263,
+            "ca": {
+              "up": 1,
+              "down": 1,
+              "same": 261,
+              "net": 1,
+              "mean": 0.0038
+            },
+            "pa": {
+              "up": 8,
+              "down": 3,
+              "same": 252,
+              "net": 13,
+              "mean": 0.04943
+            }
+          },
+          {
+            "competition": 5254,
+            "season_start": 2027,
+            "calendar_evidence": "TABLE_MISSING_OR_AMBIGUOUS",
+            "evaluated": 6,
+            "ca": {
+              "up": 0,
+              "down": 0,
+              "same": 6,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 1,
+              "down": 0,
+              "same": 5,
+              "net": 2,
+              "mean": 0.33333
+            }
+          },
+          {
+            "competition": 6026,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 176,
+            "ca": {
+              "up": 0,
+              "down": 2,
+              "same": 174,
+              "net": -2,
+              "mean": -0.01136
+            },
+            "pa": {
+              "up": 7,
+              "down": 2,
+              "same": 167,
+              "net": 12,
+              "mean": 0.06818
+            }
+          },
+          {
+            "competition": 6027,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 179,
+            "ca": {
+              "up": 1,
+              "down": 3,
+              "same": 175,
+              "net": -1,
+              "mean": -0.00559
+            },
+            "pa": {
+              "up": 7,
+              "down": 2,
+              "same": 170,
+              "net": 19,
+              "mean": 0.10615
+            }
+          },
+          {
+            "competition": 6400,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 148,
+            "ca": {
+              "up": 1,
+              "down": 1,
+              "same": 146,
+              "net": 1,
+              "mean": 0.00676
+            },
+            "pa": {
+              "up": 6,
+              "down": 1,
+              "same": 141,
+              "net": 15,
+              "mean": 0.10135
+            }
+          },
+          {
+            "competition": 6401,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 136,
+            "ca": {
+              "up": 3,
+              "down": 1,
+              "same": 132,
+              "net": 4,
+              "mean": 0.02941
+            },
+            "pa": {
+              "up": 6,
+              "down": 1,
+              "same": 129,
+              "net": 15,
+              "mean": 0.11029
+            }
+          },
+          {
+            "competition": 6402,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 109,
+            "ca": {
+              "up": 3,
+              "down": 4,
+              "same": 102,
+              "net": 0,
+              "mean": 0.0
+            },
+            "pa": {
+              "up": 10,
+              "down": 4,
+              "same": 95,
+              "net": 18,
+              "mean": 0.16514
+            }
+          },
+          {
+            "competition": 6403,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 153,
+            "ca": {
+              "up": 0,
+              "down": 2,
+              "same": 151,
+              "net": -2,
+              "mean": -0.01307
+            },
+            "pa": {
+              "up": 4,
+              "down": 3,
+              "same": 146,
+              "net": 9,
+              "mean": 0.05882
+            }
+          },
+          {
+            "competition": 6404,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 156,
+            "ca": {
+              "up": 2,
+              "down": 1,
+              "same": 153,
+              "net": 3,
+              "mean": 0.01923
+            },
+            "pa": {
+              "up": 11,
+              "down": 2,
+              "same": 143,
+              "net": 23,
+              "mean": 0.14744
+            }
+          },
+          {
+            "competition": 6443,
+            "season_start": 2027,
+            "calendar_evidence": "MULTIPLE_OR_UNKNOWN_STAGES",
+            "evaluated": 74,
+            "ca": {
+              "up": 1,
+              "down": 1,
+              "same": 72,
+              "net": 1,
+              "mean": 0.01351
+            },
+            "pa": {
+              "up": 1,
+              "down": 1,
+              "same": 72,
+              "net": 1,
+              "mean": 0.01351
+            }
+          },
+          {
+            "competition": 6653,
+            "season_start": 2027,
+            "calendar_evidence": "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED",
+            "evaluated": 101,
+            "ca": {
+              "up": 2,
+              "down": 2,
+              "same": 97,
+              "net": 1,
+              "mean": 0.0099
+            },
+            "pa": {
+              "up": 4,
+              "down": 2,
+              "same": 95,
+              "net": 11,
+              "mean": 0.10891
+            }
+          }
+        ],
+        "write_authorized": false,
+        "season_closure_verified": false,
+        "native_save_identity_verified": false
+      },
+      "distribution": {
+        "delta_ca": {
+          "up": 28,
+          "down": 38,
+          "same": 2999,
+          "net": 5
+        },
+        "delta_pa": {
+          "up": 132,
+          "down": 42,
+          "same": 2891,
+          "net": 290
+        }
+      },
+      "calendar_counts": {
+        "FIXTURE_COVERAGE_MISMATCH": 56,
+        "MULTIPLE_OR_UNKNOWN_STAGES": 13,
+        "PENDING_FIXTURES": 89,
+        "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED": 56,
+        "TABLE_INCOMPLETE": 40,
+        "TABLE_MISSING_OR_AMBIGUOUS": 364,
+        "UNSUPPORTED_TABLE_SHAPE": 26,
+        "WAITING_SETTLEMENT": 3
+      },
+      "calendar_evidence": {
+        "MULTIPLE_OR_UNKNOWN_STAGES": 753,
+        "ROUND_ROBIN_CROSSCHECKED_UNVERIFIED": 1851,
+        "UNSUPPORTED_TABLE_SHAPE": 192,
+        "WAITING_SETTLEMENT": 263,
+        "TABLE_MISSING_OR_AMBIGUOUS": 6
+      },
+      "proposal_statuses": {
+        "held_insufficient_comparison": 1351,
+        "preview_only": 3065
+      },
+      "examples": [
+        {
+          "uid": 14222108,
+          "name": "Matías Soulé",
+          "age": 25,
+          "position": "AMC",
+          "ca": 154,
+          "pa": 161,
+          "new_ca": 155,
+          "new_pa": 165,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16202373,
+          "name": "Dominik Szoboszlai",
+          "age": 27,
+          "position": "MC",
+          "ca": 166,
+          "pa": 175,
+          "new_ca": 167,
+          "new_pa": 179,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 20048604,
+          "name": "Ricardo Pepi",
+          "age": 25,
+          "position": "STC",
+          "ca": 149,
+          "pa": 155,
+          "new_ca": 149,
+          "new_pa": 159,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28115798,
+          "name": "Fisayo Dele-Bashiru",
+          "age": 27,
+          "position": "MC",
+          "ca": 133,
+          "pa": 141,
+          "new_ca": 135,
+          "new_pa": 145,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000013132,
+          "name": "Silas Andersen",
+          "age": 24,
+          "position": "DM",
+          "ca": 143,
+          "pa": 150,
+          "new_ca": 144,
+          "new_pa": 154,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000190193,
+          "name": "Bella Andersson",
+          "age": 21,
+          "position": "DC",
+          "ca": 132,
+          "pa": 151,
+          "new_ca": 132,
+          "new_pa": 155,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000226476,
+          "name": "Janou Levels",
+          "age": 27,
+          "position": "DL",
+          "ca": 149,
+          "pa": 160,
+          "new_ca": 151,
+          "new_pa": 164,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000405956,
+          "name": "Gibert Jordana",
+          "age": 21,
+          "position": "DR",
+          "ca": 106,
+          "pa": 143,
+          "new_ca": 108,
+          "new_pa": 147,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16202330,
+          "name": "Raul Florucz",
+          "age": 27,
+          "position": "STC",
+          "ca": 134,
+          "pa": 135,
+          "new_ca": 134,
+          "new_pa": 138,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16279486,
+          "name": "Karim Adeyemi",
+          "age": 26,
+          "position": "AMR",
+          "ca": 160,
+          "pa": 160,
+          "new_ca": 160,
+          "new_pa": 163,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28087685,
+          "name": "Josh Cullen",
+          "age": 32,
+          "position": "DM",
+          "ca": 129,
+          "pa": 140,
+          "new_ca": 129,
+          "new_pa": 143,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 29218322,
+          "name": "Tyrhys Dolan",
+          "age": 26,
+          "position": "AMR",
+          "ca": 135,
+          "pa": 140,
+          "new_ca": 137,
+          "new_pa": 143,
+          "delta_ca": 2,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        }
+      ]
+    }
+  ],
+  "session_after_capture": true
+}

@@ -1,0 +1,6 @@
+WDP 0.9.57 - Auditoria de cobertura mundial e historial
+No instalar. Mantener el menu estable 0.9.49. Extraer el ZIP y ejecutar AUDITAR_COBERTURA.cmd.
+Reutiliza Python y fmsave de las herramientas anteriores. Requiere los guardados exactos GIRONA_TEST_MUNDIAL_v086.fm y GIRONA_TEST_2028v086.fm en games. Verifica SHA-256 antes y despues.
+Genera cobertura_mundial_*.json en la carpeta de la herramienta. Adjuntar ese informe.
+Los estados de cobertura son mutuamente excluyentes; las banderas secundarias se solapan. Las filas validas fuera del filtro original son candidatas de recuperacion, NO evaluaciones. Los calendarios solo aportan candidatos por encuentros observados, no cierre ni identidad confirmada. El identificador 65535 se trata conservadoramente como desconocido. Las tendencias historicas requieren coincidencia unica con el guardado previo y mismo equipo, competicion candidata y anio candidato consecutivo. No se calcula un percentil historico con CA de inicio desconocida. No se modifica FM, el menu, ni los motores originales. No se habilita historial, penalizaciones medicas o escrituras.
+Pruebas: python -m unittest discover -v. Probado con datos sinteticos, no con los guardados reales.

@@ -1,0 +1,30 @@
+FM27 Worldwide Dynamic Potential – Realistic Edition v0.6 (DESARROLLO)
+======================================================================
+No es una DLL ni un mod instalable. No copia archivos a FM27 ni modifica partidas.
+Base FMLibreEditor 0.5.5, commit dcb56f3e237ca134d90ff7058a2246e848216ab8, GPL-3.0-or-later. Se conserva LICENSE y creditos originales. Cambios de v0.5/v0.6: crates/fmlibre-probe/src/dynamic.rs, main.rs, scripts y realistic/. El nuevo motor se distribuye bajo GPL-3.0-or-later.
+
+1. Motor nuevo: Python 3.9+ (solo biblioteca estandar)
+   Desde esta carpeta: python -m unittest discover -s realistic -v
+   Simulacion de CSV, NO edicion: python realistic/cli.py demo "RUTA_CSV" "propuesta.csv" --level 0.8
+   El CSV anterior no contiene UID, minutos, division, premios o lesiones. Se usa una aproximacion por partidos y expectativa por posicion y CA relativa al club; no es una entrada valida para editar.
+   RESULTADO_SIMULACION.json y RESULTADO_PRUEBAS.txt contienen los resultados obtenidos con el CSV mundial y las pruebas de esta entrega.
+
+2. Integracion experimental, para desarrolladores (no es necesario ejecutar ahora)
+   La utilidad Rust anterior se conserva para generar una instantanea de solo lectura (UID, edad, CA, PA, posiciones, club, fecha). El comando dynamic-test de nuestro mod esta bloqueado en v0.6. FMLibreEditor original conserva sus propios comandos ajenos al mod.
+   No se ha compilado Rust aqui: cuando se autorice la prueba local, Rust 1.90+ y Visual Studio Build Tools con C++/Windows SDK. 01_COMPILAR.bat compila; 02_DIAGNOSTICO.bat genera JSON con FM abierto en una copia de partida pausada. No ejecutar otros comandos del editor.
+   El perfil conocido anterior coincide con dos campos PE del game_plugin.dll enviado, no es una prueba de ejecucion.
+
+3. Prototipo de configuracion e historial (sin juego)
+   python realistic/cli.py --db prueba.sqlite configure prueba on --first-year 2027
+   python realistic/cli.py --db prueba.sqlite plan prueba realistic/ejemplo_snapshot.json realistic/ejemplo_stats.json plan.json --archive-preview
+   python realistic/cli.py --db prueba.sqlite history prueba 123
+   python realistic/cli.py --db prueba.sqlite configure prueba off
+   Los ejemplos son ficticios, solo ilustran el contrato de datos. El historial es exclusivamente de PROPUESTAS, nunca de modificaciones aplicadas. Se conserva por identificador manual de partida y UID, con clave unica por ano de cierre. No reutilizar el identificador de otra partida o rama. Para una prueba nueva usar otra BD o id; no sobreescribir historial.
+   La activacion es manual y bloquea temporadas anteriores al ano indicado; aun falta identidad persistente automatica y detectar guardados alternativos/retrocesos con granularidad de fecha.
+   La entrada stats debe proceder de una futura fuente verificada: UID, CA/PA, fecha y compilacion coincidentes, temporada cerrada, partidos valorados, minutos, media, nivel de competicion, rendimiento esperado, y opcionalmente premios agregados y banderas de lesion/ascenso. No se asignan premios o niveles automaticos en esta version. Edad tomada de la instantanea, no se permiten evaluaciones retroactivas en produccion hasta validar fecha real de activacion y de cierre.
+
+4. Reglas y requisitos
+   Motor conservador: zona neutra 6.75–6.94 tras ajuste relativo, edad, porteros, muestra por minutos y partidos, nivel, distancia CA/PA, PA alto, memoria 60/25/15 con anos consecutivos, bonus por rendimiento sostenido, maduracion tardia excepcional, proteccion lesiones y ascenso cuando se conocen. Premios limitados a +2 PA/+1 CA antes de multiplicadores. No puntos por titulos colectivos. Limites adicionales +6 PA normal/+8 excepcional, -5 PA, +/-3 CA, PA nunca por debajo de CA previa. No modifica atributos directamente.
+   Decisiones iniciales sujetas a calibracion, no reglas oficiales de FM. El bonus sostenido exige nivel >=80% y participacion >=75% en las observaciones relevantes; protege de rachas en categorias inferiores. No se fuerza un cupo de estrellas.
+   Pendiente: extraccion de estadisticas con UID desde partida o motor nativo, expectativa por competicion y posicion, minutos exactos, premios y lesiones, cierre de temporadas por liga y cesiones, activacion por partida en UI, escritura verificada y persistente, registro de cambios realmente aplicados y recuperacion ante fallos, validacion a largo plazo con newgens, plugin BepInEx, columnas Nivel y Potencial en tabla original de historial, compatibilidad Jonukas sin reemplazar sus archivos. Las columnas deben mostrar cambios del mod, no desarrollo natural, y distinguir 0 de no evaluado; no repetir cambios en filas de fichajes de una misma temporada.
+   La parte visual y el menu de inicio aun no existen. En una actualizacion desconocida se debe desactivar escritura y parche visual hasta validacion. No se garantiza funcionamiento con ninguna version hasta probar.

@@ -1,0 +1,13 @@
+WDP 0.9.64 - Desarrollo e inactividad (solo lectura)
+Ejecutar PROBAR_DESARROLLO.cmd con los mismos guardados de junio 2027 y junio 2028.
+Enviar inteligencia_desarrollo_*.json. No instalar en BepInEx ni sustituir el menu 0.9.49.
+Alcance masculino jugable declarado para el checkpoint exacto. No modifica partidas ni bases WDP.
+Diagnostico: actividad positiva observada, filas cero explicitas sin cobertura comprobada,
+filas ausentes y actividad desconocida. Las filas activas se solapan: no se suman.
+Compara crecimiento anual de CA con edad (+/-2), CA inicial (+/-12), margen PA-CA (+/-15)
+y rol, misma competicion o grupos del mismo nivel espanol; minimo 12 pares. Club igual en extremos
+no acredita continuidad; ni ausencia de lesion demuestra disponibilidad. No hay penalizaciones reales.
+Laboratorio sintetico: dos temporadas consecutivas verificadas, proteccion por lesiones y evidencia
+insuficiente, no acumula una perdida deportiva con otra de desarrollo, respeta PA>=CA y descuenta
+reducciones de PA ya aplicadas. Los umbrales son experimentales, no calibrados en FM27.
+Conserva los 61 archivos de 0.9.63 sin cambios. Mantener el ZIP estable 0.9.49 y el lector original.

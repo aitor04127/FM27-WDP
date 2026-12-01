@@ -1,0 +1,18 @@
+{
+  "source": "CSV navegador; no prueba de lector Python",
+  "players": 62886,
+  "rated_rows": 32562,
+  "dani_reference": [
+    {
+      "name": "Dani Fernández",
+      "club_name": "Girona F.C.",
+      "age": "19",
+      "ability_current": "132",
+      "ability_potential": "146",
+      "apps": "21",
+      "goals": "4",
+      "assists": "5",
+      "average_rating": "7.62"
+    }
+  ]
+}

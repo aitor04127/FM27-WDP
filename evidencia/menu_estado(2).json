@@ -1,0 +1,71 @@
+{
+  "status": "KNOWN_STATE_READ_ONLY",
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "ui_authorized": false,
+  "write_authorized": false,
+  "schema": 1,
+  "observed_utc": 1796125870,
+  "generation": "292b0672d3454f218e6b00b9419d911e",
+  "pid": 21304,
+  "nonce": "ec471eb30d2144db8dab39ae066bb2e5",
+  "loads": 1,
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "career": "fa9aeba8-7eac-5abc-adb3-7f614495edc7",
+  "label": "Girona — prueba (no autorizada)",
+  "local_enabled": true,
+  "date": 20280621,
+  "count": 64327,
+  "history_count": 17599,
+  "seasons": [
+    {
+      "season": "2026/27",
+      "evaluated": 17599,
+      "ca_up": 2607,
+      "ca_down": 4552,
+      "ca_same": 10440,
+      "pa_up": 2321,
+      "pa_down": 3846,
+      "pa_same": 11432
+    }
+  ],
+  "preview": [
+    {
+      "season": "2027/28",
+      "motor": "0.9.27"
+    }
+  ],
+  "evaluation": {
+    "status": "PREVIEW_CACHED",
+    "evaluated": 3567,
+    "metrics": {
+      "delta_ca": {
+        "distribution": {
+          "up": 0,
+          "same": 3567,
+          "down": 0
+        },
+        "net": 0,
+        "mean": 0.0
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 410,
+        "mean": 0.11494
+      }
+    },
+    "motor": "0.9.69",
+    "mode": "exact_girona_experimental",
+    "crosschecked": 3567,
+    "write_authorized": false,
+    "season_closure_verified": false,
+    "native_save_identity_verified": false
+  },
+  "evaluation_diagnostic": "PREVIEW_CACHED",
+  "history_generation": "292b0672d3454f218e6b00b9419d911e",
+  "history_visible": 15686
+}

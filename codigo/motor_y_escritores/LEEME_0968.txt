@@ -1,0 +1,7 @@
+WDP 0.9.68 - Alcance configurable (solo lectura)
+No instalar ni copiar sobre BepInEx. Conserva v0.9.49 y lector original.
+No hace falta simular temporadas. Esta version es una base para integrar.
+CONFIGURAR_ALCANCE.cmd es opcional: usa los dos guardados Girona originales o selecciona dos de la misma carrera (240-450 dias).
+Solo para los SHA y fechas exactos de Girona reutiliza las 17 selecciones masculinas acordadas. En cualquier otro caso, confirma misma carrera, revisa el catalogo TXT y selecciona las claves competencia:temporada:equipos de las ligas masculinas jugables comprobadas en FM. Los IDs son locales. No introduzcas ligas Solo ver, femeninas, copas ni juveniles. Las ligas de formatos no compatibles quedan retenidas.
+El nuevo modo general no reutiliza los IDs de Primera/Segunda Federacion para agrupar pares, ni los de Bundesliga/Ligue 1 para recuperar archivos. Solo compara registros activos de la misma division, sin historia ni metricas avanzadas, y usa los limites anuales experimentales. El informe PREVISUALIZAR_INTEGRADO.cmd de v0.9.67 conserva los experimentos completos de Girona.
+No se encontro un campo fiable de modalidad en el lector fmsave 0.14.10 ni en los componentes nativos inspeccionados. No confundir LEAGUE_SETTINGS (estructura de fases/premios) con el modo jugable. No hay deteccion automatica de sexo o modalidad, identidad en vivo, cierre oficial ni escritura. No se guarda un perfil reutilizable en otra partida ni se infiere que una configuracion no ha cambiado.

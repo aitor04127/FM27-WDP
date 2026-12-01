@@ -1,0 +1,1577 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.63 medical evidence audit",
+  "scope": "male playable only, user declared, exact checkpoint",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive_candidates": {
+    "11": {
+      "roster": 491,
+      "invalid_sample": 163,
+      "candidate": 222,
+      "no_archive": 30,
+      "ambiguous_archive": 63,
+      "wrong_team_or_comp": 13
+    },
+    "16": {
+      "roster": 533,
+      "invalid_sample": 176,
+      "no_archive": 65,
+      "candidate": 226,
+      "ambiguous_archive": 50,
+      "wrong_team_or_comp": 16
+    }
+  },
+  "history_counts": {
+    "historical_comparison_available": 1138,
+    "no_corroborated_prior": 1657,
+    "insufficient_prior_peers": 383,
+    "changed_context": 542,
+    "insufficient_prior_exposure_or_year": 311,
+    "identical_season_signature": 1
+  },
+  "medical": {
+    "counts": {
+      "roster": 8523,
+      "major_date_observed": 1517,
+      "annual_ca_decline": 418,
+      "major_history_without_evaluation": 887,
+      "evaluated": 3567,
+      "major_dates_in_consecutive_intervals": 286,
+      "legacy_protection_flag": 742,
+      "typed_return_present": 59,
+      "legacy_protection_without_unambiguous_major_date": 26,
+      "multiple_major_dates": 117,
+      "annual_relative_performance_decline": 1,
+      "uncertain_history": 1,
+      "missing_baseline_identity": 80
+    },
+    "by_competition": {
+      "20": {
+        "roster": 505,
+        "major_date_observed": 73,
+        "annual_ca_decline": 17,
+        "major_history_without_evaluation": 52,
+        "major_dates_in_consecutive_intervals": 11,
+        "multiple_major_dates": 10,
+        "evaluated": 157,
+        "legacy_protection_flag": 27,
+        "typed_return_present": 3,
+        "legacy_protection_without_unambiguous_major_date": 1
+      },
+      "51": {
+        "roster": 535,
+        "evaluated": 231,
+        "legacy_protection_flag": 57,
+        "major_date_observed": 108,
+        "annual_ca_decline": 40,
+        "major_history_without_evaluation": 66,
+        "typed_return_present": 2,
+        "legacy_protection_without_unambiguous_major_date": 1,
+        "major_dates_in_consecutive_intervals": 22,
+        "multiple_major_dates": 8
+      },
+      "11": {
+        "roster": 491,
+        "evaluated": 164,
+        "major_date_observed": 86,
+        "major_history_without_evaluation": 59,
+        "annual_ca_decline": 28,
+        "legacy_protection_flag": 38,
+        "typed_return_present": 2,
+        "major_dates_in_consecutive_intervals": 16,
+        "annual_relative_performance_decline": 1,
+        "multiple_major_dates": 3
+      },
+      "8": {
+        "roster": 722,
+        "evaluated": 336,
+        "major_date_observed": 108,
+        "major_history_without_evaluation": 57,
+        "legacy_protection_flag": 52,
+        "major_dates_in_consecutive_intervals": 21,
+        "annual_ca_decline": 31,
+        "multiple_major_dates": 7
+      },
+      "7": {
+        "roster": 606,
+        "major_date_observed": 134,
+        "major_dates_in_consecutive_intervals": 33,
+        "major_history_without_evaluation": 91,
+        "evaluated": 217,
+        "legacy_protection_flag": 54,
+        "annual_ca_decline": 25,
+        "typed_return_present": 5,
+        "legacy_protection_without_unambiguous_major_date": 2,
+        "multiple_major_dates": 8
+      },
+      "6400": {
+        "roster": 389,
+        "evaluated": 203,
+        "major_date_observed": 70,
+        "annual_ca_decline": 20,
+        "major_history_without_evaluation": 33,
+        "legacy_protection_flag": 39,
+        "major_dates_in_consecutive_intervals": 15,
+        "multiple_major_dates": 3,
+        "typed_return_present": 3,
+        "legacy_protection_without_unambiguous_major_date": 2
+      },
+      "6404": {
+        "roster": 400,
+        "evaluated": 199,
+        "major_date_observed": 84,
+        "annual_ca_decline": 26,
+        "major_history_without_evaluation": 44,
+        "multiple_major_dates": 6,
+        "legacy_protection_flag": 41,
+        "major_dates_in_consecutive_intervals": 10,
+        "typed_return_present": 2
+      },
+      "6026": {
+        "roster": 456,
+        "evaluated": 219,
+        "legacy_protection_flag": 45,
+        "typed_return_present": 7,
+        "legacy_protection_without_unambiguous_major_date": 4,
+        "major_date_observed": 80,
+        "annual_ca_decline": 19,
+        "major_history_without_evaluation": 43,
+        "major_dates_in_consecutive_intervals": 12,
+        "multiple_major_dates": 8,
+        "uncertain_history": 1
+      },
+      "22": {
+        "roster": 724,
+        "major_date_observed": 126,
+        "major_dates_in_consecutive_intervals": 22,
+        "annual_ca_decline": 37,
+        "major_history_without_evaluation": 82,
+        "evaluated": 243,
+        "legacy_protection_flag": 52,
+        "typed_return_present": 2,
+        "multiple_major_dates": 4
+      },
+      "45": {
+        "roster": 479,
+        "evaluated": 162,
+        "major_date_observed": 91,
+        "multiple_major_dates": 4,
+        "major_history_without_evaluation": 63,
+        "legacy_protection_flag": 35,
+        "annual_ca_decline": 21,
+        "major_dates_in_consecutive_intervals": 18,
+        "typed_return_present": 1
+      },
+      "0": {
+        "roster": 481,
+        "evaluated": 191,
+        "legacy_protection_flag": 50,
+        "major_date_observed": 92,
+        "annual_ca_decline": 28,
+        "major_history_without_evaluation": 50,
+        "major_dates_in_consecutive_intervals": 21,
+        "typed_return_present": 2,
+        "multiple_major_dates": 9
+      },
+      "16": {
+        "roster": 533,
+        "major_date_observed": 87,
+        "major_history_without_evaluation": 58,
+        "evaluated": 175,
+        "legacy_protection_flag": 34,
+        "major_dates_in_consecutive_intervals": 16,
+        "annual_ca_decline": 21,
+        "multiple_major_dates": 10,
+        "typed_return_present": 2,
+        "legacy_protection_without_unambiguous_major_date": 2
+      },
+      "6027": {
+        "roster": 491,
+        "major_date_observed": 89,
+        "major_history_without_evaluation": 48,
+        "major_dates_in_consecutive_intervals": 23,
+        "typed_return_present": 5,
+        "evaluated": 231,
+        "legacy_protection_flag": 47,
+        "annual_ca_decline": 23,
+        "multiple_major_dates": 8,
+        "legacy_protection_without_unambiguous_major_date": 1
+      },
+      "6403": {
+        "roster": 370,
+        "evaluated": 196,
+        "legacy_protection_flag": 31,
+        "major_date_observed": 61,
+        "multiple_major_dates": 8,
+        "major_history_without_evaluation": 30,
+        "major_dates_in_consecutive_intervals": 8,
+        "annual_ca_decline": 17,
+        "typed_return_present": 1
+      },
+      "52": {
+        "roster": 558,
+        "evaluated": 263,
+        "legacy_protection_flag": 78,
+        "major_date_observed": 116,
+        "annual_ca_decline": 41,
+        "major_history_without_evaluation": 58,
+        "typed_return_present": 16,
+        "legacy_protection_without_unambiguous_major_date": 10,
+        "multiple_major_dates": 11,
+        "major_dates_in_consecutive_intervals": 21
+      },
+      "6401": {
+        "roster": 408,
+        "evaluated": 196,
+        "legacy_protection_flag": 32,
+        "major_date_observed": 51,
+        "annual_ca_decline": 8,
+        "major_dates_in_consecutive_intervals": 11,
+        "multiple_major_dates": 5,
+        "major_history_without_evaluation": 21,
+        "typed_return_present": 4,
+        "legacy_protection_without_unambiguous_major_date": 2
+      },
+      "6402": {
+        "roster": 375,
+        "evaluated": 184,
+        "legacy_protection_flag": 30,
+        "major_date_observed": 61,
+        "annual_ca_decline": 16,
+        "major_history_without_evaluation": 32,
+        "major_dates_in_consecutive_intervals": 6,
+        "multiple_major_dates": 5,
+        "typed_return_present": 2,
+        "legacy_protection_without_unambiguous_major_date": 1
+      }
+    },
+    "records_old": {
+      "HISTORY": 28551,
+      "unmatched": 1042,
+      "TYPED": 593,
+      "missing_date": 9
+    },
+    "records_current": {
+      "HISTORY": 57608,
+      "unmatched": 3285,
+      "TYPED": 592,
+      "missing_date": 5
+    },
+    "control": {
+      "delta_ca": {
+        "distribution": {
+          "up": 37,
+          "same": 3487,
+          "down": 43
+        },
+        "net": 19,
+        "mean": 0.00533
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 410,
+        "mean": 0.11494
+      }
+    },
+    "priority_review": [
+      {
+        "uid": 67107819,
+        "name": "Denis Suárez",
+        "competition": 51,
+        "age_start": 33,
+        "major_dates": [
+          "2027-09-11",
+          "2027-12-07",
+          "2028-05-10"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 118,
+        "end_ca": 106,
+        "start_pa": 156,
+        "end_pa": 156,
+        "annual_ca_delta": -12,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000567756,
+        "name": "Mouhamed Thioub",
+        "competition": 6026,
+        "age_start": 29,
+        "major_dates": [
+          "2027-08-23",
+          "2027-10-21",
+          "2028-01-29"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 75,
+        "end_ca": 67,
+        "start_pa": 97,
+        "end_pa": 97,
+        "annual_ca_delta": -8,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 67018270,
+        "name": "Raúl Fernández",
+        "competition": 52,
+        "age_start": 39,
+        "major_dates": [
+          "2027-10-03",
+          "2028-03-15"
+        ],
+        "prior_corroborated_major_dates": [
+          "2026-12-06"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 109,
+        "end_ca": 97,
+        "start_pa": 128,
+        "end_pa": 128,
+        "annual_ca_delta": -12,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 67141248,
+        "name": "Moyita",
+        "competition": 6027,
+        "age_start": 34,
+        "major_dates": [
+          "2027-08-28",
+          "2028-03-22"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 104,
+        "end_ca": 92,
+        "start_pa": 116,
+        "end_pa": 116,
+        "annual_ca_delta": -12,
+        "annual_prior_rating": null,
+        "annual_current_rating": 6.966666666666667,
+        "annual_prior_residual": null,
+        "annual_current_residual": 0.11469411777130034,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 96026541,
+        "name": "Arkadiusz Milik",
+        "competition": 52,
+        "age_start": 33,
+        "major_dates": [
+          "2028-01-03",
+          "2028-06-05"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 120,
+        "end_ca": 108,
+        "start_pa": 155,
+        "end_pa": 155,
+        "annual_ca_delta": -12,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000587794,
+        "name": "Ramsés",
+        "competition": 6404,
+        "age_start": 32,
+        "major_dates": [
+          "2027-08-03",
+          "2028-02-29"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 61,
+        "end_ca": 49,
+        "start_pa": 81,
+        "end_pa": 81,
+        "annual_ca_delta": -12,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 67179764,
+        "name": "Tomás",
+        "competition": 6403,
+        "age_start": 33,
+        "major_dates": [
+          "2028-02-06",
+          "2028-04-22"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 88,
+        "end_ca": 77,
+        "start_pa": 122,
+        "end_pa": 122,
+        "annual_ca_delta": -11,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 91123695,
+        "name": "Jan Gyamerah",
+        "competition": 20,
+        "age_start": 32,
+        "major_dates": [
+          "2028-01-15",
+          "2028-04-04"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 116,
+        "end_ca": 108,
+        "start_pa": 127,
+        "end_pa": 127,
+        "annual_ca_delta": -8,
+        "annual_prior_rating": null,
+        "annual_current_rating": 6.983333333333333,
+        "annual_prior_residual": null,
+        "annual_current_residual": 0.129334745195532,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 37052471,
+        "name": "Philippe Sandler",
+        "competition": 20,
+        "age_start": 30,
+        "major_dates": [
+          "2027-09-11",
+          "2028-01-29"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 125,
+        "end_ca": 118,
+        "start_pa": 127,
+        "end_pa": 127,
+        "annual_ca_delta": -7,
+        "annual_prior_rating": 6.876666666666667,
+        "annual_current_rating": 6.861111111111111,
+        "annual_prior_residual": 0.05861411518480253,
+        "annual_current_residual": 0.015297651730526773,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 67256615,
+        "name": "Jon Rojo",
+        "competition": 6400,
+        "age_start": 30,
+        "major_dates": [
+          "2027-09-28",
+          "2028-04-02"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 92,
+        "end_ca": 85,
+        "start_pa": 111,
+        "end_pa": 111,
+        "annual_ca_delta": -7,
+        "annual_prior_rating": 6.733333333333333,
+        "annual_current_rating": 6.704545454545454,
+        "annual_prior_residual": -0.04907135908376148,
+        "annual_current_residual": -0.12743414387855,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 85135958,
+        "name": "Vincent Koziello",
+        "competition": 6401,
+        "age_start": 31,
+        "major_dates": [
+          "2027-10-28",
+          "2028-04-09"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 94,
+        "end_ca": 88,
+        "start_pa": 95,
+        "end_pa": 95,
+        "annual_ca_delta": -6,
+        "annual_prior_rating": null,
+        "annual_current_rating": 6.8375,
+        "annual_prior_residual": null,
+        "annual_current_residual": -0.03593887169240251,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 18083569,
+        "name": "Thibault Vlietinck",
+        "competition": 0,
+        "age_start": 29,
+        "major_dates": [
+          "2028-03-17",
+          "2028-05-05"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [
+          {
+            "date": "2028-06-18",
+            "type_id": 93
+          }
+        ],
+        "start_ca": 111,
+        "end_ca": 106,
+        "start_pa": 115,
+        "end_pa": 115,
+        "annual_ca_delta": -5,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "typed_return_present",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 28070819,
+        "name": "Darragh Lenihan",
+        "competition": 8,
+        "age_start": 33,
+        "major_dates": [
+          "2027-11-12",
+          "2028-02-14"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 116,
+        "end_ca": 111,
+        "start_pa": 135,
+        "end_pa": 135,
+        "annual_ca_delta": -5,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 49059425,
+        "name": "Bryan Soumaré",
+        "competition": 0,
+        "age_start": 28,
+        "major_dates": [
+          "2027-10-08",
+          "2028-01-30"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 106,
+        "end_ca": 101,
+        "start_pa": 124,
+        "end_pa": 124,
+        "annual_ca_delta": -5,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000020954,
+        "name": "Ángel Cano",
+        "competition": 6402,
+        "age_start": 32,
+        "major_dates": [
+          "2027-11-06",
+          "2028-02-12"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 82,
+        "end_ca": 77,
+        "start_pa": 97,
+        "end_pa": 97,
+        "annual_ca_delta": -5,
+        "annual_prior_rating": null,
+        "annual_current_rating": 6.815789473684211,
+        "annual_prior_residual": null,
+        "annual_current_residual": 0.04475975695547074,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 28100155,
+        "name": "Nathan Broadhead",
+        "competition": 8,
+        "age_start": 29,
+        "major_dates": [
+          "2027-08-09",
+          "2028-03-28"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 119,
+        "end_ca": 115,
+        "start_pa": 130,
+        "end_pa": 130,
+        "annual_ca_delta": -4,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 67102287,
+        "name": "Sergio Álvarez",
+        "competition": 52,
+        "age_start": 35,
+        "major_dates": [
+          "2027-07-20",
+          "2027-09-05"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 121,
+        "end_ca": 117,
+        "start_pa": 135,
+        "end_pa": 135,
+        "annual_ca_delta": -4,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 28106684,
+        "name": "Joe Willock",
+        "competition": 7,
+        "age_start": 27,
+        "major_dates": [
+          "2027-08-16",
+          "2028-03-17"
+        ],
+        "prior_corroborated_major_dates": [
+          "2027-03-06"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 135,
+        "end_ca": 132,
+        "start_pa": 155,
+        "end_pa": 155,
+        "annual_ca_delta": -3,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 14180408,
+        "name": "Juan Manuel Mazzocchi",
+        "competition": 6404,
+        "age_start": 30,
+        "major_dates": [
+          "2027-09-15",
+          "2028-02-28"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 85,
+        "end_ca": 83,
+        "start_pa": 91,
+        "end_pa": 91,
+        "annual_ca_delta": -2,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 37056187,
+        "name": "Sam Lammers",
+        "competition": 45,
+        "age_start": 30,
+        "major_dates": [
+          "2028-02-23",
+          "2028-04-28"
+        ],
+        "prior_corroborated_major_dates": [
+          "2026-07-13"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 120,
+        "end_ca": 118,
+        "start_pa": 123,
+        "end_pa": 123,
+        "annual_ca_delta": -2,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals",
+          "annual_ca_decline",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      }
+    ],
+    "positive_ca_examples": [
+      {
+        "uid": 2002107741,
+        "name": "Miguel Rusiñol",
+        "competition": 6401,
+        "age_start": 16,
+        "major_dates": [
+          "2027-07-27",
+          "2028-06-11"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 49,
+        "end_ca": 76,
+        "start_pa": 119,
+        "end_pa": 119,
+        "annual_ca_delta": 27,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2002103740,
+        "name": "Idrissa Mama",
+        "competition": 6027,
+        "age_start": 16,
+        "major_dates": [
+          "2027-09-01",
+          "2028-02-07"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 61,
+        "end_ca": 81,
+        "start_pa": 119,
+        "end_pa": 119,
+        "annual_ca_delta": 20,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2002103578,
+        "name": "Daniel Longueira",
+        "competition": 6400,
+        "age_start": 16,
+        "major_dates": [
+          "2027-08-29",
+          "2028-04-02"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 76,
+        "end_ca": 87,
+        "start_pa": 154,
+        "end_pa": 154,
+        "annual_ca_delta": 11,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000466880,
+        "name": "Ïu Martínez",
+        "competition": 6027,
+        "age_start": 18,
+        "major_dates": [
+          "2027-10-06",
+          "2028-05-29"
+        ],
+        "prior_corroborated_major_dates": [
+          "2026-08-24"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 93,
+        "end_ca": 102,
+        "start_pa": 107,
+        "end_pa": 107,
+        "annual_ca_delta": 9,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000496437,
+        "name": "Pablo Centurión",
+        "competition": 6401,
+        "age_start": 18,
+        "major_dates": [
+          "2028-01-24",
+          "2028-06-04"
+        ],
+        "prior_corroborated_major_dates": [
+          "2026-08-05"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 85,
+        "end_ca": 94,
+        "start_pa": 115,
+        "end_pa": 115,
+        "annual_ca_delta": 9,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2002107745,
+        "name": "Emmanuel Nuñez",
+        "competition": 6026,
+        "age_start": 15,
+        "major_dates": [
+          "2028-02-21",
+          "2028-04-15"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 63,
+        "end_ca": 71,
+        "start_pa": 124,
+        "end_pa": 124,
+        "annual_ca_delta": 8,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000320997,
+        "name": "Dani Fernández",
+        "competition": 51,
+        "age_start": 19,
+        "major_dates": [
+          "2027-07-26",
+          "2028-02-22"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 133,
+        "end_ca": 140,
+        "start_pa": 148,
+        "end_pa": 148,
+        "annual_ca_delta": 7,
+        "annual_prior_rating": null,
+        "annual_current_rating": null,
+        "annual_prior_residual": null,
+        "annual_current_residual": null,
+        "control_delta_pa": null,
+        "flags": [
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_history_without_evaluation"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000511249,
+        "name": "Hervé Ngono",
+        "competition": 6403,
+        "age_start": 21,
+        "major_dates": [
+          "2027-09-06",
+          "2028-05-23"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 74,
+        "end_ca": 81,
+        "start_pa": 96,
+        "end_pa": 96,
+        "annual_ca_delta": 7,
+        "annual_prior_rating": null,
+        "annual_current_rating": 6.810714285714286,
+        "annual_prior_residual": null,
+        "annual_current_residual": 0.0644050768616724,
+        "control_delta_pa": 0,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000138835,
+        "name": "Kenan Yıldız",
+        "competition": 22,
+        "age_start": 22,
+        "major_dates": [
+          "2027-12-13",
+          "2028-05-12"
+        ],
+        "prior_corroborated_major_dates": [
+          "2026-07-13"
+        ],
+        "typed_expected_dates": [],
+        "start_ca": 164,
+        "end_ca": 170,
+        "start_pa": 170,
+        "end_pa": 170,
+        "annual_ca_delta": 6,
+        "annual_prior_rating": null,
+        "annual_current_rating": 7.25,
+        "annual_prior_residual": null,
+        "annual_current_residual": 0.26174952671577767,
+        "control_delta_pa": 3,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates",
+          "major_dates_in_consecutive_intervals"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000193961,
+        "name": "Ibrahim Maza",
+        "competition": 16,
+        "age_start": 21,
+        "major_dates": [
+          "2028-02-07",
+          "2028-03-26"
+        ],
+        "prior_corroborated_major_dates": [],
+        "typed_expected_dates": [],
+        "start_ca": 153,
+        "end_ca": 159,
+        "start_pa": 168,
+        "end_pa": 168,
+        "annual_ca_delta": 6,
+        "annual_prior_rating": 6.9625,
+        "annual_current_rating": 7.1375,
+        "annual_prior_residual": 0.11879714301325439,
+        "annual_current_residual": 0.2637127042828844,
+        "control_delta_pa": 3,
+        "flags": [
+          "evaluated",
+          "legacy_protection_flag",
+          "major_date_observed",
+          "multiple_major_dates"
+        ],
+        "actual_duration_verified": false,
+        "post_return_performance_verified": false,
+        "medical_penalty_authorized": false,
+        "write_authorized": false
+      }
+    ],
+    "actual_medical_penalties": 0,
+    "actual_duration_verified": false,
+    "post_return_performance_verified": false,
+    "write_authorized": false
+  },
+  "synthetic_scenarios": [
+    {
+      "case": "unknown_duration",
+      "new_pa": 160,
+      "new_ca": 126,
+      "delta_pa": 0,
+      "delta_ca": 0,
+      "reasons": [
+        "proteccion por lesion mayor",
+        "sin penalizacion por lesion mayor registrada"
+      ],
+      "medical_status": "medical_unverified",
+      "medical_loss_target": 0,
+      "write_authorized": false
+    },
+    {
+      "case": "short_injury",
+      "new_pa": 160,
+      "new_ca": 126,
+      "delta_pa": 0,
+      "delta_ca": 0,
+      "reasons": [
+        "proteccion por lesion mayor",
+        "sin penalizacion por lesion mayor registrada"
+      ],
+      "medical_status": "medical_no_long_injury",
+      "medical_loss_target": 0,
+      "write_authorized": false
+    },
+    {
+      "case": "full_recovery",
+      "new_pa": 160,
+      "new_ca": 126,
+      "delta_pa": 0,
+      "delta_ca": 0,
+      "reasons": [
+        "proteccion por lesion mayor",
+        "sin penalizacion por lesion mayor registrada",
+        "sin deterioro deportivo persistente tras recuperacion"
+      ],
+      "medical_status": "medical_recovered",
+      "medical_loss_target": 0,
+      "write_authorized": false
+    },
+    {
+      "case": "too_early_to_assess",
+      "new_pa": 160,
+      "new_ca": 126,
+      "delta_pa": 0,
+      "delta_ca": 0,
+      "reasons": [
+        "proteccion por lesion mayor",
+        "sin penalizacion por lesion mayor registrada",
+        "recuperacion sin muestra suficiente; no se presume perdida permanente"
+      ],
+      "medical_status": "medical_wait_recovery",
+      "medical_loss_target": 0,
+      "write_authorized": false
+    },
+    {
+      "case": "single_long_with_decline",
+      "new_pa": 157,
+      "new_ca": 126,
+      "delta_pa": -3,
+      "delta_ca": 0,
+      "reasons": [
+        "lesion prolongada con deterioro observado tras regreso"
+      ],
+      "medical_status": "medical_persistent_decline",
+      "medical_loss_target": 3,
+      "write_authorized": false
+    },
+    {
+      "case": "recurrent_persistent_decline",
+      "new_pa": 154,
+      "new_ca": 126,
+      "delta_pa": -6,
+      "delta_ca": 0,
+      "reasons": [
+        "lesion prolongada con deterioro observado tras regreso",
+        "reincidencia documentada"
+      ],
+      "medical_status": "medical_persistent_decline",
+      "medical_loss_target": 6,
+      "write_authorized": false
+    },
+    {
+      "case": "fm_already_reduced_pa",
+      "new_pa": 154,
+      "new_ca": 126,
+      "delta_pa": -3,
+      "delta_ca": 0,
+      "reasons": [
+        "lesion prolongada con deterioro observado tras regreso",
+        "reincidencia documentada"
+      ],
+      "medical_status": "medical_persistent_decline",
+      "medical_loss_target": 3,
+      "write_authorized": false
+    },
+    {
+      "case": "ca_floor",
+      "new_pa": 126,
+      "new_ca": 126,
+      "delta_pa": 0,
+      "delta_ca": 0,
+      "reasons": [
+        "proteccion por lesion mayor",
+        "sin penalizacion por lesion mayor registrada",
+        "lesion prolongada con deterioro observado tras regreso",
+        "reincidencia documentada"
+      ],
+      "medical_status": "medical_persistent_decline",
+      "medical_loss_target": 0,
+      "write_authorized": false
+    }
+  ],
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    },
+    "old_archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "historical_year_verified": false,
+  "automatic_playable_detection": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "limitations": [
+    "HISTORY occurrence dates and TYPED expected returns cannot be paired safely.",
+    "No actual injury duration or post-return match performance in this reader. Annual decline is not causation.",
+    "Prior history is rolling and date corroboration is not an independent check.",
+    "No new medical PA changes to real-player proposals. Scenario lab is synthetic.",
+    "No game or mod writes."
+  ]
+}

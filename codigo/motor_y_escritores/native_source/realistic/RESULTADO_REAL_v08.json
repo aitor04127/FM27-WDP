@@ -1,0 +1,77 @@
+{
+  "total": 62904,
+  "counts": {
+    "insufficient_sample": 22365,
+    "hypothetical_preview": 17599,
+    "no_overall": 19752,
+    "multiple_overall": 1596,
+    "team_scope_ambiguous": 773,
+    "unverified_identity": 819
+  },
+  "evaluated": 17599,
+  "pa_distribution": {
+    "same": 11432,
+    "down": 3846,
+    "up": 2321
+  },
+  "net_pa": -831,
+  "net_ca": -1894,
+  "dani": [
+    {
+      "reader_uid": 2000320995,
+      "uid": 2000320997,
+      "name": "Dani Fernández",
+      "club": "Girona F.C.",
+      "birth_date": "2008-01-26",
+      "age": 19,
+      "position": "AMC",
+      "team_id": 5633,
+      "year": 2027,
+      "ca": 132,
+      "pa": 146,
+      "status": "hypothetical_preview",
+      "write_authorized": false,
+      "season_closed": false,
+      "rating": 7.619047619047619,
+      "rated_matches": 21,
+      "minutes": 1756,
+      "goals": 4,
+      "assists": 5,
+      "expected": 6.952591594776204,
+      "level_hypothesis": 0.8,
+      "new_ca": 133,
+      "new_pa": 148,
+      "reasons": [
+        "Nota relativa 7.52; memoria 7.52",
+        "Participacion 50%; nivel 80%",
+        "Historial de lesiones no disponible",
+        "Adaptacion de categoria no verificada"
+      ],
+      "observation": {
+        "year": 2027,
+        "relative_rating": 7.516456024271414,
+        "participation": 0.5,
+        "level": 0.8
+      },
+      "delta_ca": 1,
+      "delta_pa": 2
+    }
+  ],
+  "mode": "hypothetical_read_only",
+  "source_sha256": "6b17ea3efe241f4849569845cb1d1b84c0e4542fd25ad3c6fae8fc97c95cc4a6",
+  "game_date": "2027-06-21",
+  "build": "27.1.1+2511875",
+  "reader_known_build": false,
+  "level_hypothesis": 0.8,
+  "write_authorized": false,
+  "season_closure_verified": false,
+  "blocking_reasons": [
+    "No cierre individual verificado",
+    "Nivel competitivo hipotetico",
+    "No memoria previa aplicada ni premios verificados",
+    "No identidad persistente de partida verificada",
+    "Escritura nativa no probada",
+    "Sin snapshot del juego en ejecucion",
+    "Compilacion no validada oficialmente por fmsave"
+  ]
+}

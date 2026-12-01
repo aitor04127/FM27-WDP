@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.75 resume persistence read-only",
+  "status": "PERSISTENCE_VERIFIED_DISPOSABLE_ONLY",
+  "game_writes": 0,
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "result_path": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_RESULTADO_0974.fm",
+  "result_sha": "fd885e44cfb9c4a6a3475da71819ff033690650888028fd5bbe388336fad86b7",
+  "disk": {
+    "matched": 63516,
+    "changed_uid": 14222108,
+    "ca": 154,
+    "pa_before": 161,
+    "pa_after": 162,
+    "warnings_before": {
+      "UnknownBuildWarning": 2
+    },
+    "warnings_after": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "original_live_verified": true,
+  "population": 64327,
+  "net_pa_change": 1,
+  "original_save_unchanged": true,
+  "initial_copy_unchanged": true,
+  "result_live_verified": true
+}

@@ -1,0 +1,2499 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.55 calibracion",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "experiment": {
+    "status": "COUNTERFACTUAL_NOT_VERIFIED",
+    "evaluated": 3062,
+    "variants": {
+      "control": {
+        "metrics": {
+          "delta_ca": {
+            "distribution": {
+              "up": 28,
+              "same": 2994,
+              "down": 40
+            },
+            "net": 2,
+            "mean": 0.00065
+          },
+          "delta_pa": {
+            "distribution": {
+              "up": 135,
+              "same": 2886,
+              "down": 41
+            },
+            "net": 298,
+            "mean": 0.09732
+          }
+        },
+        "changed": 0,
+        "pa_transitions": {
+          "down->down": 41,
+          "same->same": 2886,
+          "up->up": 135
+        },
+        "by_role": {
+          "FB": {
+            "down->down": 11,
+            "same->same": 593,
+            "up->up": 34
+          },
+          "AMC": {
+            "same->same": 51,
+            "up->up": 3
+          },
+          "DM": {
+            "same->same": 317,
+            "up->up": 14,
+            "down->down": 4
+          },
+          "DC": {
+            "same->same": 652,
+            "down->down": 9,
+            "up->up": 24
+          },
+          "STC": {
+            "same->same": 306,
+            "up->up": 14,
+            "down->down": 6
+          },
+          "MC": {
+            "same->same": 315,
+            "up->up": 9,
+            "down->down": 3
+          },
+          "WIDE": {
+            "same->same": 554,
+            "up->up": 36,
+            "down->down": 6
+          },
+          "GK": {
+            "same->same": 98,
+            "down->down": 2,
+            "up->up": 1
+          }
+        }
+      },
+      "blend_054": {
+        "metrics": {
+          "delta_ca": {
+            "distribution": {
+              "up": 6,
+              "same": 3035,
+              "down": 21
+            },
+            "net": -12,
+            "mean": -0.00392
+          },
+          "delta_pa": {
+            "distribution": {
+              "up": 79,
+              "same": 2963,
+              "down": 20
+            },
+            "net": 91,
+            "mean": 0.02972
+          }
+        },
+        "changed": 146,
+        "pa_transitions": {
+          "down->same": 21,
+          "same->same": 2886,
+          "up->up": 79,
+          "up->same": 56,
+          "down->down": 20
+        },
+        "by_role": {
+          "FB": {
+            "down->same": 9,
+            "same->same": 593,
+            "up->up": 22,
+            "up->same": 12,
+            "down->down": 2
+          },
+          "AMC": {
+            "same->same": 51,
+            "up->up": 2,
+            "up->same": 1
+          },
+          "DM": {
+            "same->same": 317,
+            "up->up": 7,
+            "down->down": 2,
+            "up->same": 7,
+            "down->same": 2
+          },
+          "DC": {
+            "same->same": 652,
+            "down->down": 6,
+            "up->up": 14,
+            "up->same": 10,
+            "down->same": 3
+          },
+          "STC": {
+            "same->same": 306,
+            "up->up": 11,
+            "down->down": 5,
+            "down->same": 1,
+            "up->same": 3
+          },
+          "MC": {
+            "same->same": 315,
+            "up->same": 6,
+            "down->same": 3,
+            "up->up": 3
+          },
+          "WIDE": {
+            "same->same": 554,
+            "up->up": 19,
+            "up->same": 17,
+            "down->same": 3,
+            "down->down": 3
+          },
+          "GK": {
+            "same->same": 98,
+            "down->down": 2,
+            "up->up": 1
+          }
+        }
+      },
+      "blend_half": {
+        "metrics": {
+          "delta_ca": {
+            "distribution": {
+              "up": 20,
+              "same": 3010,
+              "down": 32
+            },
+            "net": 2,
+            "mean": 0.00065
+          },
+          "delta_pa": {
+            "distribution": {
+              "up": 125,
+              "same": 2906,
+              "down": 31
+            },
+            "net": 185,
+            "mean": 0.06042
+          }
+        },
+        "changed": 104,
+        "pa_transitions": {
+          "down->down": 31,
+          "same->same": 2886,
+          "up->up": 125,
+          "down->same": 10,
+          "up->same": 10
+        },
+        "by_role": {
+          "FB": {
+            "down->down": 7,
+            "same->same": 593,
+            "up->up": 33,
+            "down->same": 4,
+            "up->same": 1
+          },
+          "AMC": {
+            "same->same": 51,
+            "up->up": 3
+          },
+          "DM": {
+            "same->same": 317,
+            "up->up": 13,
+            "down->down": 4,
+            "up->same": 1
+          },
+          "DC": {
+            "same->same": 652,
+            "down->down": 8,
+            "up->up": 24,
+            "down->same": 1
+          },
+          "STC": {
+            "same->same": 306,
+            "up->up": 13,
+            "down->down": 5,
+            "down->same": 1,
+            "up->same": 1
+          },
+          "MC": {
+            "same->same": 315,
+            "up->up": 8,
+            "down->down": 1,
+            "down->same": 2,
+            "up->same": 1
+          },
+          "WIDE": {
+            "same->same": 554,
+            "up->up": 30,
+            "down->same": 2,
+            "up->same": 6,
+            "down->down": 4
+          },
+          "GK": {
+            "same->same": 98,
+            "down->down": 2,
+            "up->up": 1
+          }
+        }
+      },
+      "centered_bounded": {
+        "metrics": {
+          "delta_ca": {
+            "distribution": {
+              "up": 32,
+              "same": 2990,
+              "down": 40
+            },
+            "net": 9,
+            "mean": 0.00294
+          },
+          "delta_pa": {
+            "distribution": {
+              "up": 138,
+              "same": 2884,
+              "down": 40
+            },
+            "net": 333,
+            "mean": 0.10875
+          }
+        },
+        "changed": 55,
+        "pa_transitions": {
+          "down->down": 40,
+          "same->same": 2881,
+          "up->up": 133,
+          "same->up": 5,
+          "down->same": 1,
+          "up->same": 2
+        },
+        "by_role": {
+          "FB": {
+            "down->down": 10,
+            "same->same": 592,
+            "up->up": 34,
+            "down->same": 1,
+            "same->up": 1
+          },
+          "AMC": {
+            "same->same": 51,
+            "up->up": 3
+          },
+          "DM": {
+            "same->same": 317,
+            "up->up": 13,
+            "down->down": 4,
+            "up->same": 1
+          },
+          "DC": {
+            "same->same": 652,
+            "down->down": 9,
+            "up->up": 24
+          },
+          "STC": {
+            "same->same": 305,
+            "up->up": 13,
+            "down->down": 6,
+            "same->up": 1,
+            "up->same": 1
+          },
+          "MC": {
+            "same->same": 315,
+            "up->up": 9,
+            "down->down": 3
+          },
+          "WIDE": {
+            "same->same": 551,
+            "up->up": 36,
+            "same->up": 3,
+            "down->down": 6
+          },
+          "GK": {
+            "same->same": 98,
+            "down->down": 2,
+            "up->up": 1
+          }
+        }
+      }
+    },
+    "examples": [
+      {
+        "uid": 37073855,
+        "name": "Jay Idzes",
+        "role": "DC",
+        "rating": 6.565714285714286,
+        "residual": -0.29269863207260194,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 35.413,
+          "interceptions_per_90": 42.271,
+          "headers_won_percent": 40.872,
+          "pass_completion_percent": 20.315
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 0,
+          "blend_054": 13.975,
+          "blend_half": 6.987,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 43143486,
+        "name": "Federico Bonazzoli",
+        "role": "STC",
+        "rating": 6.633333333333334,
+        "residual": -0.26162045722984395,
+        "rating_percentile": 0,
+        "percentiles": {
+          "expected_goals_per_90": 10.202,
+          "expected_assists_per_90": 80.584
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 1.075,
+          "blend_054": 9.444,
+          "blend_half": 5.259,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 67200930,
+        "name": "Gorka Guruzeta",
+        "role": "STC",
+        "rating": 6.591666666666667,
+        "residual": -0.25826944839841204,
+        "rating_percentile": 0,
+        "percentiles": {
+          "expected_goals_per_90": 7.18,
+          "expected_assists_per_90": 18.191
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 8.23,
+          "blend_054": 8.796,
+          "blend_half": 8.513,
+          "centered_bounded": 0.23
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000204175,
+        "name": "Laura Martínez",
+        "role": "WIDE",
+        "rating": 6.621739130434783,
+        "residual": -0.261188714588358,
+        "rating_percentile": 0,
+        "percentiles": {
+          "dribbles_per_90": 0,
+          "expected_assists_per_90": 29.67,
+          "expected_goals_per_90": 5.566,
+          "key_passes_per_90": 7.768
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 5.893,
+          "blend_054": 7.761,
+          "blend_half": 6.827,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000227027,
+        "name": "Marisa Olislagers",
+        "role": "WIDE",
+        "rating": 6.612,
+        "residual": -0.3011460068677412,
+        "rating_percentile": 0,
+        "percentiles": {
+          "dribbles_per_90": 20.798,
+          "expected_assists_per_90": 34.671,
+          "expected_goals_per_90": 0,
+          "key_passes_per_90": 21.629
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 0.359,
+          "blend_054": 7.074,
+          "blend_half": 3.716,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000372207,
+        "name": "Ale Hernández",
+        "role": "FB",
+        "rating": 6.496428571428571,
+        "residual": -0.2536106236326905,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 43.283,
+          "interceptions_per_90": 33.925,
+          "key_passes_per_90": 28.878,
+          "expected_assists_per_90": 18.549
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 3.557,
+          "blend_054": 13.196,
+          "blend_half": 8.377,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 222138,
+        "name": "Bali Mumba",
+        "role": "FB",
+        "rating": 6.528,
+        "residual": -0.26157104085883454,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 82.591,
+          "interceptions_per_90": 19.466,
+          "key_passes_per_90": 87.43,
+          "expected_assists_per_90": 0
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 2.653,
+          "blend_054": 18.606,
+          "blend_half": 10.63,
+          "centered_bounded": 1.561
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 48036558,
+        "name": "Jean-Ricner Bellegarde",
+        "role": "MC",
+        "rating": 6.64375,
+        "residual": -0.29826636615201885,
+        "rating_percentile": 0,
+        "percentiles": {
+          "key_passes_per_90": 35.411,
+          "pass_completion_percent": 58.622,
+          "interceptions_per_90": 52.691,
+          "expected_assists_per_90": 0
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 2.308,
+          "blend_054": 15.095,
+          "blend_half": 8.702,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000125403,
+        "name": "Noel Lizarbe",
+        "role": "DC",
+        "rating": 6.560714285714286,
+        "residual": -0.2949080986648758,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 7.699,
+          "interceptions_per_90": 69.036,
+          "headers_won_percent": 78.871,
+          "pass_completion_percent": 30.811
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 0,
+          "blend_054": 19.502,
+          "blend_half": 9.751,
+          "centered_bounded": 0.502
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000303804,
+        "name": "Flavine Mawete",
+        "role": "STC",
+        "rating": 6.536,
+        "residual": -0.27218743026548786,
+        "rating_percentile": 0,
+        "percentiles": {
+          "expected_goals_per_90": 46.586,
+          "expected_assists_per_90": 67.116
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 3.518,
+          "blend_054": 18.081,
+          "blend_half": 10.799,
+          "centered_bounded": 4.136
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000412892,
+        "name": "Lushendry Martes",
+        "role": "FB",
+        "rating": 6.517857142857143,
+        "residual": -0.3422382807366029,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 7.694,
+          "interceptions_per_90": 0,
+          "key_passes_per_90": 83.557,
+          "expected_assists_per_90": 30.998
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 1.359,
+          "blend_054": 12.941,
+          "blend_half": 7.15,
+          "centered_bounded": 0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": -2,
+            "delta_ca": -2,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28100360,
+        "name": "Sean Longstaff",
+        "role": "MC",
+        "rating": 6.705882352941177,
+        "residual": -0.19988050174947158,
+        "rating_percentile": 5.743623939787157,
+        "percentiles": {
+          "key_passes_per_90": 0,
+          "pass_completion_percent": 69.737,
+          "interceptions_per_90": 33.716,
+          "expected_assists_per_90": 65.372
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 8.084,
+          "blend_054": 20.074,
+          "blend_half": 14.079,
+          "centered_bounded": 4.984
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 29156100,
+        "name": "Lewis Travis",
+        "role": "DM",
+        "rating": 6.747619047619048,
+        "residual": -0.19539408856449558,
+        "rating_percentile": 9.418401329792712,
+        "percentiles": {
+          "tackles_completed_per_90": 27.428,
+          "interceptions_per_90": 3.195,
+          "pass_completion_percent": 55.611
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 9.418,
+          "blend_054": 16.016,
+          "blend_half": 12.717,
+          "centered_bounded": 2.218
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 37085331,
+        "name": "Lennard Hartjes",
+        "role": "MC",
+        "rating": 6.637037037037037,
+        "residual": -0.18899672638397558,
+        "rating_percentile": 6.889438781383621,
+        "percentiles": {
+          "key_passes_per_90": 24.738,
+          "pass_completion_percent": 28.819,
+          "interceptions_per_90": 83.704,
+          "expected_assists_per_90": 26.588
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 10.936,
+          "blend_054": 21.178,
+          "blend_half": 16.057,
+          "centered_bounded": 7.115
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": -1,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 67211567,
+        "name": "Samuel Gomis",
+        "role": "FB",
+        "rating": 6.533333333333333,
+        "residual": -0.32372770268910767,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 76.245,
+          "interceptions_per_90": 7.615,
+          "key_passes_per_90": 80.018,
+          "expected_assists_per_90": 75.298
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 4.648,
+          "blend_054": 25.215,
+          "blend_half": 14.932,
+          "centered_bounded": 8.889
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": -1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "CA: descenso natural ya cubre la correccion"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 83328789,
+        "name": "Rodrigo Andrade",
+        "role": "DM",
+        "rating": 6.65,
+        "residual": -0.19008466074379715,
+        "rating_percentile": 13.538912734802137,
+        "percentiles": {
+          "tackles_completed_per_90": 64.793,
+          "interceptions_per_90": 95.573,
+          "pass_completion_percent": 58.635
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 13.539,
+          "blend_054": 33.92,
+          "blend_half": 23.729,
+          "centered_bounded": 21.523
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000104850,
+        "name": "Mathys Tel",
+        "role": "STC",
+        "rating": 6.632352941176471,
+        "residual": -0.20978843578823003,
+        "rating_percentile": 7.173916937868119,
+        "percentiles": {
+          "expected_goals_per_90": 64.351,
+          "expected_assists_per_90": 39.401
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 8.936,
+          "blend_054": 23.564,
+          "blend_half": 16.25,
+          "centered_bounded": 11.245
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000194108,
+        "name": "Ivan Vasiljević",
+        "role": "DC",
+        "rating": 6.569444444444445,
+        "residual": -0.21429050976600994,
+        "rating_percentile": 0,
+        "percentiles": {
+          "tackles_completed_per_90": 49.15,
+          "interceptions_per_90": 64.106,
+          "headers_won_percent": 69.427,
+          "pass_completion_percent": 0
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 0,
+          "blend_054": 19.753,
+          "blend_half": 9.877,
+          "centered_bounded": 0.753
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000196985,
+        "name": "Adil Bourabaa",
+        "role": "MC",
+        "rating": 6.711764705882353,
+        "residual": -0.2062136481777097,
+        "rating_percentile": 0,
+        "percentiles": {
+          "key_passes_per_90": 31.564,
+          "pass_completion_percent": 43.789,
+          "interceptions_per_90": 100,
+          "expected_assists_per_90": 21.437
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 2.742,
+          "blend_054": 19.005,
+          "blend_half": 10.873,
+          "centered_bounded": 1.992
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": -1,
+            "reasons": [
+              "rendimiento claramente inferior en una temporada",
+              "PA protegido por edad, desarrollo natural o evidencia previa favorable"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 67296144,
+        "name": "Kensly Vázquez",
+        "role": "STC",
+        "rating": 7.159259259259259,
+        "residual": 0.37598748869671805,
+        "rating_percentile": 100,
+        "percentiles": {
+          "expected_goals_per_90": 86.516,
+          "expected_assists_per_90": 84.888
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 89.273,
+          "blend_054": 88.315,
+          "blend_half": 88.794,
+          "centered_bounded": 97.273
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000152520,
+        "name": "Delphine Cascarino",
+        "role": "WIDE",
+        "rating": 7.392,
+        "residual": 0.26393622947474693,
+        "rating_percentile": 98.89359140593203,
+        "percentiles": {
+          "dribbles_per_90": 97.466,
+          "expected_assists_per_90": 79.504,
+          "expected_goals_per_90": 49.907,
+          "key_passes_per_90": 89.236
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 84.996,
+          "blend_054": 82.439,
+          "blend_half": 83.717,
+          "centered_bounded": 92.996
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 2,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000168073,
+        "name": "Lauren Leal",
+        "role": "FB",
+        "rating": 7.147826086956521,
+        "residual": 0.30903575171641773,
+        "rating_percentile": 85.5001289856321,
+        "percentiles": {
+          "tackles_completed_per_90": 100,
+          "interceptions_per_90": 95.96,
+          "key_passes_per_90": 74.63,
+          "expected_assists_per_90": 80.454
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 82.257,
+          "blend_054": 83.83,
+          "blend_half": 83.043,
+          "centered_bounded": 90.257
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 45111891,
+        "name": "Kaoru Mitoma",
+        "role": "WIDE",
+        "rating": 7.223333333333334,
+        "residual": 0.22267918094017425,
+        "rating_percentile": 88.48270248319157,
+        "percentiles": {
+          "dribbles_per_90": 100,
+          "expected_assists_per_90": 67.364,
+          "expected_goals_per_90": 66.794,
+          "key_passes_per_90": 36.869
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 78.652,
+          "blend_054": 75.965,
+          "blend_half": 77.309,
+          "centered_bounded": 86.28
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000291539,
+        "name": "Pablo Agudín",
+        "role": "WIDE",
+        "rating": 7.05,
+        "residual": 0.22546805559479566,
+        "rating_percentile": 91.05479205856778,
+        "percentiles": {
+          "dribbles_per_90": 70.295,
+          "expected_assists_per_90": 87.36,
+          "expected_goals_per_90": 20.984,
+          "key_passes_per_90": 94.55
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 79.336,
+          "blend_054": 74.312,
+          "blend_half": 76.824,
+          "centered_bounded": 84.872
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000052298,
+        "name": "Facundo Esnáider",
+        "role": "DM",
+        "rating": 6.966666666666667,
+        "residual": 0.21445028119934317,
+        "rating_percentile": 91.83919812384833,
+        "percentiles": {
+          "tackles_completed_per_90": 43.261,
+          "interceptions_per_90": 0,
+          "pass_completion_percent": 8.393
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 91.839,
+          "blend_054": 65.947,
+          "blend_half": 78.893,
+          "centered_bounded": 83.839
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000317977,
+        "name": "Ceadach O'Neill",
+        "role": "STC",
+        "rating": 6.937142857142857,
+        "residual": 0.18441021075533648,
+        "rating_percentile": 94.82207478367738,
+        "percentiles": {
+          "expected_goals_per_90": 0,
+          "expected_assists_per_90": 100
+        },
+        "advanced_weight": 0.3,
+        "scores": {
+          "control": 80.231,
+          "blend_054": 64.162,
+          "blend_half": 72.196,
+          "centered_bounded": 73.231
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "centered_bounded": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 16202373,
+        "name": "Dominik Szoboszlai",
+        "role": "MC",
+        "rating": 7.326666666666667,
+        "residual": 0.3547510196716619,
+        "rating_percentile": 99.99999999999999,
+        "percentiles": {
+          "key_passes_per_90": 100.0,
+          "pass_completion_percent": 41.222,
+          "interceptions_per_90": 0,
+          "expected_assists_per_90": 48.733
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 98.944,
+          "blend_054": 81.345,
+          "blend_half": 90.144,
+          "centered_bounded": 98.965
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 2,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000013132,
+        "name": "Silas Andersen",
+        "role": "DM",
+        "rating": 7.192592592592592,
+        "residual": 0.30424560773891596,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 83.794,
+          "interceptions_per_90": 69.399,
+          "pass_completion_percent": 54.952
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 100,
+          "blend_054": 89.302,
+          "blend_half": 94.651,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000190193,
+        "name": "Bella Andersson",
+        "role": "DC",
+        "rating": 7.127586206896551,
+        "residual": 0.3711034217803677,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 92.402,
+          "interceptions_per_90": 13.749,
+          "headers_won_percent": 52.991,
+          "pass_completion_percent": 50.326
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 100,
+          "blend_054": 80.815,
+          "blend_half": 90.407,
+          "centered_bounded": 99.815
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 2000226476,
+        "name": "Janou Levels",
+        "role": "FB",
+        "rating": 7.2625,
+        "residual": 0.42430065022946817,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 34.89,
+          "interceptions_per_90": 41.913,
+          "key_passes_per_90": 62.705,
+          "expected_assists_per_90": 95.591
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 100,
+          "blend_054": 85.974,
+          "blend_half": 92.987,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28087685,
+        "name": "Josh Cullen",
+        "role": "DM",
+        "rating": 7.125,
+        "residual": 0.19642955439966414,
+        "rating_percentile": 99.99999999999999,
+        "percentiles": {
+          "tackles_completed_per_90": 58.172,
+          "interceptions_per_90": 14.291,
+          "pass_completion_percent": 0
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 100.0,
+          "blend_054": 73.532,
+          "blend_half": 86.766,
+          "centered_bounded": 92.0
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28121568,
+        "name": "Anthony Elanga",
+        "role": "WIDE",
+        "rating": 7.280645161290322,
+        "residual": 0.349485524806485,
+        "rating_percentile": 99.99999999999999,
+        "percentiles": {
+          "dribbles_per_90": 96.523,
+          "expected_assists_per_90": 28.398,
+          "expected_goals_per_90": 36.243,
+          "key_passes_per_90": 22.821
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 92.329,
+          "blend_054": 76.576,
+          "blend_half": 84.452,
+          "centered_bounded": 91.814
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 2,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 43500011,
+        "name": "Gabriele Bracaglia",
+        "role": "FB",
+        "rating": 6.986486486486487,
+        "residual": 0.19108230934882364,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 53.947,
+          "interceptions_per_90": 22.401,
+          "key_passes_per_90": 64.137,
+          "expected_assists_per_90": 0
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 94.179,
+          "blend_054": 72.796,
+          "blend_half": 83.487,
+          "centered_bounded": 88.7
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": []
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 49039004,
+        "name": "William Saliba",
+        "role": "DC",
+        "rating": 7.216216216216216,
+        "residual": 0.31223847652257497,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 91.998,
+          "interceptions_per_90": 50.501,
+          "headers_won_percent": 27.983,
+          "pass_completion_percent": 64.165
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 100,
+          "blend_054": 83.268,
+          "blend_half": 91.634,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 0,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA",
+              "subida aplazada por evidencia insuficiente"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 14222108,
+        "name": "Matías Soulé",
+        "role": "AMC",
+        "rating": 7.273333333333333,
+        "residual": 0.40453203454698805,
+        "rating_percentile": 100,
+        "percentiles": {
+          "key_passes_per_90": 82.834,
+          "expected_assists_per_90": 84.337,
+          "expected_goals_per_90": 46.221
+        },
+        "advanced_weight": 0.32,
+        "scores": {
+          "control": 98.259,
+          "blend_054": 90.574,
+          "blend_half": 94.416,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 2,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 1,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 16279486,
+        "name": "Karim Adeyemi",
+        "role": "WIDE",
+        "rating": 7.131428571428572,
+        "residual": 0.20793787694986499,
+        "rating_percentile": 100,
+        "percentiles": {
+          "dribbles_per_90": 100,
+          "expected_assists_per_90": 100,
+          "expected_goals_per_90": 37.435,
+          "key_passes_per_90": 69.569
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 93.966,
+          "blend_054": 88.056,
+          "blend_half": 91.011,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 27139575,
+        "name": "Jacob Trenskow",
+        "role": "WIDE",
+        "rating": 7.140740740740741,
+        "residual": 0.26549984654966874,
+        "rating_percentile": 94.10816126356687,
+        "percentiles": {
+          "dribbles_per_90": 83.742,
+          "expected_assists_per_90": 87.583,
+          "expected_goals_per_90": 98.362,
+          "key_passes_per_90": 31.358
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 89.191,
+          "blend_054": 85.932,
+          "blend_half": 87.561,
+          "centered_bounded": 97.191
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 28115798,
+        "name": "Fisayo Dele-Bashiru",
+        "role": "MC",
+        "rating": 7.125806451612903,
+        "residual": 0.34882727036506367,
+        "rating_percentile": 100,
+        "percentiles": {
+          "key_passes_per_90": 100,
+          "pass_completion_percent": 46.25,
+          "interceptions_per_90": 0,
+          "expected_assists_per_90": 100
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 98.874,
+          "blend_054": 85.904,
+          "blend_half": 92.389,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 2,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 4,
+            "delta_ca": 2,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 29188479,
+        "name": "Billal Brahimi",
+        "role": "WIDE",
+        "rating": 7.03125,
+        "residual": 0.18189851070565055,
+        "rating_percentile": 96.73764473804626,
+        "percentiles": {
+          "dribbles_per_90": 74.697,
+          "expected_assists_per_90": 88.616,
+          "expected_goals_per_90": 23.78,
+          "key_passes_per_90": 54.166
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 90.902,
+          "blend_054": 80.136,
+          "blend_half": 85.519,
+          "centered_bounded": 94.861
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 29221552,
+        "name": "Mattie Pollock",
+        "role": "DC",
+        "rating": 7.029268292682927,
+        "residual": 0.19881196058883344,
+        "rating_percentile": 99.99999999999999,
+        "percentiles": {
+          "tackles_completed_per_90": 85.398,
+          "interceptions_per_90": 32.407,
+          "headers_won_percent": 71.22,
+          "pass_completion_percent": 39.632
+        },
+        "advanced_weight": 0.38,
+        "scores": {
+          "control": 100.0,
+          "blend_054": 83.787,
+          "blend_half": 91.893,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 37071196,
+        "name": "Enric Llansana",
+        "role": "DM",
+        "rating": 7.067857142857143,
+        "residual": 0.21868506792241238,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 68.645,
+          "interceptions_per_90": 45.199,
+          "pass_completion_percent": 78.123
+        },
+        "advanced_weight": 0.34,
+        "scores": {
+          "control": 100,
+          "blend_054": 87.663,
+          "blend_half": 93.832,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      },
+      {
+        "uid": 37072824,
+        "name": "Bart van Rooij",
+        "role": "FB",
+        "rating": 7.0807692307692305,
+        "residual": 0.20871099532545134,
+        "rating_percentile": 100,
+        "percentiles": {
+          "tackles_completed_per_90": 62.353,
+          "interceptions_per_90": 88.339,
+          "key_passes_per_90": 45.616,
+          "expected_assists_per_90": 88.236
+        },
+        "advanced_weight": 0.36,
+        "scores": {
+          "control": 99.321,
+          "blend_054": 89.006,
+          "blend_half": 94.164,
+          "centered_bounded": 100
+        },
+        "proposals": {
+          "control": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_054": {
+            "delta_pa": 1,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "blend_half": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          },
+          "centered_bounded": {
+            "delta_pa": 3,
+            "delta_ca": 0,
+            "reasons": [
+              "rendimiento superior a pares de edad, posicion y CA"
+            ]
+          }
+        },
+        "write_authorized": false
+      }
+    ],
+    "write_authorized": false
+  },
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "limitations": [
+    "Counterfactual only; metric attribution and build warning unresolved.",
+    "No medical or historical evidence newly enabled.",
+    "Same extraction gates."
+  ]
+}

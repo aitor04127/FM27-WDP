@@ -1,0 +1,25 @@
+WDP 0.9.81 - Coordinador de seguridad del ensayo historico
+No es instalador de FM ni una version de aplicacion automatica.
+
+Conservar ZIP 0.9.76 original. Este parche es opcional: extraer en la
+carpeta de trabajo 0.9.71, NO en BepInEx. Sustituye PROBAR_LOTE_PA.cmd y
+lote_pa_0976.py para impedir que se repita el lote ya completado. Las
+funciones auxiliares de lectura usadas por 0.9.79 se conservan. No se toca
+el escritor compilado, el menu instalado, los archivos .fm ni el historial
+real. Las copias anteriores del CMD o un exe nativo invocado directamente
+no estan protegidos por este coordinador; no ejecutarlos.
+
+No hace falta ejecutar nada ahora. Si se desea consultar el control,
+PROBAR_LOTE_PA.cmd solo genera el informe y la base experimental.
+Opcional: py -3 coordinador_0981.py --file "ruta del archivo.fm"
+El nombre del archivo no importa. Solo se reconocen bytes exactos de las
+referencias 0970, 0975 y 0979. Una copia identica es indistinguible por
+hash. No se prueba identidad de archivo cargado ni continuidad de carrera.
+La base es independiente de los historiales anteriores y solo registra
+el lote desechable ya verificado. No autoriza ninguna escritura nueva.
+
+Pruebas: 25 unitarias (12 previas y 13 nuevas), dos archivos .fm reales
+contrastados por SHA-256. El original no estaba disponible como archivo
+local: su referencia se toma del preflight 0970. No se ha ejecutado en
+Windows. No hay deteccion general de cierre oficial. Los 24 objetivos
+archivados permanecen excluidos. No hay proteccion de produccion todavia.

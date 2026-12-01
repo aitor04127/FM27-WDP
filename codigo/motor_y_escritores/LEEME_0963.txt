@@ -1,0 +1,21 @@
+FM27 Worldwide Dynamic Potential - v0.9.63 Inteligencia medica (auditoria)
+Paquete acumulativo auxiliar, no instala ni modifica el menu 0.9.49.
+1. Descomprimir en una carpeta nueva.
+2. Ejecutar PROBAR_LESIONES.cmd con los mismos guardados Girona de junio 2027 y junio 2028.
+3. Enviar inteligencia_medica_*.json creado en esa carpeta.
+
+El informe conserva el alcance masculino jugable declarado para este guardado exacto.
+Identifica fechas distintas de lesiones graves, recurrencia entre intervalos, coincidencias
+entre guardados y variacion anual de CA y rendimiento. Una fecha TYPED es una prevision
+ de regreso, no una lesion nueva ni una recuperacion real. No se emparejan por cercania.
+Las fechas graves duplicadas se cuentan una vez y las severidades en conflicto se excluyen.
+La ausencia de un registro no prueba que el jugador este sano. No se prueba causalidad
+medica a partir de cambios anuales de CA ni se mide la duracion real con estas filas.
+Los ejemplos de revision son prioridades de contraste, no propuestas medicas.
+El laboratorio usa escenarios ficticios; no aplica sus penalizaciones a jugadores reales.
+El adaptador de intervalos confirmados no se usa en la lectura de guardados. Requiere
+cobertura explicita, fechas reales verificadas, y muestras pre y post comparables.
+No se escribe en FM, BepInEx ni las bases WDP; solo se crea un informe nuevo.
+Se verifican hashes de guardados antes y despues de la lectura; requiere el lector instalado.
+Se conservan los 56 archivos de 0.9.62. 157 pruebas unitarias (19 nuevas) superadas.
+No probado con los .fm reales desde el entorno de desarrollo.

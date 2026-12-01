@@ -1,0 +1,4681 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.66 mobility and youth audit",
+  "scope": "male playable only, user declared, exact checkpoint; linked squads audit only",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive_candidates": {
+    "11": {
+      "roster": 491,
+      "invalid_sample": 163,
+      "candidate": 222,
+      "no_archive": 30,
+      "ambiguous_archive": 63,
+      "wrong_team_or_comp": 13
+    },
+    "16": {
+      "roster": 533,
+      "invalid_sample": 176,
+      "no_archive": 65,
+      "candidate": 226,
+      "ambiguous_archive": 50,
+      "wrong_team_or_comp": 16
+    }
+  },
+  "cohorts": {
+    "roster_categories": {
+      "regular_roster": 8523,
+      "linked_nonregular_slot": 8734,
+      "outside_roster_scoped_activity": 1167
+    },
+    "overlapping_flags": {
+      "matched": 9860,
+      "existing_candidate": 4032,
+      "active_scoped_sample_sufficient": 3800,
+      "scoped_archive_unverified": 1731,
+      "club_changed_between_snapshots": 3643,
+      "linked_slot_without_male_league_evidence": 8420,
+      "other_scoped_team_activity_not_confirmed_loan": 1091,
+      "multiple_active_league_rows_held": 1203,
+      "slot_changed_between_snapshots": 306,
+      "new_uid_observed": 144,
+      "age_u20": 1498,
+      "isolated_mobility_preview_candidate": 8,
+      "young_new_uid_not_confirmed_regen": 131
+    },
+    "linked_team_count": 427,
+    "examples": {
+      "active_scoped_sample_sufficient": [
+        {
+          "uid": 211232,
+          "name": "Djéné Dakonam",
+          "age": 36,
+          "ca": 116,
+          "pa": 150,
+          "start_ca": 126,
+          "roster": "regular_roster",
+          "current_team": 1382,
+          "current_team_key": [
+            1710,
+            0
+          ],
+          "prior_team_key": [
+            1710,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1382,
+              "slot": 0,
+              "rated": 24,
+              "minutes": 2161,
+              "rating": 6.55
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 222138,
+          "name": "Bali Mumba",
+          "age": 26,
+          "ca": 108,
+          "pa": 123,
+          "start_ca": 108,
+          "roster": "regular_roster",
+          "current_team": 545,
+          "current_team_key": [
+            664,
+            0
+          ],
+          "prior_team_key": [
+            664,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 545,
+              "slot": 0,
+              "rated": 25,
+              "minutes": 2092,
+              "rating": 6.528
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 222292,
+          "name": "Harrison Burrows",
+          "age": 26,
+          "ca": 131,
+          "pa": 140,
+          "start_ca": 128,
+          "roster": "regular_roster",
+          "current_team": 589,
+          "current_team_key": [
+            708,
+            0
+          ],
+          "prior_team_key": [
+            708,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 589,
+              "slot": 0,
+              "rated": 41,
+              "minutes": 3581,
+              "rating": 6.831707317073171
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 222724,
+          "name": "Joe Gelhardt",
+          "age": 26,
+          "ca": 130,
+          "pa": 140,
+          "start_ca": 130,
+          "roster": "regular_roster",
+          "current_team": 546,
+          "current_team_key": [
+            665,
+            0
+          ],
+          "prior_team_key": [
+            665,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 546,
+              "slot": 0,
+              "rated": 44,
+              "minutes": 2941,
+              "rating": 6.806818181818182
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 253309,
+          "name": "Isra Pérez",
+          "age": 28,
+          "ca": 87,
+          "pa": 94,
+          "start_ca": 86,
+          "roster": "regular_roster",
+          "current_team": 9148,
+          "current_team_key": [
+            7441043,
+            0
+          ],
+          "prior_team_key": [
+            7441043,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 9148,
+              "slot": 0,
+              "rated": 29,
+              "minutes": 2339,
+              "rating": 6.748275862068965
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 253313,
+          "name": "Jorge Sarmiento",
+          "age": 26,
+          "ca": 82,
+          "pa": 94,
+          "start_ca": 82,
+          "roster": "regular_roster",
+          "current_team": 7335,
+          "current_team_key": [
+            4212426,
+            0
+          ],
+          "prior_team_key": [
+            4212426,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 7335,
+              "slot": 0,
+              "rated": 32,
+              "minutes": 2217,
+              "rating": 6.65
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 253315,
+          "name": "Mángel",
+          "age": 26,
+          "ca": 94,
+          "pa": 115,
+          "start_ca": 94,
+          "roster": "regular_roster",
+          "current_team": 2626,
+          "current_team_key": [
+            109004,
+            0
+          ],
+          "prior_team_key": [
+            109004,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 2626,
+              "slot": 0,
+              "rated": 32,
+              "minutes": 2691,
+              "rating": 6.7875
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 5788648,
+          "name": "Dušan Tadić",
+          "age": 39,
+          "ca": 116,
+          "pa": 160,
+          "start_ca": 126,
+          "roster": "regular_roster",
+          "current_team": 847,
+          "current_team_key": [
+            1025,
+            0
+          ],
+          "prior_team_key": [
+            1025,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 847,
+              "slot": 0,
+              "rated": 32,
+              "minutes": 2142,
+              "rating": 6.965625
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 11023165,
+          "name": "Amir Rrahmani",
+          "age": 34,
+          "ca": 138,
+          "pa": 156,
+          "start_ca": 147,
+          "roster": "regular_roster",
+          "current_team": 953,
+          "current_team_key": [
+            1150,
+            0
+          ],
+          "prior_team_key": [
+            1150,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 953,
+              "slot": 0,
+              "rated": 32,
+              "minutes": 2778,
+              "rating": 6.890625
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 11025626,
+          "name": "Alen Sherri",
+          "age": 30,
+          "ca": 116,
+          "pa": 125,
+          "start_ca": 115,
+          "roster": "regular_roster",
+          "current_team": 922,
+          "current_team_key": [
+            1114,
+            0
+          ],
+          "prior_team_key": [
+            1114,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 922,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1710,
+              "rating": 6.742105263157895
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12038706,
+          "name": "Ramy Bensebaini",
+          "age": 33,
+          "ca": 132,
+          "pa": 148,
+          "start_ca": 140,
+          "roster": "regular_roster",
+          "current_team": 909,
+          "current_team_key": [
+            1100,
+            0
+          ],
+          "prior_team_key": [
+            906,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 909,
+              "slot": 0,
+              "rated": 24,
+              "minutes": 1792,
+              "rating": 6.975
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12078238,
+          "name": "Ibrahima Koné",
+          "age": 29,
+          "ca": 117,
+          "pa": 130,
+          "start_ca": 118,
+          "roster": "regular_roster",
+          "current_team": 1927,
+          "current_team_key": [
+            2433,
+            0
+          ],
+          "prior_team_key": [
+            1661,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1504,
+              "rating": 6.978947368421053
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "scoped_archive_unverified": [
+        {
+          "uid": 211500,
+          "name": "Bingourou Kamara",
+          "age": 31,
+          "ca": 117,
+          "pa": 135,
+          "start_ca": 117,
+          "roster": "regular_roster",
+          "current_team": 1600,
+          "current_team_key": [
+            2005,
+            0
+          ],
+          "prior_team_key": [
+            2005,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12078293,
+          "name": "Issa Soumaré",
+          "age": 27,
+          "ca": 130,
+          "pa": 135,
+          "start_ca": 130,
+          "roster": "regular_roster",
+          "current_team": 850,
+          "current_team_key": [
+            1028,
+            0
+          ],
+          "prior_team_key": [
+            882,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 850,
+              "slot": 0,
+              "rated": 7,
+              "minutes": 379,
+              "rating": 6.928571428571429
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12078881,
+          "name": "Mohamed Bamba",
+          "age": 26,
+          "ca": 120,
+          "pa": 136,
+          "start_ca": 120,
+          "roster": "regular_roster",
+          "current_team": 1600,
+          "current_team_key": [
+            2005,
+            0
+          ],
+          "prior_team_key": [
+            2005,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12079011,
+          "name": "Formose Mendy",
+          "age": 27,
+          "ca": 117,
+          "pa": 143,
+          "start_ca": 117,
+          "roster": "regular_roster",
+          "current_team": 1600,
+          "current_team_key": [
+            2005,
+            0
+          ],
+          "prior_team_key": [
+            2005,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified",
+            "existing_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12081007,
+          "name": "El Bilal Touré",
+          "age": 26,
+          "ca": 131,
+          "pa": 138,
+          "start_ca": 131,
+          "roster": "regular_roster",
+          "current_team": 152,
+          "current_team_key": [
+            186,
+            0
+          ],
+          "prior_team_key": [
+            1155,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 152,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1283,
+              "rating": 6.821052631578947
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12083698,
+          "name": "Moussa Ndiaye",
+          "age": 26,
+          "ca": 125,
+          "pa": 134,
+          "start_ca": 125,
+          "roster": "regular_roster",
+          "current_team": 582,
+          "current_team_key": [
+            701,
+            0
+          ],
+          "prior_team_key": [
+            948,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 582,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1318,
+              "rating": 6.578947368421052
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12088460,
+          "name": "Kamory Doumbia",
+          "age": 25,
+          "ca": 135,
+          "pa": 143,
+          "start_ca": 135,
+          "roster": "regular_roster",
+          "current_team": 1649,
+          "current_team_key": [
+            2061,
+            0
+          ],
+          "prior_team_key": [
+            2061,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified",
+            "existing_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12091860,
+          "name": "Yves Clovis",
+          "age": 25,
+          "ca": 73,
+          "pa": 99,
+          "start_ca": 73,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 1373,
+          "current_team_key": [
+            1696,
+            0
+          ],
+          "prior_team_key": [
+            67276751,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12092877,
+          "name": "Pape Demba Diop",
+          "age": 24,
+          "ca": 124,
+          "pa": 145,
+          "start_ca": 124,
+          "roster": "regular_roster",
+          "current_team": 734,
+          "current_team_key": [
+            872,
+            0
+          ],
+          "prior_team_key": [
+            872,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified",
+            "existing_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12093352,
+          "name": "Oumar Diakité",
+          "age": 24,
+          "ca": 129,
+          "pa": 138,
+          "start_ca": 129,
+          "roster": "regular_roster",
+          "current_team": 694,
+          "current_team_key": [
+            823,
+            0
+          ],
+          "prior_team_key": [
+            156,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12093439,
+          "name": "Lamine Camara",
+          "age": 24,
+          "ca": 165,
+          "pa": 168,
+          "start_ca": 154,
+          "roster": "regular_roster",
+          "current_team": 512,
+          "current_team_key": [
+            630,
+            0
+          ],
+          "prior_team_key": [
+            826,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 512,
+              "slot": 0,
+              "rated": 29,
+              "minutes": 2484,
+              "rating": 7.086206896551724
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12093883,
+          "name": "Valy Konaté",
+          "age": 21,
+          "ca": 96,
+          "pa": 115,
+          "start_ca": 96,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22447,
+          "current_team_key": [
+            826,
+            1
+          ],
+          "prior_team_key": [
+            184,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "club_changed_between_snapshots": [
+        {
+          "uid": 253314,
+          "name": "Edu Taboada",
+          "age": 27,
+          "ca": 71,
+          "pa": 89,
+          "start_ca": 72,
+          "roster": "regular_roster",
+          "current_team": 40468,
+          "current_team_key": [
+            2000380440,
+            0
+          ],
+          "prior_team_key": [
+            67051309,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 40468,
+              "slot": 0,
+              "rated": 14,
+              "minutes": 731,
+              "rating": 6.714285714285714
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12038706,
+          "name": "Ramy Bensebaini",
+          "age": 33,
+          "ca": 132,
+          "pa": 148,
+          "start_ca": 140,
+          "roster": "regular_roster",
+          "current_team": 909,
+          "current_team_key": [
+            1100,
+            0
+          ],
+          "prior_team_key": [
+            906,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 909,
+              "slot": 0,
+              "rated": 24,
+              "minutes": 1792,
+              "rating": 6.975
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12078238,
+          "name": "Ibrahima Koné",
+          "age": 29,
+          "ca": 117,
+          "pa": 130,
+          "start_ca": 118,
+          "roster": "regular_roster",
+          "current_team": 1927,
+          "current_team_key": [
+            2433,
+            0
+          ],
+          "prior_team_key": [
+            1661,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1504,
+              "rating": 6.978947368421053
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12078293,
+          "name": "Issa Soumaré",
+          "age": 27,
+          "ca": 130,
+          "pa": 135,
+          "start_ca": 130,
+          "roster": "regular_roster",
+          "current_team": 850,
+          "current_team_key": [
+            1028,
+            0
+          ],
+          "prior_team_key": [
+            882,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 850,
+              "slot": 0,
+              "rated": 7,
+              "minutes": 379,
+              "rating": 6.928571428571429
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12080052,
+          "name": "Idrissa Camara",
+          "age": 30,
+          "ca": 106,
+          "pa": 125,
+          "start_ca": 106,
+          "roster": "regular_roster",
+          "current_team": 164,
+          "current_team_key": [
+            199,
+            0
+          ],
+          "prior_team_key": [
+            8427637,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 164,
+              "slot": 0,
+              "rated": 32,
+              "minutes": 2463,
+              "rating": 6.89375
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12081007,
+          "name": "El Bilal Touré",
+          "age": 26,
+          "ca": 131,
+          "pa": 138,
+          "start_ca": 131,
+          "roster": "regular_roster",
+          "current_team": 152,
+          "current_team_key": [
+            186,
+            0
+          ],
+          "prior_team_key": [
+            1155,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 152,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1283,
+              "rating": 6.821052631578947
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12083693,
+          "name": "Boubacar Traoré",
+          "age": 26,
+          "ca": 122,
+          "pa": 138,
+          "start_ca": 122,
+          "roster": "regular_roster",
+          "current_team": 1376,
+          "current_team_key": [
+            1701,
+            0
+          ],
+          "prior_team_key": [
+            740,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1376,
+              "slot": 0,
+              "rated": 31,
+              "minutes": 2236,
+              "rating": 6.612903225806452
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12083698,
+          "name": "Moussa Ndiaye",
+          "age": 26,
+          "ca": 125,
+          "pa": 134,
+          "start_ca": 125,
+          "roster": "regular_roster",
+          "current_team": 582,
+          "current_team_key": [
+            701,
+            0
+          ],
+          "prior_team_key": [
+            948,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 582,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1318,
+              "rating": 6.578947368421052
+            }
+          ],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12088454,
+          "name": "Mamady Diambou",
+          "age": 25,
+          "ca": 117,
+          "pa": 150,
+          "start_ca": 117,
+          "roster": "regular_roster",
+          "current_team": 208,
+          "current_team_key": [
+            250,
+            0
+          ],
+          "prior_team_key": [
+            2061,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 208,
+              "slot": 0,
+              "rated": 12,
+              "minutes": 951,
+              "rating": 6.675
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12088492,
+          "name": "Mikayil Faye",
+          "age": 23,
+          "ca": 119,
+          "pa": 140,
+          "start_ca": 119,
+          "roster": "regular_roster",
+          "current_team": 582,
+          "current_team_key": [
+            701,
+            0
+          ],
+          "prior_team_key": [
+            893,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 582,
+              "slot": 0,
+              "rated": 27,
+              "minutes": 2231,
+              "rating": 6.696296296296296
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12091349,
+          "name": "Kader Ballo",
+          "age": 27,
+          "ca": 76,
+          "pa": 107,
+          "start_ca": 77,
+          "roster": "regular_roster",
+          "current_team": 9164,
+          "current_team_key": [
+            7441100,
+            0
+          ],
+          "prior_team_key": [
+            2000111779,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 9164,
+              "slot": 0,
+              "rated": 15,
+              "minutes": 815,
+              "rating": 6.62
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12091860,
+          "name": "Yves Clovis",
+          "age": 25,
+          "ca": 73,
+          "pa": 99,
+          "start_ca": 73,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 1373,
+          "current_team_key": [
+            1696,
+            0
+          ],
+          "prior_team_key": [
+            67276751,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "outside_roster_scoped_activity": [
+        {
+          "uid": 12091860,
+          "name": "Yves Clovis",
+          "age": 25,
+          "ca": 73,
+          "pa": 99,
+          "start_ca": 73,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 1373,
+          "current_team_key": [
+            1696,
+            0
+          ],
+          "prior_team_key": [
+            67276751,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12095276,
+          "name": "Rachide Ouédraogo",
+          "age": 20,
+          "ca": 90,
+          "pa": 110,
+          "start_ca": 87,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 35109,
+          "current_team_key": [
+            2000181443,
+            0
+          ],
+          "prior_team_key": [
+            2000181443,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 150,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 61,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12096017,
+          "name": "Tiémoko Berthé",
+          "age": 20,
+          "ca": 91,
+          "pa": 112,
+          "start_ca": 86,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 25015,
+          "current_team_key": [
+            67001764,
+            0
+          ],
+          "prior_team_key": [
+            67001764,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 9220,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 101,
+              "rating": 6.9
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13191520,
+          "name": "Danel Dongmo",
+          "age": 27,
+          "ca": 100,
+          "pa": 110,
+          "start_ca": 100,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 34224,
+          "current_team_key": [
+            2000130892,
+            0
+          ],
+          "prior_team_key": [
+            2433,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 118,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13196665,
+          "name": "Issa Kaboré",
+          "age": 27,
+          "ca": 127,
+          "pa": 134,
+          "start_ca": 127,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 394,
+          "current_team_key": [
+            474,
+            0
+          ],
+          "prior_team_key": [
+            741,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13197577,
+          "name": "Majeed Ashimeru",
+          "age": 30,
+          "ca": 112,
+          "pa": 120,
+          "start_ca": 116,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": null,
+          "current_team_key": null,
+          "prior_team_key": [
+            732,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13203951,
+          "name": "Paul Otia",
+          "age": 32,
+          "ca": 82,
+          "pa": 90,
+          "start_ca": 85,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 11338,
+          "current_team_key": [
+            13170098,
+            0
+          ],
+          "prior_team_key": [
+            67128764,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13203972,
+          "name": "Amor",
+          "age": 28,
+          "ca": 62,
+          "pa": 74,
+          "start_ca": 64,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 6958,
+          "current_team_key": [
+            1503412,
+            0
+          ],
+          "prior_team_key": [
+            2000553779,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 14092553,
+          "name": "Ezequiel Ponce",
+          "age": 31,
+          "ca": 115,
+          "pa": 130,
+          "start_ca": 115,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 2405,
+          "current_team_key": [
+            102491,
+            0
+          ],
+          "prior_team_key": [
+            1707,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 14110846,
+          "name": "Exequiel Palacios",
+          "age": 29,
+          "ca": 158,
+          "pa": 160,
+          "start_ca": 158,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 2422,
+          "current_team_key": [
+            102862,
+            0
+          ],
+          "prior_team_key": [
+            667,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 14124779,
+          "name": "Elvio Gelmini",
+          "age": 32,
+          "ca": 67,
+          "pa": 102,
+          "start_ca": 83,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 9098,
+          "current_team_key": [
+            6701136,
+            0
+          ],
+          "prior_team_key": [
+            67016666,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 14227360,
+          "name": "Máximo Perrone",
+          "age": 25,
+          "ca": 148,
+          "pa": 156,
+          "start_ca": 147,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 2412,
+          "current_team_key": [
+            102852,
+            0
+          ],
+          "prior_team_key": [
+            1123,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "linked_nonregular_slot": [
+        {
+          "uid": 12093883,
+          "name": "Valy Konaté",
+          "age": 21,
+          "ca": 96,
+          "pa": 115,
+          "start_ca": 96,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22447,
+          "current_team_key": [
+            826,
+            1
+          ],
+          "prior_team_key": [
+            184,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12095248,
+          "name": "Oumar Konaté",
+          "age": 21,
+          "ca": 101,
+          "pa": 111,
+          "start_ca": 102,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22447,
+          "current_team_key": [
+            826,
+            1
+          ],
+          "prior_team_key": [
+            826,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43499992,
+          "name": "Giovanni Bonfanti",
+          "age": 25,
+          "ca": 122,
+          "pa": 144,
+          "start_ca": 122,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1770,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 4,
+              "minutes": 360,
+              "rating": 6.55
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43500559,
+          "name": "Andrea Oliveri",
+          "age": 25,
+          "ca": 112,
+          "pa": 129,
+          "start_ca": 112,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1105,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 0,
+              "minutes": 9,
+              "rating": null
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43593669,
+          "name": "Tommaso Fumagalli",
+          "age": 28,
+          "ca": 105,
+          "pa": 120,
+          "start_ca": 105,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 114,
+              "rating": 7.2
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 83261911,
+          "name": "Rafael Fernandes",
+          "age": 25,
+          "ca": 109,
+          "pa": 127,
+          "start_ca": 109,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22444,
+          "current_team_key": [
+            858,
+            1
+          ],
+          "prior_team_key": [
+            1476,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000026486,
+          "name": "Hugo Lamy",
+          "age": 24,
+          "ca": 93,
+          "pa": 111,
+          "start_ca": 93,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22450,
+          "current_team_key": [
+            846,
+            1
+          ],
+          "prior_team_key": [
+            2000473728,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000046140,
+          "name": "David Kalokoh",
+          "age": 23,
+          "ca": 107,
+          "pa": 127,
+          "start_ca": 107,
+          "roster": "linked_nonregular_slot",
+          "current_team": 5959,
+          "current_team_key": [
+            992,
+            1
+          ],
+          "prior_team_key": [
+            992,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 820,
+              "slot": 0,
+              "rated": 3,
+              "minutes": 90,
+              "rating": 6.7
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000046261,
+          "name": "Avery Appiah",
+          "age": 22,
+          "ca": 102,
+          "pa": 126,
+          "start_ca": 102,
+          "roster": "linked_nonregular_slot",
+          "current_team": 5959,
+          "current_team_key": [
+            992,
+            1
+          ],
+          "prior_team_key": [
+            992,
+            1
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 820,
+              "slot": 0,
+              "rated": 0,
+              "minutes": 3,
+              "rating": null
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000047228,
+          "name": "Charlie Patiño",
+          "age": 24,
+          "ca": 119,
+          "pa": 140,
+          "start_ca": 119,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            905,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 33,
+              "rating": 6.5
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000086852,
+          "name": "Kayne van Oevelen",
+          "age": 24,
+          "ca": 120,
+          "pa": 142,
+          "start_ca": 120,
+          "roster": "linked_nonregular_slot",
+          "current_team": 22446,
+          "current_team_key": [
+            866,
+            1
+          ],
+          "prior_team_key": [
+            1773,
+            0
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000097988,
+          "name": "Valentín Carboni",
+          "age": 23,
+          "ca": 125,
+          "pa": 145,
+          "start_ca": 125,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 106,
+              "rating": 6.75
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "other_scoped_team_activity_not_confirmed_loan": [
+        {
+          "uid": 12095276,
+          "name": "Rachide Ouédraogo",
+          "age": 20,
+          "ca": 90,
+          "pa": 110,
+          "start_ca": 87,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 35109,
+          "current_team_key": [
+            2000181443,
+            0
+          ],
+          "prior_team_key": [
+            2000181443,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 150,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 61,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 12096017,
+          "name": "Tiémoko Berthé",
+          "age": 20,
+          "ca": 91,
+          "pa": 112,
+          "start_ca": 86,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 25015,
+          "current_team_key": [
+            67001764,
+            0
+          ],
+          "prior_team_key": [
+            67001764,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 9220,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 101,
+              "rating": 6.9
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13191520,
+          "name": "Danel Dongmo",
+          "age": 27,
+          "ca": 100,
+          "pa": 110,
+          "start_ca": 100,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 34224,
+          "current_team_key": [
+            2000130892,
+            0
+          ],
+          "prior_team_key": [
+            2433,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 118,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 27043900,
+          "name": "Casper Nielsen",
+          "age": 34,
+          "ca": 100,
+          "pa": 130,
+          "start_ca": 112,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 34970,
+          "current_team_key": [
+            2000173151,
+            0
+          ],
+          "prior_team_key": [
+            250,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 208,
+              "slot": 0,
+              "rated": 8,
+              "minutes": 313,
+              "rating": 6.6375
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43499992,
+          "name": "Giovanni Bonfanti",
+          "age": 25,
+          "ca": 122,
+          "pa": 144,
+          "start_ca": 122,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1770,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 4,
+              "minutes": 360,
+              "rating": 6.55
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43500559,
+          "name": "Andrea Oliveri",
+          "age": 25,
+          "ca": 112,
+          "pa": 129,
+          "start_ca": 112,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1105,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 0,
+              "minutes": 9,
+              "rating": null
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43593669,
+          "name": "Tommaso Fumagalli",
+          "age": 28,
+          "ca": 105,
+          "pa": 120,
+          "start_ca": 105,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 114,
+              "rating": 7.2
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 67157152,
+          "name": "Mariano",
+          "age": 34,
+          "ca": 101,
+          "pa": 154,
+          "start_ca": 113,
+          "roster": "regular_roster",
+          "current_team": 7256,
+          "current_team_key": [
+            4212154,
+            0
+          ],
+          "prior_team_key": [
+            1688,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 7256,
+              "slot": 0,
+              "rated": 12,
+              "minutes": 891,
+              "rating": 6.608333333333333
+            },
+            {
+              "team": 1369,
+              "slot": 0,
+              "rated": 4,
+              "minutes": 174,
+              "rating": 6.475
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 76022038,
+          "name": "Sebastián Pérez",
+          "age": 35,
+          "ca": 86,
+          "pa": 135,
+          "start_ca": 97,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 28640,
+          "current_team_key": [
+            83202721,
+            0
+          ],
+          "prior_team_key": [
+            2443,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1937,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 15,
+              "rating": 6.5
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000015165,
+          "name": "Wassim Lantaki",
+          "age": 24,
+          "ca": 93,
+          "pa": 114,
+          "start_ca": 92,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 35107,
+          "current_team_key": [
+            2000181441,
+            0
+          ],
+          "prior_team_key": [
+            1017,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 193,
+              "slot": 0,
+              "rated": 9,
+              "minutes": 637,
+              "rating": 6.522222222222222
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000020542,
+          "name": "Kauê Rodrigues",
+          "age": 23,
+          "ca": 108,
+          "pa": 132,
+          "start_ca": 105,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 23908,
+          "current_team_key": [
+            55000308,
+            0
+          ],
+          "prior_team_key": [
+            55000308,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1200,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 37,
+              "rating": 6.6
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000046140,
+          "name": "David Kalokoh",
+          "age": 23,
+          "ca": 107,
+          "pa": 127,
+          "start_ca": 107,
+          "roster": "linked_nonregular_slot",
+          "current_team": 5959,
+          "current_team_key": [
+            992,
+            1
+          ],
+          "prior_team_key": [
+            992,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 820,
+              "slot": 0,
+              "rated": 3,
+              "minutes": 90,
+              "rating": 6.7
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "multiple_active_league_rows_held": [
+        {
+          "uid": 12095276,
+          "name": "Rachide Ouédraogo",
+          "age": 20,
+          "ca": 90,
+          "pa": 110,
+          "start_ca": 87,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 35109,
+          "current_team_key": [
+            2000181443,
+            0
+          ],
+          "prior_team_key": [
+            2000181443,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 150,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 61,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 13191520,
+          "name": "Danel Dongmo",
+          "age": 27,
+          "ca": 100,
+          "pa": 110,
+          "start_ca": 100,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 34224,
+          "current_team_key": [
+            2000130892,
+            0
+          ],
+          "prior_team_key": [
+            2433,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 118,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 18051993,
+          "name": "Rob Schoofs",
+          "age": 34,
+          "ca": 103,
+          "pa": 126,
+          "start_ca": 109,
+          "roster": "regular_roster",
+          "current_team": 239,
+          "current_team_key": [
+            287,
+            0
+          ],
+          "prior_team_key": [
+            287,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 239,
+              "slot": 0,
+              "rated": 5,
+              "minutes": 273,
+              "rating": 6.68
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43499992,
+          "name": "Giovanni Bonfanti",
+          "age": 25,
+          "ca": 122,
+          "pa": 144,
+          "start_ca": 122,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1770,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 4,
+              "minutes": 360,
+              "rating": 6.55
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43500559,
+          "name": "Andrea Oliveri",
+          "age": 25,
+          "ca": 112,
+          "pa": 129,
+          "start_ca": 112,
+          "roster": "linked_nonregular_slot",
+          "current_team": 36988,
+          "current_team_key": [
+            1106,
+            1
+          ],
+          "prior_team_key": [
+            1105,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 915,
+              "slot": 0,
+              "rated": 0,
+              "minutes": 9,
+              "rating": null
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43593669,
+          "name": "Tommaso Fumagalli",
+          "age": 28,
+          "ca": 105,
+          "pa": 120,
+          "start_ca": 105,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 114,
+              "rating": 7.2
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 67157152,
+          "name": "Mariano",
+          "age": 34,
+          "ca": 101,
+          "pa": 154,
+          "start_ca": 113,
+          "roster": "regular_roster",
+          "current_team": 7256,
+          "current_team_key": [
+            4212154,
+            0
+          ],
+          "prior_team_key": [
+            1688,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 7256,
+              "slot": 0,
+              "rated": 12,
+              "minutes": 891,
+              "rating": 6.608333333333333
+            },
+            {
+              "team": 1369,
+              "slot": 0,
+              "rated": 4,
+              "minutes": 174,
+              "rating": 6.475
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 76022038,
+          "name": "Sebastián Pérez",
+          "age": 35,
+          "ca": 86,
+          "pa": 135,
+          "start_ca": 97,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 28640,
+          "current_team_key": [
+            83202721,
+            0
+          ],
+          "prior_team_key": [
+            2443,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1937,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 15,
+              "rating": 6.5
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 84116639,
+          "name": "David Grilo",
+          "age": 31,
+          "ca": 94,
+          "pa": 104,
+          "start_ca": 94,
+          "roster": "regular_roster",
+          "current_team": 31846,
+          "current_team_key": [
+            2000030595,
+            0
+          ],
+          "prior_team_key": [
+            1473,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 31846,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 90,
+              "rating": 6.9
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000012532,
+          "name": "Talles Wander",
+          "age": 24,
+          "ca": 95,
+          "pa": 120,
+          "start_ca": 95,
+          "roster": "regular_roster",
+          "current_team": 1927,
+          "current_team_key": [
+            2433,
+            0
+          ],
+          "prior_team_key": [
+            2000263090,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1927,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 15,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000015165,
+          "name": "Wassim Lantaki",
+          "age": 24,
+          "ca": 93,
+          "pa": 114,
+          "start_ca": 92,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 35107,
+          "current_team_key": [
+            2000181441,
+            0
+          ],
+          "prior_team_key": [
+            1017,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 193,
+              "slot": 0,
+              "rated": 9,
+              "minutes": 637,
+              "rating": 6.522222222222222
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000020542,
+          "name": "Kauê Rodrigues",
+          "age": 23,
+          "ca": 108,
+          "pa": 132,
+          "start_ca": 105,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 23908,
+          "current_team_key": [
+            55000308,
+            0
+          ],
+          "prior_team_key": [
+            55000308,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1200,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 37,
+              "rating": 6.6
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "slot_changed_between_snapshots": [
+        {
+          "uid": 29021698,
+          "name": "Karl Darlow",
+          "age": 37,
+          "ca": 108,
+          "pa": 134,
+          "start_ca": 118,
+          "roster": "regular_roster",
+          "current_team": 561,
+          "current_team_key": [
+            680,
+            0
+          ],
+          "prior_team_key": [
+            680,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 43593669,
+          "name": "Tommaso Fumagalli",
+          "age": 28,
+          "ca": 105,
+          "pa": 120,
+          "start_ca": 105,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 114,
+              "rating": 7.2
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 80032879,
+          "name": "Kevin Chamorro",
+          "age": 28,
+          "ca": 107,
+          "pa": 120,
+          "start_ca": 106,
+          "roster": "regular_roster",
+          "current_team": 1877,
+          "current_team_key": [
+            2383,
+            0
+          ],
+          "prior_team_key": [
+            2383,
+            1
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1877,
+              "slot": 0,
+              "rated": 34,
+              "minutes": 3060,
+              "rating": 6.688235294117647
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "existing_candidate",
+            "active_scoped_sample_sufficient"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 93142549,
+          "name": "Yacqub Finey",
+          "age": 24,
+          "ca": 98,
+          "pa": 115,
+          "start_ca": 98,
+          "roster": "regular_roster",
+          "current_team": 828,
+          "current_team_key": [
+            1004,
+            0
+          ],
+          "prior_team_key": [
+            1004,
+            1
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 828,
+              "slot": 0,
+              "rated": 5,
+              "minutes": 259,
+              "rating": 6.68
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000046140,
+          "name": "David Kalokoh",
+          "age": 23,
+          "ca": 107,
+          "pa": 127,
+          "start_ca": 107,
+          "roster": "linked_nonregular_slot",
+          "current_team": 5959,
+          "current_team_key": [
+            992,
+            1
+          ],
+          "prior_team_key": [
+            992,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 820,
+              "slot": 0,
+              "rated": 3,
+              "minutes": 90,
+              "rating": 6.7
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000046214,
+          "name": "Tommy Setford",
+          "age": 22,
+          "ca": 125,
+          "pa": 135,
+          "start_ca": 124,
+          "roster": "regular_roster",
+          "current_team": 484,
+          "current_team_key": [
+            602,
+            0
+          ],
+          "prior_team_key": [
+            602,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000053448,
+          "name": "Nando Verdoni",
+          "age": 24,
+          "ca": 94,
+          "pa": 111,
+          "start_ca": 94,
+          "roster": "regular_roster",
+          "current_team": 838,
+          "current_team_key": [
+            1015,
+            0
+          ],
+          "prior_team_key": [
+            1015,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000062459,
+          "name": "Lucas Monteiro",
+          "age": 22,
+          "ca": 83,
+          "pa": 119,
+          "start_ca": 83,
+          "roster": "regular_roster",
+          "current_team": 140,
+          "current_team_key": [
+            169,
+            0
+          ],
+          "prior_team_key": [
+            169,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000074549,
+          "name": "Daniel Watts",
+          "age": 22,
+          "ca": 86,
+          "pa": 108,
+          "start_ca": 86,
+          "roster": "regular_roster",
+          "current_team": 605,
+          "current_team_key": [
+            724,
+            0
+          ],
+          "prior_team_key": [
+            724,
+            1
+          ],
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000097988,
+          "name": "Valentín Carboni",
+          "age": 23,
+          "ca": 125,
+          "pa": 145,
+          "start_ca": 125,
+          "roster": "linked_nonregular_slot",
+          "current_team": 42238,
+          "current_team_key": [
+            1135,
+            1
+          ],
+          "prior_team_key": [
+            1135,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 941,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 106,
+              "rating": 6.75
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000102402,
+          "name": "Kaylen Reitmaier",
+          "age": 24,
+          "ca": 96,
+          "pa": 104,
+          "start_ca": 89,
+          "roster": "regular_roster",
+          "current_team": 837,
+          "current_team_key": [
+            1014,
+            0
+          ],
+          "prior_team_key": [
+            1014,
+            1
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 837,
+              "slot": 0,
+              "rated": 5,
+              "minutes": 450,
+              "rating": 6.74
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000103120,
+          "name": "Lorenzo Torriani",
+          "age": 23,
+          "ca": 117,
+          "pa": 149,
+          "start_ca": 113,
+          "roster": "regular_roster",
+          "current_team": 908,
+          "current_team_key": [
+            1099,
+            0
+          ],
+          "prior_team_key": [
+            1099,
+            1
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 908,
+              "slot": 0,
+              "rated": 3,
+              "minutes": 270,
+              "rating": 7.233333333333333
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "slot_changed_between_snapshots",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "new_uid_observed": [
+        {
+          "uid": 2002114234,
+          "name": "Alban Colin",
+          "age": 27,
+          "ca": 59,
+          "pa": 66,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 1357,
+          "current_team_key": [
+            1669,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114215,
+          "name": "Jesús",
+          "age": 20,
+          "ca": 44,
+          "pa": 46,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 25199,
+          "current_team_key": [
+            67083548,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114198,
+          "name": "David Pedregosa",
+          "age": 22,
+          "ca": 60,
+          "pa": 86,
+          "start_ca": null,
+          "roster": "regular_roster",
+          "current_team": 1404,
+          "current_team_key": [
+            1745,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 1404,
+              "slot": 0,
+              "rated": 7,
+              "minutes": 212,
+              "rating": 6.6
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114205,
+          "name": "Romane Barnett",
+          "age": 19,
+          "ca": 52,
+          "pa": 53,
+          "start_ca": null,
+          "roster": "regular_roster",
+          "current_team": 7225,
+          "current_team_key": [
+            4200567,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7225,
+              "slot": 0,
+              "rated": 6,
+              "minutes": 433,
+              "rating": 6.416666666666667
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114237,
+          "name": "Miguel Rostoll",
+          "age": 27,
+          "ca": 61,
+          "pa": 62,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 37490,
+          "current_team_key": [
+            2000291267,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114258,
+          "name": "Borja",
+          "age": 20,
+          "ca": 36,
+          "pa": 63,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 40892,
+          "current_team_key": [
+            2000409575,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114303,
+          "name": "Rodrigo",
+          "age": 22,
+          "ca": 39,
+          "pa": 42,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 37490,
+          "current_team_key": [
+            2000291267,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114304,
+          "name": "Juan José Morales",
+          "age": 19,
+          "ca": 41,
+          "pa": 62,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 40892,
+          "current_team_key": [
+            2000409575,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114305,
+          "name": "Francisco José Codina",
+          "age": 19,
+          "ca": 54,
+          "pa": 67,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 25013,
+          "current_team_key": [
+            67000120,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114306,
+          "name": "Carlos",
+          "age": 22,
+          "ca": 49,
+          "pa": 54,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 5704,
+          "current_team_key": [
+            814642,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114307,
+          "name": "Miguel",
+          "age": 20,
+          "ca": 46,
+          "pa": 59,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 5730,
+          "current_team_key": [
+            814731,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114308,
+          "name": "Mustapha Messaoudi",
+          "age": 20,
+          "ca": 31,
+          "pa": 38,
+          "start_ca": null,
+          "roster": "regular_roster",
+          "current_team": 25539,
+          "current_team_key": [
+            67259055,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 25539,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 58,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "isolated_mobility_preview_candidate": [
+        {
+          "uid": 2000335245,
+          "name": "Sydney Osazuwa",
+          "age": 21,
+          "ca": 110,
+          "pa": 127,
+          "start_ca": 102,
+          "roster": "regular_roster",
+          "current_team": 6950,
+          "current_team_key": [
+            1503251,
+            0
+          ],
+          "prior_team_key": [
+            1743,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1402,
+              "slot": 0,
+              "rated": 20,
+              "minutes": 1001,
+              "rating": 6.74
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000403784,
+          "name": "Selton",
+          "age": 21,
+          "ca": 116,
+          "pa": 134,
+          "start_ca": 109,
+          "roster": "regular_roster",
+          "current_team": 1352,
+          "current_team_key": [
+            1664,
+            0
+          ],
+          "prior_team_key": [
+            1665,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1353,
+              "slot": 0,
+              "rated": 16,
+              "minutes": 1314,
+              "rating": 6.90625
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000416938,
+          "name": "Álex Marchal",
+          "age": 20,
+          "ca": 122,
+          "pa": 146,
+          "start_ca": 115,
+          "roster": "regular_roster",
+          "current_team": 6950,
+          "current_team_key": [
+            1503251,
+            0
+          ],
+          "prior_team_key": [
+            1742,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1402,
+              "slot": 0,
+              "rated": 26,
+              "minutes": 2175,
+              "rating": 6.973076923076923
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000460627,
+          "name": "Sidney So Delgado",
+          "age": 19,
+          "ca": 100,
+          "pa": 140,
+          "start_ca": 92,
+          "roster": "regular_roster",
+          "current_team": 1407,
+          "current_team_key": [
+            1748,
+            0
+          ],
+          "prior_team_key": [
+            1748,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1408,
+              "slot": 0,
+              "rated": 22,
+              "minutes": 1579,
+              "rating": 6.8545454545454545
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "age_u20",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000496430,
+          "name": "Marcos Manolache",
+          "age": 20,
+          "ca": 98,
+          "pa": 120,
+          "start_ca": 84,
+          "roster": "regular_roster",
+          "current_team": 1407,
+          "current_team_key": [
+            1748,
+            0
+          ],
+          "prior_team_key": [
+            1750,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1408,
+              "slot": 0,
+              "rated": 19,
+              "minutes": 1710,
+              "rating": 6.757894736842105
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000507374,
+          "name": "Iker Doblas",
+          "age": 20,
+          "ca": 95,
+          "pa": 126,
+          "start_ca": 92,
+          "roster": "regular_roster",
+          "current_team": 1396,
+          "current_team_key": [
+            1737,
+            0
+          ],
+          "prior_team_key": [
+            1737,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1397,
+              "slot": 0,
+              "rated": 15,
+              "minutes": 1226,
+              "rating": 7.16
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000529530,
+          "name": "Fran Santamaría",
+          "age": 20,
+          "ca": 113,
+          "pa": 140,
+          "start_ca": 103,
+          "roster": "regular_roster",
+          "current_team": 1397,
+          "current_team_key": [
+            1738,
+            0
+          ],
+          "prior_team_key": [
+            1738,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 1396,
+              "slot": 0,
+              "rated": 23,
+              "minutes": 1647,
+              "rating": 6.982608695652174
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2000572533,
+          "name": "Dani San Millán",
+          "age": 19,
+          "ca": 86,
+          "pa": 105,
+          "start_ca": 81,
+          "roster": "regular_roster",
+          "current_team": 7224,
+          "current_team_key": [
+            4200565,
+            0
+          ],
+          "prior_team_key": [
+            2000280494,
+            0
+          ],
+          "active_scoped_rows": [
+            {
+              "team": 37243,
+              "slot": 0,
+              "rated": 24,
+              "minutes": 1782,
+              "rating": 6.6875
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "matched",
+            "age_u20",
+            "club_changed_between_snapshots",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "active_scoped_sample_sufficient",
+            "isolated_mobility_preview_candidate"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ],
+      "young_new_uid_not_confirmed_regen": [
+        {
+          "uid": 2002114205,
+          "name": "Romane Barnett",
+          "age": 19,
+          "ca": 52,
+          "pa": 53,
+          "start_ca": null,
+          "roster": "regular_roster",
+          "current_team": 7225,
+          "current_team_key": [
+            4200567,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7225,
+              "slot": 0,
+              "rated": 6,
+              "minutes": 433,
+              "rating": 6.416666666666667
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114304,
+          "name": "Juan José Morales",
+          "age": 19,
+          "ca": 41,
+          "pa": 62,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 40892,
+          "current_team_key": [
+            2000409575,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114305,
+          "name": "Francisco José Codina",
+          "age": 19,
+          "ca": 54,
+          "pa": 67,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 25013,
+          "current_team_key": [
+            67000120,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 1,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "scoped_archive_unverified"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002114315,
+          "name": "Oumar Diop",
+          "age": 19,
+          "ca": 37,
+          "pa": 38,
+          "start_ca": null,
+          "roster": "regular_roster",
+          "current_team": 25539,
+          "current_team_key": [
+            67259055,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121527,
+          "name": "Bernardo Rodrigues",
+          "age": 16,
+          "ca": 73,
+          "pa": 111,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 28723,
+          "current_team_key": [
+            83293166,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 1885,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 33,
+              "rating": 6.5
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121769,
+          "name": "Tony Briggs",
+          "age": 15,
+          "ca": 85,
+          "pa": 131,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45666,
+          "current_team_key": [
+            1730,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7239,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 80,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121777,
+          "name": "Pablo Cuenca",
+          "age": 15,
+          "ca": 54,
+          "pa": 122,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45678,
+          "current_team_key": [
+            1754,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7229,
+              "slot": 0,
+              "rated": 3,
+              "minutes": 270,
+              "rating": 6.633333333333334
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121869,
+          "name": "Alejandro Mata",
+          "age": 16,
+          "ca": 80,
+          "pa": 158,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45661,
+          "current_team_key": [
+            1725,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 1679,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 19,
+              "rating": 6.4
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121880,
+          "name": "Arkaitz Castro",
+          "age": 16,
+          "ca": 56,
+          "pa": 134,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45670,
+          "current_team_key": [
+            1742,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 6950,
+              "slot": 0,
+              "rated": 0,
+              "minutes": 8,
+              "rating": null
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121883,
+          "name": "Javi Tena",
+          "age": 15,
+          "ca": 83,
+          "pa": 142,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45641,
+          "current_team_key": [
+            1685,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7223,
+              "slot": 0,
+              "rated": 2,
+              "minutes": 124,
+              "rating": 7.2
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121900,
+          "name": "Unai Ruiz",
+          "age": 16,
+          "ca": 34,
+          "pa": 93,
+          "start_ca": null,
+          "roster": "linked_nonregular_slot",
+          "current_team": 45643,
+          "current_team_key": [
+            1688,
+            1
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 7256,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 90,
+              "rating": 6.0
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        },
+        {
+          "uid": 2002121940,
+          "name": "Nélson Queta",
+          "age": 16,
+          "ca": 79,
+          "pa": 130,
+          "start_ca": null,
+          "roster": "outside_roster_scoped_activity",
+          "current_team": 28640,
+          "current_team_key": [
+            83202721,
+            0
+          ],
+          "prior_team_key": null,
+          "active_scoped_rows": [
+            {
+              "team": 1937,
+              "slot": 0,
+              "rated": 1,
+              "minutes": 20,
+              "rating": 6.6
+            }
+          ],
+          "archive_scoped_rows": 0,
+          "flags": [
+            "new_uid_observed",
+            "age_u20",
+            "young_new_uid_not_confirmed_regen",
+            "other_scoped_team_activity_not_confirmed_loan",
+            "multiple_active_league_rows_held"
+          ],
+          "loan_verified": false,
+          "regen_verified": false,
+          "write_authorized": false
+        }
+      ]
+    },
+    "write_authorized": false
+  },
+  "isolated_preview": {
+    "candidates": 8,
+    "evaluated": 8,
+    "held_by_competition": {},
+    "metrics": {
+      "delta_ca": {
+        "distribution": {
+          "up": 0,
+          "same": 8,
+          "down": 0
+        },
+        "net": 0,
+        "mean": 0.0
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 0,
+          "same": 8,
+          "down": 0
+        },
+        "net": 0,
+        "mean": 0.0
+      }
+    },
+    "examples": [
+      {
+        "uid": 2000335245,
+        "name": "Sydney Osazuwa",
+        "competition": 6026,
+        "peer_mode": "local",
+        "peer_count": 15,
+        "new_pa": 127,
+        "new_ca": 110,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000403784,
+        "name": "Selton",
+        "competition": 6026,
+        "peer_mode": "local",
+        "peer_count": 17,
+        "new_pa": 134,
+        "new_ca": 116,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000416938,
+        "name": "Álex Marchal",
+        "competition": 6026,
+        "peer_mode": "local",
+        "peer_count": 17,
+        "new_pa": 146,
+        "new_ca": 122,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA",
+          "subida aplazada por evidencia insuficiente"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000460627,
+        "name": "Sidney So Delgado",
+        "competition": 6401,
+        "peer_mode": "local",
+        "peer_count": 16,
+        "new_pa": 140,
+        "new_ca": 100,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000496430,
+        "name": "Marcos Manolache",
+        "competition": 6401,
+        "peer_mode": "same_tier",
+        "peer_count": 14,
+        "new_pa": 120,
+        "new_ca": 98,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000507374,
+        "name": "Iker Doblas",
+        "competition": 6404,
+        "peer_mode": "local",
+        "peer_count": 14,
+        "new_pa": 126,
+        "new_ca": 95,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000529530,
+        "name": "Fran Santamaría",
+        "competition": 6026,
+        "peer_mode": "local",
+        "peer_count": 19,
+        "new_pa": 140,
+        "new_ca": 113,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA",
+          "subida aplazada por evidencia insuficiente"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000572533,
+        "name": "Dani San Millán",
+        "competition": 6404,
+        "peer_mode": "local",
+        "peer_count": 15,
+        "new_pa": 105,
+        "new_ca": 86,
+        "delta_pa": 0,
+        "delta_ca": 0,
+        "reasons": [],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      }
+    ],
+    "existing_proposals_modified": 0,
+    "write_authorized": false
+  },
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "old_metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "automatic_playable_detection": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "limitations": [
+    "New UID is not verified regen; endpoint club movement is not verified transfer or loan.",
+    "Linked slots are not verified youth, reserve, gender or playable competition; aggregate only without selected male league evidence.",
+    "No merging multiple active or overlapping archive rows; no new UID PA proposal without start CA.",
+    "Isolated active mobility previews use single scoped playing-team record, current scoped roster, known baseline and fixed original peer pool; no historical or medical adjustments.",
+    "No game or mod writes."
+  ]
+}

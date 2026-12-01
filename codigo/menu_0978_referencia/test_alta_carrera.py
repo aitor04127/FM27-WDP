@@ -1,0 +1,63 @@
+import copy,json,tempfile,unittest
+from pathlib import Path
+from registro import create,identify,history,set_enabled,BUILD
+from alta_carrera import compare,enroll,SAVE_BUILD
+from history_export import export
+from automatizacion import resolve
+
+def example(n=100,date=20280621):
+ p=[dict(uid=i+1,name='Jugador '+str(i),fullName=None,dateOfBirth=dict(year=2000,month=1,day=1),age=28,clubUid=1,nationUid=1,positions=['st'],contractExpires=None,currentAbility=100,potentialAbility=130) for i in range(n)]
+ s=dict(schema=1,build=BUILD,game_date=date,saves_loaded=1,players=p)
+ d=dict(sha='a'*64,date=date,build=SAVE_BUILD,rows=[dict(index=i+1,uid=x['uid'],birth=20000101,ca=100,pa=130,name=x['name']) for i,x in enumerate(p)])
+ return d,s
+class Alta(unittest.TestCase):
+ def setUp(self):self.tmp=tempfile.TemporaryDirectory();self.c=create(Path(self.tmp.name)/'db');self.d,self.s=example()
+ def tearDown(self):self.c.close();self.tmp.cleanup()
+ def root(self):return enroll(self.c,self.d,self.s,self.s,label='Nueva',confirmed=True)
+ def child(self):
+  d,s=copy.deepcopy((self.d,self.s));d['sha']='b'*64;d['date']=s['game_date']=20290621;return d,s
+ def test_register(self):
+  r=self.root();self.assertEqual(identify(self.c,self.s)['status'],'KNOWN_POPULATION_STATE');self.assertEqual(history(self.c,r['checkpoint']),[]);self.assertFalse(r['write_authorized']);self.assertEqual(self.c.execute('select enabled from career').fetchone()[0],0)
+ def test_no_confirmation(self):
+  with self.assertRaises(ValueError):enroll(self.c,self.d,self.s,self.s,label='Nueva')
+ def test_duplicate(self):
+  self.root()
+  with self.assertRaises(ValueError):self.root()
+ def test_same_population(self):
+  self.root();self.d['sha']='b'*64
+  with self.assertRaises(ValueError):self.root()
+ def test_changed_load(self):
+  s=copy.deepcopy(self.s);s['saves_loaded']=2
+  with self.assertRaises(ValueError):compare(self.d,self.s,s)
+ def test_wrong_date(self):
+  self.d['date']-=1
+  with self.assertRaises(ValueError):self.root()
+ def test_wrong_birth(self):
+  self.d['rows'][0]['birth']=20000102
+  with self.assertRaises(ValueError):self.root()
+ def test_wrong_ability(self):
+  self.d['rows'][0]['pa']=131
+  with self.assertRaises(ValueError):self.root()
+ def test_low_coverage(self):
+  for x in self.d['rows'][:6]:x['uid']=None
+  with self.assertRaises(ValueError):self.root()
+ def test_duplicate_index(self):
+  self.d['rows'][1]['index']=1
+  with self.assertRaises(ValueError):self.root()
+ def test_descendant(self):
+  root=self.root();d,s=self.child();r=enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True);self.assertEqual(root['career'],r['career']);self.assertEqual(r['overlap'],100)
+  state=resolve(self.c,s,s,[dict(path='new.fm',status='REGISTERED_FILE',sha=d['sha'])]);self.assertEqual(state['status'],'KNOWN_STATE_READ_ONLY');state['generation']='test';self.assertEqual(export(self.c,state,{})['records'],[])
+ def test_separate_career(self):
+  root=self.root();d,s=self.child();r=enroll(self.c,d,s,s,label='Otra',confirmed=True);self.assertNotEqual(root['career'],r['career']);set_enabled(self.c,r['career'],True);self.assertEqual(self.c.execute('select enabled from career where id=?',(root['career'],)).fetchone()[0],0)
+ def test_rollback_date(self):
+  root=self.root();d,s=self.child();d['date']=s['game_date']=20270621
+  with self.assertRaises(ValueError):enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+ def test_history_branch(self):
+  root=self.root();d,s=self.child();r=enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+  self.c.execute('insert into history values(?,?,?,?,?,?,?,?,?,?,?,?)',(r['checkpoint'],'2028/29',1,20000101,'Jugador 0',100,130,100,131,0,1,'test'));self.c.commit();self.assertEqual(len(history(self.c,r['checkpoint'])),1);self.assertEqual(len(history(self.c,root['checkpoint'])),0)
+ def test_historical_pa_conflict(self):
+  root=self.root();self.c.execute('insert into history values(?,?,?,?,?,?,?,?,?,?,?,?)',(root['checkpoint'],'2027/28',1,20000101,'Jugador 0',100,129,100,131,0,2,'test'));self.c.commit();d,s=self.child()
+  with self.assertRaises(ValueError):enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+ def test_ref_persist(self):
+  root=self.root();self.c.execute('insert into history values(?,?,?,?,?,?,?,?,?,?,?,?)',(root['checkpoint'],'2027/28',1,20000101,'Jugador 0',100,130,100,130,0,0,'test'));self.c.commit();state=resolve(self.c,self.s,self.s,[dict(path='a.fm',status='REGISTERED_FILE',sha=self.d['sha'])]);state['generation']='test';self.assertEqual(export(self.c,state,{})['records'][0]['index'],1)
+if __name__=='__main__':unittest.main()

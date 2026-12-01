@@ -1,0 +1,7 @@
+FM27 Dynamic Potential v0.7.1 - parche de diagnostico (solo lectura)
+
+No es un mod instalable. No escribe sobre FM ni sobre las partidas.
+Sustituye 04_EXTRAER_PARTIDA.bat y realistic/extract_v07.py dentro de tu v0.7 si necesitas repetir el diagnostico en Windows. No es necesario ahora: el diagnostico de la partida anterior ya se ha completado.
+El parche registra errores de importacion, imprime el progreso en el log, activa faulthandler y muestra el codigo de salida. No conocemos la causa exacta de las carpetas vacias del PC; el parche ayuda a diagnosticarla, no garantiza resolverla.
+37 pruebas unitarias superadas con el parche. La extraccion real adjunta se realizo con la v0.7 original y una adaptacion local de libzstd. En Windows se sigue usando la dependencia oficial backports-zstd.
+No autoriza escrituras: faltan el cruce de UID en vivo, el cierre de temporada y validar los ambitos de las estadisticas.

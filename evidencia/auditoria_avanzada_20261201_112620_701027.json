@@ -1,0 +1,651 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.53 audit experimental",
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "reports": [
+    {
+      "start": "2027-06-21",
+      "end": "2028-06-21",
+      "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "extraction": {
+        "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+        "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+        "start": "2027-06-21",
+        "end": "2028-06-21",
+        "players": 64327,
+        "decoded_unique": 63516,
+        "baseline_matches": 57247,
+        "stats_rows": 224863,
+        "fixtures": 67418,
+        "injuries": 61485,
+        "calendar_candidates": 130,
+        "comparative_candidates": 4416,
+        "inactivity_candidates": 11091,
+        "held": {
+          "ambiguous_or_incomplete_calendar": 13265,
+          "insufficient_or_invalid_stats": 10871,
+          "no_active_league_row": 24705,
+          "not_current_first_team_slot": 2549,
+          "multiple_league_rows": 1441,
+          "no_baseline_identity": 6269
+        },
+        "warnings": {
+          "UnknownBuildWarning": 2
+        },
+        "native_save_identity_verified": false,
+        "season_closure_verified": false,
+        "write_authorized": false
+      },
+      "legacy_evaluated": 3062,
+      "advanced_evaluated": 3062,
+      "common": 3062,
+      "legacy_common": {
+        "delta_ca": {
+          "distribution": {
+            "up": 28,
+            "same": 2994,
+            "down": 40
+          },
+          "net": 2,
+          "mean": 0.00065
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 135,
+            "same": 2886,
+            "down": 41
+          },
+          "net": 298,
+          "mean": 0.09732
+        }
+      },
+      "advanced_common": {
+        "delta_ca": {
+          "distribution": {
+            "up": 28,
+            "same": 2994,
+            "down": 40
+          },
+          "net": 2,
+          "mean": 0.00065
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 135,
+            "same": 2886,
+            "down": 41
+          },
+          "net": 298,
+          "mean": 0.09732
+        }
+      },
+      "changed_proposals": 0,
+      "examples": [],
+      "initial_pa_available": 4416,
+      "expectation_available": 2030,
+      "advanced_field_coverage": {
+        "expected_goals_per_90": {
+          "non_null": 4416,
+          "zero": 372
+        },
+        "expected_assists_per_90": {
+          "non_null": 4416,
+          "zero": 330
+        },
+        "key_passes_per_90": {
+          "non_null": 4416,
+          "zero": 152
+        },
+        "tackles_completed_per_90": {
+          "non_null": 4416,
+          "zero": 171
+        },
+        "interceptions_per_90": {
+          "non_null": 4416,
+          "zero": 215
+        },
+        "headers_won_percent": {
+          "non_null": 4081,
+          "zero": 0
+        },
+        "pass_completion_percent": {
+          "non_null": 4416,
+          "zero": 0
+        },
+        "dribbles_per_90": {
+          "non_null": 4416,
+          "zero": 540
+        },
+        "save_percent": {
+          "non_null": 335,
+          "zero": 0
+        },
+        "clean_sheets": {
+          "non_null": 4416,
+          "zero": 4082
+        },
+        "mistakes_leading_to_goal": {
+          "non_null": 4416,
+          "zero": 4154
+        }
+      },
+      "advanced_weights_enabled": false,
+      "medical": {
+        "counts": {
+          "records_total": 61485,
+          "history_records": 60888,
+          "unmatched_records": 3285,
+          "history_in_interval": 31630,
+          "history_interval_SLIGHT": 14140,
+          "history_interval_MINOR": 3387,
+          "history_interval_MAJOR": 4492,
+          "history_interval_MODERATE": 9611,
+          "typed_expected_return_records": 597
+        },
+        "players_with_major_history": 4026,
+        "players_with_multiple_major_dates": 297,
+        "players_with_typed_records": 592,
+        "players_with_uncertain_history": 0,
+        "examples": [
+          {
+            "uid": 28108494,
+            "name": "Phil Foden",
+            "major_distinct_dates": 3,
+            "start_ca": 174,
+            "end_ca": 174,
+            "start_pa": 180,
+            "end_pa": 180,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 55070291,
+            "name": "Aurélio Buta",
+            "major_distinct_dates": 3,
+            "start_ca": 123,
+            "end_ca": 118,
+            "start_pa": 135,
+            "end_pa": 135,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 67107819,
+            "name": "Denis Suárez",
+            "major_distinct_dates": 3,
+            "start_ca": 118,
+            "end_ca": 106,
+            "start_pa": 156,
+            "end_pa": 156,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 86066845,
+            "name": "Ángelo Preciado",
+            "major_distinct_dates": 3,
+            "start_ca": 131,
+            "end_ca": 130,
+            "start_pa": 139,
+            "end_pa": 139,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000055457,
+            "name": "Lucas Noubi",
+            "major_distinct_dates": 3,
+            "start_ca": 126,
+            "end_ca": 126,
+            "start_pa": 155,
+            "end_pa": 155,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000235544,
+            "name": "Jade Rastocle",
+            "major_distinct_dates": 3,
+            "start_ca": 136,
+            "end_ca": 136,
+            "start_pa": 160,
+            "end_pa": 160,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000250931,
+            "name": "Samantha Kerr",
+            "major_distinct_dates": 3,
+            "start_ca": 130,
+            "end_ca": 130,
+            "start_pa": 145,
+            "end_pa": 145,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000325461,
+            "name": "Natalia Peñalvo",
+            "major_distinct_dates": 3,
+            "start_ca": 83,
+            "end_ca": 83,
+            "start_pa": 115,
+            "end_pa": 115,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000429559,
+            "name": "Ellie Jones",
+            "major_distinct_dates": 3,
+            "start_ca": 80,
+            "end_ca": 79,
+            "start_pa": 106,
+            "end_pa": 106,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000462306,
+            "name": "Julia Glaser",
+            "major_distinct_dates": 3,
+            "start_ca": 107,
+            "end_ca": 105,
+            "start_pa": 120,
+            "end_pa": 120,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000473887,
+            "name": "Liam Poulin",
+            "major_distinct_dates": 3,
+            "start_ca": 72,
+            "end_ca": 82,
+            "start_pa": 94,
+            "end_pa": 94,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000567756,
+            "name": "Mouhamed Thioub",
+            "major_distinct_dates": 3,
+            "start_ca": 75,
+            "end_ca": 67,
+            "start_pa": 97,
+            "end_pa": 97,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000580011,
+            "name": "Rafael Roca",
+            "major_distinct_dates": 3,
+            "start_ca": 67,
+            "end_ca": 72,
+            "start_pa": 84,
+            "end_pa": 84,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2002101727,
+            "name": "Elodie Launay",
+            "major_distinct_dates": 3,
+            "start_ca": 96,
+            "end_ca": 109,
+            "start_pa": 174,
+            "end_pa": 174,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2002101825,
+            "name": "Mia Redding",
+            "major_distinct_dates": 3,
+            "start_ca": 80,
+            "end_ca": 87,
+            "start_pa": 141,
+            "end_pa": 141,
+            "typed_record_present": true,
+            "medical_duration_verified": false
+          }
+        ],
+        "duration_verified": false,
+        "recovery_verified": false,
+        "medical_penalties_authorized": false
+      },
+      "write_authorized": false
+    },
+    {
+      "start": "2027-07-21",
+      "end": "2028-06-21",
+      "baseline": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "extraction": {
+        "baseline": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+        "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+        "start": "2027-07-21",
+        "end": "2028-06-21",
+        "players": 64327,
+        "decoded_unique": 63516,
+        "baseline_matches": 57332,
+        "stats_rows": 224863,
+        "fixtures": 67418,
+        "injuries": 61485,
+        "calendar_candidates": 135,
+        "comparative_candidates": 4534,
+        "inactivity_candidates": 11092,
+        "held": {
+          "ambiguous_or_incomplete_calendar": 13198,
+          "insufficient_or_invalid_stats": 10895,
+          "no_active_league_row": 24713,
+          "not_current_first_team_slot": 2549,
+          "multiple_league_rows": 1443,
+          "no_baseline_identity": 6184
+        },
+        "warnings": {
+          "UnknownBuildWarning": 2
+        },
+        "native_save_identity_verified": false,
+        "season_closure_verified": false,
+        "write_authorized": false
+      },
+      "legacy_evaluated": 3099,
+      "advanced_evaluated": 3099,
+      "common": 3099,
+      "legacy_common": {
+        "delta_ca": {
+          "distribution": {
+            "up": 30,
+            "same": 3030,
+            "down": 39
+          },
+          "net": 8,
+          "mean": 0.00258
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 136,
+            "same": 2923,
+            "down": 40
+          },
+          "net": 300,
+          "mean": 0.09681
+        }
+      },
+      "advanced_common": {
+        "delta_ca": {
+          "distribution": {
+            "up": 30,
+            "same": 3030,
+            "down": 39
+          },
+          "net": 8,
+          "mean": 0.00258
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 136,
+            "same": 2923,
+            "down": 40
+          },
+          "net": 300,
+          "mean": 0.09681
+        }
+      },
+      "changed_proposals": 0,
+      "examples": [],
+      "initial_pa_available": 4534,
+      "expectation_available": 2026,
+      "advanced_field_coverage": {
+        "expected_goals_per_90": {
+          "non_null": 4534,
+          "zero": 390
+        },
+        "expected_assists_per_90": {
+          "non_null": 4534,
+          "zero": 342
+        },
+        "key_passes_per_90": {
+          "non_null": 4534,
+          "zero": 161
+        },
+        "tackles_completed_per_90": {
+          "non_null": 4534,
+          "zero": 179
+        },
+        "interceptions_per_90": {
+          "non_null": 4534,
+          "zero": 227
+        },
+        "headers_won_percent": {
+          "non_null": 4187,
+          "zero": 0
+        },
+        "pass_completion_percent": {
+          "non_null": 4534,
+          "zero": 0
+        },
+        "dribbles_per_90": {
+          "non_null": 4534,
+          "zero": 558
+        },
+        "save_percent": {
+          "non_null": 347,
+          "zero": 0
+        },
+        "clean_sheets": {
+          "non_null": 4534,
+          "zero": 4188
+        },
+        "mistakes_leading_to_goal": {
+          "non_null": 4534,
+          "zero": 4269
+        }
+      },
+      "advanced_weights_enabled": false,
+      "medical": {
+        "counts": {
+          "records_total": 61485,
+          "history_records": 60888,
+          "unmatched_records": 3285,
+          "history_in_interval": 30074,
+          "history_interval_MODERATE": 9129,
+          "history_interval_SLIGHT": 13465,
+          "history_interval_MAJOR": 4276,
+          "history_interval_MINOR": 3204,
+          "typed_expected_return_records": 597
+        },
+        "players_with_major_history": 3845,
+        "players_with_multiple_major_dates": 272,
+        "players_with_typed_records": 592,
+        "players_with_uncertain_history": 0,
+        "examples": [
+          {
+            "uid": 28108494,
+            "name": "Phil Foden",
+            "major_distinct_dates": 3,
+            "start_ca": 174,
+            "end_ca": 174,
+            "start_pa": 180,
+            "end_pa": 180,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 55070291,
+            "name": "Aurélio Buta",
+            "major_distinct_dates": 3,
+            "start_ca": 122,
+            "end_ca": 118,
+            "start_pa": 135,
+            "end_pa": 135,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 67107819,
+            "name": "Denis Suárez",
+            "major_distinct_dates": 3,
+            "start_ca": 117,
+            "end_ca": 106,
+            "start_pa": 156,
+            "end_pa": 156,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 86066845,
+            "name": "Ángelo Preciado",
+            "major_distinct_dates": 3,
+            "start_ca": 131,
+            "end_ca": 130,
+            "start_pa": 139,
+            "end_pa": 139,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000055457,
+            "name": "Lucas Noubi",
+            "major_distinct_dates": 3,
+            "start_ca": 126,
+            "end_ca": 126,
+            "start_pa": 155,
+            "end_pa": 155,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000235544,
+            "name": "Jade Rastocle",
+            "major_distinct_dates": 3,
+            "start_ca": 136,
+            "end_ca": 136,
+            "start_pa": 160,
+            "end_pa": 160,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000250931,
+            "name": "Samantha Kerr",
+            "major_distinct_dates": 3,
+            "start_ca": 129,
+            "end_ca": 130,
+            "start_pa": 145,
+            "end_pa": 145,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000325461,
+            "name": "Natalia Peñalvo",
+            "major_distinct_dates": 3,
+            "start_ca": 83,
+            "end_ca": 83,
+            "start_pa": 115,
+            "end_pa": 115,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000429559,
+            "name": "Ellie Jones",
+            "major_distinct_dates": 3,
+            "start_ca": 80,
+            "end_ca": 79,
+            "start_pa": 106,
+            "end_pa": 106,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000462306,
+            "name": "Julia Glaser",
+            "major_distinct_dates": 3,
+            "start_ca": 106,
+            "end_ca": 105,
+            "start_pa": 120,
+            "end_pa": 120,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000473887,
+            "name": "Liam Poulin",
+            "major_distinct_dates": 3,
+            "start_ca": 73,
+            "end_ca": 82,
+            "start_pa": 94,
+            "end_pa": 94,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000567756,
+            "name": "Mouhamed Thioub",
+            "major_distinct_dates": 3,
+            "start_ca": 73,
+            "end_ca": 67,
+            "start_pa": 97,
+            "end_pa": 97,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2000580011,
+            "name": "Rafael Roca",
+            "major_distinct_dates": 3,
+            "start_ca": 67,
+            "end_ca": 72,
+            "start_pa": 84,
+            "end_pa": 84,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2002101727,
+            "name": "Elodie Launay",
+            "major_distinct_dates": 3,
+            "start_ca": 96,
+            "end_ca": 109,
+            "start_pa": 174,
+            "end_pa": 174,
+            "typed_record_present": false,
+            "medical_duration_verified": false
+          },
+          {
+            "uid": 2002101825,
+            "name": "Mia Redding",
+            "major_distinct_dates": 3,
+            "start_ca": 80,
+            "end_ca": 87,
+            "start_pa": 141,
+            "end_pa": 141,
+            "typed_record_present": true,
+            "medical_duration_verified": false
+          }
+        ],
+        "duration_verified": false,
+        "recovery_verified": false,
+        "medical_penalties_authorized": false
+      },
+      "write_authorized": false
+    }
+  ],
+  "limitations": [
+    "Build warning retained; no field-level in-game validation.",
+    "No verified injury duration or post-return performance.",
+    "No actual medical penalty from this report.",
+    "Advanced metric weights disabled until attribution and coverage verified.",
+    "Prior comparable season history not available.",
+    "Original extraction gates unchanged; no expansion of population yet."
+  ]
+}

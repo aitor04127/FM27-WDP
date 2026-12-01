@@ -1,0 +1,6 @@
+FM27 WDP 0.9.54 — Historial archivado y sensibilidad deportiva
+Herramienta experimental independiente, no instalar en el juego.
+1. Mantener los tres guardados Girona originales en games. No sobrescribirlos.
+2. Ejecutar VALIDAR_HISTORICO.cmd en esta carpeta. Usa Python y fmsave ya instalados.
+3. Enviar el JSON validacion_historica_*.json creado aquí.
+La comparación experimental activa pesos avanzados únicamente en una copia de los datos en memoria, asumiendo que los campos son correctos. No verifica esa hipótesis. No modifica ni autoriza cambios en partidas, menú, registro o historial WDP. No activa penalizaciones médicas ni la historia archivada. Año/competición del archivo sin confirmar; si no se puede leer, se registra el error y se conserva la comparación. Los ejemplos de jugadores sirven para contrastar con el juego. La extracción usa junio 2027 a junio 2028 y conserva las restricciones anteriores. Los 40 tests unitarios del paquete pasan; no probado con guardados FM reales aquí.

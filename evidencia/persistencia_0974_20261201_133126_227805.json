@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.74 disposable persistence trial",
+  "status": "COPY_PA_HELD_SAVE_NOT_VERIFIED",
+  "writer_started": true,
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "writer_sha": "617200c330e37010a23e3290927264d6b5c62903785c9d19e01c0c1f9db3d4e9",
+  "compile_ok": true,
+  "sync": {
+    "attempts": 1,
+    "reason": "READY",
+    "menu_status": "KNOWN_STATE_READ_ONLY",
+    "same_pid": true,
+    "same_nonce": true,
+    "same_loads": true
+  },
+  "target": {
+    "uid": 14222108,
+    "birth": 20030415,
+    "ca": 154,
+    "pa": 161,
+    "new_ca": 154,
+    "new_pa": 162,
+    "name": "Matías Soulé",
+    "competition": 22
+  },
+  "copy": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_PERSISTENCIA_20261201_133126_227805\\WDP_ORIGEN_0974.fm",
+  "result_path": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_PERSISTENCIA_20261201_133126_227805\\WDP_RESULTADO_0974.fm",
+  "preflight": {
+    "native_save_identity_verified": false,
+    "permanent_write_authorized": false,
+    "plan_sha": "7e08567e26cb9a18749786a3761cacf1188b637b05e872c4a1b48138bc0e00ca",
+    "players": 64327,
+    "season_closure_verified": false,
+    "status": "PREFLIGHT_MATCH",
+    "targets": 1,
+    "writes": 0
+  },
+  "native_exit": 0,
+  "native_output": "DISPOSABLE PA TRIAL HELD: 1 field; full population verified\n\n",
+  "native": [
+    {
+      "native_save_identity_verified": false,
+      "permanent_write_authorized": false,
+      "plan_sha": "7e08567e26cb9a18749786a3761cacf1188b637b05e872c4a1b48138bc0e00ca",
+      "players": 64327,
+      "season_closure_verified": false,
+      "status": "PREFLIGHT_MATCH",
+      "targets": 1,
+      "writes": 0
+    },
+    {
+      "status": "PERSISTENCE_TRIAL_STARTED",
+      "warning": "Only disposable copy; no continue. Reload original without saving on error."
+    },
+    {
+      "field": "pa",
+      "new": 162,
+      "old": 161,
+      "status": "INTENT",
+      "uid": 14222108
+    },
+    {
+      "permanent_write_authorized": false,
+      "players": 64327,
+      "status": "PERSISTENCE_TRIAL_HELD_VERIFIED",
+      "writes": 1
+    }
+  ],
+  "error": "Resultado no localizado en ruta exacta"
+}

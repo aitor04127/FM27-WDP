@@ -1,0 +1,15 @@
+test_disk (test_persistencia_0974.Tests.test_disk) ... ok
+test_disk_ca (test_persistencia_0974.Tests.test_disk_ca) ... ok
+test_disk_date (test_persistencia_0974.Tests.test_disk_date) ... ok
+test_disk_missing (test_persistencia_0974.Tests.test_disk_missing) ... ok
+test_disk_nochange (test_persistencia_0974.Tests.test_disk_nochange) ... ok
+test_disk_other (test_persistencia_0974.Tests.test_disk_other) ... ok
+test_journal (test_persistencia_0974.Tests.test_journal) ... ok
+test_patch_hashes (test_persistencia_0974.Tests.test_patch_hashes) ... ok
+test_stale (test_persistencia_0974.Tests.test_stale) ... ok
+test_target_only (test_persistencia_0974.Tests.test_target_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK

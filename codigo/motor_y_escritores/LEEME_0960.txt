@@ -1,0 +1,8 @@
+WDP 0.9.60 - Diagnostico de temporadas archivadas y cobertura de comparaciones
+Herramienta auxiliar de solo lectura para los dos guardados originales del Girona.
+No instala ni modifica el menu 0.9.49. Reutiliza la biblioteca fmsave que ya se usa en las pruebas anteriores.
+Ejecutar DIAGNOSTICAR_ARCHIVOS.cmd y adjuntar diagnostico_archivos_*.json.
+Alcance: las 12 divisiones masculinas jugables declaradas (17 grupos), para este checkpoint exacto. Las ligas femeninas y de solo ver quedan fuera. No detecta configuraciones nuevas automaticamente.
+El informe cuenta registros archivados para jugadores sin estadisticas de liga activas y separa los que coinciden con el guardado anterior de los candidatos al ano 2027. El ano y la referencia de competicion siguen siendo candidatos, nunca autorizan cambios. No mezcla filas ni activa historial o lesiones.
+Tambien desglosa las causas de exclusion de los candidatos en la fase de comparacion por edad, posicion y CA.
+106 pruebas unitarias superadas en entorno de desarrollo; no se ha ejecutado con los guardados .fm reales ni Windows. Los tres motores originales conservan sus hashes.

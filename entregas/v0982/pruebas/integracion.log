@@ -1,0 +1,28 @@
+test_capacity (test_cache_0982.Cache.test_capacity) ... ok
+test_changed_hash (test_cache_0982.Cache.test_changed_hash) ... ok
+test_no_cache_failure (test_cache_0982.Cache.test_no_cache_failure) ... ok
+test_reuse (test_cache_0982.Cache.test_reuse) ... ok
+test_wrong_hash (test_cache_0982.Cache.test_wrong_hash) ... ok
+test_install_restore_and_preservation (test_unified_0982.Installer.test_install_restore_and_preservation) ... ok
+test_unknown_install (test_unified_0982.Installer.test_unknown_install) ... ok
+test_actual_receipt_targets (test_unified_0982.Joint.test_actual_receipt_targets) ... ok
+test_archive (test_unified_0982.Joint.test_archive) ... ok
+test_birth_conflict (test_unified_0982.Joint.test_birth_conflict) ... ok
+test_branch (test_unified_0982.Joint.test_branch) ... ok
+test_duplicate (test_unified_0982.Joint.test_duplicate) ... ok
+test_flags (test_unified_0982.Joint.test_flags) ... ok
+test_on_chain (test_unified_0982.Joint.test_on_chain) ... ok
+test_other_career_no_trial (test_unified_0982.Joint.test_other_career_no_trial) ... ok
+test_wrapper (test_unified_0982.Joint.test_wrapper) ... ok
+test_wrapper_failure_is_read_only (test_unified_0982.Joint.test_wrapper_failure_is_read_only) ... ok
+test_wrong_chain (test_unified_0982.Joint.test_wrong_chain) ... ok
+test_wrong_year (test_unified_0982.Joint.test_wrong_year) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.198s
+
+OK
+WDP 0.9.82 instalado en modo solo lectura. DLL, lector, bases y guardados intactos.
+Ya instalado
+Puente 0.9.78 restaurado; auxiliares y respaldo conservados
+WDP 0.9.82 instalado en modo solo lectura. DLL, lector, bases y guardados intactos.

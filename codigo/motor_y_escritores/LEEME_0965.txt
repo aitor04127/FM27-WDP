@@ -1,0 +1,11 @@
+WDP 0.9.65 - Contexto de club (experimento de solo lectura)
+
+1. Descomprimir el ZIP en una carpeta nueva.
+2. Ejecutar PROBAR_CONTEXTO.cmd. Usar la carpeta games de los dos guardados de prueba originales.
+3. Enviar el informe contexto_club_*.json creado al lado del CMD.
+No instalar en BepInEx. No sustituir el menu 0.9.49. No requiere avanzar de fecha.
+Utiliza el mismo lector fmsave que las herramientas anteriores y exige los SHA-256 originales.
+
+El control reproduce las propuestas de 0.9.62. La variante experimental estima fuerza de plantilla mediante la mediana de los 16 CA superiores del equipo al 21/06/2027. Cruza identificadores de club entre guardados; no lee reputacion, salarios ni expectativas de directiva. Compara jugadores de la misma division y rol con edad y CA similares, excluyendo el propio equipo. El contexto requiere al menos 12 pares y 10 pares efectivos segun las reglas del motor y cuatro clubes comparables; la tolerancia de edad/CA no se amplia. Si la diferencia de residual alcanza 0.08, permite ajustar una propuesta existente en como maximo un punto de PA, sin invertir su signo, alterar CA, crear nuevas propuestas o reforzar una lesion. No ajusta jugadores cuyo PA ya cambio en el intervalo. Los parametros son experimentales.
+
+La cobertura, atribucion de temporadas archivadas, identidad nativa, cierre oficial y deteccion de ligas jugables siguen sin verificarse de forma general. No se escribe en FM ni WDP; solo se genera un informe. Las pruebas son sinteticas y no incluyen ejecucion con los guardados reales.

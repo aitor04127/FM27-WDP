@@ -1,0 +1,592 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.62 historical counterfactual",
+  "scope": "male playable only, user declared, exact checkpoint",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive_candidates": {
+    "11": {
+      "roster": 491,
+      "invalid_sample": 163,
+      "candidate": 222,
+      "no_archive": 30,
+      "ambiguous_archive": 63,
+      "wrong_team_or_comp": 13
+    },
+    "16": {
+      "roster": 533,
+      "invalid_sample": 176,
+      "no_archive": 65,
+      "candidate": 226,
+      "ambiguous_archive": 50,
+      "wrong_team_or_comp": 16
+    }
+  },
+  "prior_pool": 3689,
+  "prior_pool_counts": {
+    "outside_scope_or_invalid_prior": 31878,
+    "invalid_sample": 12,
+    "prior_active_crossmatch": 3239,
+    "missing_or_ambiguous_later_archive": 21667,
+    "prior_archive_crossmatch": 450,
+    "missing_or_ambiguous_earlier_source": 1
+  },
+  "prior_pool_by_competition": {
+    "20": 207,
+    "51": 272,
+    "52": 296,
+    "8": 313,
+    "0": 221,
+    "6400": 156,
+    "6404": 152,
+    "6026": 196,
+    "22": 264,
+    "16": 224,
+    "11": 226,
+    "6401": 157,
+    "7": 270,
+    "6027": 211,
+    "6403": 163,
+    "45": 212,
+    "6402": 149
+  },
+  "history_counts": {
+    "historical_comparison_available": 1138,
+    "no_corroborated_prior": 1657,
+    "insufficient_prior_peers": 383,
+    "changed_context": 542,
+    "insufficient_prior_exposure_or_year": 311,
+    "identical_season_signature": 1
+  },
+  "history_by_competition": {
+    "51": 110,
+    "8": 127,
+    "6400": 34,
+    "6026": 39,
+    "22": 112,
+    "7": 119,
+    "6027": 48,
+    "6403": 34,
+    "0": 70,
+    "52": 77,
+    "20": 68,
+    "45": 67,
+    "6402": 19,
+    "6401": 24,
+    "6404": 15,
+    "11": 81,
+    "16": 94
+  },
+  "experiment": {
+    "evaluated": 3567,
+    "historical_eligible_evaluated": 1108,
+    "control": {
+      "delta_ca": {
+        "distribution": {
+          "up": 37,
+          "same": 3487,
+          "down": 43
+        },
+        "net": 20,
+        "mean": 0.00561
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 401,
+        "mean": 0.11242
+      }
+    },
+    "historical": {
+      "delta_ca": {
+        "distribution": {
+          "up": 37,
+          "same": 3487,
+          "down": 43
+        },
+        "net": 19,
+        "mean": 0.00533
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 163,
+          "same": 3359,
+          "down": 45
+        },
+        "net": 410,
+        "mean": 0.11494
+      }
+    },
+    "historical_subset_control": {
+      "delta_ca": {
+        "distribution": {
+          "up": 16,
+          "same": 1083,
+          "down": 9
+        },
+        "net": 17,
+        "mean": 0.01534
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 75,
+          "same": 1021,
+          "down": 12
+        },
+        "net": 192,
+        "mean": 0.17329
+      }
+    },
+    "historical_subset_trial": {
+      "delta_ca": {
+        "distribution": {
+          "up": 16,
+          "same": 1083,
+          "down": 9
+        },
+        "net": 16,
+        "mean": 0.01444
+      },
+      "delta_pa": {
+        "distribution": {
+          "up": 75,
+          "same": 1021,
+          "down": 12
+        },
+        "net": 201,
+        "mean": 0.18141
+      }
+    },
+    "changed": 8,
+    "pa_increased_vs_control": 7,
+    "pa_decreased_vs_control": 1,
+    "examples": [
+      {
+        "uid": 27160181,
+        "name": "Rasmus Højlund",
+        "competition": 22,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 95.16093397407131,
+          "residual": 0.25089526263486395,
+          "minutes": 2753,
+          "rating": 7.208571428571428,
+          "matches": 35,
+          "peer_count": 20,
+          "effective_peers": 15.749614954220972,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.167741935483871,
+        "current_residual": 0.2055182678452443,
+        "control_pa": 3,
+        "historical_pa": 6,
+        "control_ca": 0,
+        "historical_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 27139575,
+        "name": "Jacob Trenskow",
+        "competition": 20,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 97.42870583126341,
+          "residual": 0.37792240861231896,
+          "minutes": 2599,
+          "rating": 7.220689655172414,
+          "matches": 29,
+          "peer_count": 27,
+          "effective_peers": 21.044231332640116,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.140740740740741,
+        "current_residual": 0.29242578259229735,
+        "control_pa": 3,
+        "historical_pa": 5,
+        "control_ca": 2,
+        "historical_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 37073855,
+        "name": "Jay Idzes",
+        "competition": 22,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 0,
+          "residual": -0.20616135684078785,
+          "minutes": 2430,
+          "rating": 6.648148148148148,
+          "matches": 27,
+          "peer_count": 13,
+          "effective_peers": 11.74133192170034,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 6.565714285714286,
+        "current_residual": -0.29269863207260194,
+        "control_pa": -2,
+        "historical_pa": -4,
+        "control_ca": -2,
+        "historical_ca": -3,
+        "reasons": [
+          "rendimiento deficiente reiterado"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 91208079,
+        "name": "Philipp Treu",
+        "competition": 16,
+        "source": "archive_unverified",
+        "prior": {
+          "season": 2027,
+          "percentile": 100.0,
+          "residual": 0.28240606108058675,
+          "minutes": 2331,
+          "rating": 7.065384615384615,
+          "matches": 26,
+          "peer_count": 12,
+          "effective_peers": 11.367201282660323,
+          "source": "prior_archive_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.009375,
+        "current_residual": 0.19027648553370202,
+        "control_pa": 1,
+        "historical_pa": 3,
+        "control_ca": 0,
+        "historical_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 28121568,
+        "name": "Anthony Elanga",
+        "competition": 7,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 93.42898335909943,
+          "residual": 0.36651070922954254,
+          "minutes": 2804,
+          "rating": 7.245454545454545,
+          "matches": 33,
+          "peer_count": 15,
+          "effective_peers": 13.040130867563299,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.280645161290322,
+        "current_residual": 0.349485524806485,
+        "control_pa": 2,
+        "historical_pa": 3,
+        "control_ca": 2,
+        "historical_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 2000051372,
+        "name": "Retu",
+        "competition": 6026,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 96.36313224164319,
+          "residual": 0.31011551437625506,
+          "minutes": 2970,
+          "rating": 7.096969696969697,
+          "matches": 33,
+          "peer_count": 21,
+          "effective_peers": 18.516128426159682,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.041666666666667,
+        "current_residual": 0.2466721702450938,
+        "control_pa": 1,
+        "historical_pa": 2,
+        "control_ca": 0,
+        "historical_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 2000309584,
+        "name": "Marc Delgado",
+        "competition": 6027,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 99.10278579656871,
+          "residual": 0.2677370468564879,
+          "minutes": 3062,
+          "rating": 7.08,
+          "matches": 35,
+          "peer_count": 19,
+          "effective_peers": 15.046786883465764,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 7.019444444444445,
+        "current_residual": 0.21145189396040465,
+        "control_pa": 2,
+        "historical_pa": 3,
+        "control_ca": 0,
+        "historical_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      },
+      {
+        "uid": 2000560354,
+        "name": "Markel Ucín",
+        "competition": 6404,
+        "source": "active",
+        "prior": {
+          "season": 2027,
+          "percentile": 96.64646772320725,
+          "residual": 0.2662529413781902,
+          "minutes": 2851,
+          "rating": 7.015151515151516,
+          "matches": 33,
+          "peer_count": 12,
+          "effective_peers": 10.828719028761974,
+          "source": "prior_active_crossmatch",
+          "verified": false,
+          "ca_proxy": "end_of_prior_season",
+          "write_authorized": false
+        },
+        "current_rating": 6.993103448275862,
+        "current_residual": 0.2313973060821759,
+        "control_pa": 3,
+        "historical_pa": 4,
+        "control_ca": 0,
+        "historical_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "write_authorized": false
+      }
+    ],
+    "write_authorized": false
+  },
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    },
+    "old_archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "historical_year_verified": false,
+  "historical_ca_start_verified": false,
+  "automatic_playable_detection": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "limitations": [
+    "2027 archive year corroborated in screenshots for Tapsoba and Doumbia only.",
+    "Prior-season CA and age use end-of-season snapshot as proxy; not true starting CA.",
+    "Prior source match is experimental; hypothetical engine flag not actual verification.",
+    "Only same club, competition and role; no merging, medical or inactivity penalties.",
+    "No game or mod writes."
+  ]
+}

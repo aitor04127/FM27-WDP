@@ -1,0 +1,10 @@
+FM27 Dynamic Potential v0.8.2 - paquete completo de prueba
+Descomprimir en una carpeta NUEVA. No mezclar con v0.8 o v0.8.1.
+Ejecutar 07_PRUEBA_DANI.bat. Compila en target_dani_v082 y comprueba la opcion de seguridad antes de pedir confirmacion.
+Usar solo una copia desechable OFFLINE de Girona (21/06/2027). No avanzar ni guardar.
+Solo se prueba el UID 2000320997 (CA 132, PA 146), con subida temporal de un punto en ambos campos y restauracion.
+El programa no puede certificar que la partida cargada es una copia: confirmacion a cargo del usuario.
+Cerrar sin guardar incluso ante exito. Enviar el log generado.
+No copiar a BepInEx. No aplicar cambios mundiales ni usar otros comandos del editor.
+Fuentes derivadas de FMLibreEditor; conservar LICENSE.
+Paquete verificado estaticamente; compilacion y ejecucion Windows pendientes.

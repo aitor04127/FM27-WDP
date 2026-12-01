@@ -1,0 +1,64 @@
+test_bounds (test_engine.EngineTests.test_bounds) ... ok
+test_dani (test_engine.EngineTests.test_dani) ... ok
+test_expected (test_engine.EngineTests.test_expected) ... ok
+test_high_pa (test_engine.EngineTests.test_high_pa) ... ok
+test_injury_and_promotion (test_engine.EngineTests.test_injury_and_promotion) ... ok
+test_invalid (test_engine.EngineTests.test_invalid) ... ok
+test_isolated_vs_sustained (test_engine.EngineTests.test_isolated_vs_sustained) ... ok
+test_late_bloomer (test_engine.EngineTests.test_late_bloomer) ... ok
+test_level (test_engine.EngineTests.test_level) ... ok
+test_missing_history_not_streak (test_engine.EngineTests.test_missing_history_not_streak) ... ok
+test_missing_minutes (test_engine.EngineTests.test_missing_minutes) ... ok
+test_neutral (test_engine.EngineTests.test_neutral) ... ok
+test_old_age (test_engine.EngineTests.test_old_age) ... ok
+test_participation (test_engine.EngineTests.test_participation) ... ok
+test_rounding (test_engine.EngineTests.test_rounding) ... ok
+test_thresholds (test_engine.EngineTests.test_thresholds) ... ok
+test_date_mismatch (test_engine.IntegrationTests.test_date_mismatch) ... ok
+test_disabled (test_engine.IntegrationTests.test_disabled) ... ok
+test_duplicate_uid (test_engine.IntegrationTests.test_duplicate_uid) ... ok
+test_mismatch (test_engine.IntegrationTests.test_mismatch) ... ok
+test_missing (test_engine.IntegrationTests.test_missing) ... ok
+test_plan_and_archive (test_engine.IntegrationTests.test_plan_and_archive) ... ok
+test_retroactive (test_engine.IntegrationTests.test_retroactive) ... ok
+test_unclosed (test_engine.IntegrationTests.test_unclosed) ... ok
+test_adapter (test_extract_v07.ExtractTests.test_adapter) ... Abriendo partida en solo lectura...
+Leyendo jugadores: FM27 test, 2027-06-30
+Jugadores: 1. Leyendo estadisticas...
+Leyendo bloque opcional: history
+Leyendo bloque opcional: competitions
+Leyendo bloque opcional: fixtures
+Leyendo bloque opcional: injuries
+Leyendo bloque opcional: rules
+ok
+test_ambiguous (test_extract_v07.ExtractTests.test_ambiguous) ... ok
+test_crossmatch (test_extract_v07.ExtractTests.test_crossmatch) ... ok
+test_duplicate (test_extract_v07.ExtractTests.test_duplicate) ... ok
+test_invalid (test_extract_v07.ExtractTests.test_invalid) ... ok
+test_minute (test_extract_v07.ExtractTests.test_minute) ... ok
+test_missing (test_extract_v07.ExtractTests.test_missing) ... ok
+test_multi (test_extract_v07.ExtractTests.test_multi) ... ok
+test_no_double_count (test_extract_v07.ExtractTests.test_no_double_count) ... ok
+test_orphan (test_extract_v07.ExtractTests.test_orphan) ... ok
+test_wrong_birth (test_extract_v07.ExtractTests.test_wrong_birth) ... ok
+test_wrong_date (test_extract_v07.ExtractTests.test_wrong_date) ... ok
+test_wrong_space (test_extract_v07.ExtractTests.test_wrong_space) ... ok
+test_calendar_not_double (test_world_v08.WorldTests.test_calendar_not_double) ... ok
+test_date (test_world_v08.WorldTests.test_date) ... ok
+test_duplicate_identity (test_world_v08.WorldTests.test_duplicate_identity) ... ok
+test_mismatch (test_world_v08.WorldTests.test_mismatch) ... ok
+test_no_authorization (test_world_v08.WorldTests.test_no_authorization) ... ok
+test_preflight (test_world_v08.WorldTests.test_preflight) ... ok
+test_preview (test_world_v08.WorldTests.test_preview) ... ok
+test_scope (test_world_v08.WorldTests.test_scope) ... ok
+test_short (test_world_v08.WorldTests.test_short) ... ok
+test_split_mismatch (test_world_v08.WorldTests.test_split_mismatch) ... ok
+test_tampered (test_world_v08.WorldTests.test_tampered) ... ok
+test_two_overall (test_world_v08.WorldTests.test_two_overall) ... ok
+test_wrong_rating (test_world_v08.WorldTests.test_wrong_rating) ... ok
+test_wrong_team (test_world_v08.WorldTests.test_wrong_team) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.073s
+
+OK

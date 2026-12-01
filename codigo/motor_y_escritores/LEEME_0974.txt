@@ -1,0 +1,28 @@
+WDP 0.9.74 - ENSAYO DE PERSISTENCIA, SOLO COPIA DESECHABLE OFFLINE
+
+Extraer todos los archivos DENTRO de la carpeta de 0.9.71 ya compilada,
+con el parche 0.9.73 (ensayo_pa_0973.py). No instalar en BepInEx.
+Antes de empezar, cargar GIRONA_TEST_2028v086.fm sin guardar el ensayo anterior.
+Mantener FM abierto, sin avanzar, con la pestaña Temporada de WDP.
+Ejecutar PROBAR_PERSISTENCIA.cmd y seguir sus instrucciones EXACTAS.
+
+El nuevo escritor se compila aparte desde una copia de las fuentes 0.9.71.
+No se sustituye el ejecutable reversible ni el lector instalado.
+Cada intento usa una carpeta WDP_PERSISTENCIA_<fecha> distinta.
+Solo se admite Matias Soule UID 14222108, CA 154, PA 161->162,
+fecha 21/06/2028 y poblacion 64327; se contrasta toda la poblacion.
+El escritor conserva el cambio solo tras una auditoria y registro correctos.
+Si el programa autoriza GUARDAR COMO, usar exclusivamente WDP_RESULTADO_0974.fm
+con la ruta exacta impresa, distinta del original y de WDP_ORIGEN_0974.fm.
+No avanzar ni sobrescribir ningun guardado. No cerrar el CMD durante la escritura.
+Se compara el archivo resultante con el original mediante fmsave (UID, fecha
+nacimiento, CA, PA de jugadores decodificados univocos), y se recargan original y
+resultado para comprobar los 64327 jugadores en memoria.
+
+En cualquier fallo, NO GUARDAR; cargar el original sin guardar la sesion actual.
+Al terminar incluso con exito, regresar al original sin guardar.
+Enviar persistencia_0974_*.json; si falla compilacion, tambien compilacion.log
+de la carpeta WDP_PERSISTENCIA correspondiente.
+No hay autorizacion de escritura permanente en partidas reales, cierre oficial
+ni identidad nativa de guardado verificada. La copia cargada exige confirmacion
+manual. Python probado localmente; Rust y FM Windows pendientes de esta prueba.

@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.56 contraste",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "audit": {
+    "counts": {
+      "eligible_player_team_pairs": 16626,
+      "unique_crossmatches": 15949,
+      "no_archive_match": 600,
+      "no_archive_candidate": 68,
+      "ambiguous_archive_matches": 9
+    },
+    "unique_common_players": 57247,
+    "eligible_unique_players": 16571,
+    "crossmatched_unique_players": 15894,
+    "candidate_year_counts": {
+      "2026": 15938,
+      "2027": 11
+    },
+    "candidate_competition_counts": {
+      "65535": 7704,
+      "21": 244,
+      "20": 215,
+      "9": 260,
+      "33": 119,
+      "51": 275,
+      "150": 156,
+      "34": 64,
+      "52": 319,
+      "344": 20,
+      "8": 331,
+      "0": 229,
+      "10": 246,
+      "6400": 186,
+      "6404": 186,
+      "6026": 217,
+      "7625": 137,
+      "22": 269,
+      "159": 12,
+      "128": 85,
+      "736": 6,
+      "226": 48,
+      "3485": 236,
+      "210": 76,
+      "705": 23,
+      "714": 2,
+      "1": 156,
+      "1152": 6,
+      "6401": 190,
+      "7": 272,
+      "6402": 182,
+      "298": 83,
+      "7626": 89,
+      "4141": 25,
+      "251": 7,
+      "4": 42,
+      "6510": 79,
+      "6027": 235,
+      "6403": 192,
+      "944": 69,
+      "4142": 45,
+      "3484": 231,
+      "23": 241,
+      "122": 2,
+      "45": 215,
+      "3486": 234,
+      "188": 73,
+      "46": 203,
+      "256": 17,
+      "257": 4,
+      "5": 9,
+      "206": 29,
+      "35": 20,
+      "704": 26,
+      "236": 7,
+      "36": 2,
+      "3280": 12,
+      "753": 5,
+      "952": 17,
+      "717": 24,
+      "211": 6,
+      "4140": 45,
+      "189": 15,
+      "252": 1,
+      "299": 42,
+      "957": 32,
+      "6": 4,
+      "6511": 79,
+      "958": 5,
+      "767": 7,
+      "227": 2,
+      "4152": 1,
+      "4139": 26,
+      "124": 4,
+      "6653": 189,
+      "6443": 153,
+      "6482": 113,
+      "6654": 111,
+      "6597": 54,
+      "6655": 53,
+      "7000": 120,
+      "6792": 137,
+      "707": 1,
+      "6601": 1,
+      "2837": 1,
+      "4681": 3,
+      "4685": 4,
+      "5283": 8,
+      "4684": 12,
+      "4679": 1,
+      "4682": 2,
+      "5260": 7,
+      "4680": 2
+    },
+    "samples": [
+      {
+        "uid": 12315,
+        "name": "Toni Micevski",
+        "team": 31577,
+        "candidate_year": 2026,
+        "candidate_competition": 65535,
+        "baseline": {
+          "minutes": 1620,
+          "rated": 18,
+          "goals": 10,
+          "assists": 2,
+          "rating": 7.472222222222222
+        },
+        "archive": {
+          "minutes": 1620,
+          "rated": 18,
+          "goals": 10,
+          "assists": 2,
+          "rating": 7.472222222222222
+        }
+      },
+      {
+        "uid": 168240,
+        "name": "Thomas Bruns",
+        "team": 858,
+        "candidate_year": 2026,
+        "candidate_competition": 21,
+        "baseline": {
+          "minutes": 2050,
+          "rated": 24,
+          "goals": 2,
+          "assists": 0,
+          "rating": 6.7625
+        },
+        "archive": {
+          "minutes": 2050,
+          "rated": 24,
+          "goals": 2,
+          "assists": 0,
+          "rating": 6.7625
+        }
+      },
+      {
+        "uid": 168288,
+        "name": "Robin Pröpper",
+        "team": 832,
+        "candidate_year": 2026,
+        "candidate_competition": 20,
+        "baseline": {
+          "minutes": 3090,
+          "rated": 34,
+          "goals": 1,
+          "assists": 3,
+          "rating": 6.938235294117647
+        },
+        "archive": {
+          "minutes": 3090,
+          "rated": 34,
+          "goals": 1,
+          "assists": 3,
+          "rating": 6.938235294117647
+        }
+      },
+      {
+        "uid": 168335,
+        "name": "Tonny Vilhena",
+        "team": 866,
+        "candidate_year": 2026,
+        "candidate_competition": 20,
+        "baseline": {
+          "minutes": 1672,
+          "rated": 28,
+          "goals": 2,
+          "assists": 3,
+          "rating": 6.685714285714286
+        },
+        "archive": {
+          "minutes": 1672,
+          "rated": 28,
+          "goals": 2,
+          "assists": 3,
+          "rating": 6.685714285714286
+        }
+      },
+      {
+        "uid": 209851,
+        "name": "Dan Sweeney",
+        "team": 7737,
+        "candidate_year": 2026,
+        "candidate_competition": 9,
+        "baseline": {
+          "minutes": 4100,
+          "rated": 46,
+          "goals": 4,
+          "assists": 3,
+          "rating": 6.941304347826087
+        },
+        "archive": {
+          "minutes": 4100,
+          "rated": 46,
+          "goals": 4,
+          "assists": 3,
+          "rating": 6.941304347826087
+        }
+      },
+      {
+        "uid": 210609,
+        "name": "Raphael Sallinger",
+        "team": 1280,
+        "candidate_year": 2026,
+        "candidate_competition": 33,
+        "baseline": {
+          "minutes": 3150,
+          "rated": 35,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.808571428571429
+        },
+        "archive": {
+          "minutes": 3150,
+          "rated": 35,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.808571428571429
+        }
+      },
+      {
+        "uid": 211232,
+        "name": "Djéné Dakonam",
+        "team": 1382,
+        "candidate_year": 2026,
+        "candidate_competition": 51,
+        "baseline": {
+          "minutes": 2144,
+          "rated": 24,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.754166666666666
+        },
+        "archive": {
+          "minutes": 2144,
+          "rated": 24,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.754166666666666
+        }
+      },
+      {
+        "uid": 215502,
+        "name": "Ben Fox",
+        "team": 7425,
+        "candidate_year": 2026,
+        "candidate_competition": 150,
+        "baseline": {
+          "minutes": 2955,
+          "rated": 35,
+          "goals": 6,
+          "assists": 2,
+          "rating": 6.988571428571428
+        },
+        "archive": {
+          "minutes": 2955,
+          "rated": 35,
+          "goals": 6,
+          "assists": 2,
+          "rating": 6.988571428571428
+        }
+      },
+      {
+        "uid": 215508,
+        "name": "Marcus Dinanga",
+        "team": 460,
+        "candidate_year": 2026,
+        "candidate_competition": 150,
+        "baseline": {
+          "minutes": 4050,
+          "rated": 45,
+          "goals": 15,
+          "assists": 11,
+          "rating": 7.135555555555555
+        },
+        "archive": {
+          "minutes": 4050,
+          "rated": 45,
+          "goals": 15,
+          "assists": 11,
+          "rating": 7.135555555555555
+        }
+      },
+      {
+        "uid": 215665,
+        "name": "Michel Vlap",
+        "team": 3351,
+        "candidate_year": 2026,
+        "candidate_competition": 65535,
+        "baseline": {
+          "minutes": 1831,
+          "rated": 21,
+          "goals": 0,
+          "assists": 3,
+          "rating": 7.4523809523809526
+        },
+        "archive": {
+          "minutes": 1831,
+          "rated": 21,
+          "goals": 0,
+          "assists": 3,
+          "rating": 7.4523809523809526
+        }
+      },
+      {
+        "uid": 217909,
+        "name": "Kyle Turner",
+        "team": 1293,
+        "candidate_year": 2026,
+        "candidate_competition": 34,
+        "baseline": {
+          "minutes": 1551,
+          "rated": 27,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.666666666666667
+        },
+        "archive": {
+          "minutes": 1551,
+          "rated": 27,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.666666666666667
+        }
+      },
+      {
+        "uid": 219032,
+        "name": "Jandro Orellana",
+        "team": 1365,
+        "candidate_year": 2026,
+        "candidate_competition": 52,
+        "baseline": {
+          "minutes": 1151,
+          "rated": 36,
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.816666666666666
+        },
+        "archive": {
+          "minutes": 1151,
+          "rated": 36,
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.816666666666666
+        }
+      },
+      {
+        "uid": 219036,
+        "name": "Dani García",
+        "team": 24498,
+        "candidate_year": 2026,
+        "candidate_competition": 344,
+        "baseline": {
+          "minutes": 1890,
+          "rated": 21,
+          "goals": 9,
+          "assists": 4,
+          "rating": 7.061904761904762
+        },
+        "archive": {
+          "minutes": 1890,
+          "rated": 21,
+          "goals": 9,
+          "assists": 4,
+          "rating": 7.061904761904762
+        }
+      },
+      {
+        "uid": 222138,
+        "name": "Bali Mumba",
+        "team": 545,
+        "candidate_year": 2026,
+        "candidate_competition": 9,
+        "baseline": {
+          "minutes": 3600,
+          "rated": 46,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.621739130434783
+        },
+        "archive": {
+          "minutes": 3600,
+          "rated": 46,
+          "goals": 0,
+          "assists": 0,
+          "rating": 6.621739130434783
+        }
+      },
+      {
+        "uid": 222292,
+        "name": "Harrison Burrows",
+        "team": 589,
+        "candidate_year": 2026,
+        "candidate_competition": 8,
+        "baseline": {
+          "minutes": 2911,
+          "rated": 36,
+          "goals": 0,
+          "assists": 5,
+          "rating": 6.891666666666667
+        },
+        "archive": {
+          "minutes": 2911,
+          "rated": 36,
+          "goals": 0,
+          "assists": 5,
+          "rating": 6.891666666666667
+        }
+      },
+      {
+        "uid": 222727,
+        "name": "Luke Robinson",
+        "team": 1265,
+        "candidate_year": 2026,
+        "candidate_competition": 34,
+        "baseline": {
+          "minutes": 2970,
+          "rated": 33,
+          "goals": 1,
+          "assists": 2,
+          "rating": 7.009090909090909
+        },
+        "archive": {
+          "minutes": 2970,
+          "rated": 33,
+          "goals": 1,
+          "assists": 2,
+          "rating": 7.009090909090909
+        }
+      },
+      {
+        "uid": 222731,
+        "name": "Thelo Aasgaard",
+        "team": 213,
+        "candidate_year": 2026,
+        "candidate_competition": 0,
+        "baseline": {
+          "minutes": 2404,
+          "rated": 29,
+          "goals": 14,
+          "assists": 9,
+          "rating": 7.041379310344827
+        },
+        "archive": {
+          "minutes": 2404,
+          "rated": 29,
+          "goals": 14,
+          "assists": 9,
+          "rating": 7.041379310344827
+        }
+      },
+      {
+        "uid": 223133,
+        "name": "Elliot Bonds",
+        "team": 7675,
+        "candidate_year": 2026,
+        "candidate_competition": 10,
+        "baseline": {
+          "minutes": 2474,
+          "rated": 30,
+          "goals": 0,
+          "assists": 2,
+          "rating": 6.806666666666667
+        },
+        "archive": {
+          "minutes": 2474,
+          "rated": 30,
+          "goals": 0,
+          "assists": 2,
+          "rating": 6.806666666666667
+        }
+      },
+      {
+        "uid": 253308,
+        "name": "Álex Pérez",
+        "team": 37259,
+        "candidate_year": 2026,
+        "candidate_competition": 65535,
+        "baseline": {
+          "minutes": 2718,
+          "rated": 30,
+          "goals": 6,
+          "assists": 1,
+          "rating": 6.95
+        },
+        "archive": {
+          "minutes": 2718,
+          "rated": 30,
+          "goals": 6,
+          "assists": 1,
+          "rating": 6.95
+        }
+      },
+      {
+        "uid": 253309,
+        "name": "Isra Pérez",
+        "team": 9148,
+        "candidate_year": 2026,
+        "candidate_competition": 6400,
+        "baseline": {
+          "minutes": 2847,
+          "rated": 33,
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.763636363636364
+        },
+        "archive": {
+          "minutes": 2847,
+          "rated": 33,
+          "goals": 2,
+          "assists": 1,
+          "rating": 6.763636363636364
+        }
+      },
+      {
+        "uid": 16202373,
+        "name": "Dominik Szoboszlai",
+        "team": 557,
+        "candidate_year": 2026,
+        "candidate_competition": 7,
+        "baseline": {
+          "minutes": 1791,
+          "rated": 23,
+          "goals": 5,
+          "assists": 8,
+          "rating": 7.1869565217391305
+        },
+        "archive": {
+          "minutes": 1791,
+          "rated": 23,
+          "goals": 5,
+          "assists": 8,
+          "rating": 7.1869565217391305
+        }
+      }
+    ],
+    "unmatched_examples": [
+      {
+        "uid": 7458500,
+        "name": "Lionel Messi",
+        "team": 27976,
+        "candidate_count": 2
+      },
+      {
+        "uid": 8832889,
+        "name": "Willian",
+        "team": 263,
+        "candidate_count": 2
+      },
+      {
+        "uid": 8833628,
+        "name": "Thiago Silva",
+        "team": 269,
+        "candidate_count": 2
+      },
+      {
+        "uid": 11024744,
+        "name": "Myrto Uzuni",
+        "team": 27977,
+        "candidate_count": 2
+      },
+      {
+        "uid": 12091290,
+        "name": "Bénie Traoré",
+        "team": 27954,
+        "candidate_count": 2
+      },
+      {
+        "uid": 13157147,
+        "name": "Mamadou Fofana",
+        "team": 1525,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14022575,
+        "name": "Claudio Aquino",
+        "team": 335,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14024702,
+        "name": "Leandro Paredes",
+        "team": 66,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14025385,
+        "name": "Rodrigo Battaglia",
+        "team": 66,
+        "candidate_count": 1
+      },
+      {
+        "uid": 14031418,
+        "name": "Luciano Acosta",
+        "team": 269,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14043349,
+        "name": "Ángel Correa",
+        "team": 77,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14044037,
+        "name": "Marcos Acuña",
+        "team": 77,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14048343,
+        "name": "Rodrigo De Paul",
+        "team": 27976,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14080638,
+        "name": "Gabriel Rojas",
+        "team": 267,
+        "candidate_count": 2
+      },
+      {
+        "uid": 14110832,
+        "name": "Lucas Martínez Quarta",
+        "team": 77,
+        "candidate_count": 2
+      }
+    ],
+    "year_semantics_verified": false,
+    "competition_mapping_verified": false,
+    "prior_history_enabled": false,
+    "write_authorized": false
+  },
+  "warnings": {
+    "baseline": {
+      "UnknownBuildWarning": 2
+    },
+    "current": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "limitations": [
+    "Matching reader values is corroboration, not independent proof of decoding.",
+    "Same player, team, minutes, rated appearances, goals, assists and rating required.",
+    "No automatic merging of transfers or duplicate rows.",
+    "No proposals or game writes."
+  ]
+}

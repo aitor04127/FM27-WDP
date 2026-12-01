@@ -1,0 +1,12 @@
+WDP 0.9.66 - Movilidad, cantera y nuevas identidades (solo lectura)
+
+Descomprimir en una carpeta nueva. Ejecutar PROBAR_MOVILIDAD.cmd y enviar movilidad_cantera_*.json.
+No instalar en BepInEx, no reemplazar el menu 0.9.49, no avanzar fecha. Usa el lector fmsave ya instalado y las dos referencias Girona originales con SHA-256 exacto.
+
+La auditoria distingue plantilla de liga jugable, otros equipos vinculados a un club, y actividad en liga jugable de jugadores cuyo equipo actual no esta incluido. Los equipos vinculados sin evidencia en liga masculina seleccionada solo se contabilizan de forma agregada: no se presupone que sean juveniles masculinos ni se evalua su PA. Una nueva identidad no demuestra que sea un regen, y cambiar de equipo no demuestra cesion. No se combinan registros multiples ni registros activos y archivados del mismo ano candidato.
+
+La previsualizacion aislada admite un unico registro activo suficiente de primer equipo de liga seleccionada, con jugador y equipo actual dentro del alcance, identidad y CA inicial disponibles, posicion comparable y sin solapamiento archivado. No incorpora esos candidatos a los grupos de referencia ni modifica las propuestas previas. Usa comparaciones de liga o grupo equivalente de la misma categoria espanola. No se activan correcciones historicas, medicas ni estadisticas avanzadas propias de estos candidatos. Los resultados son experimentales y no autorizan escrituras. No propone PA de nuevas identidades sin CA inicial.
+
+El contexto del club 0.9.65 queda intacto: el informe de Girona mostro 101 comparaciones de 3567 y cero cambios. No se rebajan umbrales sin nueva validacion.
+
+Pruebas sinteticas, no ejecutado con guardados reales en este entorno. Se mantienen los archivos anteriores y no se escribe en FM ni WDP; solo se crea un JSON nuevo en la carpeta de la herramienta.

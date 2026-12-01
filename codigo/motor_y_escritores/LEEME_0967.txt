@@ -1,0 +1,22 @@
+WDP 0.9.67 - Control anual y previsualizacion unificada (solo lectura)
+No hace falta simular 20 temporadas. No se requiere ejecutar este paquete ahora.
+Conservar la v0.9.49 instalada y el lector original. No copiar a BepInEx.
+
+El nuevo modulo equilibrio_anual.py limita las propuestas de PA a +8/-6 por
+jugador y temporada evaluada; excepcionalmente +12 si el motor confirma una
+irrupcion y se verifican identidad, cierre y competicion. PA >=180: +3;
+PA >=190: +1. Nunca CA > PA ni PA >200. Las correcciones CA se guardan como
+informacion de diagnostico; el candidato inicial de aplicacion solo propone PA.
+No se redistribuye potencial ni se obliga a igualar subidas y bajadas.
+Alertas provisionales: variacion media superior a 0.25 en valor absoluto o
+variacion de proporcion de PA>=180/190 superior a 1 punto porcentual, para
+grupos de al menos 40 jugadores evaluados. Son alertas, no cuotas.
+
+previsualizar_integrado.py reune en un informe el motor historico experimental,
+el control anual y las auditorias de contexto, lesiones, desarrollo y movilidad.
+Estas ultimas siguen siendo diagnosticas; no se activan datos no verificados.
+Solo los dos guardados Girona exactos de las pruebas, con el lector original.
+No hay deteccion universal de ligas, cierre oficial, escritura ni integracion
+con el menu en esta entrega. Tampoco hay registro persistente de aplicacion:
+la prevencion de doble aplicacion real sigue pendiente de la integracion.
+227 pruebas unitarias superadas, no ejecutado con guardados reales aqui.

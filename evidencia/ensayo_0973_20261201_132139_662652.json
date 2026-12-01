@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.73 reversible PA test",
+  "status": "REVERSIBLE_PA_RESTORED_VERIFIED",
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "writer_started": true,
+  "sync": {
+    "attempts": 1,
+    "reason": "READY",
+    "menu_status": "KNOWN_STATE_READ_ONLY",
+    "same_pid": true,
+    "same_nonce": true,
+    "same_loads": true
+  },
+  "target": {
+    "uid": 14222108,
+    "birth": 20030415,
+    "ca": 154,
+    "pa": 161,
+    "new_ca": 154,
+    "new_pa": 162,
+    "name": "Matías Soulé",
+    "competition": 22
+  },
+  "copy": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_ENSAYO_0973.fm",
+  "preflight": {
+    "native_save_identity_verified": false,
+    "permanent_write_authorized": false,
+    "plan_sha": "b08892d737235f1604bbffdb57cfb40b48bb6c0c5a11f1e2fc24a694d6714dd6",
+    "players": 64327,
+    "season_closure_verified": false,
+    "status": "PREFLIGHT_MATCH",
+    "targets": 1,
+    "writes": 0
+  },
+  "native_exit": 0,
+  "native_output": "REVERSIBLE TEST RESTORED: 1 fields; full population verified\n\n",
+  "native": [
+    {
+      "native_save_identity_verified": false,
+      "permanent_write_authorized": false,
+      "plan_sha": "b08892d737235f1604bbffdb57cfb40b48bb6c0c5a11f1e2fc24a694d6714dd6",
+      "players": 64327,
+      "season_closure_verified": false,
+      "status": "PREFLIGHT_MATCH",
+      "targets": 1,
+      "writes": 0
+    },
+    {
+      "status": "REVERSIBLE_TEST_STARTED",
+      "warning": "Do not save or continue. Reload original copy if interrupted."
+    },
+    {
+      "field": "pa",
+      "new": 162,
+      "old": 161,
+      "status": "INTENT",
+      "uid": 14222108
+    },
+    {
+      "permanent_write_authorized": false,
+      "players": 64327,
+      "status": "RESTORED_VERIFIED",
+      "test_passed": true,
+      "writes": 1
+    }
+  ],
+  "population": 64327,
+  "net_pa_change": 0,
+  "original_save_unchanged": true,
+  "copy_unchanged": true
+}

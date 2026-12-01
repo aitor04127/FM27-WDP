@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.79 batch resume read-only",
+  "status": "BATCH_PERSISTENCE_VERIFIED_DISPOSABLE_ONLY",
+  "game_writes": 0,
+  "permanent_write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "result_path": "C:\\Users\\aitor\\Downloads\\FM27_v0.9.71_Preparacion_Escritor_PA\\WDP_LOTE_20261201_153011_147004\\WDP_ORIGEN_0976_2026120.fm",
+  "result_sha": "3678576bcad57755a8442948ef67d3f8676dcc50c9c88215e2042f17e05400a2",
+  "plan_sha": "4fd483eacb823b2edb4fe0ec91afb8c4b61b600cd89eb405675eb9afa220e451",
+  "target_count": 184,
+  "disk": {
+    "matched": 63516,
+    "changed": 184,
+    "net_pa": 363,
+    "warnings_before": {
+      "UnknownBuildWarning": 2
+    },
+    "warnings_after": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "original_live_verified": true,
+  "population": 64327,
+  "net_pa_change": 363,
+  "up": 144,
+  "down": 40,
+  "original_save_unchanged": true,
+  "initial_copy_unchanged": true,
+  "result_live_verified": true
+}

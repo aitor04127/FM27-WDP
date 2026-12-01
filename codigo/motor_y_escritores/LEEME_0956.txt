@@ -1,0 +1,3 @@
+WDP 0.9.56 - Contraste historico (experimental, solo lectura)
+Ejecutar CONTRASTAR_HISTORIAL.cmd y adjuntar contraste_historial_*.json.
+Requiere el mismo Python/fmsave ya utilizado para 0.9.55. No modifica FM ni el menu. Compara los guardados exactos de junio 2027 y junio 2028. El contraste no confirma por si solo la semantica de los campos, ni el cierre de temporada. Los duplicados y las diferencias se informan sin corregir. No se integra aun el historial en el motor.

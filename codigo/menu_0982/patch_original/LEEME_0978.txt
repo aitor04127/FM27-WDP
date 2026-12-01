@@ -1,0 +1,25 @@
+WDP 0.9.78 - recuperacion del puente de solo lectura
+
+Requiere la integracion 0.9.69 exacta observada en el diagnostico 0977.
+1. Cierra FM27 sin guardar cambios de ensayo. No ejecutes el lote durante la instalacion.
+2. Extrae todos los archivos de este ZIP juntos en una carpeta nueva.
+3. Ejecuta INSTALAR_0978.cmd (como administrador si Windows deniega acceso).
+4. Abre FM27, carga GIRONA_TEST_2028v086.fm y abre Temporada de WDP.
+5. Comprueba si vuelve PREVIEW_CACHED con 3567 evaluados. El DLL mantiene etiqueta 0.9.49.
+   Si se queda en CHECKING durante 5 minutos o muestra un error, NO ejecutes el lote.
+   Envia menu_estado.json, wdp_0978_etapas.log y wdp_0978_watchdog.log de
+   BepInEx/plugins/FM27WDPMenu. No hace falta enviar guardados.
+6. Si vuelve la previa, puedes ejecutar PROBAR_LOTE_PA.cmd de 0.9.76 en su carpeta original.
+
+Cambio: aisla las lecturas header/decode en procesos hijos de solo lectura; tiempos maximos
+30/120 segundos respectivamente y presupuesto conjunto 240 segundos por gate.
+Un timeout sigue siendo un archivo no resuelto y bloquea la previa: no se omite ni se
+reduce la comprobacion. Conserva el contraste de hashes, sesiones y jugadores.
+Registra etapas de inventario, lecturas nativas, decodificacion y motor avanzado.
+Watchdog de 900 segundos por ciclo: termina solo el auxiliar Python si sigue colgado;
+el menu estable puede reiniciarlo. No cambia el DLL ni el lector nativo.
+La raiz exacta del bloqueo previo no esta demostrada. Pruebas locales no equivalen a Windows.
+No se modifica la autorizacion de escritura ni los guardados, bases o escritores.
+
+Revertir: con FM cerrado, ejecutar INSTALAR_0978.cmd --restore desde CMD.
+Respaldo exacto en BepInEx/WDP-backups/bridge-0978-original.py.

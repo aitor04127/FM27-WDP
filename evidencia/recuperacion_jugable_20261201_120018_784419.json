@@ -1,0 +1,1087 @@
+{
+  "schema": 1,
+  "tool": "WDP 0.9.61 archive and tier preview",
+  "extraction": {
+    "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+    "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "start": "2027-06-21",
+    "end": "2028-06-21",
+    "players": 64327,
+    "decoded_unique": 63516,
+    "baseline_matches": 57247,
+    "stats_rows": 224863,
+    "fixtures": 67418,
+    "injuries": 61485,
+    "calendar_candidates": 130,
+    "comparative_candidates": 4416,
+    "inactivity_candidates": 11091,
+    "held": {
+      "ambiguous_or_incomplete_calendar": 13265,
+      "insufficient_or_invalid_stats": 10871,
+      "no_active_league_row": 24705,
+      "not_current_first_team_slot": 2549,
+      "multiple_league_rows": 1441,
+      "no_baseline_identity": 6269
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "write_authorized": false
+  },
+  "scope": "male playable only, user declared, exact checkpoint",
+  "coverage": {
+    "exclusive_statuses": {
+      "outside_regular_roster_or_unresolved": 54993,
+      "invalid_or_insufficient_sample": 2655,
+      "original_candidate": 3584,
+      "no_active_row": 1669,
+      "multiple_rows": 442,
+      "team_or_slot_mismatch": 93,
+      "missing_baseline": 80
+    },
+    "by_competition": {
+      "0": {
+        "original_candidate": 226,
+        "invalid_or_insufficient_sample": 168,
+        "no_active_row": 26,
+        "multiple_rows": 46,
+        "team_or_slot_mismatch": 15
+      },
+      "7": {
+        "invalid_or_insufficient_sample": 234,
+        "original_candidate": 264,
+        "no_active_row": 108
+      },
+      "8": {
+        "original_candidate": 348,
+        "invalid_or_insufficient_sample": 275,
+        "no_active_row": 99
+      },
+      "11": {
+        "no_active_row": 491
+      },
+      "16": {
+        "no_active_row": 533
+      },
+      "20": {
+        "invalid_or_insufficient_sample": 250,
+        "original_candidate": 210,
+        "no_active_row": 23,
+        "multiple_rows": 19,
+        "team_or_slot_mismatch": 3
+      },
+      "22": {
+        "invalid_or_insufficient_sample": 264,
+        "original_candidate": 276,
+        "no_active_row": 168,
+        "team_or_slot_mismatch": 4,
+        "multiple_rows": 12
+      },
+      "45": {
+        "invalid_or_insufficient_sample": 209,
+        "original_candidate": 219,
+        "no_active_row": 16,
+        "team_or_slot_mismatch": 7,
+        "multiple_rows": 28
+      },
+      "51": {
+        "original_candidate": 285,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 27,
+        "multiple_rows": 17,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 1
+      },
+      "52": {
+        "original_candidate": 296,
+        "invalid_or_insufficient_sample": 199,
+        "no_active_row": 12,
+        "multiple_rows": 43,
+        "team_or_slot_mismatch": 8
+      },
+      "6026": {
+        "original_candidate": 232,
+        "invalid_or_insufficient_sample": 138,
+        "no_active_row": 20,
+        "multiple_rows": 49,
+        "team_or_slot_mismatch": 9,
+        "missing_baseline": 8
+      },
+      "6027": {
+        "invalid_or_insufficient_sample": 155,
+        "original_candidate": 240,
+        "no_active_row": 29,
+        "team_or_slot_mismatch": 8,
+        "multiple_rows": 53,
+        "missing_baseline": 6
+      },
+      "6400": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 119,
+        "no_active_row": 19,
+        "multiple_rows": 34,
+        "team_or_slot_mismatch": 2,
+        "missing_baseline": 11
+      },
+      "6401": {
+        "invalid_or_insufficient_sample": 92,
+        "original_candidate": 197,
+        "no_active_row": 51,
+        "multiple_rows": 40,
+        "team_or_slot_mismatch": 13,
+        "missing_baseline": 15
+      },
+      "6402": {
+        "invalid_or_insufficient_sample": 114,
+        "original_candidate": 185,
+        "no_active_row": 21,
+        "multiple_rows": 38,
+        "team_or_slot_mismatch": 4,
+        "missing_baseline": 13
+      },
+      "6403": {
+        "invalid_or_insufficient_sample": 104,
+        "original_candidate": 198,
+        "no_active_row": 13,
+        "multiple_rows": 33,
+        "team_or_slot_mismatch": 8,
+        "missing_baseline": 14
+      },
+      "6404": {
+        "original_candidate": 204,
+        "invalid_or_insufficient_sample": 135,
+        "no_active_row": 13,
+        "multiple_rows": 30,
+        "team_or_slot_mismatch": 6,
+        "missing_baseline": 12
+      }
+    },
+    "candidate_count": 3584,
+    "undecoded_or_invalid": 811,
+    "write_authorized": false
+  },
+  "archive_candidates": {
+    "11": {
+      "roster": 491,
+      "invalid_sample": 163,
+      "candidate": 222,
+      "no_archive": 30,
+      "ambiguous_archive": 63,
+      "wrong_team_or_comp": 13
+    },
+    "16": {
+      "roster": 533,
+      "invalid_sample": 176,
+      "no_archive": 65,
+      "candidate": 226,
+      "ambiguous_archive": 50,
+      "wrong_team_or_comp": 16
+    }
+  },
+  "experiment": {
+    "control": {
+      "evaluated": 2856,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 28,
+            "same": 2794,
+            "down": 34
+          },
+          "net": 11,
+          "mean": 0.00385
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 129,
+            "same": 2694,
+            "down": 33
+          },
+          "net": 322,
+          "mean": 0.11275
+        }
+      },
+      "by_competition": {
+        "8": 336,
+        "6400": 148,
+        "6026": 175,
+        "22": 243,
+        "45": 162,
+        "0": 191,
+        "51": 231,
+        "7": 217,
+        "52": 263,
+        "6027": 177,
+        "6403": 154,
+        "6401": 138,
+        "20": 157,
+        "6404": 156,
+        "6402": 108
+      }
+    },
+    "archive_only": {
+      "evaluated": 3195,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 33,
+            "same": 3126,
+            "down": 36
+          },
+          "net": 18,
+          "mean": 0.00563
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 148,
+            "same": 3009,
+            "down": 38
+          },
+          "net": 367,
+          "mean": 0.11487
+        }
+      },
+      "by_competition": {
+        "8": 336,
+        "6400": 148,
+        "6026": 175,
+        "22": 243,
+        "45": 162,
+        "0": 191,
+        "51": 231,
+        "7": 217,
+        "52": 263,
+        "6027": 177,
+        "6403": 154,
+        "6401": 138,
+        "20": 157,
+        "6404": 156,
+        "6402": 108,
+        "11": 164,
+        "16": 175
+      }
+    },
+    "combined": {
+      "evaluated": 3567,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 37,
+            "same": 3487,
+            "down": 43
+          },
+          "net": 20,
+          "mean": 0.00561
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 163,
+            "same": 3359,
+            "down": 45
+          },
+          "net": 401,
+          "mean": 0.11242
+        }
+      },
+      "by_competition": {
+        "8": 336,
+        "6400": 203,
+        "6404": 199,
+        "6026": 219,
+        "22": 243,
+        "45": 162,
+        "0": 191,
+        "51": 231,
+        "7": 217,
+        "52": 263,
+        "6027": 231,
+        "6403": 196,
+        "6401": 196,
+        "20": 157,
+        "6402": 184,
+        "11": 164,
+        "16": 175
+      }
+    },
+    "archive_evaluated": {
+      "evaluated": 339,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 5,
+            "same": 332,
+            "down": 2
+          },
+          "net": 7,
+          "mean": 0.02065
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 19,
+            "same": 315,
+            "down": 5
+          },
+          "net": 45,
+          "mean": 0.13274
+        }
+      },
+      "by_competition": {
+        "11": 164,
+        "16": 175
+      }
+    },
+    "fallback_evaluated": {
+      "evaluated": 372,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 4,
+            "same": 361,
+            "down": 7
+          },
+          "net": 2,
+          "mean": 0.00538
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 15,
+            "same": 350,
+            "down": 7
+          },
+          "net": 34,
+          "mean": 0.0914
+        }
+      },
+      "by_competition": {
+        "6404": 43,
+        "6026": 44,
+        "6027": 54,
+        "6401": 58,
+        "6400": 55,
+        "6403": 42,
+        "6402": 76
+      }
+    },
+    "held": {
+      "51": 54,
+      "20": 53,
+      "22": 33,
+      "0": 35,
+      "7": 47,
+      "45": 57,
+      "8": 12,
+      "52": 33,
+      "6026": 13,
+      "6402": 1,
+      "6404": 5,
+      "6403": 2,
+      "6027": 9,
+      "6400": 1,
+      "6401": 1,
+      "11": 58,
+      "16": 51
+    },
+    "common_decisions_changed": 0,
+    "fallback_changed_existing": 0,
+    "archive_examples": [
+      {
+        "uid": 28127164,
+        "name": "Tyler Morton",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 16,
+        "effective_peers": 12.67135855716002,
+        "rating": 7.137931034482759,
+        "residual": 0.3281485149727166,
+        "new_pa": 164,
+        "new_ca": 145,
+        "delta_pa": 4,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000036575,
+        "name": "Nicolai Remberg",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 17,
+        "effective_peers": 15.635667754340489,
+        "rating": 7.167741935483871,
+        "residual": 0.3135638909360967,
+        "new_pa": 144,
+        "new_ca": 135,
+        "delta_pa": 4,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000058381,
+        "name": "Ngal'Ayel Mukau",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 14,
+        "effective_peers": 11.397099829883535,
+        "rating": 7.175862068965517,
+        "residual": 0.3190161275414036,
+        "new_pa": 167,
+        "new_ca": 153,
+        "delta_pa": 4,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 14247304,
+        "name": "Equi Fernández",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 22,
+        "effective_peers": 17.996632579385295,
+        "rating": 7.110714285714286,
+        "residual": 0.19562893701095518,
+        "new_pa": 155,
+        "new_ca": 144,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 48037362,
+        "name": "Moussa Niakhaté",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 21,
+        "effective_peers": 16.091618102239938,
+        "rating": 7.093548387096774,
+        "residual": 0.2415694288520278,
+        "new_pa": 149,
+        "new_ca": 139,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 53170352,
+        "name": "Osame Sahraoui",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 14,
+        "effective_peers": 13.005867460076608,
+        "rating": 7.135714285714286,
+        "residual": 0.2273097169127105,
+        "new_pa": 151,
+        "new_ca": 137,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 73201428,
+        "name": "Guéla Doué",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 12,
+        "effective_peers": 11.657886565185155,
+        "rating": 7.084615384615384,
+        "residual": 0.2783455118944538,
+        "new_pa": 155,
+        "new_ca": 142,
+        "delta_pa": 3,
+        "delta_ca": 1,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 91178611,
+        "name": "Calvin Brackelmann",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 14,
+        "effective_peers": 11.85762191316777,
+        "rating": 7.069696969696969,
+        "residual": 0.18648494516742176,
+        "new_pa": 139,
+        "new_ca": 133,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 92065838,
+        "name": "Pascal Stenzel",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 16,
+        "effective_peers": 12.019156206235342,
+        "rating": 7.0344827586206895,
+        "residual": 0.2773435093442629,
+        "new_pa": 133,
+        "new_ca": 122,
+        "delta_pa": 3,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000130977,
+        "name": "Antoine Mendy",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 12,
+        "effective_peers": 11.049449017798679,
+        "rating": 6.945161290322581,
+        "residual": 0.18644318081273958,
+        "new_pa": 158,
+        "new_ca": 141,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000131124,
+        "name": "Christian Mawissa",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 17,
+        "effective_peers": 13.136167794573423,
+        "rating": 7.08125,
+        "residual": 0.20185588074180316,
+        "new_pa": 168,
+        "new_ca": 147,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000146948,
+        "name": "Tom Rothe",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 17,
+        "effective_peers": 13.658012637133956,
+        "rating": 7.026470588235294,
+        "residual": 0.22523045538565611,
+        "new_pa": 153,
+        "new_ca": 144,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000193961,
+        "name": "Ibrahim Maza",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 24,
+        "effective_peers": 15.16782363832031,
+        "rating": 7.1375,
+        "residual": 0.2637127042828844,
+        "new_pa": 171,
+        "new_ca": 159,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 12093893,
+        "name": "Pathé Mboup",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 14,
+        "effective_peers": 12.815371501735893,
+        "rating": 7.0633333333333335,
+        "residual": 0.20482504851332184,
+        "new_pa": 141,
+        "new_ca": 132,
+        "delta_pa": 2,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 26038808,
+        "name": "Musa Al-Tamari",
+        "competition": 11,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 15,
+        "effective_peers": 11.10357860927577,
+        "rating": 7.167857142857143,
+        "residual": 0.3036246047709028,
+        "new_pa": 138,
+        "new_ca": 131,
+        "delta_pa": 2,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 91124147,
+        "name": "Maximilian Wittek",
+        "competition": 16,
+        "source": "archive_unverified",
+        "peer_mode": "local",
+        "peer_count": 19,
+        "effective_peers": 11.821364767811419,
+        "rating": 6.530769230769231,
+        "residual": -0.2637182688572901,
+        "new_pa": 125,
+        "new_ca": 108,
+        "delta_pa": -2,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento claramente inferior en una temporada",
+          "CA: descenso natural ya cubre la correccion"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      }
+    ],
+    "fallback_examples": [
+      {
+        "uid": 2000294079,
+        "name": "Javier Sarasa",
+        "competition": 6401,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 17,
+        "effective_peers": 13.514459243684682,
+        "rating": 7.33030303030303,
+        "residual": 0.49849431774740083,
+        "new_pa": 134,
+        "new_ca": 110,
+        "delta_pa": 4,
+        "delta_ca": 3,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67200623,
+        "name": "Raúl Marqueta",
+        "competition": 6400,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 25,
+        "effective_peers": 17.832390112408948,
+        "rating": 7.03125,
+        "residual": 0.18743184482902375,
+        "new_pa": 100,
+        "new_ca": 93,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67216759,
+        "name": "Samu Pérez",
+        "competition": 6027,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 19,
+        "effective_peers": 15.974652103656501,
+        "rating": 7.155263157894737,
+        "residual": 0.2941113857681197,
+        "new_pa": 108,
+        "new_ca": 107,
+        "delta_pa": 3,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67233387,
+        "name": "Javier Murúa",
+        "competition": 6404,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 21,
+        "effective_peers": 18.935427647468064,
+        "rating": 7.1033333333333335,
+        "residual": 0.25669494295837847,
+        "new_pa": 107,
+        "new_ca": 95,
+        "delta_pa": 3,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67257952,
+        "name": "Adri López",
+        "competition": 6402,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 15,
+        "effective_peers": 14.082365946849317,
+        "rating": 7.024137931034483,
+        "residual": 0.19072308429494544,
+        "new_pa": 124,
+        "new_ca": 100,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000126441,
+        "name": "Miguel Sánchez",
+        "competition": 6404,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 31,
+        "effective_peers": 28.351874068586724,
+        "rating": 7.040625,
+        "residual": 0.2176389536248351,
+        "new_pa": 128,
+        "new_ca": 94,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000297428,
+        "name": "Brian Fariñas",
+        "competition": 6027,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 23,
+        "effective_peers": 15.591520023581113,
+        "rating": 7.1382352941176475,
+        "residual": 0.29080950688552143,
+        "new_pa": 144,
+        "new_ca": 126,
+        "delta_pa": 3,
+        "delta_ca": 2,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000303227,
+        "name": "Mario Domingo",
+        "competition": 6401,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 25,
+        "effective_peers": 23.225805591888687,
+        "rating": 7.025,
+        "residual": 0.21043835400023347,
+        "new_pa": 113,
+        "new_ca": 81,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000347484,
+        "name": "David Sáez",
+        "competition": 6404,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 38,
+        "effective_peers": 35.014295637772705,
+        "rating": 6.961290322580645,
+        "residual": 0.1891370724383057,
+        "new_pa": 103,
+        "new_ca": 84,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000464689,
+        "name": "Diego Monzón",
+        "competition": 6401,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 21,
+        "effective_peers": 18.64054134800755,
+        "rating": 7.036,
+        "residual": 0.20814246439235884,
+        "new_pa": 121,
+        "new_ca": 89,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000471620,
+        "name": "Jorge Saz",
+        "competition": 6026,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 15,
+        "effective_peers": 10.181093935206018,
+        "rating": 6.8882352941176475,
+        "residual": 0.21332023836312874,
+        "new_pa": 101,
+        "new_ca": 90,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000485930,
+        "name": "Álvaro Novials",
+        "competition": 6401,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 38,
+        "effective_peers": 33.54377659478063,
+        "rating": 7.075862068965518,
+        "residual": 0.22305274800120944,
+        "new_pa": 100,
+        "new_ca": 82,
+        "delta_pa": 3,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 2000115294,
+        "name": "Iván Villoslada",
+        "competition": 6402,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 32,
+        "effective_peers": 29.078489783958265,
+        "rating": 7.071875,
+        "residual": 0.21554184436810342,
+        "new_pa": 117,
+        "new_ca": 91,
+        "delta_pa": 2,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67200924,
+        "name": "Iñigo Baqué",
+        "competition": 6400,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 12,
+        "effective_peers": 11.381995982606446,
+        "rating": 6.685294117647059,
+        "residual": -0.19724213021868398,
+        "new_pa": 103,
+        "new_ca": 75,
+        "delta_pa": -1,
+        "delta_ca": -1,
+        "reasons": [
+          "rendimiento claramente inferior en una temporada"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67216734,
+        "name": "Iago Novo",
+        "competition": 6400,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 19,
+        "effective_peers": 14.414885738575297,
+        "rating": 6.995652173913044,
+        "residual": 0.1888828688108335,
+        "new_pa": 106,
+        "new_ca": 89,
+        "delta_pa": 1,
+        "delta_ca": 0,
+        "reasons": [
+          "rendimiento superior a pares de edad, posicion y CA"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      },
+      {
+        "uid": 67277946,
+        "name": "Nacho Córdoba",
+        "competition": 6403,
+        "source": "active",
+        "peer_mode": "same_tier_fallback",
+        "peer_count": 42,
+        "effective_peers": 34.16043550712357,
+        "rating": 6.603125,
+        "residual": -0.19630309742095786,
+        "new_pa": 101,
+        "new_ca": 76,
+        "delta_pa": -1,
+        "delta_ca": -1,
+        "reasons": [
+          "rendimiento claramente inferior en una temporada"
+        ],
+        "medical_status": "medical_unverified",
+        "medical_loss_target": 0,
+        "write_authorized": false
+      }
+    ],
+    "write_authorized": false
+  },
+  "warnings": {
+    "metadata": {
+      "UnknownBuildWarning": 2
+    },
+    "archive": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "historical_year_verified": false,
+  "automatic_playable_detection": false,
+  "season_closure_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "limitations": [
+    "Archived year and competition unverified; counterfactual only.",
+    "No advanced stats from archived rows; active advanced weights experimental.",
+    "Only same Spanish tier and role fallback; existing local comparisons preserved.",
+    "No transfer merging, youth or inactivity evaluation, advanced medical or historical penalties.",
+    "No game or mod writes."
+  ]
+}

@@ -1,0 +1,1235 @@
+{
+  "schema": 1,
+  "tool": "WDP offline comparison 0.9.52",
+  "write_authorized": false,
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "references": [
+    {
+      "name": "GIRONA_TEST_MUNDIAL_v086.fm",
+      "sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "date": "2027-06-21",
+      "players": 62904,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    },
+    {
+      "name": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086.fm",
+      "sha": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "date": "2027-07-21",
+      "players": 61891,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    },
+    {
+      "name": "GIRONA_TEST_2028v086.fm",
+      "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "date": "2028-06-21",
+      "players": 64327,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "start": "2027-06-21",
+      "end": "2027-07-21",
+      "start_sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "end_sha": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "decoded_start": 62085,
+      "decoded_end": 61073,
+      "same_uid_birth_conflict": 0,
+      "only_in_start_valid": 1097,
+      "only_in_end_valid": 85,
+      "overall": {
+        "matched": 60988,
+        "ca": {
+          "up": 4563,
+          "down": 6634,
+          "same": 49791,
+          "net": -1681,
+          "mean": -0.02756
+        },
+        "pa": {
+          "up": 0,
+          "down": 0,
+          "same": 60988,
+          "net": 0,
+          "mean": 0
+        }
+      },
+      "by_age_at_end": {
+        "0-18": {
+          "matched": 17586,
+          "ca": {
+            "up": 2967,
+            "down": 107,
+            "same": 14512,
+            "net": 4347,
+            "mean": 0.24719
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 17586,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "19-23": {
+          "matched": 17929,
+          "ca": {
+            "up": 1241,
+            "down": 185,
+            "same": 16503,
+            "net": 1351,
+            "mean": 0.07535
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 17929,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "24-28": {
+          "matched": 14246,
+          "ca": {
+            "up": 308,
+            "down": 1224,
+            "same": 12714,
+            "net": -1750,
+            "mean": -0.12284
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 14246,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "29-33": {
+          "matched": 8557,
+          "ca": {
+            "up": 47,
+            "down": 2933,
+            "same": 5577,
+            "net": -3267,
+            "mean": -0.38179
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 8557,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "34-100": {
+          "matched": 2670,
+          "ca": {
+            "up": 0,
+            "down": 2185,
+            "same": 485,
+            "net": -2362,
+            "mean": -0.88464
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 2670,
+            "net": 0,
+            "mean": 0
+          }
+        }
+      },
+      "attribution": "Observed changes only; FM and prior WDP effects cannot be separated from these snapshots."
+    },
+    {
+      "start": "2027-07-21",
+      "end": "2028-06-21",
+      "start_sha": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "end_sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "decoded_start": 61073,
+      "decoded_end": 63516,
+      "same_uid_birth_conflict": 0,
+      "only_in_start_valid": 3741,
+      "only_in_end_valid": 6184,
+      "overall": {
+        "matched": 57332,
+        "ca": {
+          "up": 25392,
+          "down": 11537,
+          "same": 20403,
+          "net": 87905,
+          "mean": 1.53326
+        },
+        "pa": {
+          "up": 0,
+          "down": 0,
+          "same": 57332,
+          "net": 0,
+          "mean": 0
+        }
+      },
+      "by_age_at_end": {
+        "0-18": {
+          "matched": 14351,
+          "ca": {
+            "up": 12003,
+            "down": 130,
+            "same": 2218,
+            "net": 114535,
+            "mean": 7.98098
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 14351,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "19-23": {
+          "matched": 17311,
+          "ca": {
+            "up": 9170,
+            "down": 812,
+            "same": 7329,
+            "net": 43088,
+            "mean": 2.48905
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 17311,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "24-28": {
+          "matched": 13989,
+          "ca": {
+            "up": 3318,
+            "down": 2691,
+            "same": 7980,
+            "net": -15089,
+            "mean": -1.07863
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 13989,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "29-33": {
+          "matched": 8970,
+          "ca": {
+            "up": 895,
+            "down": 5224,
+            "same": 2851,
+            "net": -30201,
+            "mean": -3.36689
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 8970,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "34-100": {
+          "matched": 2711,
+          "ca": {
+            "up": 6,
+            "down": 2680,
+            "same": 25,
+            "net": -24428,
+            "mean": -9.0107
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 2711,
+            "net": 0,
+            "mean": 0
+          }
+        }
+      },
+      "attribution": "Observed changes only; FM and prior WDP effects cannot be separated from these snapshots."
+    },
+    {
+      "start": "2027-06-21",
+      "end": "2028-06-21",
+      "start_sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "end_sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "decoded_start": 62085,
+      "decoded_end": 63516,
+      "same_uid_birth_conflict": 0,
+      "only_in_start_valid": 4838,
+      "only_in_end_valid": 6269,
+      "overall": {
+        "matched": 57247,
+        "ca": {
+          "up": 25713,
+          "down": 11910,
+          "same": 19624,
+          "net": 88576,
+          "mean": 1.54726
+        },
+        "pa": {
+          "up": 0,
+          "down": 0,
+          "same": 57247,
+          "net": 0,
+          "mean": 0
+        }
+      },
+      "by_age_at_end": {
+        "0-18": {
+          "matched": 14350,
+          "ca": {
+            "up": 12021,
+            "down": 146,
+            "same": 2183,
+            "net": 118095,
+            "mean": 8.22962
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 14350,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "19-23": {
+          "matched": 17269,
+          "ca": {
+            "up": 9376,
+            "down": 828,
+            "same": 7065,
+            "net": 45097,
+            "mean": 2.61144
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 17269,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "24-28": {
+          "matched": 13953,
+          "ca": {
+            "up": 3435,
+            "down": 2850,
+            "same": 7668,
+            "net": -15538,
+            "mean": -1.1136
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 13953,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "29-33": {
+          "matched": 8964,
+          "ca": {
+            "up": 877,
+            "down": 5399,
+            "same": 2688,
+            "net": -32467,
+            "mean": -3.62193
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 8964,
+            "net": 0,
+            "mean": 0
+          }
+        },
+        "34-100": {
+          "matched": 2711,
+          "ca": {
+            "up": 4,
+            "down": 2687,
+            "same": 20,
+            "net": -26611,
+            "mean": -9.81594
+          },
+          "pa": {
+            "up": 0,
+            "down": 0,
+            "same": 2711,
+            "net": 0,
+            "mean": 0
+          }
+        }
+      },
+      "attribution": "Observed changes only; FM and prior WDP effects cannot be separated from these snapshots."
+    }
+  ],
+  "fresh_previews": [
+    {
+      "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "start": "2027-06-21",
+      "end": "2028-06-21",
+      "players": 64327,
+      "decoded_unique": 63516,
+      "baseline_matches": 57247,
+      "stats_rows": 224863,
+      "fixtures": 67418,
+      "injuries": 61485,
+      "calendar_candidates": 130,
+      "comparative_candidates": 4416,
+      "inactivity_candidates": 11091,
+      "held": {
+        "ambiguous_or_incomplete_calendar": 13265,
+        "insufficient_or_invalid_stats": 10871,
+        "no_active_league_row": 24705,
+        "not_current_first_team_slot": 2549,
+        "multiple_league_rows": 1441,
+        "no_baseline_identity": 6269
+      },
+      "warnings": {
+        "UnknownBuildWarning": 2
+      },
+      "native_save_identity_verified": false,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "evaluated": 3062,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 28,
+            "same": 2994,
+            "down": 40
+          },
+          "net": 2,
+          "mean": 0.00065
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 135,
+            "same": 2886,
+            "down": 41
+          },
+          "net": 298,
+          "mean": 0.09732
+        }
+      },
+      "inactivity_held": 11091,
+      "examples_up": [
+        {
+          "uid": 14222108,
+          "name": "Matías Soulé",
+          "age": 25,
+          "position": "AMC",
+          "ca": 154,
+          "pa": 161,
+          "new_ca": 155,
+          "new_pa": 165,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16202373,
+          "name": "Dominik Szoboszlai",
+          "age": 27,
+          "position": "MC",
+          "ca": 166,
+          "pa": 175,
+          "new_ca": 168,
+          "new_pa": 179,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 20048604,
+          "name": "Ricardo Pepi",
+          "age": 25,
+          "position": "STC",
+          "ca": 149,
+          "pa": 155,
+          "new_ca": 149,
+          "new_pa": 159,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28115798,
+          "name": "Fisayo Dele-Bashiru",
+          "age": 27,
+          "position": "MC",
+          "ca": 133,
+          "pa": 141,
+          "new_ca": 135,
+          "new_pa": 145,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000013132,
+          "name": "Silas Andersen",
+          "age": 24,
+          "position": "DM",
+          "ca": 143,
+          "pa": 150,
+          "new_ca": 144,
+          "new_pa": 154,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000190193,
+          "name": "Bella Andersson",
+          "age": 21,
+          "position": "DC",
+          "ca": 132,
+          "pa": 151,
+          "new_ca": 132,
+          "new_pa": 155,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000226476,
+          "name": "Janou Levels",
+          "age": 27,
+          "position": "DL",
+          "ca": 149,
+          "pa": 160,
+          "new_ca": 151,
+          "new_pa": 164,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000405956,
+          "name": "Gibert Jordana",
+          "age": 21,
+          "position": "DR",
+          "ca": 106,
+          "pa": 143,
+          "new_ca": 108,
+          "new_pa": 147,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16279486,
+          "name": "Karim Adeyemi",
+          "age": 26,
+          "position": "AMR",
+          "ca": 160,
+          "pa": 160,
+          "new_ca": 160,
+          "new_pa": 163,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 18115788,
+          "name": "Dirk Asare",
+          "age": 23,
+          "position": "DM",
+          "ca": 114,
+          "pa": 131,
+          "new_ca": 114,
+          "new_pa": 134,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28087685,
+          "name": "Josh Cullen",
+          "age": 32,
+          "position": "DM",
+          "ca": 129,
+          "pa": 140,
+          "new_ca": 129,
+          "new_pa": 143,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28121568,
+          "name": "Anthony Elanga",
+          "age": 26,
+          "position": "AMR",
+          "ca": 144,
+          "pa": 146,
+          "new_ca": 146,
+          "new_pa": 149,
+          "delta_ca": 2,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        }
+      ],
+      "examples_down": [
+        {
+          "uid": 222138,
+          "name": "Bali Mumba",
+          "age": 26,
+          "position": "WBL",
+          "ca": 108,
+          "pa": 123,
+          "new_ca": 106,
+          "new_pa": 121,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 28085583,
+          "name": "Joel Pereira",
+          "age": 31,
+          "position": "GK",
+          "ca": 108,
+          "pa": 111,
+          "new_ca": 106,
+          "new_pa": 109,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 37073855,
+          "name": "Jay Idzes",
+          "age": 28,
+          "position": "DC",
+          "ca": 133,
+          "pa": 139,
+          "new_ca": 131,
+          "new_pa": 137,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 43143486,
+          "name": "Federico Bonazzoli",
+          "age": 31,
+          "position": "STC",
+          "ca": 129,
+          "pa": 131,
+          "new_ca": 127,
+          "new_pa": 129,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 43270517,
+          "name": "Nicolò Zaniolo",
+          "age": 28,
+          "position": "STC",
+          "ca": 144,
+          "pa": 152,
+          "new_ca": 142,
+          "new_pa": 150,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 48036558,
+          "name": "Jean-Ricner Bellegarde",
+          "age": 29,
+          "position": "MC",
+          "ca": 133,
+          "pa": 140,
+          "new_ca": 131,
+          "new_pa": 138,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000125403,
+          "name": "Noel Lizarbe",
+          "age": 31,
+          "position": "DC",
+          "ca": 74,
+          "pa": 82,
+          "new_ca": 74,
+          "new_pa": 80,
+          "delta_ca": 0,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada",
+            "CA: descenso natural ya cubre la correccion"
+          ]
+        },
+        {
+          "uid": 2000227027,
+          "name": "Marisa Olislagers",
+          "age": 27,
+          "position": "ML",
+          "ca": 138,
+          "pa": 142,
+          "new_ca": 136,
+          "new_pa": 140,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000303804,
+          "name": "Flavine Mawete",
+          "age": 31,
+          "position": "STC",
+          "ca": 106,
+          "pa": 120,
+          "new_ca": 104,
+          "new_pa": 118,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000372207,
+          "name": "Ale Hernández",
+          "age": 21,
+          "position": "DL",
+          "ca": 81,
+          "pa": 109,
+          "new_ca": 79,
+          "new_pa": 107,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000412892,
+          "name": "Lushendry Martes",
+          "age": 20,
+          "position": "DR",
+          "ca": 133,
+          "pa": 147,
+          "new_ca": 131,
+          "new_pa": 145,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 24050201,
+          "name": "Stanko Jurić",
+          "age": 31,
+          "position": "DM",
+          "ca": 119,
+          "pa": 128,
+          "new_ca": 119,
+          "new_pa": 127,
+          "delta_ca": 0,
+          "delta_pa": -1,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada",
+            "CA: descenso natural ya cubre la correccion"
+          ]
+        }
+      ]
+    },
+    {
+      "baseline": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "start": "2027-07-21",
+      "end": "2028-06-21",
+      "players": 64327,
+      "decoded_unique": 63516,
+      "baseline_matches": 57332,
+      "stats_rows": 224863,
+      "fixtures": 67418,
+      "injuries": 61485,
+      "calendar_candidates": 135,
+      "comparative_candidates": 4534,
+      "inactivity_candidates": 11092,
+      "held": {
+        "ambiguous_or_incomplete_calendar": 13198,
+        "insufficient_or_invalid_stats": 10895,
+        "no_active_league_row": 24713,
+        "not_current_first_team_slot": 2549,
+        "multiple_league_rows": 1443,
+        "no_baseline_identity": 6184
+      },
+      "warnings": {
+        "UnknownBuildWarning": 2
+      },
+      "native_save_identity_verified": false,
+      "season_closure_verified": false,
+      "write_authorized": false,
+      "evaluated": 3099,
+      "metrics": {
+        "delta_ca": {
+          "distribution": {
+            "up": 30,
+            "same": 3030,
+            "down": 39
+          },
+          "net": 8,
+          "mean": 0.00258
+        },
+        "delta_pa": {
+          "distribution": {
+            "up": 136,
+            "same": 2923,
+            "down": 40
+          },
+          "net": 300,
+          "mean": 0.09681
+        }
+      },
+      "inactivity_held": 11092,
+      "examples_up": [
+        {
+          "uid": 14222108,
+          "name": "Matías Soulé",
+          "age": 25,
+          "position": "AMC",
+          "ca": 154,
+          "pa": 161,
+          "new_ca": 155,
+          "new_pa": 165,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16202373,
+          "name": "Dominik Szoboszlai",
+          "age": 27,
+          "position": "MC",
+          "ca": 166,
+          "pa": 175,
+          "new_ca": 168,
+          "new_pa": 179,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 20048604,
+          "name": "Ricardo Pepi",
+          "age": 25,
+          "position": "STC",
+          "ca": 149,
+          "pa": 155,
+          "new_ca": 149,
+          "new_pa": 159,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28115798,
+          "name": "Fisayo Dele-Bashiru",
+          "age": 27,
+          "position": "MC",
+          "ca": 133,
+          "pa": 141,
+          "new_ca": 135,
+          "new_pa": 145,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000013132,
+          "name": "Silas Andersen",
+          "age": 24,
+          "position": "DM",
+          "ca": 143,
+          "pa": 150,
+          "new_ca": 144,
+          "new_pa": 154,
+          "delta_ca": 1,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000190193,
+          "name": "Bella Andersson",
+          "age": 21,
+          "position": "DC",
+          "ca": 132,
+          "pa": 151,
+          "new_ca": 132,
+          "new_pa": 155,
+          "delta_ca": 0,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000226476,
+          "name": "Janou Levels",
+          "age": 27,
+          "position": "DL",
+          "ca": 149,
+          "pa": 160,
+          "new_ca": 151,
+          "new_pa": 164,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 2000405956,
+          "name": "Gibert Jordana",
+          "age": 21,
+          "position": "DR",
+          "ca": 106,
+          "pa": 143,
+          "new_ca": 108,
+          "new_pa": 147,
+          "delta_ca": 2,
+          "delta_pa": 4,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16202330,
+          "name": "Raul Florucz",
+          "age": 27,
+          "position": "STC",
+          "ca": 134,
+          "pa": 135,
+          "new_ca": 134,
+          "new_pa": 138,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 16279486,
+          "name": "Karim Adeyemi",
+          "age": 26,
+          "position": "AMR",
+          "ca": 160,
+          "pa": 160,
+          "new_ca": 160,
+          "new_pa": 163,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 28087685,
+          "name": "Josh Cullen",
+          "age": 32,
+          "position": "DM",
+          "ca": 129,
+          "pa": 140,
+          "new_ca": 129,
+          "new_pa": 143,
+          "delta_ca": 0,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        },
+        {
+          "uid": 29218322,
+          "name": "Tyrhys Dolan",
+          "age": 26,
+          "position": "AMR",
+          "ca": 135,
+          "pa": 140,
+          "new_ca": 137,
+          "new_pa": 143,
+          "delta_ca": 2,
+          "delta_pa": 3,
+          "reasons": [
+            "rendimiento superior a pares de edad, posicion y CA"
+          ]
+        }
+      ],
+      "examples_down": [
+        {
+          "uid": 222138,
+          "name": "Bali Mumba",
+          "age": 26,
+          "position": "WBL",
+          "ca": 108,
+          "pa": 123,
+          "new_ca": 106,
+          "new_pa": 121,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 28085583,
+          "name": "Joel Pereira",
+          "age": 31,
+          "position": "GK",
+          "ca": 108,
+          "pa": 111,
+          "new_ca": 106,
+          "new_pa": 109,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 37073855,
+          "name": "Jay Idzes",
+          "age": 28,
+          "position": "DC",
+          "ca": 133,
+          "pa": 139,
+          "new_ca": 131,
+          "new_pa": 137,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 43143486,
+          "name": "Federico Bonazzoli",
+          "age": 31,
+          "position": "STC",
+          "ca": 129,
+          "pa": 131,
+          "new_ca": 127,
+          "new_pa": 129,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 48036558,
+          "name": "Jean-Ricner Bellegarde",
+          "age": 29,
+          "position": "MC",
+          "ca": 133,
+          "pa": 140,
+          "new_ca": 131,
+          "new_pa": 138,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000125403,
+          "name": "Noel Lizarbe",
+          "age": 31,
+          "position": "DC",
+          "ca": 74,
+          "pa": 82,
+          "new_ca": 74,
+          "new_pa": 80,
+          "delta_ca": 0,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada",
+            "CA: descenso natural ya cubre la correccion"
+          ]
+        },
+        {
+          "uid": 2000227027,
+          "name": "Marisa Olislagers",
+          "age": 27,
+          "position": "ML",
+          "ca": 138,
+          "pa": 142,
+          "new_ca": 136,
+          "new_pa": 140,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000303804,
+          "name": "Flavine Mawete",
+          "age": 31,
+          "position": "STC",
+          "ca": 106,
+          "pa": 120,
+          "new_ca": 104,
+          "new_pa": 118,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000372207,
+          "name": "Ale Hernández",
+          "age": 21,
+          "position": "DL",
+          "ca": 81,
+          "pa": 109,
+          "new_ca": 79,
+          "new_pa": 107,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 2000412892,
+          "name": "Lushendry Martes",
+          "age": 20,
+          "position": "DR",
+          "ca": 133,
+          "pa": 147,
+          "new_ca": 131,
+          "new_pa": 145,
+          "delta_ca": -2,
+          "delta_pa": -2,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada"
+          ]
+        },
+        {
+          "uid": 24050201,
+          "name": "Stanko Jurić",
+          "age": 31,
+          "position": "DM",
+          "ca": 119,
+          "pa": 128,
+          "new_ca": 119,
+          "new_pa": 127,
+          "delta_ca": 0,
+          "delta_pa": -1,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada",
+            "CA: descenso natural ya cubre la correccion"
+          ]
+        },
+        {
+          "uid": 28100360,
+          "name": "Sean Longstaff",
+          "age": 30,
+          "position": "MC",
+          "ca": 135,
+          "pa": 142,
+          "new_ca": 135,
+          "new_pa": 141,
+          "delta_ca": 0,
+          "delta_pa": -1,
+          "reasons": [
+            "rendimiento claramente inferior en una temporada",
+            "CA: descenso natural ya cubre la correccion"
+          ]
+        }
+      ]
+    }
+  ],
+  "injury_record_counts": {
+    "MAJOR": 8975,
+    "MODERATE": 18529,
+    "SLIGHT": 26929,
+    "MINOR": 6455,
+    "None": 597
+  },
+  "limitations": [
+    "Old motor 0.9.27, not advanced prototype.",
+    "No verified injury duration or recovery; counts only.",
+    "No authorization or in-game changes."
+  ]
+}

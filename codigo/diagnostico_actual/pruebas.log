@@ -1,0 +1,14 @@
+test_changed (test_diagnostico.Tests.test_changed) ... ok
+test_context (test_diagnostico.Tests.test_context) ... ok
+test_duplicate (test_diagnostico.Tests.test_duplicate) ... ok
+test_invalid (test_diagnostico.Tests.test_invalid) ... ok
+test_inventory (test_diagnostico.Tests.test_inventory) ... ok
+test_load (test_diagnostico.Tests.test_load) ... ok
+test_missing (test_diagnostico.Tests.test_missing) ... ok
+test_same (test_diagnostico.Tests.test_same) ... ok
+test_stderr (test_diagnostico.Tests.test_stderr) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.963s
+
+OK
