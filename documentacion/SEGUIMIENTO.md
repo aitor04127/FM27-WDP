@@ -34,3 +34,39 @@ Se ejecutaron extract de extraer_calendario y review de cierre_competiciones sob
 El lector de desarrollo interpreta el prefijo de save_game_summary del build 27.1.1+2511875, esquema 31. Comprueba cabecera, versión, longitudes, cantidad de registros y claves país/sexo únicas. Los dos checkpoints autorizados, verificados por SHA-256 antes y después, contienen la misma secuencia de 13 filas masculinas y 5 femeninas. En la referencia de Girona, Austria y Alemania comparten etiqueta Bundesliga y valores [0, 0] aunque su modalidad difiere. El primer valor coincide con la profundidad observada en algunos países; su significado no está validado. La presencia de filas no demuestra jugabilidad. Se guardó la extracción en evidencia/configuracion_ligas_girona.json.
 
 Cuando falta selección en una carrera nueva, el adaptador añade los datos al estado diagnóstico WAITING_MANUAL_SCOPE. La previa queda bloqueada y no se ejecuta el motor. Una sección ilegible o incompatible también mantiene el bloqueo. Se ejecutaron 13 pruebas del lector y del adaptador, además del contraste con los dos archivos reales. La visualización de estas filas en la interfaz no forma parte del cambio. Para distinguir modalidades hace falta evidencia independiente de FM, por ejemplo una configuración de ensayo donde solo varíe la modalidad de una liga.
+
+
+## Continuación en Chat — comparación controlada de modalidad
+
+Base recibida: commit 7ec9d1a, repositorio completo. El ZIP de Work incluye los
+cambios de los cinco commits. Las cinco diferencias de git status al extraer
+en Linux son exclusivamente finales de línea de Windows; se conservaron los
+archivos recibidos. No se modificaron las entregas, evidencias originales ni
+el manifiesto histórico de la migración.
+
+Se añadió `codigo/menu_0982/comparar_modalidad.py`, una herramienta de
+investigación de solo lectura que reutiliza `alcance_resumen.py` y el contenedor
+fmsave. Se comparan tres guardados de carreras de prueba recién creadas:
+A y B independientes con la misma configuración, C con un único país masculino
+cambiado de modalidad. Se exigen fecha/hora/build/base de datos iguales,
+mismas filas país/sexo y etiquetas de profundidad. Se contrastan las huellas
+de las secciones comprimidas y, para secciones pequeñas, de sus contenidos
+descomprimidos. Los offsets de diferencias estables son candidatos, no
+campos identificados. Los controles independientes reducen, pero no eliminan,
+el ruido de la generación de carreras. Se comprueba SHA-256 de los tres
+originales antes/después; solo se crea un JSON nuevo. No se toca el menú
+instalado, el motor, el historial ni los escritores.
+
+Prueba local: `python -B -m unittest -v test_comparar_modalidad`, desde
+`codigo/menu_0982`: 12/12 pasadas. Incluye la evidencia real
+`evidencia/configuracion_ligas_girona.json`, que confirma que las filas
+masculinas de Austria (755) y Alemania (771) comparten valores [0,0].
+Las pruebas del contenedor son simuladas: en este entorno hay Python 3.13
+sin backports-zstd (el intérprete de Work era Python 3.14). No se recibieron
+los guardados .fm originales ni un trío controlado. No se ha ejecutado el
+comparador sobre guardados reales nuevos. No se ha resuelto la detección
+automática de modalidades ni el cierre oficial; siguen bloqueadas todas las
+escrituras de producción.
+
+Procedimiento de adquisición y uso: `documentacion/PRUEBA_MODALIDAD.md`.
+No repetir las pruebas individuales/colectivas de PA ni simular temporadas.

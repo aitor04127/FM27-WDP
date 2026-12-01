@@ -1,0 +1,27 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_classes (test_comparar_modalidad.Comparison.test_classes) ... ok
+test_controls_different (test_comparar_modalidad.Comparison.test_controls_different) ... ok
+test_depth_and_keys (test_comparar_modalidad.Comparison.test_depth_and_keys) ... ok
+test_duplicate_and_claimed_mode (test_comparar_modalidad.Comparison.test_duplicate_and_claimed_mode) ... ok
+test_equal_rows_never_authorize (test_comparar_modalidad.Comparison.test_equal_rows_never_authorize) ... ok
+test_full_report_and_mutation_guard (test_comparar_modalidad.Comparison.test_full_report_and_mutation_guard) ... ok
+test_offset_candidates (test_comparar_modalidad.Comparison.test_offset_candidates) ... ok
+test_one_candidate_change (test_comparar_modalidad.Comparison.test_one_candidate_change) ... ok
+test_other_country_changed (test_comparar_modalidad.Comparison.test_other_country_changed) ... ok
+test_real_archived_summary_still_ambiguous (test_comparar_modalidad.Comparison.test_real_archived_summary_still_ambiguous) ... ok
+test_reject_duplicate_and_context (test_comparar_modalidad.Comparison.test_reject_duplicate_and_context) ... ok
+test_section_budget_and_missing (test_comparar_modalidad.Comparison.test_section_budget_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.004s
+
+OK
