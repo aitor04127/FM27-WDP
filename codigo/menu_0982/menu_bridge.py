@@ -14,10 +14,12 @@ from identificar_guardado import make_guard
 from puente_temporada import cycle,menu_projection
 
 
-def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None):
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None):
     ch=challenge()
     def fail(status,**extra):return closed_state(status,schema=1,**extra)
-    if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):return fail('WAITING_SESSION')
+    if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):
+        if continuity is not None:continuity.reset()
+        return fail('WAITING_SESSION')
     def checked_ch():
         c=challenge()
         if not challenge_valid(c,clock()) or session(c)!=session(ch) or not pid_check(ch['pid']):raise ValueError('Sesion cambiada')
@@ -29,12 +31,29 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
         return s
     gate=gate_factory(reg,folder)
     g=gate(guarded_read,None)
-    if g['status']!='REGISTERED_POPULATION_CANDIDATE':return fail(g['status'],**{k:g[k] for k in ('error','uncertain','candidates','distinct_files','excluded') if k in g})
+    if g['status']!='REGISTERED_POPULATION_CANDIDATE':
+        result=fail(g['status'],**{k:g[k] for k in ('error','uncertain','candidates','distinct_files','excluded') if k in g})
+        if continuity is not None:
+            if g['status']=='UNREGISTERED_POPULATION_CANDIDATE' and continuity.anchor is not None:
+                try:
+                    snap=guarded_read();observed=checked_ch()
+                    result['continuity']=continuity.propose(reg,g,snap,observed,clock())
+                except (ValueError,TypeError,KeyError,OSError):
+                    continuity.reset()
+            elif g['status']!='NO_SAVED_POPULATION_MATCH':continuity.reset()
+        return result
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
     base=resolve(reg,a,b,files)
-    if base['status']!='KNOWN_STATE_READ_ONLY':return fail(base['status'])
+    if base['status']!='KNOWN_STATE_READ_ONLY':
+        if continuity is not None:continuity.reset()
+        return fail(base['status'])
     target=dict(checkpoint=base['checkpoint'],career=base['career'],date=base['date'],players=base['count'])
-    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':return fail('FILE_GATE_CHANGED')
+    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':
+        if continuity is not None:continuity.reset()
+        return fail('FILE_GATE_CHANGED')
+    if continuity is not None:
+        try:continuity.observe(reg,g,b,checked_ch(),clock())
+        except (ValueError,TypeError,KeyError,OSError):continuity.reset()
     state=summarize(reg,base,checked_ch(),clock())
     state=publish_history(reg,state,references,history_path)
     if pending():return state
@@ -51,9 +70,13 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
     if pending():return state
     last=checked_ch()
     # Check again before publication, including preference. A proposal is not applied history.
-    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':return fail('FILE_GATE_CHANGED')
+    if gate(guarded_read,target)['status']!='REGISTERED_POPULATION_CANDIDATE':
+        if continuity is not None:continuity.reset()
+        return fail('FILE_GATE_CHANGED')
     base2=resolve(reg,guarded_read(),guarded_read(),watcher.scan(reg,folder))
-    if base2.get('checkpoint')!=base['checkpoint'] or base2.get('career')!=base['career']:return fail('STATE_CHANGED')
+    if base2.get('checkpoint')!=base['checkpoint'] or base2.get('career')!=base['career']:
+        if continuity is not None:continuity.reset()
+        return fail('STATE_CHANGED')
     final=summarize(reg,base2,checked_ch(),clock())
     if final.get('local_enabled') is not True: return publish_history(reg,final,references,history_path)
     final['evaluation']=menu_projection(final,worker,last,clock()) if advanced_worker is None else worker
@@ -96,6 +119,9 @@ class StatePublisher:
         value=copy.deepcopy(s)
         value.pop('last_read_only',None)
         status=value.get('status')
+        hint=value.get('continuity')
+        if hint is not None and (status!='UNREGISTERED_POPULATION_CANDIDATE' or not isinstance(hint,dict) or hint.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or self.bound!=tuple(hint.get(k) for k in ('pid','nonce','loads')) or type(hint.get('observed_utc')) is not int or not 0<=self.clock()-hint['observed_utc']<=180 or any(hint.get(k) is not False for k in ('write_authorized','registration_authorized','native_lineage_verified','native_save_identity_verified'))):
+            value.pop('continuity',None)
         if status=='KNOWN_STATE_READ_ONLY':
             if self.bound is None or tuple(value.get(k) for k in ('pid','nonce','loads'))!=self.bound or any(value.get(k) is not False for k in SAFE_FLAGS) or type(value.get('observed_utc')) is not int or not 0<=self.clock()-value['observed_utc']<=180:
                 value=closed_state('SESSION_CHANGED',schema=1);self.last=None
@@ -120,6 +146,8 @@ class StatePublisher:
 def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from wdp_safety_0982 import UnifiedWorker
     from preflight_nativo_auto import NativePreflight
+    from continuidad_observada import ContinuityObserver
+    continuity=ContinuityObserver()
     from wdp_read_guard_0978 import Trace
     from wdp_cache_0982 import DiskCache
     trace=Trace(folder/'wdp_0978_etapas.log')
@@ -161,7 +189,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                 try:ch=read_ch();valid=challenge_valid(ch,t) and ch['pid']==expected_pid
                 except (OSError,ValueError,TypeError):valid=False
                 if not valid:
-                    state=None;last_session=None;publish(closed_state('WAITING_SESSION',schema=1));missing_since=missing_since or t
+                    continuity.reset();state=None;last_session=None;publish(closed_state('WAITING_SESSION',schema=1));missing_since=missing_since or t
                     # Unity can suspend heartbeats when unfocused. Stay alive while the same FM process exists.
                     if t-missing_since>45:
                         try:
@@ -172,7 +200,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                 missing_since=None
                 publisher.bind(ch)
                 if session(ch)!=last_session:
-                    state=None;next_probe=0;last_session=session(ch);publisher.checking()
+                    continuity.reset();state=None;next_probe=0;last_session=session(ch);publisher.checking()
                 if req.exists():
                     try:
                         r=read(req);req.unlink();ch=read_ch()
@@ -189,11 +217,11 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             watchdog.write('Cycle UTC '+str(now())+'\n');watchdog.flush()
                             faulthandler.dump_traceback_later(900,file=watchdog,exit=True)
                             try:
-                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate)
+                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity)
                                 publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                             finally:faulthandler.cancel_dump_traceback_later()
                     except Exception as e:
-                        trace('cycle_error',error=type(e).__name__,detail=str(e));state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))
+                        continuity.reset();trace('cycle_error',error=type(e).__name__,detail=str(e));state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))
                     next_probe=now()+60
                 time.sleep(2)
      finally:

@@ -19,3 +19,68 @@ def suggest_parent(reg,previous,current,previous_ch,current_ch,previous_time,cur
  if any(not birth(old[u]) or birth(old[u])!=birth(cur[u]) for u in common):return result('IDENTITY_CONFLICT')
  if any(old[u]['potentialAbility']!=cur[u]['potentialAbility'] for u in common):return result('POTENTIAL_CHANGED_REVIEW')
  return result('PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED',parent=known['matches'][0]['sha'],career=known['matches'][0]['career'],overlap=len(common),previous_date=d,current_date=d2)
+
+
+class ContinuityObserver:
+    """Volatile advisory only. Never registers, enables or authorizes a career.
+
+    A stable registered snapshot is an anchor for a later save in the *same*
+    live session. It expires rather than guessing after a reload or restart.
+    """
+    def __init__(self):
+        self.reset()
+
+    def reset(self):
+        self.anchor = None
+
+    def observe(self, reg, gate, snap, ch, now):
+        from copy import deepcopy
+        self.reset()
+        if gate.get('status') != 'REGISTERED_POPULATION_CANDIDATE' or not valid(ch, now):
+            return
+        if snap.get('saves_loaded') != ch['loads']:
+            return
+        d,b,p,n = snapshot_state(snap)
+        if (d,p,n) != (gate.get('date'),gate.get('population'),gate.get('players')):
+            return
+        known = identify(reg,snap)
+        if known['status'] != 'KNOWN_POPULATION_STATE' or (known['matches'][0]['sha'],known['matches'][0]['career']) != (gate.get('checkpoint'),gate.get('career')):
+            return
+        self.anchor = (deepcopy(snap),dict(ch),now)
+
+    def propose(self, reg, gate, snap, ch, now):
+        from registro import hex_valid
+        def held(status):
+            return dict(status=status,native_lineage_verified=False,native_save_identity_verified=False,write_authorized=False,registration_authorized=False)
+        if self.anchor is None:
+            return held('NO_OBSERVED_PARENT')
+        if gate.get('status') != 'UNREGISTERED_POPULATION_CANDIDATE' or len(gate.get('candidates',[])) != 1 or gate.get('uncertain'):
+            self.reset();return held('CANDIDATE_NOT_UNIQUE')
+        chosen = gate['candidates'][0]
+        if chosen.get('registered') is not False:
+            self.reset();return held('CANDIDATE_NOT_UNIQUE')
+        sha=hex_valid(chosen['sha'])
+        d,b,p,n=snapshot_state(snap)
+        if (d,p,n,snap['saves_loaded']) != (gate.get('date'),gate.get('population'),gate.get('players'),gate.get('loads')):
+            self.reset();return held('CANDIDATE_CHANGED')
+        previous,old_ch,old_time = self.anchor
+        r=suggest_parent(reg,previous,snap,old_ch,ch,old_time,now)
+        if r['status'] != 'PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED':
+            self.reset();return r
+        if reg.execute('SELECT 1 FROM checkpoint WHERE sha=?',(sha,)).fetchone():
+            self.reset();return held('CANDIDATE_ALREADY_REGISTERED')
+        # Do not recommend inheriting a stale branch when another registered
+        # descendant exists. Explicit enrollment remains the only route.
+        if reg.execute('SELECT 1 FROM checkpoint WHERE parent=?',(r['parent'],)).fetchone():
+            self.reset();return held('PARENT_HAS_REGISTERED_DESCENDANT')
+        return dict(r,checkpoint=sha,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],observed_utc=now)
+
+
+def parent_hint(envelope, ch, now, candidate_sha):
+    """Display an observed suggestion only for the selected file and fresh session."""
+    if not isinstance(envelope,dict) or not valid(ch,now) or envelope.get('status')!='UNREGISTERED_POPULATION_CANDIDATE':return None
+    h=envelope.get('continuity',{})
+    if not isinstance(h,dict) or h.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or h.get('checkpoint')!=candidate_sha:return None
+    if any(h.get(k) is not False for k in ('registration_authorized','write_authorized','native_save_identity_verified','native_lineage_verified')):return None
+    if any(h.get(k)!=ch.get(k) for k in ('pid','nonce','loads')) or type(h.get('observed_utc')) is not int or not 0<=now-h['observed_utc']<=180:return None
+    return h.get('parent')

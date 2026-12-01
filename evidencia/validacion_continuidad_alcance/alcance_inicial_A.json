@@ -1,0 +1,487 @@
+{
+  "status": "INITIAL_SCOPE_CANDIDATES_ONLY",
+  "settings": [
+    {
+      "nation_code": 755,
+      "division_label": "Bundesliga",
+      "raw_values": [
+        0,
+        0
+      ]
+    },
+    {
+      "nation_code": 796,
+      "division_label": "LaLiga",
+      "raw_values": [
+        0,
+        0
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "key": "51:2026",
+      "database_id_candidate": 67,
+      "name_candidate": null,
+      "teams": [
+        {
+          "team": 1312,
+          "clubs": [
+            {
+              "name": "Athletic Club",
+              "club_uid": 1664,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1327,
+          "clubs": [
+            {
+              "name": "Club Atlético Osasuna",
+              "club_uid": 1685,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1328,
+          "clubs": [
+            {
+              "name": "Club Atlético de Madrid",
+              "club_uid": 1686,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1329,
+          "clubs": [
+            {
+              "name": "Deportivo Alavés",
+              "club_uid": 1688,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1337,
+          "clubs": [
+            {
+              "name": "Real Club Deportivo de A Coruña",
+              "club_uid": 1705,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1339,
+          "clubs": [
+            {
+              "name": "Elche C.F.",
+              "club_uid": 1707,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1340,
+          "clubs": [
+            {
+              "name": "F.C. Barcelona",
+              "club_uid": 1708,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1342,
+          "clubs": [
+            {
+              "name": "Getafe C.F.",
+              "club_uid": 1710,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1345,
+          "clubs": [
+            {
+              "name": "Levante U.D.",
+              "club_uid": 1717,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1348,
+          "clubs": [
+            {
+              "name": "R.C. Celta de Vigo",
+              "club_uid": 1724,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1349,
+          "clubs": [
+            {
+              "name": "R.C.D. Espanyol de Barcelona",
+              "club_uid": 1725,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1352,
+          "clubs": [
+            {
+              "name": "Real Racing Club de Santander",
+              "club_uid": 1728,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1353,
+          "clubs": [
+            {
+              "name": "Rayo Vallecano de Madrid",
+              "club_uid": 1729,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1354,
+          "clubs": [
+            {
+              "name": "Real Betis Balompié",
+              "club_uid": 1730,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1355,
+          "clubs": [
+            {
+              "name": "Real Madrid C.F.",
+              "club_uid": 1734,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1361,
+          "clubs": [
+            {
+              "name": "Real Sociedad de Fútbol",
+              "club_uid": 1742,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1372,
+          "clubs": [
+            {
+              "name": "Sevilla F.C.",
+              "club_uid": 1754,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1379,
+          "clubs": [
+            {
+              "name": "Valencia C.F.",
+              "club_uid": 1773,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1381,
+          "clubs": [
+            {
+              "name": "Villarreal C.F.",
+              "club_uid": 1777,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 1620,
+          "clubs": [
+            {
+              "name": "Málaga C.F.",
+              "club_uid": 2096,
+              "slot": 0,
+              "nation_id": 170,
+              "nation_code": 796,
+              "gender": "MEN"
+            }
+          ]
+        }
+      ],
+      "nation_code": 796,
+      "expected_teams": 20,
+      "first": "2026-08-16",
+      "last": "2027-05-30",
+      "fixtures": 380,
+      "played": 0,
+      "table_status": "TABLE_PENDING_ANNUAL_CHECK",
+      "division_scope_verified": false
+    },
+    {
+      "key": "293:2026",
+      "database_id_candidate": 136543,
+      "name_candidate": null,
+      "teams": [
+        {
+          "team": 125,
+          "clubs": [
+            {
+              "name": "FK Austria Wien",
+              "club_uid": 152,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 127,
+          "clubs": [
+            {
+              "name": "Linzer ASK",
+              "club_uid": 154,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 128,
+          "clubs": [
+            {
+              "name": "SK Rapid Wien",
+              "club_uid": 155,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 129,
+          "clubs": [
+            {
+              "name": "SK Puntigamer Sturm Graz",
+              "club_uid": 156,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 131,
+          "clubs": [
+            {
+              "name": "FC Red Bull Salzburg",
+              "club_uid": 158,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 132,
+          "clubs": [
+            {
+              "name": "SV Guntamatic Ried",
+              "club_uid": 159,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 2277,
+          "clubs": [
+            {
+              "name": "SC Austria Lustenau",
+              "club_uid": 106191,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 3263,
+          "clubs": [
+            {
+              "name": "TSV Prolactal Hartberg",
+              "club_uid": 137959,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 3277,
+          "clubs": [
+            {
+              "name": "CASHPOINT SCR Altach",
+              "club_uid": 137973,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 9579,
+          "clubs": [
+            {
+              "name": "RZ Pellets Wolfsberger AC",
+              "club_uid": 16034542,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 10454,
+          "clubs": [
+            {
+              "name": "Grazer AK 1902",
+              "club_uid": 16289632,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        },
+        {
+          "team": 10459,
+          "clubs": [
+            {
+              "name": "Wattener SG Tirol",
+              "club_uid": 16314056,
+              "slot": 0,
+              "nation_id": 129,
+              "nation_code": 755,
+              "gender": "MEN"
+            }
+          ]
+        }
+      ],
+      "nation_code": 755,
+      "expected_teams": 12,
+      "first": "2026-07-31",
+      "last": "2027-03-01",
+      "fixtures": 132,
+      "played": 0,
+      "table_status": "TABLE_PENDING_ANNUAL_CHECK",
+      "division_scope_verified": false
+    }
+  ],
+  "held": {
+    "UNCONFIRMED_MALE_NATION_OR_ID": 60,
+    "INVALID_OR_SMALL_GROUP": 4,
+    "ROUND_ROBIN_NOT_DEMONSTRATED": 1,
+    "OTHER_SEASON": 1,
+    "AMBIGUOUS_DATABASE_ID": 0
+  },
+  "countries_without_candidates": [],
+  "automatic_division_detection": false,
+  "division_scope_verified": false,
+  "rolling_period_verified": false,
+  "write_authorized": false,
+  "game_writes": 0,
+  "checkpoint": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+  "date": "2026-07-13",
+  "warnings": {
+    "UnknownBuildWarning": 2
+  }
+}

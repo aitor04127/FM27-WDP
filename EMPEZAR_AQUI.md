@@ -1,3 +1,9 @@
+# Continuación actual: continuidad observada y alcance inicial
+
+Leer `documentacion/CONTINUIDAD_ALCANCE_INICIAL.md`. 698 pruebas Python; catálogo offline A/B/C. La sugerencia de padre no es alta automática; perfiles explícitos, escrituras desautorizadas. No reinstalar ni repetir Girona.
+
+---
+
 # Continuación actual: automatización de preflight y control de ciclos
 
 Leer `documentacion/AUTOMATIZACION_PREFLIGHT_1_0.md`. Menú 15032df instalado y reconocido en Austria. 674 pruebas Python; nueva conexión nativa no desplegada. No ejecutar otro instalador ni prueba de escritura.

@@ -1,0 +1,17 @@
+# WDP 1.0 — Continuidad observada y alcance inicial
+
+Continuación del commit 67fe0fb. Código de desarrollo; no distribución automática. No requiere que el usuario repita Girona, reinstale el menú o simule Austria en esta fase.
+
+## Continuidad
+El nuevo observador se conecta al puente Python. Solo retiene en memoria el último estado registrado con puerta de archivos válida; exige PID/nonce/contador de carga, instantánea compatible y fresca, solapamiento de identidades y PA sin cambios en jugadores comunes. No recomienda un padre con descendientes ya registrados. La propuesta caduca y se descarta al cambiar de sesión o ante incertidumbre. No persiste una asociación automáticamente, ni concede permisos. La opción de registro externo puede destacar una sugerencia para el hash seleccionado; el procedimiento de alta explícita permanece intacto. Los estados de continuidad no acreditan el nombre del archivo cargado ni una ascendencia nativa.
+
+## Alcance inicial
+La opción 4 del control genera un informe y, solamente si se confirman expresamente todas las divisiones seleccionadas, un perfil nuevo. Usa el guardado registrado, su hash, las filas masculinas del resumen, clubes principales, nación, identificador de competición y calendario de ida/vuelta. Un calendario futuro con tabla ausente no demuestra alcance: queda `TABLE_PENDING_ANNUAL_CHECK`. Conflictos de tabla, calendarios incompletos, equipos ambiguos y DB IDs duplicados no se ofrecen. La comprobación de todos los países no demuestra que estén incluidas todas las divisiones de cada país; por ello sigue siendo necesaria la confirmación explícita de todas las divisiones. Si faltan candidatos, conservar diagnóstico y usar la confirmación posterior. No sobrescribe perfiles existentes. No se modifican las fórmulas ni los filtros de seguridad de la evaluación anual.
+
+En A/B/C, DB 67 (20 equipos, 380 encuentros) y DB 136543 (12 equipos, 132 encuentros), cero encuentros jugados. No hay nombre de competición decodificado ni tabla de estos grupos al inicio; el catálogo muestra clubes e IDs. No se ha creado un perfil real en el equipo del usuario. Los identificadores son candidatos derivados del lector con UnknownBuildWarning; no son prueba nativa de selección. No se ha inferido modo jugable/visualizable. Evidencia: `evidencia/validacion_continuidad_alcance`.
+
+## Validación
+418 pruebas motor, 245 menú, 15 copia, 8 preflight, 1 staging, 11 instalador: 698 Python, 24 nuevas. Entorno Linux con adaptador de descompresión externo ya utilizado previamente; no se añade al paquete. Rust y C# sin cambios ni nueva compilación. La nueva ruta de continuidad no está desplegada ni probada en vivo; la opción 4 no se ha ejecutado en Windows. No se ha tocado el juego ni las partidas. Los tres archivos de prueba se leyeron offline, sin modificar sus hashes; C se ejecutó por separado por límite de tiempo de la ejecución combinada.
+
+## Pendientes críticos
+Identidad y ascendencia nativas o mecanismo alternativo de evidencia suficiente; selección de todas las divisiones sin intervención, período estadístico y factores históricos generalizados, confirmación persistente de producción, automatización del escritor, despliegue del preflight y prueba anual completa en otra carrera. No elevar el registro de copia a producción ni quitar barreras para aparentar una beta completa. No volver a probar Girona por separado. Mantener el código en este repositorio único.
