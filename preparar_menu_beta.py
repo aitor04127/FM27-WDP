@@ -20,7 +20,7 @@ def stage_sources(out):
     return payload
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--game',type=Path,default=DEFAULT);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--game',type=Path,default=DEFAULT);p.add_argument('--output',type=Path,required=True);p.add_argument('--with-native',action='store_true');a=p.parse_args()
     if os.name!='nt':raise ValueError('Compilacion de interfaz requiere Windows y referencias FM')
     game=a.game.resolve();out=a.output.resolve()
     if out==game or out.is_relative_to(game):raise ValueError('Salida debe estar fuera de FM27')
@@ -44,6 +44,9 @@ def main():
         dll=build/'bin'/'Release'/'net6.0'/'FM27WDPMenu.dll'
         if not dll.is_file():raise ValueError('DLL no generada')
         shutil.copy2(dll,out/dll.name)
+    if a.with_native:
+        from preparar_preflight_nativo import build_readonly
+        build_readonly(payload/'native')
     files={p.relative_to(out).as_posix():sha(p) for p in out.rglob('*') if p.is_file()}
     report=dict(status='MENU_CANDIDATE_STAGED_NOT_INSTALLED',files=files,game_writes=0,write_authorized=False,installation_performed=False)
     (out/'manifest.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2));return 0

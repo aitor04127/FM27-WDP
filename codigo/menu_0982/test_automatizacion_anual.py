@@ -31,8 +31,8 @@ class Ledger(unittest.TestCase):
         self.create();self.add('COPY_VERIFIED',result='a'*64);r=self.read();self.assertEqual(r['status'],'BLOCKED_CYCLE_ALREADY_VERIFIED');self.assertFalse(r['applied_ledger_verified'])
     def test_branch(self):
         self.create();self.add('COPY_VERIFIED',year=2027,result='a'*64);self.assertEqual(self.read()['status'],'BLOCKED_RESULT_NOT_IN_LINEAGE')
-    def test_chain(self):
-        self.create();self.add('COPY_VERIFIED',year=2027,result=self.f.b);self.assertEqual(self.read()['status'],'COPY_LINEAGE_CANDIDATE')
+    def test_chain_without_link(self):
+        self.create();self.add('COPY_VERIFIED',year=2027,result=self.f.b);self.assertEqual(self.read()['status'],'BLOCKED_COPY_LINK_REQUIRED')
     def test_corrupt(self):
         self.path.write_bytes(b'wrong');self.assertEqual(self.read()['status'],'BLOCKED_COPY_LEDGER_ERROR')
     def test_forged_receipt(self):

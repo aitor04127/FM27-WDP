@@ -46,8 +46,8 @@ class CopyCycleLedger:
             self.db.execute(SCHEMA)
         except BaseException:self.db.close();raise
     def close(self):self.db.close()
-    def _status(self,plan,chain):
-        prior=self.db.execute('SELECT cycle_year,state,result_sha,plan FROM registered_copy_cycles WHERE career=? ORDER BY cycle_year DESC',(plan['career'],)).fetchall()
+    def _status(self,plan,chain,reg):
+        prior=self.db.execute('SELECT cycle_year,state,result_sha,plan,receipt FROM registered_copy_cycles WHERE career=? ORDER BY cycle_year DESC',(plan['career'],)).fetchall()
         if any(r[1]!='COPY_VERIFIED' for r in prior):return 'BLOCKED_EXISTING_UNRESOLVED_TRANSACTION'
         if prior and plan['cycle_year']<=prior[0][0]:return 'BLOCKED_CYCLE_ALREADY_VERIFIED'
         if prior and prior[0][2] not in chain:return 'BLOCKED_RESULT_NOT_IN_LINEAGE'
@@ -55,17 +55,24 @@ class CopyCycleLedger:
             # Even a manually declared descendant must preserve previous applied PA
             # for surviving identities; unknown/conflicting values block conservatively.
             prev=json.loads(prior[0][3]);live={p['uid']:p for p in plan['baseline']}
+            # Reuse the exact read-only link check from the menu, even when the
+            # motor is tested independently. The menu directory is trusted source.
+            import sys
+            menu=Path(__file__).resolve().parents[1]/'menu_0982'
+            if str(menu) not in sys.path:sys.path.append(str(menu))
+            from estado_ciclo_copia import linked_receipt
+            if not linked_receipt(reg,plan['career'],prior[0][0],prev['plan_sha'],prev['checkpoint'],prior[0][2],prior[0][4]):return 'BLOCKED_COPY_LINK_REQUIRED'
             for t in prev['changes']:
                 p=live.get(t['uid'])
                 if p is not None and (birth(p)!=t['birth'] or p['potentialAbility']!=t['new_pa']):return 'BLOCKED_PREVIOUS_PA_MISMATCH'
         return 'AVAILABLE_COPY_TRIAL'
     def status(self,plan,reg):
-        checked_plan(plan);return self._status(plan,lineage(reg,plan))
+        checked_plan(plan);return self._status(plan,lineage(reg,plan),reg)
     def reserve(self,plan,receipt,reg):
         checked_plan(plan);check_preflight(plan,receipt);chain=lineage(reg,plan)
         self.db.execute('BEGIN IMMEDIATE')
         try:
-            status=self._status(plan,chain)
+            status=self._status(plan,chain,reg)
             if status=='AVAILABLE_COPY_TRIAL':
                 self.db.execute('INSERT INTO registered_copy_cycles VALUES(?,?,?,?,?,?,?,NULL,NULL,NULL)',(plan['career'],plan['cycle_year'],plan['plan_sha'],plan['checkpoint'],canonical(plan),canonical(receipt),'RESERVED'))
                 status='RESERVED_STAGING_ONLY'

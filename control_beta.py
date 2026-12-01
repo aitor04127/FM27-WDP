@@ -16,6 +16,10 @@ def register(folder):
     w.require(w.sha_file(exe)[0]==w.pf.READER_SHA,'Lector incompatible')
     saves=Path(cfg['saves']).resolve();save=Path(input('Arrastra el guardado .fm cargado (en games): ').strip().strip('"')).resolve()
     w.require(save.is_file() and save.parent==saves and save.suffix.lower()=='.fm','Guardado ajeno a la carpeta games')
+    from confirmar_resultado_anual import find_verified,enroll_loaded
+    ledger=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'registered_copy_cycles.sqlite3'
+    if find_verified(ledger,w.sha_file(save)[0]) is not None:
+        return enroll_loaded(folder,save,ledger)
     with closing(connect(folder/'carreras.sqlite3')) as reg:
         rows=reg.execute('SELECT c.sha,c.name,c.date,r.label FROM checkpoint c JOIN career r ON c.career=r.id ORDER BY c.date DESC,c.name').fetchall()
     hint=None

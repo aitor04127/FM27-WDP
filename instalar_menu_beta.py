@@ -41,11 +41,12 @@ def expected_files():
     return paths
 
 
-def verify_stage(folder):
+def verify_stage(folder,*,with_native=False):
     plain(folder)
     m=json.loads(plain(folder/'manifest.json').read_text(encoding='utf-8'))
     require(m.get('status')=='MENU_CANDIDATE_STAGED_NOT_INSTALLED' and m.get('write_authorized') is False and m.get('game_writes')==0 and m.get('installation_performed') is False,'Manifiesto no valido')
     sources=expected_files(); expected=set(sources)|{DLL,'build.log'}
+    if with_native:expected|={PAYLOAD+'/native/wdp-annual-preflight-readonly.exe',PAYLOAD+'/native/readonly_manifest.json'}
     require(set(m['files'])==expected,'Contenido inesperado en candidato')
     actual=set()
     for p in folder.rglob('*'):
@@ -57,6 +58,10 @@ def verify_stage(folder):
     for n,p in sources.items():
         require(stage.sha(p)==m['files'][n],'Fuente distinta del repositorio: '+n)
     require((folder/DLL).stat().st_size>0,'DLL vacia')
+    if with_native:
+        native=folder/PAYLOAD/'native';exe=native/'wdp-annual-preflight-readonly.exe'
+        receipt=json.loads((native/'readonly_manifest.json').read_text(encoding='utf-8'))
+        require(exe.stat().st_size>0 and receipt==dict(schema=1,scope='READ_ONLY_NO_TRIAL_FEATURES',sha256=m['files'][PAYLOAD+'/native/wdp-annual-preflight-readonly.exe']),'Manifiesto nativo incompatible')
     return m['files']
 
 

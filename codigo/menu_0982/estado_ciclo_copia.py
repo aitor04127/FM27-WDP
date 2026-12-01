@@ -1,5 +1,6 @@
 """Read-only inspection of experimental copy cycles, never production history."""
 import json
+import hashlib
 import sqlite3
 from contextlib import closing
 from pathlib import Path
@@ -7,6 +8,20 @@ from registro import ancestors, hex_valid
 
 FLAGS=dict(write_authorized=False,permanent_write_authorized=False,applied_ledger_verified=False,production_eligible=False,game_writes=0)
 STATES={'RESERVED','HELD_PENDING_PERSISTENCE','RESTORED_BLOCKED','RECOVERY_REQUIRED','COPY_VERIFIED'}
+
+
+
+def linked_receipt(reg,cid,year,plan_sha,checkpoint,result_sha,raw_receipt):
+    """Only a local, explicitly confirmed copy link counts; never an applied event."""
+    if not reg.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='verified_copy_link'").fetchone():return False
+    row=reg.execute('SELECT checkpoint,result_sha,plan_sha,evidence_json FROM verified_copy_link WHERE career=? AND cycle_year=?',(cid,year)).fetchone()
+    if row is None:return False
+    if tuple(row[:3])!=(checkpoint,result_sha,plan_sha):raise ValueError('Vinculo de copia ajeno')
+    receipt=json.loads(raw_receipt);e=json.loads(row[3]);digest=hashlib.sha256(json.dumps(receipt,sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False).encode()).hexdigest()
+    if (e.get('schema'),e.get('status'),e.get('career'),e.get('cycle_year'),e.get('checkpoint'),e.get('result_sha'),e.get('plan_sha'),e.get('receipt_sha'))!=(1,'VERIFIED_COPY_LINKED_READ_ONLY',cid,year,checkpoint,result_sha,plan_sha,digest) or e.get('user_declared') is not True or any(e.get(k) is not False for k in ('applied','production_eligible','write_authorized','permanent_write_authorized','native_save_identity_verified','native_lineage_verified')) or type(e.get('game_writes')) is not int or e['game_writes']!=0:raise ValueError('Evidencia de vinculo incompatible')
+    ck=reg.execute('SELECT career,parent,provenance FROM checkpoint WHERE sha=?',(result_sha,)).fetchone()
+    if ck is None or tuple(ck)!=(cid,checkpoint,'explicit_descendant'):raise ValueError('Ascendencia de resultado incompatible')
+    return True
 
 
 def inspect_cycle(path,reg,state,schedule):
@@ -40,6 +55,7 @@ def inspect_cycle(path,reg,state,schedule):
         latest=rows[0];extra=dict(existing_year=latest[0],result_sha=latest[4])
         if year<=latest[0]:return result('BLOCKED_CYCLE_ALREADY_VERIFIED',**extra)
         if latest[4] not in {x['sha'] for x in chain}:return result('BLOCKED_RESULT_NOT_IN_LINEAGE',**extra)
+        if not linked_receipt(reg,cid,latest[0],latest[2],latest[3],latest[4],latest[5]):return result('BLOCKED_COPY_LINK_REQUIRED',**extra)
         return result('COPY_LINEAGE_CANDIDATE',**extra)
     except (OSError,ValueError,TypeError,KeyError,AttributeError,sqlite3.Error) as e:
         return result('BLOCKED_COPY_LEDGER_ERROR',error=str(e)[:300])

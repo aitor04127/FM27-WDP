@@ -1,3 +1,9 @@
+# Continuación actual: vínculo de copia y actualizador reversible
+
+Leer `documentacion/VINCULO_COPIA_ACTUALIZADOR_1_0.md`. 725 pruebas Python. Registro de resultado experimental ligado a la carrera; actualizador de solo lectura preparado y no desplegado. No repetir Girona/Austria inicial ni instalar por ahora. No habilitar escrituras automáticas.
+
+---
+
 # Continuación actual: continuidad observada y alcance inicial
 
 Leer `documentacion/CONTINUIDAD_ALCANCE_INICIAL.md`. 698 pruebas Python; catálogo offline A/B/C. La sugerencia de padre no es alta automática; perfiles explícitos, escrituras desautorizadas. No reinstalar ni repetir Girona.

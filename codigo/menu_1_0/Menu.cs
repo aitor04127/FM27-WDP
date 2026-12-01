@@ -217,6 +217,7 @@ namespace WorldwideDynamicPotentialMenu {
                         else if(es=="BLOCKED_EXISTING_UNRESOLVED_TRANSACTION")b.AppendLine("Ensayo anterior pendiente de resolver");
                         else if(es=="BLOCKED_CYCLE_ALREADY_VERIFIED")b.AppendLine("Ciclo ya verificado en copia de prueba");
                         else if(es=="BLOCKED_RESULT_NOT_IN_LINEAGE")b.AppendLine("Rama sin resultado de ensayo verificado");
+                        else if(es=="BLOCKED_COPY_LINK_REQUIRED")b.AppendLine("Falta vincular la copia verificada a la carrera");
                         else if(es=="BLOCKED_COPY_LEDGER_ERROR")b.AppendLine("Registro de copias no verificable");
                         else b.AppendLine("Previa pendiente de datos vinculados");
                     }
