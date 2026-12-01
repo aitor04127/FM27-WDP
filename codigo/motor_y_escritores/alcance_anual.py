@@ -10,7 +10,7 @@ import sys
 def selected_settings(path):
     # Reuse the one existing summary parser. Repository and installed layouts differ.
     root = Path(__file__).resolve().parent
-    for candidate in (root.parent / 'menu_0982', root.parent):
+    for candidate in (root.parent / 'menu_0982', root.parent / 'menu', root.parent):
         if (candidate / 'alcance_resumen.py').is_file():
             sys.path.append(str(candidate)); break
     from alcance_resumen import read_summary

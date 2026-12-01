@@ -214,7 +214,16 @@ namespace WorldwideDynamicPotentialMenu {
                         else if(es=="WAITING_REGISTERED_BASELINE")b.AppendLine("Falta guardado anual de referencia");
                         else if(es=="WAITING_MANUAL_SCOPE")b.AppendLine("Falta confirmar divisiones masculinas");
                         else if(es=="BLOCKED_DATE_POLICY")b.AppendLine("Calendario no válido; evaluación bloqueada");
+                        else if(es=="BLOCKED_EXISTING_UNRESOLVED_TRANSACTION")b.AppendLine("Ensayo anterior pendiente de resolver");
+                        else if(es=="BLOCKED_CYCLE_ALREADY_VERIFIED")b.AppendLine("Ciclo ya verificado en copia de prueba");
+                        else if(es=="BLOCKED_RESULT_NOT_IN_LINEAGE")b.AppendLine("Rama sin resultado de ensayo verificado");
+                        else if(es=="BLOCKED_COPY_LEDGER_ERROR")b.AppendLine("Registro de copias no verificable");
                         else b.AppendLine("Previa pendiente de datos vinculados");
+                    }
+                    if(s.TryGetProperty("evaluation",out var evNative)&&evNative.TryGetProperty("native_preflight",out var nat)&&nat.TryGetProperty("status",out var natStatus)){
+                        if(natStatus.GetString()=="ANNUAL_LIVE_PREFLIGHT_MATCH")b.AppendLine("Preflight nativo correcto: "+Number(nat,"targets")+" objetivos PA");
+                        else if(natStatus.GetString()=="WAITING_NATIVE_READONLY_PACKAGE")b.AppendLine("Preflight nativo pendiente de instalación");
+                        else b.AppendLine("Preflight nativo bloqueado");
                     }
                     b.Append("PA sin aplicar · no se modifica CA");break;
                 case 2:

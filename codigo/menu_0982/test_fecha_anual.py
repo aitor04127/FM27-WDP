@@ -50,7 +50,7 @@ class AnnualDate(unittest.TestCase):
     def test_projection_and_invalid_config(self):
         state=dict(status='KNOWN_STATE_READ_ONLY',local_enabled=True,write_authorized=False,checkpoint='h',career='x',date=20280621,count=10)
         chain=[dict(career='x',date=20280621,count=10),dict(career='x',date=20270621,count=10)]
-        with tempfile.TemporaryDirectory() as d,patch('fecha_anual.ancestors',return_value=chain),patch('wdp_menu_adapter.Worker.__call__',return_value={'status':'WAITING_MANUAL_SCOPE','write_authorized':False}):
+        with tempfile.TemporaryDirectory() as d,patch('fecha_anual.ancestors',return_value=chain),patch('estado_ciclo_copia.ancestors',return_value=chain),patch('wdp_menu_adapter.Worker.__call__',return_value={'status':'WAITING_MANUAL_SCOPE','write_authorized':False}):
             root=Path(d)
             w=UnifiedWorker(root)
             r=w(None,None,None,None,state)

@@ -1,3 +1,9 @@
+# Continuación actual: automatización de preflight y control de ciclos
+
+Leer `documentacion/AUTOMATIZACION_PREFLIGHT_1_0.md`. Menú 15032df instalado y reconocido en Austria. 674 pruebas Python; nueva conexión nativa no desplegada. No ejecutar otro instalador ni prueba de escritura.
+
+---
+
 # Continuación actual: identificación y menú candidato 1.0
 
 Leer `documentacion/MENU_CANDIDATA_1_0.md`. Austria registrada y reconocida; no repetir alta ni Girona. Corrección offline de A/B/C, calendario y fuente de interfaz. 642 pruebas Python y 17 Rust previas (sin cambios Rust). PREPARAR_MENU_BETA.cmd solo prepara, no instala. No habilitar escrituras automáticas.

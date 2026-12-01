@@ -119,13 +119,15 @@ class StatePublisher:
 
 def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from wdp_safety_0982 import UnifiedWorker
+    from preflight_nativo_auto import NativePreflight
     from wdp_read_guard_0978 import Trace
     from wdp_cache_0982 import DiskCache
     trace=Trace(folder/'wdp_0978_etapas.log')
     trace('worker_start')
     disk_gate=DiskCache(trace)
     profile_dir=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'profiles' if os.name=='nt' and 'LOCALAPPDATA' in os.environ else None
-    advanced_worker=UnifiedWorker(engine_root or folder/'wdp0969_engine',config_root=folder,profile_dir=profile_dir)
+    engine=engine_root or folder/'wdp0969_engine'
+    advanced_worker=UnifiedWorker(engine,config_root=folder,profile_dir=profile_dir,copy_ledger=profile_dir.parent/'registered_copy_cycles.sqlite3' if profile_dir else None,native_runner=NativePreflight(engine.parent/'native'))
     def traced_advanced(*args):
         trace('engine_start'); result=advanced_worker(*args); trace('engine_result',status=result.get('status'));return result
     def traced_probe():

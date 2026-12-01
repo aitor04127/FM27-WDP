@@ -1,0 +1,17 @@
+# Automatización anual: preflight y control de ciclos de copia (solo desarrollo)
+
+Punto de partida 15032df. Evidencia del usuario: compilación C# e instalación MENU_CANDIDATE_INSTALLED_READ_ONLY, capturas de Inicio/Temporada del 13/07/2026 mostrando Austria - Beta Universal, 15.941 jugadores y primera fecha 20/06/2027. No repetir registro ni ensayo Girona. Instalación existente no se cambia.
+
+## Cambios
+- `estado_ciclo_copia.py`: inspección de la base experimental registrada en modo SQLite RO, sin crearla ni migrarla. Bloquea transacciones pendientes/restauradas que requieran revisión, ciclo ya verificado y rama que no descienda del resultado registrado. Recibo de copia no equivale a historial de producción. Base ausente/no configurada es un diagnóstico, no prueba de ausencia de actualizaciones.
+- `preflight_nativo_auto.py`: cuando se despliegue el binario de solo lectura y su manifiesto, el coordinador puede invocar preflight sin intervención manual. Argumentos limitados a --pid, --input, --journal. Comprueba SHA, plan, población completa antes/después, recibo y flags. No activa writer ni prueba identidad nativa de guardado.
+- `wdp_safety_0982.py` y `preflight_carrera.py`: consultan ciclos antes del motor y revalidan tras preflight. El menú descarta plan/recibo si cambian los guardados, el perfil o el calendario durante la validación. El guard exterior existente verifica sesión y población antes de publicar.
+- `preparar_preflight_nativo.py`: fuente del preparador aislado (Windows, cargo build --locked --no-default-features, target temporal independiente del escritor de ensayo). Genera un directorio con exe y manifiesto, NO instala. El futuro despliegue deberá integrarlo con un actualizador reversible verificado, con compilación y prueba real. La etiqueta de manifiesto no es por sí sola una prueba criptográfica de las features de un ejecutable.
+- `alcance_anual.py`: permite que el motor staged encuentre el módulo de configuración en el directorio hermano menu, además del layout de desarrollo. No implica selección automática de divisiones.
+- Menú candidato: nuevos mensajes de diagnóstico; C# actualizado no compilado en esta fase. El menú instalado 15032df se mantiene intacto.
+
+## Evidencia
+Regresión 674/674 Python: motor 405, menú 234, ensayo 15, preflight carrera 8, staging 1, instalador 11. 21 nuevas pruebas de inspección y preflight simulado. Primera regresión falló en un fixture antiguo (mock de ascendencia solo en calendario), corregido el fixture y repetida la suite con éxito. Validación con el adaptador local backports.zstd basado en libzstd, no incluido ni instalado en Windows. Rust sin cambios, 17 pruebas previas válidas para su revisión anterior; no se compila aquí. No se ha ejecutado el nuevo binario ni accedido al juego.
+
+## Pendiente antes de una beta jugable
+No hay escritor automático ni registro aplicado de producción. Falta prueba nativa de identidad/ascendencia o un contrato explícito de continuidad seguro, selección de divisiones universal (el perfil confirmado sigue siendo necesario), política estadística y evaluación de período, confirmación persistente de producción, mecanismo seguro para guardar/recargar y manejo de fallos, actualización reversible del paquete ya instalado y validación integrada en una carrera no Girona con par anual real. No habilitar escrituras sin autorización. No pedir ejecutar el instalador 15032df otra vez ni simular una temporada únicamente para probar la interfaz.

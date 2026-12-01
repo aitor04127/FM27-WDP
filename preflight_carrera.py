@@ -24,6 +24,8 @@ from coordinador_temporada import choose_baseline, registered_path
 from menu_core import challenge_valid, session, single_game, now
 from puente_preflight_anual import prepare
 from fecha_anual import assess_date
+from estado_ciclo_copia import inspect_cycle
+from preflight_nativo_auto import validate_receipt
 from contrato_nativo_anual import compact_plan
 from transaccion_anual import population
 from wdp_menu_adapter import profile_for
@@ -100,6 +102,9 @@ def run(folder,report,output,*,profile=None,copy_trial=False):
         reg.row_factory=sqlite3.Row
         schedule=assess_date(reg,state,folder/'fecha_anual.json');report['schedule']=schedule
         if schedule['status']!='DATE_REACHED_READ_ONLY':report['status']=schedule['status'];return 0
+        ledger_path=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'registered_copy_cycles.sqlite3'
+        cycle=inspect_cycle(ledger_path,reg,state,schedule);report['copy_cycle']=cycle
+        if cycle['status'].startswith('BLOCKED_'):report['status']=cycle['status'];return 0
         files,initial=make_catalog(reg,saves);cur,base=pick_pair(reg,state,files)
         if base is None:report['status']='WAITING_REGISTERED_BASELINE';return 0
         base_sha,base_path=base
@@ -131,9 +136,10 @@ def run(folder,report,output,*,profile=None,copy_trial=False):
         p=subprocess.run([str(native),'--pid',str(ch['pid']),'--input',str(plan_path),'--journal',str(receipt_path)],capture_output=True,encoding='utf-8',errors='replace',timeout=300)
         report.update(native_exit=p.returncode,native_output=(p.stdout+'\n'+p.stderr)[-3000:])
         require(p.returncode==0 and receipt_path.is_file(),'Preflight Rust bloqueado')
-        receipt=pf.read(receipt_path);pf.check_native(receipt,plan)
+        receipt=pf.read(receipt_path);validate_receipt(receipt,plan)
         final=live();stable_files();require(same(second,final) and population(second)==population(final),'Poblacion cambiada')
         require(reg.execute('SELECT enabled FROM career WHERE id=?',(state['career'],)).fetchone()[0]==1,'Carrera deshabilitada')
+        require(inspect_cycle(ledger_path,reg,state,schedule)==cycle and assess_date(reg,state,folder/'fecha_anual.json')==schedule,'Ciclo cambiado durante preflight')
         report.update(status='REGISTERED_ANNUAL_PREFLIGHT_MATCH',stage='complete',native=receipt,population_stable=True,**FLAGS)
         if copy_trial:
             report['status']='BLOCKED_BEFORE_WRITE'

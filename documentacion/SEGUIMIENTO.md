@@ -105,3 +105,7 @@ Se añaden verificador general de persistencia, ledger por carrera/año de copia
 
 ### Continuación: instalador reversible del menú (solo lectura)
 Se incorpora `instalar_menu_beta.py` y los CMD de instalación/restauración. Respaldo duradero y payload aislado antes de reemplazar únicamente la DLL; 11 pruebas nuevas y 653 Python en total con adaptador local. Sin compilación C# ni prueba Windows real todavía. No tocar escritor ni partidas. Ver INSTALACION_MENU_BETA.md.
+
+
+## Automatización preflight 1.0
+Menú 15032df instalado y validado visualmente. Control de ciclos de copia antes del motor y preflight automático de solo lectura en código, no instalado. 674 pruebas Python. Ver AUTOMATIZACION_PREFLIGHT_1_0.md. Mantener separación entre ensayo y producción.
