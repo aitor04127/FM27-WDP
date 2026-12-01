@@ -29,3 +29,6 @@ El paquete no contiene FM27, guardados .fm, bases SQLite reales ni EXE compilado
 
 ## Decisiones posteriores
 Usar el HEAD del repositorio y las últimas entradas de SEGUIMIENTO.md. Alcance: ligas masculinas seleccionadas, jugables y visualizables. Fecha común por defecto: 20 de junio del calendario FM, sin exigir cierre oficial. Ver documentacion/ALCANCE_SELECCIONADO.md y documentacion/FECHA_ANUAL.md. No instalar directamente este árbol de desarrollo.
+
+## Última continuación
+El contrato anual de escritura y antiduplicados de laboratorio está en `documentacion/TRANSACCION_ANUAL.md`. No es una integración real del escritor ni una distribución instalable. Usar el HEAD y no repetir los ensayos históricos.

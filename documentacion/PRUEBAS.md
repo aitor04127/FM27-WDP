@@ -26,3 +26,6 @@ En Linux usar `:` como separador PYTHONPATH. En el entorno de migración se usó
 - `codigo/menu_0982`: `python -B -m unittest test_alcance_seleccionado test_alcance_resumen test_menu_adapter test_comparar_modalidad` — 35/35, incluidos dos contrastes contra los cuatro informes reales.
 - `codigo/motor_y_escritores`: `python -B -m unittest discover` — 325/325. Logs `evidencia/regresion_*_alcance_seleccionado.log`.
 - Extracciones de cuatro archivos FM con las dependencias archivadas y un adaptador Linux local de libzstd (solo de laboratorio, no forma parte del mod), no con el entorno Windows. Sin cambios en las huellas de los guardados. Las advertencias de build se conservan. No se repitieron pruebas de escritura ni se evaluó el motor sobre el alcance ampliado.
+
+## Transacción anual
+`codigo/motor_y_escritores`: `python -B -m unittest -v test_transaccion_anual test_registro_0980 test_coordinador_0981` (48/48). La comparación de población y la recarga son simuladas; el ensayo histórico de 184 cambios se usa solo como fixture de objetivos. No hay compilación Rust ni ejecución FM. Ver TRANSACCION_ANUAL.md.

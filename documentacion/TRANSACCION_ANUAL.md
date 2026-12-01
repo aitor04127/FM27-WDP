@@ -1,0 +1,20 @@
+# Transacción anual de PA — contrato de desarrollo
+
+Base: 899efe6. Conserva el 20 de junio y alcance masculino seleccionado, sin exigir modalidad ni cierre. Se han reutilizado `registro_0980.targets`, `canonical`, `digest` y la estructura del manifiesto del escritor Rust existente. El registro de carreras y la política `fecha_anual.assess_date` se prueban conjuntamente con el nuevo contrato, en una base temporal.
+
+## Qué hace
+
+`codigo/motor_y_escritores/transaccion_anual.py` prepara manifiestos compatibles con la estructura del **preflight de ensayo** (`REVERSIBLE_TEST_ONLY`), con fecha, build, contador de cargas, población y huellas. Exige ciclo vencido y estado conocido, valida UID, nacimiento, CA/PA anterior y límites PA-only. Las propuestas han de venir de un filtro de alcance y período externo; no demuestra que esas divisiones estén seleccionadas ni que sus estadísticas cubran la ventana anual. Se rechazan deltas inferiores a -5, sin cambiar las propuestas del motor. El máximo de 256 del protocolo se respeta dividiendo en lotes; cada lote usa la población esperada posterior al anterior. La preparación mantiene los manifiestos completos en memoria: optimizar y medir antes de utilizar con poblaciones grandes.
+
+La clave de reserva experimental es (UUID de carrera, año de vencimiento). La reserva se confirma en SQLite antes de llamar al backend de memoria. Una reserva pendiente bloquea toda nueva aplicación en esa carrera, incluso de otro año; un año verificado bloquea ese y los anteriores, con independencia del nombre, hash o fecha configurada. Carreras distintas permanecen independientes. Se compara toda la población antes y después de cada lote y tras una recarga simulada con incremento del contador de cargas. Solo entonces se registra el recibo `SIMULATED_READBACK_ONLY`. Cualquier fallo deja la reserva pendiente para revisión, sin reintentos ni desbloqueos automáticos.
+
+## Límites deliberados
+
+- El backend es exclusivamente un doble de memoria; no llama al proceso FM, Rust, guardado ni menú instalado. No existe permiso de producción, no se registra ninguna aplicación real. `annual_rehearsal*.sqlite3` es una base de laboratorio separada. No debe importarse a la base real. La prueba con los 184 objetivos históricos reutiliza solo sus datos de entrada y no la población íntegra ni la persistencia original. No se repiten ensayos reales.
+- La versión Rust de 0976 impone fecha 20280621, población 64327 y exactamente 184 objetivos en el modo de escritura. Su preflight admite 1–256; la operación real de varios lotes y el protocolo de recuperación global no están implementados. Tampoco se autoriza el ajuste -6 del modelo en el escritor actual. No quitar esos límites sin diseñar la nueva transacción nativa y verificarla en una copia autorizada.
+- La identidad de carrera sigue siendo local, no prueba de identidad nativa de guardado. Falta integrar una reserva real persistente en la base de producción, autorización y revalidación de sesión/configuración/alcance inmediatamente antes de escribir, recuperación tras fallo y recibo independiente de persistencia. El caso sin objetivos no cierra un ciclo aún. No se modifica la interfaz ni se instala nada.
+- El siguiente trabajo debe adaptar el escritor nativo al contrato general, sin convertir un ensayo o una previa en una aplicación real, y completar la evidencia de divisiones seleccionadas y ventana deportiva anual. No reabrir detección de modalidad ni cierre oficial. Conservar código y evidencias anteriores.
+
+## Reproducción
+
+Desde `codigo/motor_y_escritores`: `python -B -m unittest -v test_transaccion_anual test_registro_0980 test_coordinador_0981`. 48 pruebas (23 nuevas y 25 de regresión), log `evidencia/regresion_transaccion_anual.log`. Incluye conexión con el registro y la política de fecha de la carpeta de menú, duplicados por rama y cambio de configuración, segundo proceso/conexión, interrupción, cambios inesperados, recarga incorrecta, varios lotes, CA y datos de identidad incompatibles. Son pruebas Python offline, no ejecución de FM27 ni compilación de Rust.
