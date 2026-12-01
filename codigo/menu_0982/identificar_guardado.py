@@ -60,7 +60,29 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
             except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
                 uncertain.append(dict(sha=h,error=str(e)[:200],aliases=[str(a) for a in paths]))
         after=scan(folder);last=read()
-        if not same(first,last) or before!=after:return finish('STATE_OR_FILES_CHANGED')
+        if not same(first,last) or before != after:
+            differences = {"metadata": [], "files": [], "player_fields": {}}
+            for field in ("saves_loaded", "game_date", "build", "schema"):
+                if first.get(field) != last.get(field):
+                    differences["metadata"].append(field)
+            left = {row["uid"]: row for row in first["players"]}
+            right = {row["uid"]: row for row in last["players"]}
+            differences["players_added"] = len(right.keys() - left.keys())
+            differences["players_removed"] = len(left.keys() - right.keys())
+            missing = object()
+            for uid in left.keys() & right.keys():
+                if left[uid] == right[uid]:
+                    continue
+                for field in left[uid].keys() | right[uid].keys():
+                    if left[uid].get(field, missing) != right[uid].get(field, missing):
+                        counts = differences["player_fields"]
+                        counts[field] = counts.get(field, 0) + 1
+            for digest in sorted(before.keys() | after.keys()):
+                if before.get(digest) != after.get(digest):
+                    differences["files"].append(dict(sha=digest,
+                        before=[p.name for p in before.get(digest, [])],
+                        after=[p.name for p in after.get(digest, [])]))
+            return finish('STATE_OR_FILES_CHANGED', differences=differences)
         info=dict(date=d,players=n,population=p,loads=first['saves_loaded'],distinct_files=len(before),excluded=excluded,candidates=candidates,uncertain=uncertain,inventory={h:[str(a) for a in paths] for h,paths in before.items()})
         if uncertain:return finish('UNRESOLVED_FILES',**info)
         if len(candidates)>1:return finish('AMBIGUOUS_SAVED_POPULATION',**info)

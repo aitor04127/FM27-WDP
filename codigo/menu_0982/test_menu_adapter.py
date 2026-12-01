@@ -33,3 +33,25 @@ class Adapter(unittest.TestCase):
     def test_summary(self):
         self.res['annual']['summary']['evaluated']=0
         with self.assertRaises(ValueError):validate(self.res,self.state,'a',self.native)
+
+class EngineFailure(unittest.TestCase):
+    def test_worker_preserves_complete_child_traceback(self):
+        import tempfile
+        from pathlib import Path
+        from unittest.mock import Mock, patch
+        from wdp_menu_adapter import BASE, CURRENT, Worker
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'integrado_0969.py').write_text(
+                "def fail():\n    raise TypeError('marker-' + 'x' * 400)\nfail()\n",
+                encoding='utf-8')
+            chain = [{}, {'sha': BASE, 'career': 'test'}]
+            with patch('wdp_menu_adapter.ancestors', return_value=chain), \
+                 patch('wdp_menu_adapter.registered_path', return_value=root / 'input.fm'), \
+                 patch('wdp_menu_adapter.check_hash'), self.assertRaises(ValueError) as caught:
+                Worker(root)(None, root, Mock(), None, dict(checkpoint=CURRENT, career='test'))
+        detail = str(caught.exception)
+        self.assertIn('exit=1', detail)
+        self.assertIn('Traceback (most recent call last)', detail)
+        self.assertIn('TypeError: marker-' + 'x' * 400, detail)

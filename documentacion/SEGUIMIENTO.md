@@ -1,0 +1,22 @@
+# Sesión de desarrollo del 1 de diciembre de 2026
+
+Base local de traspaso 8a361c3. Se comprobaron los 928 SHA-256 antes de la extracción. Código activo del menú en codigo/menu_0982. Los ZIP, referencias históricas, instalación de Steam y partidas se conservaron. Se usó el Python configurado por el menú (3.14.2 de Windows), con fmsave 0.14.10 del site-packages de ese intérprete. El SHA-256 de readers/span.py fue dc2140059f19a5c98bbb4d9305e83455e95da662e8aa1cd1701279ae7ad9e60b y coincidió con el del lector archivado.
+
+## Regresión de Girona
+
+Se verificaron los hashes del par de Girona y el del punto de entrada integrado_0969.py. El primer proceso de la copia de desarrollo terminó en 61,67 s. Una ejecución directa del motor instalado terminó en 61,82 s. Dos ejecuciones sucesivas medidas con execute del diagnóstico 0982 terminaron en 61,88 s y 61,64 s. Cada una de estas dos produjo 3567 evaluados, 163 subidas, 45 bajadas, 3359 neutros, neto +410, cero cambios de CA y autorización de escritura falsa. Resumen en evidencia/lecturas_girona_offline.json. Cada medición inicia un proceso nuevo. La caché del sistema operativo no se vació. Sigue pendiente medir un ciclo del menú con su caché en memoria.
+
+Para repetir la lectura offline, usar el intérprete de menu_config.json con -B, codigo/motor_y_escritores/integrado_0969.py, las dos rutas autorizadas en orden 2027/2028 y una ruta de salida nueva en un directorio temporal. Verificar primero ambas huellas de documentacion/ARCHIVOS_LOCALES.md. Comparar annual.rows, delta_pa, new_ca y ca_before. El resultado temporal contiene las propuestas completas. No anexarlo al historial real.
+
+## Cambios y pruebas
+
+El adaptador incluye el código de salida, la existencia del resultado y el stderr completo del subproceso. El registro de etapas conserva el detalle completo. En el menú la explicación sigue siendo breve. Se mantiene la decisión previa de bloqueo si cambian las lecturas. El registro de etapas ahora diferencia metadatos de sesión, jugadores añadidos o retirados, campos de jugador y archivos afectados. El cambio no atribuye una causa al incidente histórico.
+
+Se corrigió una prueba de empaquetado que dejaba conexiones SQLite abiertas en Windows y bloqueaba el renombrado de su instalación temporal. Los comandos siguientes pasaron desde codigo/menu_0982 con el intérprete configurado. Para el segundo grupo, añadir entregas/v0982 al PYTHONPATH.
+
+- python -B -m unittest test_menu_adapter test_0978 test_stability_0949 test_identificar_guardado (48 pruebas)
+- python -B -m unittest discover -s ../../entregas/v0982/pruebas (19 pruebas de la distribución de referencia)
+
+## Pendiente
+
+El fallo intermitente no apareció en el motor offline. El registro histórico contiene un TypeError truncado, otra salida sin stderr visible y un ciclo STATE_OR_FILES_CHANGED. No hay un par de capturas simultáneas a esos eventos para reconstruirlos. Para continuar, comparar lecturas autorizadas de la misma sesión de Girona en pausa con el lector existente, sin instalar la copia de desarrollo. Después contrastar la caché del menú y conservar el traceback si vuelve a fallar. El cierre oficial de competiciones y la identidad de carreras nuevas siguen sin verificar.

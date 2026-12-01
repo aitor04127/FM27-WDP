@@ -53,7 +53,9 @@ class Worker:
                 out=Path(tmp)/'result.json';cmd=[sys.executable,str(self.root/'integrado_0969.py'),str(baseline),str(current),str(out)]
                 if selection:cmd+=['--selection-report',str(selection)]
                 proc=subprocess.run(cmd,capture_output=True,timeout=600,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
-                if proc.returncode or not out.is_file():raise ValueError('Motor integrado: '+proc.stderr.decode('utf-8',errors='replace')[-300:])
+                if proc.returncode or not out.is_file():
+                    detail = proc.stderr.decode('utf-8', errors='replace').strip()
+                    raise ValueError(f'Motor integrado (exit={proc.returncode}, resultado={out.is_file()}): {detail}')
                 result=json.loads(out.read_text(encoding='utf-8'))
         else:result=self.cached[1]
         snapshot=read();projection=validate(result,state,base,snapshot)

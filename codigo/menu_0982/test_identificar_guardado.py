@@ -34,11 +34,24 @@ class Matching(unittest.TestCase):
  def test_changed_during_read(self):
   def d(p):
    x=self.decoded(p);self.f.a.write_bytes(b'newer');return x
-  self.assertEqual(self.go(decode_file=d)['status'],'STATE_OR_FILES_CHANGED')
+  result=self.go(decode_file=d)
+  self.assertEqual(result['status'],'STATE_OR_FILES_CHANGED')
+  self.assertEqual(len(result['differences']['files']),2)
+  self.assertFalse(result['write_authorized'])
  def test_load_changed(self):
   def read():
    x=self.f.read();x['saves_loaded']=self.f.reads;return x
-  self.assertEqual(self.go(read=read)['status'],'STATE_OR_FILES_CHANGED')
+  result=self.go(read=read)
+  self.assertEqual(result['status'],'STATE_OR_FILES_CHANGED')
+  self.assertEqual(result['differences']['metadata'],['saves_loaded'])
+  self.assertEqual(result['differences']['files'],[])
+ def test_player_detail_changed(self):
+  def read():
+   x=copy.deepcopy(self.f.read());x['players'][0]['diagnostic']=self.f.reads;return x
+  result=self.go(read=read)
+  self.assertEqual(result['status'],'STATE_OR_FILES_CHANGED')
+  self.assertEqual(result['differences']['player_fields'],{'diagnostic':1})
+  self.assertFalse(result['write_authorized'])
  def test_no_match(self):
   self.f.snap['players'][0]['potentialAbility']=131;self.assertEqual(self.go()['status'],'NO_SAVED_POPULATION_MATCH')
  def test_registry_conflict(self):

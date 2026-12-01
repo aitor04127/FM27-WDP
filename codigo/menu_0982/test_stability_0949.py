@@ -56,17 +56,18 @@ class Packaging0949(unittest.TestCase):
   from instalar import stage_payload,ROOT,default_probe,commit
   from registro import create,new_career
   import sqlite3
+  from contextlib import closing
   with tempfile.TemporaryDirectory() as d:
    p=Path(d);old=p/'installed';old.mkdir();c=create(old/'carreras.sqlite3');cid=new_career(c,'Girona');c.close()
    (old/'indices_historial.json').write_text('{}');reader=old/'fmlibre-probe.exe';reader.write_bytes(b'mock reader');dll=p/'dll';dll.write_bytes(b'mock DLL')
    for name in ('beta_propuestas.sqlite3','beta_anual.sqlite3'):
-    with sqlite3.connect(old/name) as c:c.execute('create table marker (value text)');c.execute('insert into marker values (?)',(name,))
+    with closing(sqlite3.connect(old/name)) as c, c:c.execute('create table marker (value text)');c.execute('insert into marker values (?)',(name,))
    with patch('instalar.sha',return_value=__import__('instalar').READ_ONLY_HASH):self.assertEqual(default_probe(old,{}),reader)
    stage=p/'stage';stage_payload(stage,ROOT,old,dll,reader,p,p/'python.exe')
    self.assertEqual((stage/'version.txt').read_text().splitlines()[0],'0.9.49')
    self.assertEqual((stage/'fmlibre-probe.exe').read_bytes(),b'mock reader')
    self.assertEqual(json.loads((stage/'menu_config.json').read_text())['probe'],str(reader.resolve()))
-   with sqlite3.connect(stage/'carreras.sqlite3') as c:self.assertEqual(c.execute('select id,label from career').fetchone(),(cid,'Girona'))
+   with closing(sqlite3.connect(stage/'carreras.sqlite3')) as c:self.assertEqual(c.execute('select id,label from career').fetchone(),(cid,'Girona'))
    for name in ('beta_propuestas.sqlite3','beta_anual.sqlite3'):
-    with sqlite3.connect(stage/name) as c:self.assertEqual(c.execute('select value from marker').fetchone(),(name,))
+    with closing(sqlite3.connect(stage/name)) as c:self.assertEqual(c.execute('select value from marker').fetchone(),(name,))
    self.assertTrue(commit(stage,old,p/'backup'));self.assertTrue((p/'backup'/'fmlibre-probe.exe').exists())

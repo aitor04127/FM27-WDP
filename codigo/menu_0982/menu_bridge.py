@@ -190,7 +190,7 @@ def run(folder,db,save_dir,exe,expected_pid):
                                 publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                             finally:faulthandler.cancel_dump_traceback_later()
                     except Exception as e:
-                        trace('cycle_error',error=type(e).__name__,detail=str(e)[:300]);state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))
+                        trace('cycle_error',error=type(e).__name__,detail=str(e));state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))
                     next_probe=now()+60
                 time.sleep(2)
      finally:

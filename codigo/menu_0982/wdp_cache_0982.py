@@ -32,5 +32,9 @@ class DiskCache:
             self.store(cache,key,value,limit);return value
         inner=make_guard(reg,folder,decode_file=lambda p:read_cached('decode',p),read_header=lambda p:read_cached('header',p),scan=scan)
         def guard(reader,state):
-            self.trace('gate_start',initial=state is None);r=inner(reader,state);self.trace('gate_result',status=r['status'],uncertain=r.get('uncertain',[]));return r
+            self.trace('gate_start',initial=state is None)
+            r=inner(reader,state)
+            self.trace('gate_result',status=r['status'],uncertain=r.get('uncertain',[]),
+                       differences=r.get('differences'))
+            return r
         return guard

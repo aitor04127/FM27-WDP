@@ -1,0 +1,26 @@
+{
+  "primera": {
+    "seconds": 61.88,
+    "exit": 0,
+    "stderr": "",
+    "evaluated": 3567,
+    "up": 163,
+    "down": 45,
+    "same": 3359,
+    "net": 410,
+    "ca_changes": 0,
+    "write_authorized": false
+  },
+  "consecutiva": {
+    "seconds": 61.64,
+    "exit": 0,
+    "stderr": "",
+    "evaluated": 3567,
+    "up": 163,
+    "down": 45,
+    "same": 3359,
+    "net": 410,
+    "ca_changes": 0,
+    "write_authorized": false
+  }
+}
