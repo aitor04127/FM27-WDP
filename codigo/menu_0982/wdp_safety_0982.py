@@ -8,6 +8,7 @@ from registro import ancestors
 from registro_anual import history_year
 from registro_0980 import load_evidence, ORIGINAL, RESULT, SCOPE
 from wdp_menu_adapter import Worker
+from fecha_anual import assess_date
 
 ROOT=Path(__file__).resolve().parent
 FLAGS=dict(write_authorized=False,native_save_identity_verified=False,season_closure_verified=False,permanent_write_authorized=False,automatic_playable_detection=False)
@@ -49,6 +50,7 @@ class UnifiedWorker(Worker):
         super().__init__(root); self.trial=None
     def __call__(self,reg,folder,watcher,read,state):
         projection=super().__call__(reg,folder,watcher,read,state)
+        projection['annual_schedule']=assess_date(reg,state,self.root/'fecha_anual.json')
         if projection['status']!='PREVIEW_CACHED':return projection
         try:
             if self.trial is None:self.trial=load_evidence(ROOT/'evidencia_0982'/'escritura.json',ROOT/'evidencia_0982'/'recarga.json')[0]

@@ -1,0 +1,55 @@
+test_before_first_date (test_fecha_anual.AnnualDate.test_before_first_date) ... ok
+test_changed_day_same_cycle (test_fecha_anual.AnnualDate.test_changed_day_same_cycle) ... ok
+test_disabled (test_fecha_anual.AnnualDate.test_disabled) ... ok
+test_exact (test_fecha_anual.AnnualDate.test_exact) ... ok
+test_foreign_chain (test_fecha_anual.AnnualDate.test_foreign_chain) ... ok
+test_invalid_dates (test_fecha_anual.AnnualDate.test_invalid_dates) ... ok
+test_january_same_cycle (test_fecha_anual.AnnualDate.test_january_same_cycle) ... ok
+test_next_cycle (test_fecha_anual.AnnualDate.test_next_cycle) ... ok
+test_no_authorization (test_fecha_anual.AnnualDate.test_no_authorization) ... ok
+test_no_backfill (test_fecha_anual.AnnualDate.test_no_backfill) ... ok
+test_projection_and_invalid_config (test_fecha_anual.AnnualDate.test_projection_and_invalid_config) ... ok
+test_registered_late (test_fecha_anual.AnnualDate.test_registered_late) ... ok
+test_registered_on_due_date (test_fecha_anual.AnnualDate.test_registered_on_due_date) ... ok
+test_settings (test_fecha_anual.AnnualDate.test_settings) ... ok
+test_skipped_date (test_fecha_anual.AnnualDate.test_skipped_date) ... ok
+test_ca_change (test_menu_adapter.Adapter.test_ca_change) ... ok
+test_duplicate (test_menu_adapter.Adapter.test_duplicate) ... ok
+test_happy (test_menu_adapter.Adapter.test_happy) ... ok
+test_limit (test_menu_adapter.Adapter.test_limit) ... ok
+test_native_mismatch (test_menu_adapter.Adapter.test_native_mismatch) ... ok
+test_scope (test_menu_adapter.Adapter.test_scope) ... ok
+test_summary (test_menu_adapter.Adapter.test_summary) ... ok
+test_write_flag (test_menu_adapter.Adapter.test_write_flag) ... ok
+test_wrong_checkpoint (test_menu_adapter.Adapter.test_wrong_checkpoint) ... ok
+test_worker_preserves_complete_child_traceback (test_menu_adapter.EngineFailure.test_worker_preserves_complete_child_traceback) ... ok
+test_controlled_saves_have_equal_male_selection (test_alcance_seleccionado.RealEvidence.test_controlled_saves_have_equal_male_selection) ... ok
+test_girona_scope_and_unknown_depth (test_alcance_seleccionado.RealEvidence.test_girona_scope_and_unknown_depth) ... ok
+test_ambiguous_team (test_alcance_seleccionado.SelectedScope.test_ambiguous_team) ... ok
+test_duplicate_rejected (test_alcance_seleccionado.SelectedScope.test_duplicate_rejected) ... ok
+test_groups (test_alcance_seleccionado.SelectedScope.test_groups) ... ok
+test_invalid_gender_rejected (test_alcance_seleccionado.SelectedScope.test_invalid_gender_rejected) ... ok
+test_inventory_never_authorizes (test_alcance_seleccionado.SelectedScope.test_inventory_never_authorizes) ... ok
+test_mixed_gender (test_alcance_seleccionado.SelectedScope.test_mixed_gender) ... ok
+test_mixed_nations (test_alcance_seleccionado.SelectedScope.test_mixed_nations) ... ok
+test_mode_never_filters (test_alcance_seleccionado.SelectedScope.test_mode_never_filters) ... ok
+test_equal_values_leave_both_modes_unknown (test_alcance_resumen.ScopeSummary.test_equal_values_leave_both_modes_unknown) ... ok
+test_reject_incomplete_or_unknown (test_alcance_resumen.ScopeSummary.test_reject_incomplete_or_unknown) ... ok
+test_summary_cannot_enable_preview (test_alcance_resumen.WaitingScope.test_summary_cannot_enable_preview) ... ok
+test_classes (test_comparar_modalidad.Comparison.test_classes) ... ok
+test_controls_different (test_comparar_modalidad.Comparison.test_controls_different) ... ok
+test_depth_and_keys (test_comparar_modalidad.Comparison.test_depth_and_keys) ... ok
+test_duplicate_and_claimed_mode (test_comparar_modalidad.Comparison.test_duplicate_and_claimed_mode) ... ok
+test_equal_rows_never_authorize (test_comparar_modalidad.Comparison.test_equal_rows_never_authorize) ... ok
+test_full_report_and_mutation_guard (test_comparar_modalidad.Comparison.test_full_report_and_mutation_guard) ... ok
+test_offset_candidates (test_comparar_modalidad.Comparison.test_offset_candidates) ... ok
+test_one_candidate_change (test_comparar_modalidad.Comparison.test_one_candidate_change) ... ok
+test_other_country_changed (test_comparar_modalidad.Comparison.test_other_country_changed) ... ok
+test_real_archived_summary_still_ambiguous (test_comparar_modalidad.Comparison.test_real_archived_summary_still_ambiguous) ... ok
+test_reject_duplicate_and_context (test_comparar_modalidad.Comparison.test_reject_duplicate_and_context) ... ok
+test_section_budget_and_missing (test_comparar_modalidad.Comparison.test_section_budget_and_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.050s
+
+OK

@@ -26,3 +26,6 @@ Incluir ligas masculinas seleccionadas, jugables y solo visualizables. Ver `docu
 - `INVENTARIO_SHA256.json`: huellas del contenido del paquete (excluye el propio inventario).
 
 El paquete no contiene FM27, guardados .fm, bases SQLite reales ni EXE compilados por el usuario. Esos activos siguen en el PC del usuario. No se garantiza que Work tenga acceso a todos ellos; solicitar permisos puntuales. Los ZIP históricos no se ejecutan indiscriminadamente.
+
+## Decisiones posteriores
+Usar el HEAD del repositorio y las últimas entradas de SEGUIMIENTO.md. Alcance: ligas masculinas seleccionadas, jugables y visualizables. Fecha común por defecto: 20 de junio del calendario FM, sin exigir cierre oficial. Ver documentacion/ALCANCE_SELECCIONADO.md y documentacion/FECHA_ANUAL.md. No instalar directamente este árbol de desarrollo.

@@ -1,6 +1,6 @@
 # Decisión de alcance WDP 1.0
 
-El usuario autoriza ampliar el alcance a las ligas masculinas seleccionadas en FM, tanto jugables como solo visualizables. La identificación de modalidad ya no es requisito de WDP 1.0. No se altera el requisito de exclusión femenina y de divisiones no seleccionadas, ni la exigencia de evidencia suficiente. No se modifica CA. Los casos con insuficientes estadísticas, identificación ambigua o cierre desconocido quedan retenidos.
+El usuario autoriza ampliar el alcance a las ligas masculinas seleccionadas en FM, tanto jugables como solo visualizables. La identificación de modalidad ya no es requisito de WDP 1.0. No se altera el requisito de exclusión femenina y de divisiones no seleccionadas, ni la exigencia de evidencia suficiente. No se modifica CA. Los casos con insuficientes estadísticas o identificación ambigua quedan retenidos.
 
 ## Implementación actual
 
@@ -17,4 +17,4 @@ Desde `codigo/menu_0982`, con fmsave 0.14.10 instalado, ejecutar `python -B alca
 
 ## Siguiente trabajo
 
-Usar las configuraciones masculinas y la evidencia ya disponible para confirmar la correspondencia con divisiones y temporadas (no la modalidad). Mantener selección manual existente como alternativa segura mientras no exista correspondencia inequívoca. Generalizar cierre de fases y ciclos por competición, incluyendo calendarios de año natural. Reutilizar control anual y escritor; conservar las pruebas previas. No introducir escrituras automáticas hasta tener identidad, alcance, cierre, historial, PA-only y validación de seguridad. No simular temporadas nuevas para repetir ensayos.
+Usar las configuraciones masculinas y la evidencia ya disponible para confirmar la correspondencia con divisiones y temporadas (no la modalidad). Mantener selección manual existente como alternativa segura mientras no exista correspondencia inequívoca. Usar fecha anual común del 20 de junio por defecto; adaptar los períodos de evidencia deportiva, incluyendo calendarios de año natural. Reutilizar control anual y escritor; conservar las pruebas previas. No introducir escrituras automáticas hasta tener identidad, alcance, fecha anual, historial, PA-only y validación de seguridad. No simular temporadas nuevas para repetir ensayos.
