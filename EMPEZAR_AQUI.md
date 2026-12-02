@@ -141,3 +141,5 @@ Usar HEAD y leer `documentacion/ALCANCE_VENTANA_ANUAL_1_0.md`. 998 pruebas Pytho
 
 ### Última continuación vigente: rendimiento oficial global
 Usar HEAD, `documentacion/RENDIMIENTO_OFICIAL_1_0.md` y hoja de ruta. 1025 pruebas Python. Las divisiones seleccionan población; evaluar todas las competiciones oficiales de clubes, excluyendo amistosos y duplicidades. No aplicar el límite de jornadas de liga al rendimiento global. Siguiente: adaptar contrato de entrada del motor, cobertura y ventana anual; mantener escritura bloqueada e identidad definitiva pospuesta. No instalar este árbol ni repetir pruebas manuales aisladas.
+
+Avance actual: motor de rendimiento oficial, `documentacion/MOTOR_RENDIMIENTO_OFICIAL_1_0.md`. Previsualización PA-only aislada, 230 jugadores evaluados offline; no instalar esta ruta ni activar escrituras. Conserva los 22 objetivos y la prioridad de alcance/estadísticas y automatización antes de cerrar identidad.

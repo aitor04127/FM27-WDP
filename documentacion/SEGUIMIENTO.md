@@ -152,3 +152,5 @@ Registro observado persistente y perfil contextual: 964 pruebas Python superadas
 - Alcance/ventana anual: ver `ALCANCE_VENTANA_ANUAL_1_0.md`; 998 pruebas Python, muestra de tres clubes extraída en solo lectura, alcance por profundidad candidato y acumulados sin permiso de escritura. Sin nueva intervención manual. Identidad final pospuesta.
 
 2026-12-02 — Rendimiento oficial global: criterio del usuario incorporado al diagnóstico, dos guardados reales releídos, 58/97 acumulados candidatos; total de club contrastado y no duplicado. 1025 pruebas Python. Ver RENDIMIENTO_OFICIAL_1_0.md. Sin escritura, sin integración PA y sin instalación; identidad pospuesta.
+
+Motor oficial offline: `MOTOR_RENDIMIENTO_OFICIAL_1_0.md`, extracción de 48 clubes y replay real, CA intacta en las 230 propuestas. Pendiente cronología exacta, cobertura y producción; no requiere intervención manual aislada.

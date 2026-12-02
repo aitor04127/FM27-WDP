@@ -1,0 +1,591 @@
+{
+  "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "game_date": "2028-06-21",
+  "build": "27.1.1+2511875",
+  "players": [
+    {
+      "reader": 13215218,
+      "uid": 13218304,
+      "birth": "2000-07-02",
+      "name": "Abubakr Barry",
+      "ca": 124,
+      "pa": 136,
+      "team": 133,
+      "position": "MC"
+    },
+    {
+      "reader": 16013799,
+      "uid": 16014123,
+      "birth": "1992-08-27",
+      "name": "Stefan Lainer",
+      "ca": 99,
+      "pa": 137,
+      "team": 133,
+      "position": "DR"
+    },
+    {
+      "reader": 16254092,
+      "uid": 16254093,
+      "birth": "2002-09-08",
+      "name": "Luka Sučić",
+      "ca": 157,
+      "pa": 164,
+      "team": 5633,
+      "position": "MC"
+    },
+    {
+      "reader": 19219772,
+      "uid": 19219840,
+      "birth": "1996-01-31",
+      "name": "Léo Pereira",
+      "ca": 128,
+      "pa": 140,
+      "team": 268,
+      "position": "DC"
+    },
+    {
+      "reader": 19226197,
+      "uid": 19226741,
+      "birth": "1997-08-27",
+      "name": "Lucas Paquetá",
+      "ca": 145,
+      "pa": 161,
+      "team": 268,
+      "position": "MC"
+    },
+    {
+      "reader": 19250980,
+      "uid": 19258642,
+      "birth": "1990-12-30",
+      "name": "Bruno Henrique",
+      "ca": 112,
+      "pa": 152,
+      "team": 268,
+      "position": "AML"
+    },
+    {
+      "reader": 19259406,
+      "uid": 19259566,
+      "birth": "1997-06-20",
+      "name": "Pedro",
+      "ca": 144,
+      "pa": 152,
+      "team": 268,
+      "position": "STC"
+    },
+    {
+      "reader": 19260170,
+      "uid": 19260885,
+      "birth": "1996-01-03",
+      "name": "Léo Ortiz",
+      "ca": 135,
+      "pa": 141,
+      "team": 268,
+      "position": "DC"
+    },
+    {
+      "reader": 19270227,
+      "uid": 19270232,
+      "birth": "1999-01-31",
+      "name": "Hugo Souza",
+      "ca": 135,
+      "pa": 140,
+      "team": 268,
+      "position": "GK"
+    },
+    {
+      "reader": 19281137,
+      "uid": 19284037,
+      "birth": "1997-06-19",
+      "name": "Ayrton Lucas",
+      "ca": 126,
+      "pa": 140,
+      "team": 268,
+      "position": "DL"
+    },
+    {
+      "reader": 19319372,
+      "uid": 19320258,
+      "birth": "1999-12-23",
+      "name": "Samuel Lino",
+      "ca": 144,
+      "pa": 150,
+      "team": 268,
+      "position": "AML"
+    },
+    {
+      "reader": 19321605,
+      "uid": 19325045,
+      "birth": "1999-01-14",
+      "name": "Emerson Royal",
+      "ca": 137,
+      "pa": 146,
+      "team": 268,
+      "position": "DR"
+    },
+    {
+      "reader": 27128912,
+      "uid": 27128916,
+      "birth": "1998-06-06",
+      "name": "Abdul Mumin",
+      "ca": 128,
+      "pa": 150,
+      "team": 5633,
+      "position": "DC"
+    },
+    {
+      "reader": 37074608,
+      "uid": 37074626,
+      "birth": "2001-01-08",
+      "name": "Yorbe Vertessen",
+      "ca": 123,
+      "pa": 138,
+      "team": 133,
+      "position": "STC"
+    },
+    {
+      "reader": 43036636,
+      "uid": 43036641,
+      "birth": "1991-12-20",
+      "name": "Jorginho",
+      "ca": 132,
+      "pa": 165,
+      "team": 268,
+      "position": "DM"
+    },
+    {
+      "reader": 49061666,
+      "uid": 49061694,
+      "birth": "2002-11-20",
+      "name": "Kévin Boma",
+      "ca": 124,
+      "pa": 139,
+      "team": 133,
+      "position": "DC"
+    },
+    {
+      "reader": 61093169,
+      "uid": 61093336,
+      "birth": "2003-02-22",
+      "name": "Karamoko Dembélé",
+      "ca": 117,
+      "pa": 140,
+      "team": 5633,
+      "position": "AMC"
+    },
+    {
+      "reader": 62113784,
+      "uid": 62123746,
+      "birth": "1996-01-14",
+      "name": "Jon Gorenc Stankovič",
+      "ca": 123,
+      "pa": 134,
+      "team": 133,
+      "position": "DM"
+    },
+    {
+      "reader": 67038642,
+      "uid": 67038643,
+      "birth": "1990-04-26",
+      "name": "Jonathan dos Santos",
+      "ca": 92,
+      "pa": 148,
+      "team": 133,
+      "position": "MC"
+    },
+    {
+      "reader": 67103216,
+      "uid": 67103336,
+      "birth": "1994-11-21",
+      "name": "Saúl",
+      "ca": 120,
+      "pa": 160,
+      "team": 268,
+      "position": "MC"
+    },
+    {
+      "reader": 67232110,
+      "uid": 67232115,
+      "birth": "1999-02-03",
+      "name": "Fran Beltrán",
+      "ca": 135,
+      "pa": 156,
+      "team": 5633,
+      "position": "DM"
+    },
+    {
+      "reader": 67245416,
+      "uid": 67245418,
+      "birth": "2000-01-28",
+      "name": "Abel Ruiz",
+      "ca": 136,
+      "pa": 151,
+      "team": 5633,
+      "position": "STC"
+    },
+    {
+      "reader": 67258407,
+      "uid": 67258408,
+      "birth": "2000-03-02",
+      "name": "Mateu Morey",
+      "ca": 126,
+      "pa": 140,
+      "team": 5633,
+      "position": "DR"
+    },
+    {
+      "reader": 67260439,
+      "uid": 67260440,
+      "birth": "2001-02-11",
+      "name": "Bryan Gil",
+      "ca": 142,
+      "pa": 156,
+      "team": 5633,
+      "position": "AML"
+    },
+    {
+      "reader": 67278253,
+      "uid": 67278254,
+      "birth": "2001-08-01",
+      "name": "Iker Losada",
+      "ca": 127,
+      "pa": 140,
+      "team": 5633,
+      "position": "AMC"
+    },
+    {
+      "reader": 67281885,
+      "uid": 67281886,
+      "birth": "2002-08-01",
+      "name": "Alejandro Francés",
+      "ca": 134,
+      "pa": 155,
+      "team": 5633,
+      "position": "DC"
+    },
+    {
+      "reader": 67295652,
+      "uid": 67295653,
+      "birth": "2001-01-15",
+      "name": "Iván Morante",
+      "ca": 118,
+      "pa": 145,
+      "team": 5633,
+      "position": "DM"
+    },
+    {
+      "reader": 75030680,
+      "uid": 75030706,
+      "birth": "1994-01-15",
+      "name": "Erick Pulgar",
+      "ca": 122,
+      "pa": 142,
+      "team": 268,
+      "position": "DM"
+    },
+    {
+      "reader": 76040741,
+      "uid": 76040911,
+      "birth": "1998-05-25",
+      "name": "Jorge Carrascal",
+      "ca": 131,
+      "pa": 136,
+      "team": 268,
+      "position": "AMC"
+    },
+    {
+      "reader": 78059416,
+      "uid": 78059800,
+      "birth": "1994-06-01",
+      "name": "Giorgian De Arrascaeta",
+      "ca": 122,
+      "pa": 150,
+      "team": 268,
+      "position": "AMC"
+    },
+    {
+      "reader": 78078886,
+      "uid": 78079444,
+      "birth": "1997-06-01",
+      "name": "Nicolás de la Cruz",
+      "ca": 129,
+      "pa": 145,
+      "team": 268,
+      "position": "MC"
+    },
+    {
+      "reader": 78081773,
+      "uid": 78081848,
+      "birth": "1997-11-09",
+      "name": "Matías Viña",
+      "ca": 123,
+      "pa": 135,
+      "team": 268,
+      "position": "DL"
+    },
+    {
+      "reader": 80030056,
+      "uid": 80030203,
+      "birth": "1998-10-16",
+      "name": "Andrés Andrade",
+      "ca": 127,
+      "pa": 139,
+      "team": 133,
+      "position": "DC"
+    },
+    {
+      "reader": 83206392,
+      "uid": 83206395,
+      "birth": "1999-08-16",
+      "name": "Francisco Moura",
+      "ca": 128,
+      "pa": 136,
+      "team": 5633,
+      "position": "WBL"
+    },
+    {
+      "reader": 86066845,
+      "uid": 86066846,
+      "birth": "2000-11-01",
+      "name": "Gonzalo Plata",
+      "ca": 132,
+      "pa": 145,
+      "team": 268,
+      "position": "AMR"
+    },
+    {
+      "reader": 86066853,
+      "uid": 86066857,
+      "birth": "2003-07-21",
+      "name": "Anthony Valencia",
+      "ca": 121,
+      "pa": 126,
+      "team": 268,
+      "position": "AMR"
+    },
+    {
+      "reader": 91172228,
+      "uid": 91172526,
+      "birth": "2000-01-28",
+      "name": "Christian Früchtl",
+      "ca": 119,
+      "pa": 130,
+      "team": 133,
+      "position": "GK"
+    },
+    {
+      "reader": 98028755,
+      "uid": 98029083,
+      "birth": "1994-06-20",
+      "name": "Haris Tabaković",
+      "ca": 121,
+      "pa": 140,
+      "team": 133,
+      "position": "STC"
+    },
+    {
+      "reader": 2000020205,
+      "uid": 2000020220,
+      "birth": "2003-03-23",
+      "name": "Damir Redžić",
+      "ca": 125,
+      "pa": 132,
+      "team": 133,
+      "position": "AMR"
+    },
+    {
+      "reader": 2000062009,
+      "uid": 2000062031,
+      "birth": "2004-08-13",
+      "name": "Sota Kitano",
+      "ca": 118,
+      "pa": 145,
+      "team": 133,
+      "position": "MR"
+    },
+    {
+      "reader": 2000065726,
+      "uid": 2000065727,
+      "birth": "2003-01-14",
+      "name": "Frans Krätzig",
+      "ca": 123,
+      "pa": 140,
+      "team": 133,
+      "position": "DL"
+    },
+    {
+      "reader": 2000100526,
+      "uid": 2000100665,
+      "birth": "2004-09-13",
+      "name": "Leandro Morgalla",
+      "ca": 121,
+      "pa": 137,
+      "team": 133,
+      "position": "DC"
+    },
+    {
+      "reader": 2000130564,
+      "uid": 2000130568,
+      "birth": "2005-06-03",
+      "name": "Javier Boñar",
+      "ca": 119,
+      "pa": 140,
+      "team": 5633,
+      "position": "DR"
+    },
+    {
+      "reader": 2000180847,
+      "uid": 2000180848,
+      "birth": "2005-03-06",
+      "name": "Tim Drexler",
+      "ca": 144,
+      "pa": 145,
+      "team": 133,
+      "position": "DR"
+    },
+    {
+      "reader": 2000199065,
+      "uid": 2000199069,
+      "birth": "2007-05-02",
+      "name": "Christian Zawieschitzky",
+      "ca": 125,
+      "pa": 148,
+      "team": 133,
+      "position": "GK"
+    },
+    {
+      "reader": 2000203085,
+      "uid": 2000203147,
+      "birth": "2007-02-02",
+      "name": "Valentin Zabransky",
+      "ca": 127,
+      "pa": 151,
+      "team": 133,
+      "position": "DC"
+    },
+    {
+      "reader": 2000210763,
+      "uid": 2000210771,
+      "birth": "2005-06-25",
+      "name": "Vladyslav Krapyvtsov",
+      "ca": 148,
+      "pa": 151,
+      "team": 5633,
+      "position": "GK"
+    },
+    {
+      "reader": 2000227433,
+      "uid": 2000227523,
+      "birth": "2004-03-30",
+      "name": "Lass Kourouma",
+      "ca": 123,
+      "pa": 145,
+      "team": 5633,
+      "position": "DM"
+    },
+    {
+      "reader": 2000239293,
+      "uid": 2000239327,
+      "birth": "2004-11-22",
+      "name": "Soumaïla Diabaté",
+      "ca": 148,
+      "pa": 151,
+      "team": 133,
+      "position": "DM"
+    },
+    {
+      "reader": 2000271667,
+      "uid": 2000271703,
+      "birth": "2004-01-15",
+      "name": "Jastin",
+      "ca": 123,
+      "pa": 143,
+      "team": 5633,
+      "position": "AML"
+    },
+    {
+      "reader": 2000278285,
+      "uid": 2000278286,
+      "birth": "2006-12-02",
+      "name": "Joaquín Freitas",
+      "ca": 115,
+      "pa": 145,
+      "team": 268,
+      "position": "STC"
+    },
+    {
+      "reader": 2000314694,
+      "uid": 2000314725,
+      "birth": "2007-01-03",
+      "name": "Bartosz Mazurek",
+      "ca": 129,
+      "pa": 152,
+      "team": 133,
+      "position": "AMC"
+    },
+    {
+      "reader": 2000320995,
+      "uid": 2000320997,
+      "birth": "2008-01-26",
+      "name": "Dani Fernández",
+      "ca": 140,
+      "pa": 148,
+      "team": 5633,
+      "position": "AMC"
+    },
+    {
+      "reader": 2000330022,
+      "uid": 2000330067,
+      "birth": "2005-09-26",
+      "name": "Gaoussou Diakité",
+      "ca": 146,
+      "pa": 146,
+      "team": 133,
+      "position": "STC"
+    },
+    {
+      "reader": 2000349183,
+      "uid": 2000349187,
+      "birth": "2006-01-30",
+      "name": "Edmund Baidoo",
+      "ca": 142,
+      "pa": 150,
+      "team": 133,
+      "position": "AMR"
+    },
+    {
+      "reader": 2000397234,
+      "uid": 2000397242,
+      "birth": "2008-07-30",
+      "name": "Mauro Furtado",
+      "ca": 127,
+      "pa": 150,
+      "team": 5633,
+      "position": "DL"
+    },
+    {
+      "reader": 2000447535,
+      "uid": 2000447536,
+      "birth": "2004-11-05",
+      "name": "Izan González",
+      "ca": 149,
+      "pa": 150,
+      "team": 5633,
+      "position": "DM"
+    },
+    {
+      "reader": 2000490966,
+      "uid": 2000490976,
+      "birth": "2009-06-01",
+      "name": "Holmes Júnior",
+      "ca": 131,
+      "pa": 152,
+      "team": 5633,
+      "position": "DC"
+    }
+  ],
+  "warnings": {
+    "UnknownBuildWarning": 2
+  },
+  "population": 64327
+}

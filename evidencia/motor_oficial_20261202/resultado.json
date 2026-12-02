@@ -1,0 +1,3210 @@
+{
+  "status": "OFFICIAL_MOTOR_REPLAY_ONLY",
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "statistical_candidates": 58,
+  "identity_held": {},
+  "bound_rows": [
+    {
+      "uid": 16254093,
+      "name": "Luka Sučić",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "MC",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 157,
+      "pa": 164,
+      "start_ca": 149,
+      "start_pa": 164,
+      "by_kind": {
+        "league": {
+          "starts": 35,
+          "substitute_appearances": 1,
+          "minutes": 3051,
+          "rated_appearances": 35,
+          "goals": 7,
+          "assists": 10,
+          "rating_tenths": 2430
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 35,
+        "substitute_appearances": 1,
+        "minutes": 3051,
+        "rated_appearances": 35,
+        "goals": 7,
+        "assists": 10,
+        "rating_tenths": 2430
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 27128916,
+      "name": "Abdul Mumin",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DC",
+      "age_start": 29,
+      "age": 30,
+      "season": 2028,
+      "ca": 128,
+      "pa": 150,
+      "start_ca": 128,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 1,
+          "substitute_appearances": 5,
+          "minutes": 100,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 66
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 1,
+        "substitute_appearances": 5,
+        "minutes": 100,
+        "rated_appearances": 1,
+        "goals": 0,
+        "assists": 1,
+        "rating_tenths": 66
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 61093336,
+      "name": "Karamoko Dembélé",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "AMC",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 117,
+      "pa": 140,
+      "start_ca": 118,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 4,
+          "substitute_appearances": 13,
+          "minutes": 515,
+          "rated_appearances": 9,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 605
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 40,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 71
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 4,
+        "substitute_appearances": 15,
+        "minutes": 555,
+        "rated_appearances": 10,
+        "goals": 0,
+        "assists": 3,
+        "rating_tenths": 676
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67232115,
+      "name": "Fran Beltrán",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DM",
+      "age_start": 28,
+      "age": 29,
+      "season": 2028,
+      "ca": 135,
+      "pa": 156,
+      "start_ca": 138,
+      "start_pa": 156,
+      "by_kind": {
+        "league": {
+          "starts": 5,
+          "substitute_appearances": 24,
+          "minutes": 1023,
+          "rated_appearances": 25,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1687
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 255,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 210
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 8,
+        "substitute_appearances": 24,
+        "minutes": 1278,
+        "rated_appearances": 28,
+        "goals": 2,
+        "assists": 2,
+        "rating_tenths": 1897
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67245418,
+      "name": "Abel Ruiz",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "STC",
+      "age_start": 27,
+      "age": 28,
+      "season": 2028,
+      "ca": 136,
+      "pa": 151,
+      "start_ca": 138,
+      "start_pa": 151,
+      "by_kind": {
+        "league": {
+          "starts": 31,
+          "substitute_appearances": 1,
+          "minutes": 2620,
+          "rated_appearances": 32,
+          "goals": 18,
+          "assists": 6,
+          "rating_tenths": 2258
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 31,
+        "substitute_appearances": 1,
+        "minutes": 2620,
+        "rated_appearances": 32,
+        "goals": 18,
+        "assists": 6,
+        "rating_tenths": 2258
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67258408,
+      "name": "Mateu Morey",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DR",
+      "age_start": 27,
+      "age": 28,
+      "season": 2028,
+      "ca": 126,
+      "pa": 140,
+      "start_ca": 126,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 0,
+          "substitute_appearances": 21,
+          "minutes": 80,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 207
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 32,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 0,
+        "substitute_appearances": 23,
+        "minutes": 112,
+        "rated_appearances": 4,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 273
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67260440,
+      "name": "Bryan Gil",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "AML",
+      "age_start": 26,
+      "age": 27,
+      "season": 2028,
+      "ca": 142,
+      "pa": 156,
+      "start_ca": 142,
+      "start_pa": 156,
+      "by_kind": {
+        "league": {
+          "starts": 31,
+          "substitute_appearances": 0,
+          "minutes": 2600,
+          "rated_appearances": 31,
+          "goals": 4,
+          "assists": 6,
+          "rating_tenths": 2101
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 31,
+        "substitute_appearances": 0,
+        "minutes": 2600,
+        "rated_appearances": 31,
+        "goals": 4,
+        "assists": 6,
+        "rating_tenths": 2101
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67278254,
+      "name": "Iker Losada",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "AMC",
+      "age_start": 25,
+      "age": 26,
+      "season": 2028,
+      "ca": 127,
+      "pa": 140,
+      "start_ca": 127,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 0,
+          "substitute_appearances": 25,
+          "minutes": 381,
+          "rated_appearances": 15,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 1025
+        },
+        "cup": {
+          "starts": 1,
+          "substitute_appearances": 2,
+          "minutes": 128,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 201
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 1,
+        "substitute_appearances": 27,
+        "minutes": 509,
+        "rated_appearances": 18,
+        "goals": 2,
+        "assists": 1,
+        "rating_tenths": 1226
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67281886,
+      "name": "Alejandro Francés",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DC",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 134,
+      "pa": 155,
+      "start_ca": 134,
+      "start_pa": 155,
+      "by_kind": {
+        "league": {
+          "starts": 30,
+          "substitute_appearances": 0,
+          "minutes": 2700,
+          "rated_appearances": 30,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2032
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 266,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 208
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 33,
+        "substitute_appearances": 0,
+        "minutes": 2966,
+        "rated_appearances": 33,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 2240
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67295653,
+      "name": "Iván Morante",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DM",
+      "age_start": 26,
+      "age": 27,
+      "season": 2028,
+      "ca": 118,
+      "pa": 145,
+      "start_ca": 119,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 7,
+          "substitute_appearances": 16,
+          "minutes": 783,
+          "rated_appearances": 20,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 1381
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 270,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 206
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 10,
+        "substitute_appearances": 16,
+        "minutes": 1053,
+        "rated_appearances": 23,
+        "goals": 2,
+        "assists": 2,
+        "rating_tenths": 1587
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 83206395,
+      "name": "Francisco Moura",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "WBL",
+      "age_start": 27,
+      "age": 28,
+      "season": 2028,
+      "ca": 128,
+      "pa": 136,
+      "start_ca": 128,
+      "start_pa": 136,
+      "by_kind": {
+        "league": {
+          "starts": 15,
+          "substitute_appearances": 19,
+          "minutes": 1677,
+          "rated_appearances": 33,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 2222
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 1,
+          "minutes": 168,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 198
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 17,
+        "substitute_appearances": 20,
+        "minutes": 1845,
+        "rated_appearances": 36,
+        "goals": 1,
+        "assists": 4,
+        "rating_tenths": 2420
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000130568,
+      "name": "Javier Boñar",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DR",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 119,
+      "pa": 140,
+      "start_ca": 119,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 37,
+          "substitute_appearances": 0,
+          "minutes": 3258,
+          "rated_appearances": 37,
+          "goals": 2,
+          "assists": 4,
+          "rating_tenths": 2604
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 37,
+        "substitute_appearances": 0,
+        "minutes": 3258,
+        "rated_appearances": 37,
+        "goals": 2,
+        "assists": 4,
+        "rating_tenths": 2604
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000210771,
+      "name": "Vladyslav Krapyvtsov",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "GK",
+      "age_start": 21,
+      "age": 22,
+      "season": 2028,
+      "ca": 148,
+      "pa": 151,
+      "start_ca": 142,
+      "start_pa": 151,
+      "by_kind": {
+        "league": {
+          "starts": 29,
+          "substitute_appearances": 0,
+          "minutes": 2610,
+          "rated_appearances": 29,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1982
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 130
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 31,
+        "substitute_appearances": 0,
+        "minutes": 2790,
+        "rated_appearances": 31,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 2112
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000227523,
+      "name": "Lass Kourouma",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DM",
+      "age_start": 23,
+      "age": 24,
+      "season": 2028,
+      "ca": 123,
+      "pa": 145,
+      "start_ca": 123,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 31,
+          "substitute_appearances": 3,
+          "minutes": 2135,
+          "rated_appearances": 33,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 2246
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 144
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 33,
+        "substitute_appearances": 3,
+        "minutes": 2315,
+        "rated_appearances": 35,
+        "goals": 1,
+        "assists": 2,
+        "rating_tenths": 2390
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000271703,
+      "name": "Jastin",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "AML",
+      "age_start": 23,
+      "age": 24,
+      "season": 2028,
+      "ca": 123,
+      "pa": 143,
+      "start_ca": 123,
+      "start_pa": 143,
+      "by_kind": {
+        "league": {
+          "starts": 11,
+          "substitute_appearances": 14,
+          "minutes": 960,
+          "rated_appearances": 19,
+          "goals": 4,
+          "assists": 4,
+          "rating_tenths": 1309
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 1,
+          "minutes": 170,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 215
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 13,
+        "substitute_appearances": 15,
+        "minutes": 1130,
+        "rated_appearances": 22,
+        "goals": 5,
+        "assists": 5,
+        "rating_tenths": 1524
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000320997,
+      "name": "Dani Fernández",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "AMC",
+      "age_start": 19,
+      "age": 20,
+      "season": 2028,
+      "ca": 140,
+      "pa": 148,
+      "start_ca": 133,
+      "start_pa": 148,
+      "by_kind": {
+        "league": {
+          "starts": 28,
+          "substitute_appearances": 0,
+          "minutes": 2257,
+          "rated_appearances": 28,
+          "goals": 5,
+          "assists": 6,
+          "rating_tenths": 1931
+        },
+        "cup": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 86,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 29,
+        "substitute_appearances": 0,
+        "minutes": 2343,
+        "rated_appearances": 29,
+        "goals": 5,
+        "assists": 6,
+        "rating_tenths": 1996
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000397242,
+      "name": "Mauro Furtado",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DL",
+      "age_start": 18,
+      "age": 19,
+      "season": 2028,
+      "ca": 127,
+      "pa": 150,
+      "start_ca": 116,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 32,
+          "substitute_appearances": 2,
+          "minutes": 2600,
+          "rated_appearances": 34,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 2301
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 270,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 209
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 35,
+        "substitute_appearances": 2,
+        "minutes": 2870,
+        "rated_appearances": 37,
+        "goals": 0,
+        "assists": 2,
+        "rating_tenths": 2510
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000447536,
+      "name": "Izan González",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DM",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 149,
+      "pa": 150,
+      "start_ca": 139,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 36,
+          "substitute_appearances": 0,
+          "minutes": 3190,
+          "rated_appearances": 36,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 2440
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 36,
+        "substitute_appearances": 0,
+        "minutes": 3190,
+        "rated_appearances": 36,
+        "goals": 2,
+        "assists": 2,
+        "rating_tenths": 2440
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000490976,
+      "name": "Holmes Júnior",
+      "club_uid": 814087,
+      "competition": 51,
+      "position": "DC",
+      "age_start": 18,
+      "age": 19,
+      "season": 2028,
+      "ca": 131,
+      "pa": 152,
+      "start_ca": 129,
+      "start_pa": 152,
+      "by_kind": {
+        "league": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 2887,
+          "rated_appearances": 35,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 2371
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 270,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 204
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 38,
+        "substitute_appearances": 0,
+        "minutes": 3157,
+        "rated_appearances": 38,
+        "goals": 2,
+        "assists": 1,
+        "rating_tenths": 2575
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 13218304,
+      "name": "Abubakr Barry",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "MC",
+      "age_start": 26,
+      "age": 27,
+      "season": 2028,
+      "ca": 124,
+      "pa": 136,
+      "start_ca": 124,
+      "start_pa": 136,
+      "by_kind": {
+        "league": {
+          "starts": 7,
+          "substitute_appearances": 9,
+          "minutes": 696,
+          "rated_appearances": 8,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 569
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 2,
+          "minutes": 317,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 346
+        },
+        "continental": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 68
+        }
+      },
+      "combined": {
+        "starts": 11,
+        "substitute_appearances": 11,
+        "minutes": 1103,
+        "rated_appearances": 14,
+        "goals": 1,
+        "assists": 3,
+        "rating_tenths": 983
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 16014123,
+      "name": "Stefan Lainer",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DR",
+      "age_start": 34,
+      "age": 35,
+      "season": 2028,
+      "ca": 99,
+      "pa": 137,
+      "start_ca": 108,
+      "start_pa": 137,
+      "by_kind": {
+        "league": {
+          "starts": 0,
+          "substitute_appearances": 10,
+          "minutes": 116,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 262
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 30,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 45,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 64
+        }
+      },
+      "combined": {
+        "starts": 0,
+        "substitute_appearances": 12,
+        "minutes": 191,
+        "rated_appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 391
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 37074626,
+      "name": "Yorbe Vertessen",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "STC",
+      "age_start": 26,
+      "age": 27,
+      "season": 2028,
+      "ca": 123,
+      "pa": 138,
+      "start_ca": 123,
+      "start_pa": 138,
+      "by_kind": {
+        "league": {
+          "starts": 0,
+          "substitute_appearances": 13,
+          "minutes": 200,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 397
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 0,
+        "substitute_appearances": 13,
+        "minutes": 200,
+        "rated_appearances": 6,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 397
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 49061694,
+      "name": "Kévin Boma",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DC",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 124,
+      "pa": 139,
+      "start_ca": 123,
+      "start_pa": 139,
+      "by_kind": {
+        "league": {
+          "starts": 17,
+          "substitute_appearances": 2,
+          "minutes": 1553,
+          "rated_appearances": 18,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1222
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 2,
+          "minutes": 275,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 273
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 300,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 215
+        }
+      },
+      "combined": {
+        "starts": 22,
+        "substitute_appearances": 4,
+        "minutes": 2128,
+        "rated_appearances": 25,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 1710
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 62123746,
+      "name": "Jon Gorenc Stankovič",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DM",
+      "age_start": 31,
+      "age": 32,
+      "season": 2028,
+      "ca": 123,
+      "pa": 134,
+      "start_ca": 123,
+      "start_pa": 134,
+      "by_kind": {
+        "league": {
+          "starts": 29,
+          "substitute_appearances": 0,
+          "minutes": 2385,
+          "rated_appearances": 29,
+          "goals": 1,
+          "assists": 8,
+          "rating_tenths": 2023
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 256,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 206
+        },
+        "continental": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 309,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 262
+        }
+      },
+      "combined": {
+        "starts": 36,
+        "substitute_appearances": 0,
+        "minutes": 2950,
+        "rated_appearances": 36,
+        "goals": 1,
+        "assists": 8,
+        "rating_tenths": 2491
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67038643,
+      "name": "Jonathan dos Santos",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "MC",
+      "age_start": 37,
+      "age": 38,
+      "season": 2028,
+      "ca": 92,
+      "pa": 148,
+      "start_ca": 105,
+      "start_pa": 148,
+      "by_kind": {
+        "league": {
+          "starts": 1,
+          "substitute_appearances": 12,
+          "minutes": 221,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 335
+        },
+        "cup": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 45,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 27,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        }
+      },
+      "combined": {
+        "starts": 2,
+        "substitute_appearances": 13,
+        "minutes": 293,
+        "rated_appearances": 7,
+        "goals": 0,
+        "assists": 1,
+        "rating_tenths": 467
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 80030203,
+      "name": "Andrés Andrade",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DC",
+      "age_start": 28,
+      "age": 29,
+      "season": 2028,
+      "ca": 127,
+      "pa": 139,
+      "start_ca": 126,
+      "start_pa": 139,
+      "by_kind": {
+        "league": {
+          "starts": 28,
+          "substitute_appearances": 1,
+          "minutes": 2369,
+          "rated_appearances": 28,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1894
+        },
+        "cup": {
+          "starts": 5,
+          "substitute_appearances": 0,
+          "minutes": 479,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 340
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 1,
+          "minutes": 304,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 282
+        }
+      },
+      "combined": {
+        "starts": 36,
+        "substitute_appearances": 2,
+        "minutes": 3152,
+        "rated_appearances": 37,
+        "goals": 0,
+        "assists": 2,
+        "rating_tenths": 2516
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 91172526,
+      "name": "Christian Früchtl",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "GK",
+      "age_start": 27,
+      "age": 28,
+      "season": 2028,
+      "ca": 119,
+      "pa": 130,
+      "start_ca": 119,
+      "start_pa": 130,
+      "by_kind": {
+        "league": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 133
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 143
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "combined": {
+        "starts": 4,
+        "substitute_appearances": 0,
+        "minutes": 360,
+        "rated_appearances": 4,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 276
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 98029083,
+      "name": "Haris Tabaković",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "STC",
+      "age_start": 33,
+      "age": 34,
+      "season": 2028,
+      "ca": 121,
+      "pa": 140,
+      "start_ca": 131,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 7,
+          "substitute_appearances": 14,
+          "minutes": 787,
+          "rated_appearances": 17,
+          "goals": 5,
+          "assists": 0,
+          "rating_tenths": 1158
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 87,
+          "rated_appearances": 1,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 79
+        },
+        "continental": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 120,
+          "rated_appearances": 1,
+          "goals": 3,
+          "assists": 0,
+          "rating_tenths": 86
+        }
+      },
+      "combined": {
+        "starts": 8,
+        "substitute_appearances": 15,
+        "minutes": 994,
+        "rated_appearances": 19,
+        "goals": 9,
+        "assists": 0,
+        "rating_tenths": 1323
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000020220,
+      "name": "Damir Redžić",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "AMR",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 125,
+      "pa": 132,
+      "start_ca": 125,
+      "start_pa": 132,
+      "by_kind": {
+        "league": {
+          "starts": 9,
+          "substitute_appearances": 14,
+          "minutes": 977,
+          "rated_appearances": 16,
+          "goals": 7,
+          "assists": 4,
+          "rating_tenths": 1118
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 3,
+          "minutes": 309,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 358
+        },
+        "continental": {
+          "starts": 2,
+          "substitute_appearances": 2,
+          "minutes": 189,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 142
+        }
+      },
+      "combined": {
+        "starts": 13,
+        "substitute_appearances": 19,
+        "minutes": 1475,
+        "rated_appearances": 23,
+        "goals": 9,
+        "assists": 5,
+        "rating_tenths": 1618
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000062031,
+      "name": "Sota Kitano",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "MR",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 118,
+      "pa": 145,
+      "start_ca": 118,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 1,
+          "substitute_appearances": 4,
+          "minutes": 133,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 199
+        },
+        "cup": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 33,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 64
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 33,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        }
+      },
+      "combined": {
+        "starts": 2,
+        "substitute_appearances": 5,
+        "minutes": 199,
+        "rated_appearances": 5,
+        "goals": 0,
+        "assists": 2,
+        "rating_tenths": 328
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000065727,
+      "name": "Frans Krätzig",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DL",
+      "age_start": 24,
+      "age": 25,
+      "season": 2028,
+      "ca": 123,
+      "pa": 140,
+      "start_ca": 123,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 20,
+          "substitute_appearances": 0,
+          "minutes": 1505,
+          "rated_appearances": 20,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1344
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 255,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 218
+        },
+        "continental": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 77,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 71
+        }
+      },
+      "combined": {
+        "starts": 24,
+        "substitute_appearances": 0,
+        "minutes": 1837,
+        "rated_appearances": 24,
+        "goals": 2,
+        "assists": 1,
+        "rating_tenths": 1633
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000100665,
+      "name": "Leandro Morgalla",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DC",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 121,
+      "pa": 137,
+      "start_ca": 114,
+      "start_pa": 137,
+      "by_kind": {
+        "league": {
+          "starts": 6,
+          "substitute_appearances": 20,
+          "minutes": 1110,
+          "rated_appearances": 19,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1257
+        },
+        "cup": {
+          "starts": 1,
+          "substitute_appearances": 3,
+          "minutes": 229,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 290
+        },
+        "continental": {
+          "starts": 1,
+          "substitute_appearances": 1,
+          "minutes": 89,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        }
+      },
+      "combined": {
+        "starts": 8,
+        "substitute_appearances": 24,
+        "minutes": 1428,
+        "rated_appearances": 24,
+        "goals": 0,
+        "assists": 2,
+        "rating_tenths": 1613
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000180848,
+      "name": "Tim Drexler",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DR",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 144,
+      "pa": 145,
+      "start_ca": 130,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 29,
+          "substitute_appearances": 1,
+          "minutes": 2428,
+          "rated_appearances": 29,
+          "goals": 1,
+          "assists": 7,
+          "rating_tenths": 2027
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 298,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 283
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 1,
+          "minutes": 269,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 270
+        }
+      },
+      "combined": {
+        "starts": 36,
+        "substitute_appearances": 2,
+        "minutes": 2995,
+        "rated_appearances": 37,
+        "goals": 1,
+        "assists": 8,
+        "rating_tenths": 2580
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000199069,
+      "name": "Christian Zawieschitzky",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "GK",
+      "age_start": 20,
+      "age": 21,
+      "season": 2028,
+      "ca": 125,
+      "pa": 148,
+      "start_ca": 125,
+      "start_pa": 148,
+      "by_kind": {
+        "league": {
+          "starts": 30,
+          "substitute_appearances": 0,
+          "minutes": 2700,
+          "rated_appearances": 30,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2026
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 330,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 206
+        },
+        "continental": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 390,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 287
+        }
+      },
+      "combined": {
+        "starts": 37,
+        "substitute_appearances": 0,
+        "minutes": 3420,
+        "rated_appearances": 37,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 2519
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000203147,
+      "name": "Valentin Zabransky",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DC",
+      "age_start": 20,
+      "age": 21,
+      "season": 2028,
+      "ca": 127,
+      "pa": 151,
+      "start_ca": 128,
+      "start_pa": 151,
+      "by_kind": {
+        "league": {
+          "starts": 17,
+          "substitute_appearances": 1,
+          "minutes": 1584,
+          "rated_appearances": 18,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1211
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 300,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 229
+        },
+        "continental": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 377,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 269
+        }
+      },
+      "combined": {
+        "starts": 24,
+        "substitute_appearances": 1,
+        "minutes": 2261,
+        "rated_appearances": 25,
+        "goals": 2,
+        "assists": 2,
+        "rating_tenths": 1709
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000239327,
+      "name": "Soumaïla Diabaté",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "DM",
+      "age_start": 22,
+      "age": 23,
+      "season": 2028,
+      "ca": 148,
+      "pa": 151,
+      "start_ca": 135,
+      "start_pa": 151,
+      "by_kind": {
+        "league": {
+          "starts": 27,
+          "substitute_appearances": 2,
+          "minutes": 2388,
+          "rated_appearances": 27,
+          "goals": 1,
+          "assists": 7,
+          "rating_tenths": 1872
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 1,
+          "minutes": 337,
+          "rated_appearances": 4,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 284
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 300,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 223
+        }
+      },
+      "combined": {
+        "starts": 33,
+        "substitute_appearances": 3,
+        "minutes": 3025,
+        "rated_appearances": 34,
+        "goals": 2,
+        "assists": 9,
+        "rating_tenths": 2379
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000314725,
+      "name": "Bartosz Mazurek",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "AMC",
+      "age_start": 20,
+      "age": 21,
+      "season": 2028,
+      "ca": 129,
+      "pa": 152,
+      "start_ca": 129,
+      "start_pa": 152,
+      "by_kind": {
+        "league": {
+          "starts": 28,
+          "substitute_appearances": 2,
+          "minutes": 1902,
+          "rated_appearances": 29,
+          "goals": 5,
+          "assists": 3,
+          "rating_tenths": 1950
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 1,
+          "minutes": 357,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 348
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 192,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 199
+        }
+      },
+      "combined": {
+        "starts": 35,
+        "substitute_appearances": 3,
+        "minutes": 2451,
+        "rated_appearances": 37,
+        "goals": 8,
+        "assists": 4,
+        "rating_tenths": 2497
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000330067,
+      "name": "Gaoussou Diakité",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "STC",
+      "age_start": 21,
+      "age": 22,
+      "season": 2028,
+      "ca": 146,
+      "pa": 146,
+      "start_ca": 132,
+      "start_pa": 146,
+      "by_kind": {
+        "league": {
+          "starts": 26,
+          "substitute_appearances": 1,
+          "minutes": 2249,
+          "rated_appearances": 27,
+          "goals": 13,
+          "assists": 2,
+          "rating_tenths": 1872
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 1,
+          "minutes": 451,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 354
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 1,
+          "minutes": 345,
+          "rated_appearances": 4,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 277
+        }
+      },
+      "combined": {
+        "starts": 33,
+        "substitute_appearances": 3,
+        "minutes": 3045,
+        "rated_appearances": 36,
+        "goals": 16,
+        "assists": 3,
+        "rating_tenths": 2503
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000349187,
+      "name": "Edmund Baidoo",
+      "club_uid": 158,
+      "competition": 293,
+      "position": "AMR",
+      "age_start": 21,
+      "age": 22,
+      "season": 2028,
+      "ca": 142,
+      "pa": 150,
+      "start_ca": 139,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 19,
+          "substitute_appearances": 1,
+          "minutes": 1505,
+          "rated_appearances": 19,
+          "goals": 6,
+          "assists": 6,
+          "rating_tenths": 1340
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 222,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 222
+        },
+        "continental": {
+          "starts": 2,
+          "substitute_appearances": 2,
+          "minutes": 226,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 275
+        }
+      },
+      "combined": {
+        "starts": 24,
+        "substitute_appearances": 3,
+        "minutes": 1953,
+        "rated_appearances": 26,
+        "goals": 7,
+        "assists": 8,
+        "rating_tenths": 1837
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19219840,
+      "name": "Léo Pereira",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DC",
+      "age_start": 31,
+      "age": 32,
+      "season": 2028,
+      "ca": 128,
+      "pa": 140,
+      "start_ca": 135,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 3121,
+          "rated_appearances": 35,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 2470
+        },
+        "cup": {
+          "starts": 6,
+          "substitute_appearances": 0,
+          "minutes": 540,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 415
+        },
+        "continental": {
+          "starts": 11,
+          "substitute_appearances": 1,
+          "minutes": 1002,
+          "rated_appearances": 11,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 768
+        }
+      },
+      "combined": {
+        "starts": 52,
+        "substitute_appearances": 1,
+        "minutes": 4663,
+        "rated_appearances": 52,
+        "goals": 3,
+        "assists": 2,
+        "rating_tenths": 3653
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19226741,
+      "name": "Lucas Paquetá",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "MC",
+      "age_start": 29,
+      "age": 30,
+      "season": 2028,
+      "ca": 145,
+      "pa": 161,
+      "start_ca": 140,
+      "start_pa": 161,
+      "by_kind": {
+        "league": {
+          "starts": 28,
+          "substitute_appearances": 5,
+          "minutes": 2516,
+          "rated_appearances": 32,
+          "goals": 13,
+          "assists": 3,
+          "rating_tenths": 2260
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 2,
+          "minutes": 390,
+          "rated_appearances": 5,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 358
+        },
+        "continental": {
+          "starts": 12,
+          "substitute_appearances": 1,
+          "minutes": 958,
+          "rated_appearances": 13,
+          "goals": 5,
+          "assists": 4,
+          "rating_tenths": 946
+        }
+      },
+      "combined": {
+        "starts": 44,
+        "substitute_appearances": 8,
+        "minutes": 3864,
+        "rated_appearances": 50,
+        "goals": 19,
+        "assists": 9,
+        "rating_tenths": 3564
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19258642,
+      "name": "Bruno Henrique",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AML",
+      "age_start": 36,
+      "age": 37,
+      "season": 2028,
+      "ca": 112,
+      "pa": 152,
+      "start_ca": 122,
+      "start_pa": 152,
+      "by_kind": {
+        "league": {
+          "starts": 20,
+          "substitute_appearances": 12,
+          "minutes": 1788,
+          "rated_appearances": 25,
+          "goals": 10,
+          "assists": 2,
+          "rating_tenths": 1734
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 3,
+          "minutes": 201,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 267
+        },
+        "continental": {
+          "starts": 4,
+          "substitute_appearances": 5,
+          "minutes": 384,
+          "rated_appearances": 6,
+          "goals": 4,
+          "assists": 0,
+          "rating_tenths": 424
+        }
+      },
+      "combined": {
+        "starts": 26,
+        "substitute_appearances": 20,
+        "minutes": 2373,
+        "rated_appearances": 35,
+        "goals": 14,
+        "assists": 2,
+        "rating_tenths": 2425
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19259566,
+      "name": "Pedro",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "STC",
+      "age_start": 30,
+      "age": 31,
+      "season": 2028,
+      "ca": 144,
+      "pa": 152,
+      "start_ca": 142,
+      "start_pa": 152,
+      "by_kind": {
+        "league": {
+          "starts": 28,
+          "substitute_appearances": 3,
+          "minutes": 2302,
+          "rated_appearances": 28,
+          "goals": 13,
+          "assists": 3,
+          "rating_tenths": 1985
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 1,
+          "minutes": 358,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 354
+        },
+        "continental": {
+          "starts": 12,
+          "substitute_appearances": 1,
+          "minutes": 999,
+          "rated_appearances": 12,
+          "goals": 9,
+          "assists": 1,
+          "rating_tenths": 875
+        }
+      },
+      "combined": {
+        "starts": 44,
+        "substitute_appearances": 5,
+        "minutes": 3659,
+        "rated_appearances": 45,
+        "goals": 24,
+        "assists": 6,
+        "rating_tenths": 3214
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19260885,
+      "name": "Léo Ortiz",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DC",
+      "age_start": 31,
+      "age": 32,
+      "season": 2028,
+      "ca": 135,
+      "pa": 141,
+      "start_ca": 137,
+      "start_pa": 141,
+      "by_kind": {
+        "league": {
+          "starts": 36,
+          "substitute_appearances": 3,
+          "minutes": 3199,
+          "rated_appearances": 38,
+          "goals": 0,
+          "assists": 6,
+          "rating_tenths": 2646
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 2,
+          "minutes": 381,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 343
+        },
+        "continental": {
+          "starts": 10,
+          "substitute_appearances": 1,
+          "minutes": 918,
+          "rated_appearances": 11,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 771
+        }
+      },
+      "combined": {
+        "starts": 50,
+        "substitute_appearances": 6,
+        "minutes": 4498,
+        "rated_appearances": 54,
+        "goals": 1,
+        "assists": 6,
+        "rating_tenths": 3760
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19270232,
+      "name": "Hugo Souza",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "GK",
+      "age_start": 28,
+      "age": 29,
+      "season": 2028,
+      "ca": 135,
+      "pa": 140,
+      "start_ca": 135,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 46,
+          "substitute_appearances": 0,
+          "minutes": 4140,
+          "rated_appearances": 46,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 3205
+        },
+        "cup": {
+          "starts": 6,
+          "substitute_appearances": 0,
+          "minutes": 540,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 430
+        },
+        "continental": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1560,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1187
+        }
+      },
+      "combined": {
+        "starts": 69,
+        "substitute_appearances": 0,
+        "minutes": 6240,
+        "rated_appearances": 69,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 4822
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19284037,
+      "name": "Ayrton Lucas",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DL",
+      "age_start": 30,
+      "age": 31,
+      "season": 2028,
+      "ca": 126,
+      "pa": 140,
+      "start_ca": 126,
+      "start_pa": 140,
+      "by_kind": {
+        "league": {
+          "starts": 39,
+          "substitute_appearances": 1,
+          "minutes": 3507,
+          "rated_appearances": 40,
+          "goals": 1,
+          "assists": 3,
+          "rating_tenths": 2744
+        },
+        "cup": {
+          "starts": 6,
+          "substitute_appearances": 0,
+          "minutes": 536,
+          "rated_appearances": 6,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 408
+        },
+        "continental": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1499,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1142
+        }
+      },
+      "combined": {
+        "starts": 62,
+        "substitute_appearances": 1,
+        "minutes": 5542,
+        "rated_appearances": 63,
+        "goals": 2,
+        "assists": 4,
+        "rating_tenths": 4294
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19320258,
+      "name": "Samuel Lino",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AML",
+      "age_start": 27,
+      "age": 28,
+      "season": 2028,
+      "ca": 144,
+      "pa": 150,
+      "start_ca": 144,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 31,
+          "substitute_appearances": 6,
+          "minutes": 2706,
+          "rated_appearances": 32,
+          "goals": 10,
+          "assists": 5,
+          "rating_tenths": 2305
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 1,
+          "minutes": 331,
+          "rated_appearances": 5,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 358
+        },
+        "continental": {
+          "starts": 12,
+          "substitute_appearances": 1,
+          "minutes": 1063,
+          "rated_appearances": 12,
+          "goals": 3,
+          "assists": 7,
+          "rating_tenths": 884
+        }
+      },
+      "combined": {
+        "starts": 47,
+        "substitute_appearances": 8,
+        "minutes": 4100,
+        "rated_appearances": 49,
+        "goals": 14,
+        "assists": 13,
+        "rating_tenths": 3547
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 19325045,
+      "name": "Emerson Royal",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DR",
+      "age_start": 28,
+      "age": 29,
+      "season": 2028,
+      "ca": 137,
+      "pa": 146,
+      "start_ca": 135,
+      "start_pa": 146,
+      "by_kind": {
+        "league": {
+          "starts": 29,
+          "substitute_appearances": 5,
+          "minutes": 2596,
+          "rated_appearances": 31,
+          "goals": 2,
+          "assists": 4,
+          "rating_tenths": 2108
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 259,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 211
+        },
+        "continental": {
+          "starts": 13,
+          "substitute_appearances": 1,
+          "minutes": 1197,
+          "rated_appearances": 14,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 953
+        }
+      },
+      "combined": {
+        "starts": 45,
+        "substitute_appearances": 6,
+        "minutes": 4052,
+        "rated_appearances": 48,
+        "goals": 2,
+        "assists": 7,
+        "rating_tenths": 3272
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 43036641,
+      "name": "Jorginho",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DM",
+      "age_start": 35,
+      "age": 36,
+      "season": 2028,
+      "ca": 132,
+      "pa": 165,
+      "start_ca": 137,
+      "start_pa": 165,
+      "by_kind": {
+        "league": {
+          "starts": 31,
+          "substitute_appearances": 8,
+          "minutes": 2549,
+          "rated_appearances": 37,
+          "goals": 0,
+          "assists": 15,
+          "rating_tenths": 2592
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 291,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 264
+        },
+        "continental": {
+          "starts": 8,
+          "substitute_appearances": 6,
+          "minutes": 717,
+          "rated_appearances": 12,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 811
+        }
+      },
+      "combined": {
+        "starts": 43,
+        "substitute_appearances": 14,
+        "minutes": 3557,
+        "rated_appearances": 53,
+        "goals": 1,
+        "assists": 17,
+        "rating_tenths": 3667
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 67103336,
+      "name": "Saúl",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "MC",
+      "age_start": 32,
+      "age": 33,
+      "season": 2028,
+      "ca": 120,
+      "pa": 160,
+      "start_ca": 127,
+      "start_pa": 160,
+      "by_kind": {
+        "league": {
+          "starts": 30,
+          "substitute_appearances": 11,
+          "minutes": 2409,
+          "rated_appearances": 37,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 2543
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 2,
+          "minutes": 292,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 331
+        },
+        "continental": {
+          "starts": 7,
+          "substitute_appearances": 8,
+          "minutes": 733,
+          "rated_appearances": 13,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 884
+        }
+      },
+      "combined": {
+        "starts": 40,
+        "substitute_appearances": 21,
+        "minutes": 3434,
+        "rated_appearances": 55,
+        "goals": 1,
+        "assists": 5,
+        "rating_tenths": 3758
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 75030706,
+      "name": "Erick Pulgar",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DM",
+      "age_start": 33,
+      "age": 34,
+      "season": 2028,
+      "ca": 122,
+      "pa": 142,
+      "start_ca": 130,
+      "start_pa": 142,
+      "by_kind": {
+        "league": {
+          "starts": 20,
+          "substitute_appearances": 10,
+          "minutes": 1736,
+          "rated_appearances": 28,
+          "goals": 3,
+          "assists": 1,
+          "rating_tenths": 1911
+        },
+        "cup": {
+          "starts": 3,
+          "substitute_appearances": 1,
+          "minutes": 239,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 272
+        },
+        "continental": {
+          "starts": 14,
+          "substitute_appearances": 1,
+          "minutes": 1014,
+          "rated_appearances": 15,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 1028
+        }
+      },
+      "combined": {
+        "starts": 37,
+        "substitute_appearances": 12,
+        "minutes": 2989,
+        "rated_appearances": 47,
+        "goals": 4,
+        "assists": 5,
+        "rating_tenths": 3211
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 76040911,
+      "name": "Jorge Carrascal",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AMC",
+      "age_start": 29,
+      "age": 30,
+      "season": 2028,
+      "ca": 131,
+      "pa": 136,
+      "start_ca": 131,
+      "start_pa": 136,
+      "by_kind": {
+        "league": {
+          "starts": 13,
+          "substitute_appearances": 24,
+          "minutes": 1469,
+          "rated_appearances": 26,
+          "goals": 8,
+          "assists": 5,
+          "rating_tenths": 1797
+        },
+        "cup": {
+          "starts": 5,
+          "substitute_appearances": 2,
+          "minutes": 405,
+          "rated_appearances": 6,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 405
+        },
+        "continental": {
+          "starts": 7,
+          "substitute_appearances": 8,
+          "minutes": 614,
+          "rated_appearances": 11,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 736
+        }
+      },
+      "combined": {
+        "starts": 25,
+        "substitute_appearances": 34,
+        "minutes": 2488,
+        "rated_appearances": 43,
+        "goals": 10,
+        "assists": 6,
+        "rating_tenths": 2938
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 78059800,
+      "name": "Giorgian De Arrascaeta",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AMC",
+      "age_start": 33,
+      "age": 34,
+      "season": 2028,
+      "ca": 122,
+      "pa": 150,
+      "start_ca": 132,
+      "start_pa": 150,
+      "by_kind": {
+        "league": {
+          "starts": 30,
+          "substitute_appearances": 6,
+          "minutes": 2162,
+          "rated_appearances": 31,
+          "goals": 8,
+          "assists": 12,
+          "rating_tenths": 2160
+        },
+        "cup": {
+          "starts": 4,
+          "substitute_appearances": 1,
+          "minutes": 283,
+          "rated_appearances": 5,
+          "goals": 3,
+          "assists": 0,
+          "rating_tenths": 334
+        },
+        "continental": {
+          "starts": 8,
+          "substitute_appearances": 6,
+          "minutes": 778,
+          "rated_appearances": 14,
+          "goals": 1,
+          "assists": 5,
+          "rating_tenths": 958
+        }
+      },
+      "combined": {
+        "starts": 42,
+        "substitute_appearances": 13,
+        "minutes": 3223,
+        "rated_appearances": 50,
+        "goals": 12,
+        "assists": 17,
+        "rating_tenths": 3452
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 78079444,
+      "name": "Nicolás de la Cruz",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "MC",
+      "age_start": 30,
+      "age": 31,
+      "season": 2028,
+      "ca": 129,
+      "pa": 145,
+      "start_ca": 131,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 1,
+          "substitute_appearances": 6,
+          "minutes": 214,
+          "rated_appearances": 6,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 397
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 51,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 132
+        },
+        "continental": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 100,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 138
+        }
+      },
+      "combined": {
+        "starts": 1,
+        "substitute_appearances": 12,
+        "minutes": 365,
+        "rated_appearances": 10,
+        "goals": 2,
+        "assists": 0,
+        "rating_tenths": 667
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 78081848,
+      "name": "Matías Viña",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "DL",
+      "age_start": 29,
+      "age": 30,
+      "season": 2028,
+      "ca": 123,
+      "pa": 135,
+      "start_ca": 125,
+      "start_pa": 135,
+      "by_kind": {
+        "league": {
+          "starts": 10,
+          "substitute_appearances": 5,
+          "minutes": 903,
+          "rated_appearances": 11,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 745
+        },
+        "cup": {
+          "starts": 2,
+          "substitute_appearances": 1,
+          "minutes": 184,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 138
+        },
+        "continental": {
+          "starts": 4,
+          "substitute_appearances": 3,
+          "minutes": 451,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 399
+        }
+      },
+      "combined": {
+        "starts": 16,
+        "substitute_appearances": 9,
+        "minutes": 1538,
+        "rated_appearances": 19,
+        "goals": 0,
+        "assists": 0,
+        "rating_tenths": 1282
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 86066846,
+      "name": "Gonzalo Plata",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AMR",
+      "age_start": 26,
+      "age": 27,
+      "season": 2028,
+      "ca": 132,
+      "pa": 145,
+      "start_ca": 132,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 24,
+          "substitute_appearances": 5,
+          "minutes": 2048,
+          "rated_appearances": 26,
+          "goals": 8,
+          "assists": 5,
+          "rating_tenths": 1810
+        },
+        "cup": {
+          "starts": 5,
+          "substitute_appearances": 2,
+          "minutes": 458,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 365
+        },
+        "continental": {
+          "starts": 9,
+          "substitute_appearances": 2,
+          "minutes": 744,
+          "rated_appearances": 9,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 663
+        }
+      },
+      "combined": {
+        "starts": 38,
+        "substitute_appearances": 9,
+        "minutes": 3250,
+        "rated_appearances": 40,
+        "goals": 11,
+        "assists": 9,
+        "rating_tenths": 2838
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 86066857,
+      "name": "Anthony Valencia",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "AMR",
+      "age_start": 23,
+      "age": 24,
+      "season": 2028,
+      "ca": 121,
+      "pa": 126,
+      "start_ca": 120,
+      "start_pa": 126,
+      "by_kind": {
+        "league": {
+          "starts": 6,
+          "substitute_appearances": 14,
+          "minutes": 728,
+          "rated_appearances": 12,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 843
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 19,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "continental": {
+          "starts": 3,
+          "substitute_appearances": 7,
+          "minutes": 363,
+          "rated_appearances": 5,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 342
+        }
+      },
+      "combined": {
+        "starts": 9,
+        "substitute_appearances": 23,
+        "minutes": 1110,
+        "rated_appearances": 17,
+        "goals": 3,
+        "assists": 2,
+        "rating_tenths": 1185
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    },
+    {
+      "uid": 2000278286,
+      "name": "Joaquín Freitas",
+      "club_uid": 322,
+      "competition": 124,
+      "position": "STC",
+      "age_start": 20,
+      "age": 21,
+      "season": 2028,
+      "ca": 115,
+      "pa": 145,
+      "start_ca": 115,
+      "start_pa": 145,
+      "by_kind": {
+        "league": {
+          "starts": 3,
+          "substitute_appearances": 16,
+          "minutes": 460,
+          "rated_appearances": 7,
+          "goals": 3,
+          "assists": 0,
+          "rating_tenths": 478
+        },
+        "cup": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 31,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        },
+        "continental": {
+          "starts": 1,
+          "substitute_appearances": 7,
+          "minutes": 237,
+          "rated_appearances": 4,
+          "goals": 3,
+          "assists": 0,
+          "rating_tenths": 282
+        }
+      },
+      "combined": {
+        "starts": 4,
+        "substitute_appearances": 25,
+        "minutes": 728,
+        "rated_appearances": 12,
+        "goals": 6,
+        "assists": 0,
+        "rating_tenths": 825
+      },
+      "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+      "write_authorized": false
+    }
+  ],
+  "preview": {
+    "status": "OFFICIAL_MOTOR_DIAGNOSTIC_ONLY",
+    "statistics_mode": "OFFICIAL_CLUB_CANDIDATE_V1",
+    "examined": 58,
+    "eligible": 46,
+    "evaluated": 0,
+    "held": {
+      "INSUFFICIENT_OFFICIAL_SAMPLE": 12,
+      "INSUFFICIENT_DIVISION_PEERS": 46
+    },
+    "summary": {
+      "evaluated": 0,
+      "delta_pa": {
+        "distribution": {
+          "up": 0,
+          "same": 0,
+          "down": 0
+        },
+        "net": 0,
+        "mean": null
+      },
+      "bands": {
+        "150": {
+          "before": 0,
+          "after": 0,
+          "change": 0,
+          "share_change_pp": null
+        },
+        "160": {
+          "before": 0,
+          "after": 0,
+          "change": 0,
+          "share_change_pp": null
+        },
+        "170": {
+          "before": 0,
+          "after": 0,
+          "change": 0,
+          "share_change_pp": null
+        },
+        "180": {
+          "before": 0,
+          "after": 0,
+          "change": 0,
+          "share_change_pp": null
+        },
+        "190": {
+          "before": 0,
+          "after": 0,
+          "change": 0,
+          "share_change_pp": null
+        }
+      },
+      "alerts": []
+    },
+    "rows": [],
+    "write_authorized": false,
+    "game_writes": 0,
+    "period_verified": false,
+    "division_verified": false,
+    "native_save_identity_verified": false,
+    "season_closure_verified": false
+  },
+  "write_authorized": false,
+  "game_writes": 0
+}
