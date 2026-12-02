@@ -150,3 +150,5 @@ Base afd5fd3. 20 nuevas pruebas, 833 Python superadas con shim de importación t
 Registro observado persistente y perfil contextual: 964 pruebas Python superadas; 13 guardados comparados. No instalación ni escritura. Ver PERFIL_Y_REGISTRO_OBSERVADO_1_0.md.
 
 - Alcance/ventana anual: ver `ALCANCE_VENTANA_ANUAL_1_0.md`; 998 pruebas Python, muestra de tres clubes extraída en solo lectura, alcance por profundidad candidato y acumulados sin permiso de escritura. Sin nueva intervención manual. Identidad final pospuesta.
+
+2026-12-02 — Rendimiento oficial global: criterio del usuario incorporado al diagnóstico, dos guardados reales releídos, 58/97 acumulados candidatos; total de club contrastado y no duplicado. 1025 pruebas Python. Ver RENDIMIENTO_OFICIAL_1_0.md. Sin escritura, sin integración PA y sin instalación; identidad pospuesta.

@@ -18,3 +18,6 @@ Desde `codigo/menu_0982`, con fmsave 0.14.10 instalado, ejecutar `python -B alca
 ## Siguiente trabajo
 
 Usar las configuraciones masculinas y la evidencia ya disponible para confirmar la correspondencia con divisiones y temporadas (no la modalidad). Mantener selección manual existente como alternativa segura mientras no exista correspondencia inequívoca. Usar fecha anual común del 20 de junio por defecto; adaptar los períodos de evidencia deportiva, incluyendo calendarios de año natural. Reutilizar control anual y escritor; conservar las pruebas previas. No introducir escrituras automáticas hasta tener identidad, alcance, fecha anual, historial, PA-only y validación de seguridad. No simular temporadas nuevas para repetir ensayos.
+
+## Aclaración posterior del usuario: rendimiento oficial global
+La división seleccionada determina la elegibilidad. Para el rendimiento cuentan todas las competiciones oficiales de clubes (liga, copas y continental), no solo esa división. Campeonatos estatales oficiales pueden contar como rendimiento sin convertirse en divisiones de elegibilidad adicionales. Excluir no competitivos y no duplicar totales. Ver `RENDIMIENTO_OFICIAL_1_0.md`. El motor histórico todavía no implementa este criterio.

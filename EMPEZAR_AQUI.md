@@ -138,3 +138,6 @@ Leer `documentacion/FILTRO_NOMBRE_RUTA_1_0.md` y `documentacion/HOJA_RUTA_1_0.md
 
 ### Última continuación vigente: alcance y ventana anual
 Usar HEAD y leer `documentacion/ALCANCE_VENTANA_ANUAL_1_0.md`. 998 pruebas Python; corregida cobertura mínima por niveles candidatos y diagnóstico de tres rutas estadísticas con guardados reales. Posponer bloque 14/15/18 hasta casi el final; avanzar 16/17 y luego 19/20. Mantener escrituras bloqueadas y agrupar pruebas Windows; no instalar este árbol.
+
+### Última continuación vigente: rendimiento oficial global
+Usar HEAD, `documentacion/RENDIMIENTO_OFICIAL_1_0.md` y hoja de ruta. 1025 pruebas Python. Las divisiones seleccionan población; evaluar todas las competiciones oficiales de clubes, excluyendo amistosos y duplicidades. No aplicar el límite de jornadas de liga al rendimiento global. Siguiente: adaptar contrato de entrada del motor, cobertura y ventana anual; mantener escritura bloqueada e identidad definitiva pospuesta. No instalar este árbol ni repetir pruebas manuales aisladas.

@@ -1,0 +1,3106 @@
+{
+  "status": "OFFICIAL_CLUB_WINDOW_CANDIDATES_ONLY",
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "included": [
+    "league",
+    "cup",
+    "continental"
+  ],
+  "excluded": [
+    "non_competitive",
+    "international",
+    "calendar_year_overall",
+    "calendar_year_international"
+  ],
+  "overall_use": "crosscheck_only",
+  "clubs": [
+    {
+      "club_uid": 814087,
+      "plan": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "examined": 36,
+      "candidate_count": 19,
+      "held": {
+        "MISSING_ACTIVE_CHECKPOINT": 17
+      },
+      "rows": [
+        {
+          "player_uid": 16254092,
+          "player_name": "Luka Sučić",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 35,
+              "substitute_appearances": 1,
+              "minutes": 3051,
+              "rated_appearances": 35,
+              "goals": 7,
+              "assists": 10,
+              "rating_tenths": 2430
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 35,
+            "substitute_appearances": 1,
+            "minutes": 3051,
+            "rated_appearances": 35,
+            "goals": 7,
+            "assists": 10,
+            "rating_tenths": 2430
+          },
+          "appearances": 36,
+          "average_rating": 6.942857142857143,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 27128912,
+          "player_name": "Abdul Mumin",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 1,
+              "substitute_appearances": 5,
+              "minutes": 100,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 66
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 1,
+            "substitute_appearances": 5,
+            "minutes": 100,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 66
+          },
+          "appearances": 6,
+          "average_rating": 6.6,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 61093169,
+          "player_name": "Karamoko Dembélé",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 4,
+              "substitute_appearances": 13,
+              "minutes": 515,
+              "rated_appearances": 9,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 605
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 2,
+              "minutes": 40,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 71
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 4,
+            "substitute_appearances": 15,
+            "minutes": 555,
+            "rated_appearances": 10,
+            "goals": 0,
+            "assists": 3,
+            "rating_tenths": 676
+          },
+          "appearances": 19,
+          "average_rating": 6.76,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67232110,
+          "player_name": "Fran Beltrán",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 5,
+              "substitute_appearances": 24,
+              "minutes": 1023,
+              "rated_appearances": 25,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 1687
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 255,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 210
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 8,
+            "substitute_appearances": 24,
+            "minutes": 1278,
+            "rated_appearances": 28,
+            "goals": 2,
+            "assists": 2,
+            "rating_tenths": 1897
+          },
+          "appearances": 32,
+          "average_rating": 6.775,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67245416,
+          "player_name": "Abel Ruiz",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 31,
+              "substitute_appearances": 1,
+              "minutes": 2620,
+              "rated_appearances": 32,
+              "goals": 18,
+              "assists": 6,
+              "rating_tenths": 2258
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 31,
+            "substitute_appearances": 1,
+            "minutes": 2620,
+            "rated_appearances": 32,
+            "goals": 18,
+            "assists": 6,
+            "rating_tenths": 2258
+          },
+          "appearances": 32,
+          "average_rating": 7.05625,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67258407,
+          "player_name": "Mateu Morey",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 0,
+              "substitute_appearances": 21,
+              "minutes": 80,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 207
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 2,
+              "minutes": 32,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 66
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 0,
+            "substitute_appearances": 23,
+            "minutes": 112,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 273
+          },
+          "appearances": 23,
+          "average_rating": 6.825,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67260439,
+          "player_name": "Bryan Gil",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 31,
+              "substitute_appearances": 0,
+              "minutes": 2600,
+              "rated_appearances": 31,
+              "goals": 4,
+              "assists": 6,
+              "rating_tenths": 2101
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 31,
+            "substitute_appearances": 0,
+            "minutes": 2600,
+            "rated_appearances": 31,
+            "goals": 4,
+            "assists": 6,
+            "rating_tenths": 2101
+          },
+          "appearances": 31,
+          "average_rating": 6.77741935483871,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67278253,
+          "player_name": "Iker Losada",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 0,
+              "substitute_appearances": 25,
+              "minutes": 381,
+              "rated_appearances": 15,
+              "goals": 2,
+              "assists": 1,
+              "rating_tenths": 1025
+            },
+            "cup": {
+              "starts": 1,
+              "substitute_appearances": 2,
+              "minutes": 128,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 201
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 1,
+            "substitute_appearances": 27,
+            "minutes": 509,
+            "rated_appearances": 18,
+            "goals": 2,
+            "assists": 1,
+            "rating_tenths": 1226
+          },
+          "appearances": 28,
+          "average_rating": 6.811111111111111,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67281885,
+          "player_name": "Alejandro Francés",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 30,
+              "substitute_appearances": 0,
+              "minutes": 2700,
+              "rated_appearances": 30,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 2032
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 266,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 208
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 33,
+            "substitute_appearances": 0,
+            "minutes": 2966,
+            "rated_appearances": 33,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 2240
+          },
+          "appearances": 33,
+          "average_rating": 6.787878787878788,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67295652,
+          "player_name": "Iván Morante",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 7,
+              "substitute_appearances": 16,
+              "minutes": 783,
+              "rated_appearances": 20,
+              "goals": 2,
+              "assists": 2,
+              "rating_tenths": 1381
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 270,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 206
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 10,
+            "substitute_appearances": 16,
+            "minutes": 1053,
+            "rated_appearances": 23,
+            "goals": 2,
+            "assists": 2,
+            "rating_tenths": 1587
+          },
+          "appearances": 26,
+          "average_rating": 6.9,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 83206392,
+          "player_name": "Francisco Moura",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 15,
+              "substitute_appearances": 19,
+              "minutes": 1677,
+              "rated_appearances": 33,
+              "goals": 1,
+              "assists": 4,
+              "rating_tenths": 2222
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 1,
+              "minutes": 168,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 198
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 17,
+            "substitute_appearances": 20,
+            "minutes": 1845,
+            "rated_appearances": 36,
+            "goals": 1,
+            "assists": 4,
+            "rating_tenths": 2420
+          },
+          "appearances": 37,
+          "average_rating": 6.722222222222222,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000130564,
+          "player_name": "Javier Boñar",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 37,
+              "substitute_appearances": 0,
+              "minutes": 3258,
+              "rated_appearances": 37,
+              "goals": 2,
+              "assists": 4,
+              "rating_tenths": 2604
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 37,
+            "substitute_appearances": 0,
+            "minutes": 3258,
+            "rated_appearances": 37,
+            "goals": 2,
+            "assists": 4,
+            "rating_tenths": 2604
+          },
+          "appearances": 37,
+          "average_rating": 7.037837837837838,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000210763,
+          "player_name": "Vladyslav Krapyvtsov",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 29,
+              "substitute_appearances": 0,
+              "minutes": 2610,
+              "rated_appearances": 29,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 1982
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 0,
+              "minutes": 180,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 130
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 31,
+            "substitute_appearances": 0,
+            "minutes": 2790,
+            "rated_appearances": 31,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 2112
+          },
+          "appearances": 31,
+          "average_rating": 6.812903225806451,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000227433,
+          "player_name": "Lass Kourouma",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 31,
+              "substitute_appearances": 3,
+              "minutes": 2135,
+              "rated_appearances": 33,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 2246
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 0,
+              "minutes": 180,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 144
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 33,
+            "substitute_appearances": 3,
+            "minutes": 2315,
+            "rated_appearances": 35,
+            "goals": 1,
+            "assists": 2,
+            "rating_tenths": 2390
+          },
+          "appearances": 36,
+          "average_rating": 6.828571428571428,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000271667,
+          "player_name": "Jastin",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 11,
+              "substitute_appearances": 14,
+              "minutes": 960,
+              "rated_appearances": 19,
+              "goals": 4,
+              "assists": 4,
+              "rating_tenths": 1309
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 1,
+              "minutes": 170,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 215
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 13,
+            "substitute_appearances": 15,
+            "minutes": 1130,
+            "rated_appearances": 22,
+            "goals": 5,
+            "assists": 5,
+            "rating_tenths": 1524
+          },
+          "appearances": 28,
+          "average_rating": 6.927272727272728,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000320995,
+          "player_name": "Dani Fernández",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 28,
+              "substitute_appearances": 0,
+              "minutes": 2257,
+              "rated_appearances": 28,
+              "goals": 5,
+              "assists": 6,
+              "rating_tenths": 1931
+            },
+            "cup": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 86,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 65
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 29,
+            "substitute_appearances": 0,
+            "minutes": 2343,
+            "rated_appearances": 29,
+            "goals": 5,
+            "assists": 6,
+            "rating_tenths": 1996
+          },
+          "appearances": 29,
+          "average_rating": 6.882758620689655,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000397234,
+          "player_name": "Mauro Furtado",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 32,
+              "substitute_appearances": 2,
+              "minutes": 2600,
+              "rated_appearances": 34,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 2301
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 270,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 209
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 35,
+            "substitute_appearances": 2,
+            "minutes": 2870,
+            "rated_appearances": 37,
+            "goals": 0,
+            "assists": 2,
+            "rating_tenths": 2510
+          },
+          "appearances": 37,
+          "average_rating": 6.783783783783784,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000447535,
+          "player_name": "Izan González",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 36,
+              "substitute_appearances": 0,
+              "minutes": 3190,
+              "rated_appearances": 36,
+              "goals": 2,
+              "assists": 2,
+              "rating_tenths": 2440
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 36,
+            "substitute_appearances": 0,
+            "minutes": 3190,
+            "rated_appearances": 36,
+            "goals": 2,
+            "assists": 2,
+            "rating_tenths": 2440
+          },
+          "appearances": 36,
+          "average_rating": 6.777777777777778,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000490966,
+          "player_name": "Holmes Júnior",
+          "club_uid": 814087,
+          "source": "ACTIVE_COMPLETE_LEAGUE_SEASON_CANDIDATE",
+          "by_kind": {
+            "league": {
+              "starts": 35,
+              "substitute_appearances": 0,
+              "minutes": 2887,
+              "rated_appearances": 35,
+              "goals": 2,
+              "assists": 1,
+              "rating_tenths": 2371
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 270,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 204
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 38,
+            "substitute_appearances": 0,
+            "minutes": 3157,
+            "rated_appearances": 38,
+            "goals": 2,
+            "assists": 1,
+            "rating_tenths": 2575
+          },
+          "appearances": 38,
+          "average_rating": 6.776315789473684,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        }
+      ]
+    },
+    {
+      "club_uid": 158,
+      "plan": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 293,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 195,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "examined": 30,
+      "candidate_count": 20,
+      "held": {
+        "MISSING_ACTIVE_CHECKPOINT": 10
+      },
+      "rows": [
+        {
+          "player_uid": 13215218,
+          "player_name": "Abubakr Barry",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 7,
+              "substitute_appearances": 9,
+              "minutes": 696,
+              "rated_appearances": 8,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 569
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 2,
+              "minutes": 317,
+              "rated_appearances": 5,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 346
+            },
+            "continental": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 90,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 68
+            }
+          },
+          "combined": {
+            "starts": 11,
+            "substitute_appearances": 11,
+            "minutes": 1103,
+            "rated_appearances": 14,
+            "goals": 1,
+            "assists": 3,
+            "rating_tenths": 983
+          },
+          "appearances": 22,
+          "average_rating": 7.021428571428571,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 16013799,
+          "player_name": "Stefan Lainer",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 0,
+              "substitute_appearances": 10,
+              "minutes": 116,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 262
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 1,
+              "minutes": 30,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 65
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 1,
+              "minutes": 45,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 64
+            }
+          },
+          "combined": {
+            "starts": 0,
+            "substitute_appearances": 12,
+            "minutes": 191,
+            "rated_appearances": 6,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 391
+          },
+          "appearances": 12,
+          "average_rating": 6.516666666666667,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 37074608,
+          "player_name": "Yorbe Vertessen",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 0,
+              "substitute_appearances": 13,
+              "minutes": 200,
+              "rated_appearances": 6,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 397
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 0,
+            "substitute_appearances": 13,
+            "minutes": 200,
+            "rated_appearances": 6,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 397
+          },
+          "appearances": 13,
+          "average_rating": 6.616666666666666,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 49061666,
+          "player_name": "Kévin Boma",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 17,
+              "substitute_appearances": 2,
+              "minutes": 1553,
+              "rated_appearances": 18,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 1222
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 2,
+              "minutes": 275,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 273
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 300,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 215
+            }
+          },
+          "combined": {
+            "starts": 22,
+            "substitute_appearances": 4,
+            "minutes": 2128,
+            "rated_appearances": 25,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 1710
+          },
+          "appearances": 26,
+          "average_rating": 6.84,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 62113784,
+          "player_name": "Jon Gorenc Stankovič",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 29,
+              "substitute_appearances": 0,
+              "minutes": 2385,
+              "rated_appearances": 29,
+              "goals": 1,
+              "assists": 8,
+              "rating_tenths": 2023
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 256,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 206
+            },
+            "continental": {
+              "starts": 4,
+              "substitute_appearances": 0,
+              "minutes": 309,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 262
+            }
+          },
+          "combined": {
+            "starts": 36,
+            "substitute_appearances": 0,
+            "minutes": 2950,
+            "rated_appearances": 36,
+            "goals": 1,
+            "assists": 8,
+            "rating_tenths": 2491
+          },
+          "appearances": 36,
+          "average_rating": 6.919444444444444,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67038642,
+          "player_name": "Jonathan dos Santos",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 1,
+              "substitute_appearances": 12,
+              "minutes": 221,
+              "rated_appearances": 5,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 335
+            },
+            "cup": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 45,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 67
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 1,
+              "minutes": 27,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 65
+            }
+          },
+          "combined": {
+            "starts": 2,
+            "substitute_appearances": 13,
+            "minutes": 293,
+            "rated_appearances": 7,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 467
+          },
+          "appearances": 15,
+          "average_rating": 6.671428571428572,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 80030056,
+          "player_name": "Andrés Andrade",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 28,
+              "substitute_appearances": 1,
+              "minutes": 2369,
+              "rated_appearances": 28,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 1894
+            },
+            "cup": {
+              "starts": 5,
+              "substitute_appearances": 0,
+              "minutes": 479,
+              "rated_appearances": 5,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 340
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 1,
+              "minutes": 304,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 282
+            }
+          },
+          "combined": {
+            "starts": 36,
+            "substitute_appearances": 2,
+            "minutes": 3152,
+            "rated_appearances": 37,
+            "goals": 0,
+            "assists": 2,
+            "rating_tenths": 2516
+          },
+          "appearances": 38,
+          "average_rating": 6.8,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 91172228,
+          "player_name": "Christian Früchtl",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 2,
+              "substitute_appearances": 0,
+              "minutes": 180,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 133
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 0,
+              "minutes": 180,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 143
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 0,
+              "minutes": 0,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            }
+          },
+          "combined": {
+            "starts": 4,
+            "substitute_appearances": 0,
+            "minutes": 360,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 276
+          },
+          "appearances": 4,
+          "average_rating": 6.9,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 98028755,
+          "player_name": "Haris Tabaković",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 7,
+              "substitute_appearances": 14,
+              "minutes": 787,
+              "rated_appearances": 17,
+              "goals": 5,
+              "assists": 0,
+              "rating_tenths": 1158
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 1,
+              "minutes": 87,
+              "rated_appearances": 1,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 79
+            },
+            "continental": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 120,
+              "rated_appearances": 1,
+              "goals": 3,
+              "assists": 0,
+              "rating_tenths": 86
+            }
+          },
+          "combined": {
+            "starts": 8,
+            "substitute_appearances": 15,
+            "minutes": 994,
+            "rated_appearances": 19,
+            "goals": 9,
+            "assists": 0,
+            "rating_tenths": 1323
+          },
+          "appearances": 23,
+          "average_rating": 6.963157894736842,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000020205,
+          "player_name": "Damir Redžić",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 9,
+              "substitute_appearances": 14,
+              "minutes": 977,
+              "rated_appearances": 16,
+              "goals": 7,
+              "assists": 4,
+              "rating_tenths": 1118
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 3,
+              "minutes": 309,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 1,
+              "rating_tenths": 358
+            },
+            "continental": {
+              "starts": 2,
+              "substitute_appearances": 2,
+              "minutes": 189,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 142
+            }
+          },
+          "combined": {
+            "starts": 13,
+            "substitute_appearances": 19,
+            "minutes": 1475,
+            "rated_appearances": 23,
+            "goals": 9,
+            "assists": 5,
+            "rating_tenths": 1618
+          },
+          "appearances": 32,
+          "average_rating": 7.034782608695652,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000062009,
+          "player_name": "Sota Kitano",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 1,
+              "substitute_appearances": 4,
+              "minutes": 133,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 199
+            },
+            "cup": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 33,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 64
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 1,
+              "minutes": 33,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 65
+            }
+          },
+          "combined": {
+            "starts": 2,
+            "substitute_appearances": 5,
+            "minutes": 199,
+            "rated_appearances": 5,
+            "goals": 0,
+            "assists": 2,
+            "rating_tenths": 328
+          },
+          "appearances": 7,
+          "average_rating": 6.56,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000065726,
+          "player_name": "Frans Krätzig",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 20,
+              "substitute_appearances": 0,
+              "minutes": 1505,
+              "rated_appearances": 20,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 1344
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 255,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 218
+            },
+            "continental": {
+              "starts": 1,
+              "substitute_appearances": 0,
+              "minutes": 77,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 71
+            }
+          },
+          "combined": {
+            "starts": 24,
+            "substitute_appearances": 0,
+            "minutes": 1837,
+            "rated_appearances": 24,
+            "goals": 2,
+            "assists": 1,
+            "rating_tenths": 1633
+          },
+          "appearances": 24,
+          "average_rating": 6.804166666666666,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000100526,
+          "player_name": "Leandro Morgalla",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 6,
+              "substitute_appearances": 20,
+              "minutes": 1110,
+              "rated_appearances": 19,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 1257
+            },
+            "cup": {
+              "starts": 1,
+              "substitute_appearances": 3,
+              "minutes": 229,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 290
+            },
+            "continental": {
+              "starts": 1,
+              "substitute_appearances": 1,
+              "minutes": 89,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 66
+            }
+          },
+          "combined": {
+            "starts": 8,
+            "substitute_appearances": 24,
+            "minutes": 1428,
+            "rated_appearances": 24,
+            "goals": 0,
+            "assists": 2,
+            "rating_tenths": 1613
+          },
+          "appearances": 32,
+          "average_rating": 6.720833333333333,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000180847,
+          "player_name": "Tim Drexler",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 29,
+              "substitute_appearances": 1,
+              "minutes": 2428,
+              "rated_appearances": 29,
+              "goals": 1,
+              "assists": 7,
+              "rating_tenths": 2027
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 0,
+              "minutes": 298,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 283
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 1,
+              "minutes": 269,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 270
+            }
+          },
+          "combined": {
+            "starts": 36,
+            "substitute_appearances": 2,
+            "minutes": 2995,
+            "rated_appearances": 37,
+            "goals": 1,
+            "assists": 8,
+            "rating_tenths": 2580
+          },
+          "appearances": 38,
+          "average_rating": 6.972972972972973,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000199065,
+          "player_name": "Christian Zawieschitzky",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 30,
+              "substitute_appearances": 0,
+              "minutes": 2700,
+              "rated_appearances": 30,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 2026
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 330,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 206
+            },
+            "continental": {
+              "starts": 4,
+              "substitute_appearances": 0,
+              "minutes": 390,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 287
+            }
+          },
+          "combined": {
+            "starts": 37,
+            "substitute_appearances": 0,
+            "minutes": 3420,
+            "rated_appearances": 37,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 2519
+          },
+          "appearances": 37,
+          "average_rating": 6.808108108108108,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000203085,
+          "player_name": "Valentin Zabransky",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 17,
+              "substitute_appearances": 1,
+              "minutes": 1584,
+              "rated_appearances": 18,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 1211
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 300,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 229
+            },
+            "continental": {
+              "starts": 4,
+              "substitute_appearances": 0,
+              "minutes": 377,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 269
+            }
+          },
+          "combined": {
+            "starts": 24,
+            "substitute_appearances": 1,
+            "minutes": 2261,
+            "rated_appearances": 25,
+            "goals": 2,
+            "assists": 2,
+            "rating_tenths": 1709
+          },
+          "appearances": 25,
+          "average_rating": 6.836,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000239293,
+          "player_name": "Soumaïla Diabaté",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 27,
+              "substitute_appearances": 2,
+              "minutes": 2388,
+              "rated_appearances": 27,
+              "goals": 1,
+              "assists": 7,
+              "rating_tenths": 1872
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 1,
+              "minutes": 337,
+              "rated_appearances": 4,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 284
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 300,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 223
+            }
+          },
+          "combined": {
+            "starts": 33,
+            "substitute_appearances": 3,
+            "minutes": 3025,
+            "rated_appearances": 34,
+            "goals": 2,
+            "assists": 9,
+            "rating_tenths": 2379
+          },
+          "appearances": 36,
+          "average_rating": 6.997058823529412,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000314694,
+          "player_name": "Bartosz Mazurek",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 28,
+              "substitute_appearances": 2,
+              "minutes": 1902,
+              "rated_appearances": 29,
+              "goals": 5,
+              "assists": 3,
+              "rating_tenths": 1950
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 1,
+              "minutes": 357,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 1,
+              "rating_tenths": 348
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 192,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 199
+            }
+          },
+          "combined": {
+            "starts": 35,
+            "substitute_appearances": 3,
+            "minutes": 2451,
+            "rated_appearances": 37,
+            "goals": 8,
+            "assists": 4,
+            "rating_tenths": 2497
+          },
+          "appearances": 38,
+          "average_rating": 6.748648648648649,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000330022,
+          "player_name": "Gaoussou Diakité",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 26,
+              "substitute_appearances": 1,
+              "minutes": 2249,
+              "rated_appearances": 27,
+              "goals": 13,
+              "assists": 2,
+              "rating_tenths": 1872
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 1,
+              "minutes": 451,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 1,
+              "rating_tenths": 354
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 1,
+              "minutes": 345,
+              "rated_appearances": 4,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 277
+            }
+          },
+          "combined": {
+            "starts": 33,
+            "substitute_appearances": 3,
+            "minutes": 3045,
+            "rated_appearances": 36,
+            "goals": 16,
+            "assists": 3,
+            "rating_tenths": 2503
+          },
+          "appearances": 36,
+          "average_rating": 6.9527777777777775,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000349183,
+          "player_name": "Edmund Baidoo",
+          "club_uid": 158,
+          "source": "ARCHIVE_WITH_ZERO_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 19,
+              "substitute_appearances": 1,
+              "minutes": 1505,
+              "rated_appearances": 19,
+              "goals": 6,
+              "assists": 6,
+              "rating_tenths": 1340
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 222,
+              "rated_appearances": 3,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 222
+            },
+            "continental": {
+              "starts": 2,
+              "substitute_appearances": 2,
+              "minutes": 226,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 275
+            }
+          },
+          "combined": {
+            "starts": 24,
+            "substitute_appearances": 3,
+            "minutes": 1953,
+            "rated_appearances": 26,
+            "goals": 7,
+            "assists": 8,
+            "rating_tenths": 1837
+          },
+          "appearances": 27,
+          "average_rating": 7.065384615384615,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        }
+      ]
+    },
+    {
+      "club_uid": 322,
+      "plan": {
+        "mode": "ROLLOVER_BUCKET_CANDIDATE",
+        "reference": 124,
+        "seasons": [
+          2027,
+          2028
+        ],
+        "played_inside": 367,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "examined": 31,
+      "candidate_count": 19,
+      "held": {
+        "MISSING_ACTIVE_CHECKPOINT": 12
+      },
+      "rows": [
+        {
+          "player_uid": 19219772,
+          "player_name": "Léo Pereira",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 35,
+              "substitute_appearances": 0,
+              "minutes": 3121,
+              "rated_appearances": 35,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 2470
+            },
+            "cup": {
+              "starts": 6,
+              "substitute_appearances": 0,
+              "minutes": 540,
+              "rated_appearances": 6,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 415
+            },
+            "continental": {
+              "starts": 11,
+              "substitute_appearances": 1,
+              "minutes": 1002,
+              "rated_appearances": 11,
+              "goals": 2,
+              "assists": 0,
+              "rating_tenths": 768
+            }
+          },
+          "combined": {
+            "starts": 52,
+            "substitute_appearances": 1,
+            "minutes": 4663,
+            "rated_appearances": 52,
+            "goals": 3,
+            "assists": 2,
+            "rating_tenths": 3653
+          },
+          "appearances": 53,
+          "average_rating": 7.025,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19226197,
+          "player_name": "Lucas Paquetá",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 28,
+              "substitute_appearances": 5,
+              "minutes": 2516,
+              "rated_appearances": 32,
+              "goals": 13,
+              "assists": 3,
+              "rating_tenths": 2260
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 2,
+              "minutes": 390,
+              "rated_appearances": 5,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 358
+            },
+            "continental": {
+              "starts": 12,
+              "substitute_appearances": 1,
+              "minutes": 958,
+              "rated_appearances": 13,
+              "goals": 5,
+              "assists": 4,
+              "rating_tenths": 946
+            }
+          },
+          "combined": {
+            "starts": 44,
+            "substitute_appearances": 8,
+            "minutes": 3864,
+            "rated_appearances": 50,
+            "goals": 19,
+            "assists": 9,
+            "rating_tenths": 3564
+          },
+          "appearances": 52,
+          "average_rating": 7.128,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19250980,
+          "player_name": "Bruno Henrique",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 20,
+              "substitute_appearances": 12,
+              "minutes": 1788,
+              "rated_appearances": 25,
+              "goals": 10,
+              "assists": 2,
+              "rating_tenths": 1734
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 3,
+              "minutes": 201,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 267
+            },
+            "continental": {
+              "starts": 4,
+              "substitute_appearances": 5,
+              "minutes": 384,
+              "rated_appearances": 6,
+              "goals": 4,
+              "assists": 0,
+              "rating_tenths": 424
+            }
+          },
+          "combined": {
+            "starts": 26,
+            "substitute_appearances": 20,
+            "minutes": 2373,
+            "rated_appearances": 35,
+            "goals": 14,
+            "assists": 2,
+            "rating_tenths": 2425
+          },
+          "appearances": 46,
+          "average_rating": 6.928571428571429,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19259406,
+          "player_name": "Pedro",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 28,
+              "substitute_appearances": 3,
+              "minutes": 2302,
+              "rated_appearances": 28,
+              "goals": 13,
+              "assists": 3,
+              "rating_tenths": 1985
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 1,
+              "minutes": 358,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 2,
+              "rating_tenths": 354
+            },
+            "continental": {
+              "starts": 12,
+              "substitute_appearances": 1,
+              "minutes": 999,
+              "rated_appearances": 12,
+              "goals": 9,
+              "assists": 1,
+              "rating_tenths": 875
+            }
+          },
+          "combined": {
+            "starts": 44,
+            "substitute_appearances": 5,
+            "minutes": 3659,
+            "rated_appearances": 45,
+            "goals": 24,
+            "assists": 6,
+            "rating_tenths": 3214
+          },
+          "appearances": 49,
+          "average_rating": 7.142222222222222,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19260170,
+          "player_name": "Léo Ortiz",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 36,
+              "substitute_appearances": 3,
+              "minutes": 3199,
+              "rated_appearances": 38,
+              "goals": 0,
+              "assists": 6,
+              "rating_tenths": 2646
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 2,
+              "minutes": 381,
+              "rated_appearances": 5,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 343
+            },
+            "continental": {
+              "starts": 10,
+              "substitute_appearances": 1,
+              "minutes": 918,
+              "rated_appearances": 11,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 771
+            }
+          },
+          "combined": {
+            "starts": 50,
+            "substitute_appearances": 6,
+            "minutes": 4498,
+            "rated_appearances": 54,
+            "goals": 1,
+            "assists": 6,
+            "rating_tenths": 3760
+          },
+          "appearances": 56,
+          "average_rating": 6.962962962962963,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19270227,
+          "player_name": "Hugo Souza",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 46,
+              "substitute_appearances": 0,
+              "minutes": 4140,
+              "rated_appearances": 46,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 3205
+            },
+            "cup": {
+              "starts": 6,
+              "substitute_appearances": 0,
+              "minutes": 540,
+              "rated_appearances": 6,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 430
+            },
+            "continental": {
+              "starts": 17,
+              "substitute_appearances": 0,
+              "minutes": 1560,
+              "rated_appearances": 17,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 1187
+            }
+          },
+          "combined": {
+            "starts": 69,
+            "substitute_appearances": 0,
+            "minutes": 6240,
+            "rated_appearances": 69,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 4822
+          },
+          "appearances": 69,
+          "average_rating": 6.988405797101449,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19281137,
+          "player_name": "Ayrton Lucas",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 39,
+              "substitute_appearances": 1,
+              "minutes": 3507,
+              "rated_appearances": 40,
+              "goals": 1,
+              "assists": 3,
+              "rating_tenths": 2744
+            },
+            "cup": {
+              "starts": 6,
+              "substitute_appearances": 0,
+              "minutes": 536,
+              "rated_appearances": 6,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 408
+            },
+            "continental": {
+              "starts": 17,
+              "substitute_appearances": 0,
+              "minutes": 1499,
+              "rated_appearances": 17,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 1142
+            }
+          },
+          "combined": {
+            "starts": 62,
+            "substitute_appearances": 1,
+            "minutes": 5542,
+            "rated_appearances": 63,
+            "goals": 2,
+            "assists": 4,
+            "rating_tenths": 4294
+          },
+          "appearances": 63,
+          "average_rating": 6.815873015873016,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19319372,
+          "player_name": "Samuel Lino",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 31,
+              "substitute_appearances": 6,
+              "minutes": 2706,
+              "rated_appearances": 32,
+              "goals": 10,
+              "assists": 5,
+              "rating_tenths": 2305
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 1,
+              "minutes": 331,
+              "rated_appearances": 5,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 358
+            },
+            "continental": {
+              "starts": 12,
+              "substitute_appearances": 1,
+              "minutes": 1063,
+              "rated_appearances": 12,
+              "goals": 3,
+              "assists": 7,
+              "rating_tenths": 884
+            }
+          },
+          "combined": {
+            "starts": 47,
+            "substitute_appearances": 8,
+            "minutes": 4100,
+            "rated_appearances": 49,
+            "goals": 14,
+            "assists": 13,
+            "rating_tenths": 3547
+          },
+          "appearances": 55,
+          "average_rating": 7.238775510204082,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 19321605,
+          "player_name": "Emerson Royal",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 29,
+              "substitute_appearances": 5,
+              "minutes": 2596,
+              "rated_appearances": 31,
+              "goals": 2,
+              "assists": 4,
+              "rating_tenths": 2108
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 0,
+              "minutes": 259,
+              "rated_appearances": 3,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 211
+            },
+            "continental": {
+              "starts": 13,
+              "substitute_appearances": 1,
+              "minutes": 1197,
+              "rated_appearances": 14,
+              "goals": 0,
+              "assists": 2,
+              "rating_tenths": 953
+            }
+          },
+          "combined": {
+            "starts": 45,
+            "substitute_appearances": 6,
+            "minutes": 4052,
+            "rated_appearances": 48,
+            "goals": 2,
+            "assists": 7,
+            "rating_tenths": 3272
+          },
+          "appearances": 51,
+          "average_rating": 6.816666666666666,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 43036636,
+          "player_name": "Jorginho",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 31,
+              "substitute_appearances": 8,
+              "minutes": 2549,
+              "rated_appearances": 37,
+              "goals": 0,
+              "assists": 15,
+              "rating_tenths": 2592
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 0,
+              "minutes": 291,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 264
+            },
+            "continental": {
+              "starts": 8,
+              "substitute_appearances": 6,
+              "minutes": 717,
+              "rated_appearances": 12,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 811
+            }
+          },
+          "combined": {
+            "starts": 43,
+            "substitute_appearances": 14,
+            "minutes": 3557,
+            "rated_appearances": 53,
+            "goals": 1,
+            "assists": 17,
+            "rating_tenths": 3667
+          },
+          "appearances": 57,
+          "average_rating": 6.918867924528302,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 67103216,
+          "player_name": "Saúl",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 30,
+              "substitute_appearances": 11,
+              "minutes": 2409,
+              "rated_appearances": 37,
+              "goals": 1,
+              "assists": 4,
+              "rating_tenths": 2543
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 2,
+              "minutes": 292,
+              "rated_appearances": 5,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 331
+            },
+            "continental": {
+              "starts": 7,
+              "substitute_appearances": 8,
+              "minutes": 733,
+              "rated_appearances": 13,
+              "goals": 0,
+              "assists": 1,
+              "rating_tenths": 884
+            }
+          },
+          "combined": {
+            "starts": 40,
+            "substitute_appearances": 21,
+            "minutes": 3434,
+            "rated_appearances": 55,
+            "goals": 1,
+            "assists": 5,
+            "rating_tenths": 3758
+          },
+          "appearances": 61,
+          "average_rating": 6.832727272727273,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 75030680,
+          "player_name": "Erick Pulgar",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 20,
+              "substitute_appearances": 10,
+              "minutes": 1736,
+              "rated_appearances": 28,
+              "goals": 3,
+              "assists": 1,
+              "rating_tenths": 1911
+            },
+            "cup": {
+              "starts": 3,
+              "substitute_appearances": 1,
+              "minutes": 239,
+              "rated_appearances": 4,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 272
+            },
+            "continental": {
+              "starts": 14,
+              "substitute_appearances": 1,
+              "minutes": 1014,
+              "rated_appearances": 15,
+              "goals": 1,
+              "assists": 4,
+              "rating_tenths": 1028
+            }
+          },
+          "combined": {
+            "starts": 37,
+            "substitute_appearances": 12,
+            "minutes": 2989,
+            "rated_appearances": 47,
+            "goals": 4,
+            "assists": 5,
+            "rating_tenths": 3211
+          },
+          "appearances": 49,
+          "average_rating": 6.8319148936170215,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 76040741,
+          "player_name": "Jorge Carrascal",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 13,
+              "substitute_appearances": 24,
+              "minutes": 1469,
+              "rated_appearances": 26,
+              "goals": 8,
+              "assists": 5,
+              "rating_tenths": 1797
+            },
+            "cup": {
+              "starts": 5,
+              "substitute_appearances": 2,
+              "minutes": 405,
+              "rated_appearances": 6,
+              "goals": 1,
+              "assists": 1,
+              "rating_tenths": 405
+            },
+            "continental": {
+              "starts": 7,
+              "substitute_appearances": 8,
+              "minutes": 614,
+              "rated_appearances": 11,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 736
+            }
+          },
+          "combined": {
+            "starts": 25,
+            "substitute_appearances": 34,
+            "minutes": 2488,
+            "rated_appearances": 43,
+            "goals": 10,
+            "assists": 6,
+            "rating_tenths": 2938
+          },
+          "appearances": 59,
+          "average_rating": 6.832558139534884,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 78059416,
+          "player_name": "Giorgian De Arrascaeta",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 30,
+              "substitute_appearances": 6,
+              "minutes": 2162,
+              "rated_appearances": 31,
+              "goals": 8,
+              "assists": 12,
+              "rating_tenths": 2160
+            },
+            "cup": {
+              "starts": 4,
+              "substitute_appearances": 1,
+              "minutes": 283,
+              "rated_appearances": 5,
+              "goals": 3,
+              "assists": 0,
+              "rating_tenths": 334
+            },
+            "continental": {
+              "starts": 8,
+              "substitute_appearances": 6,
+              "minutes": 778,
+              "rated_appearances": 14,
+              "goals": 1,
+              "assists": 5,
+              "rating_tenths": 958
+            }
+          },
+          "combined": {
+            "starts": 42,
+            "substitute_appearances": 13,
+            "minutes": 3223,
+            "rated_appearances": 50,
+            "goals": 12,
+            "assists": 17,
+            "rating_tenths": 3452
+          },
+          "appearances": 55,
+          "average_rating": 6.904,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 78078886,
+          "player_name": "Nicolás de la Cruz",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 1,
+              "substitute_appearances": 6,
+              "minutes": 214,
+              "rated_appearances": 6,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 397
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 3,
+              "minutes": 51,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 132
+            },
+            "continental": {
+              "starts": 0,
+              "substitute_appearances": 3,
+              "minutes": 100,
+              "rated_appearances": 2,
+              "goals": 1,
+              "assists": 0,
+              "rating_tenths": 138
+            }
+          },
+          "combined": {
+            "starts": 1,
+            "substitute_appearances": 12,
+            "minutes": 365,
+            "rated_appearances": 10,
+            "goals": 2,
+            "assists": 0,
+            "rating_tenths": 667
+          },
+          "appearances": 13,
+          "average_rating": 6.67,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 78081773,
+          "player_name": "Matías Viña",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 10,
+              "substitute_appearances": 5,
+              "minutes": 903,
+              "rated_appearances": 11,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 745
+            },
+            "cup": {
+              "starts": 2,
+              "substitute_appearances": 1,
+              "minutes": 184,
+              "rated_appearances": 2,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 138
+            },
+            "continental": {
+              "starts": 4,
+              "substitute_appearances": 3,
+              "minutes": 451,
+              "rated_appearances": 6,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 399
+            }
+          },
+          "combined": {
+            "starts": 16,
+            "substitute_appearances": 9,
+            "minutes": 1538,
+            "rated_appearances": 19,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 1282
+          },
+          "appearances": 25,
+          "average_rating": 6.747368421052632,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 86066845,
+          "player_name": "Gonzalo Plata",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 24,
+              "substitute_appearances": 5,
+              "minutes": 2048,
+              "rated_appearances": 26,
+              "goals": 8,
+              "assists": 5,
+              "rating_tenths": 1810
+            },
+            "cup": {
+              "starts": 5,
+              "substitute_appearances": 2,
+              "minutes": 458,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 2,
+              "rating_tenths": 365
+            },
+            "continental": {
+              "starts": 9,
+              "substitute_appearances": 2,
+              "minutes": 744,
+              "rated_appearances": 9,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 663
+            }
+          },
+          "combined": {
+            "starts": 38,
+            "substitute_appearances": 9,
+            "minutes": 3250,
+            "rated_appearances": 40,
+            "goals": 11,
+            "assists": 9,
+            "rating_tenths": 2838
+          },
+          "appearances": 47,
+          "average_rating": 7.095,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 86066853,
+          "player_name": "Anthony Valencia",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 6,
+              "substitute_appearances": 14,
+              "minutes": 728,
+              "rated_appearances": 12,
+              "goals": 1,
+              "assists": 2,
+              "rating_tenths": 843
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 2,
+              "minutes": 19,
+              "rated_appearances": 0,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 0
+            },
+            "continental": {
+              "starts": 3,
+              "substitute_appearances": 7,
+              "minutes": 363,
+              "rated_appearances": 5,
+              "goals": 2,
+              "assists": 0,
+              "rating_tenths": 342
+            }
+          },
+          "combined": {
+            "starts": 9,
+            "substitute_appearances": 23,
+            "minutes": 1110,
+            "rated_appearances": 17,
+            "goals": 3,
+            "assists": 2,
+            "rating_tenths": 1185
+          },
+          "appearances": 32,
+          "average_rating": 6.970588235294118,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        },
+        {
+          "player_uid": 2000278285,
+          "player_name": "Joaquín Freitas",
+          "club_uid": 322,
+          "source": "ARCHIVE_MINUS_BASELINE_PLUS_ACTIVE",
+          "by_kind": {
+            "league": {
+              "starts": 3,
+              "substitute_appearances": 16,
+              "minutes": 460,
+              "rated_appearances": 7,
+              "goals": 3,
+              "assists": 0,
+              "rating_tenths": 478
+            },
+            "cup": {
+              "starts": 0,
+              "substitute_appearances": 2,
+              "minutes": 31,
+              "rated_appearances": 1,
+              "goals": 0,
+              "assists": 0,
+              "rating_tenths": 65
+            },
+            "continental": {
+              "starts": 1,
+              "substitute_appearances": 7,
+              "minutes": 237,
+              "rated_appearances": 4,
+              "goals": 3,
+              "assists": 0,
+              "rating_tenths": 282
+            }
+          },
+          "combined": {
+            "starts": 4,
+            "substitute_appearances": 25,
+            "minutes": 728,
+            "rated_appearances": 12,
+            "goals": 6,
+            "assists": 0,
+            "rating_tenths": 825
+          },
+          "appearances": 29,
+          "average_rating": 6.875,
+          "period_verified": false,
+          "division_verified": false,
+          "native_save_identity_verified": false,
+          "native_lineage_verified": false,
+          "write_authorized": false,
+          "game_writes": 0
+        }
+      ]
+    }
+  ],
+  "period_verified": false,
+  "division_verified": false,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}
