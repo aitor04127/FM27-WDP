@@ -165,15 +165,43 @@ def candidate_hint(rows,gate,ch,now):
                 request_seq=last['request_seq'],completion_seqs=last['completion_seqs'],run=g[0]['run'],
                 event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,event_cursor_correlated=correlated,observer_cursor=dict(run=cursor[0],seq=cursor[1]) if correlated else None,**FLAGS)
 
+def read_event_rows(path):
+    # Stable bounded snapshot. Reject truncated, growing or unavailable logs.
+    a=path.stat()
+    if a.st_size>4*1024*1024:raise ValueError('Event log too large')
+    with path.open('rb') as f:raw=f.read(4*1024*1024+1)
+    b=path.stat()
+    if len(raw)>4*1024*1024 or (a.st_size,a.st_mtime_ns)!=(b.st_size,b.st_mtime_ns) or len(raw)!=b.st_size or not raw.endswith(b'\n'):
+        raise ValueError('Incomplete or changing event log')
+    return [json.loads(l) for l in raw.decode('utf-8-sig').splitlines() if l.strip()]
+
+
 def read_candidate_hint(path,gate,ch,now):
-    # Stable bounded snapshot, advisory failures do not change the main gate.
-    try:
-        a=path.stat()
-        if a.st_size>4*1024*1024:return None
-        raw=path.read_bytes();b=path.stat()
-        if (a.st_size,a.st_mtime_ns)!=(b.st_size,b.st_mtime_ns) or len(raw)!=b.st_size:return None
-        if not raw.endswith(b'\n'):return None
-        return candidate_hint([json.loads(l) for l in raw.decode('utf-8-sig').splitlines() if l.strip()],gate,ch,now)
+    try:return candidate_hint(read_event_rows(path),gate,ch,now)
+    except (OSError,ValueError,TypeError,KeyError,AttributeError,UnicodeError):return None
+
+
+def save_transition(rows,gate,old_ch,ch,old_time,now,sha):
+    """One observed SAVE after a complete anchor; never native lineage proof."""
+    from puente_temporada import valid,token
+    old=observer_cursor(old_ch);new=observer_cursor(ch)
+    if not old or not new or old[0]!=new[0] or old[1]>=new[1]:return None
+    if not valid(old_ch,old_time) or not valid(ch,now) or token(old_ch)!=token(ch) or not 0<=now-old_time<=HINT_TTL:return None
+    hint=candidate_hint(rows,gate,ch,now)
+    if hint is None or hint['operation']!='SAVE' or hint['checkpoint_candidate']!=sha:return None
+    g=latest_run(rows);prefix=g[:old[1]]
+    previous,_,complete=parse_operations(prefix)
+    if not complete or prefix[-1]['utc']//1000>old_ch['utc']:return None
+    ops,_,complete=parse_operations(g)
+    if not complete or len(ops)!=len(previous)+1 or ops[:-1]!=previous:return None
+    last=ops[-1]
+    if last['request_seq']!=old[1]+1 or last['completion_seqs'][-1]!=new[1]:return None
+    if g[last['request_seq']-1]['utc']//1000<old_ch['utc']:return None
+    return hint
+
+
+def read_save_transition(path,gate,old_ch,ch,old_time,now,sha):
+    try:return save_transition(read_event_rows(path),gate,old_ch,ch,old_time,now,sha)
     except (OSError,ValueError,TypeError,KeyError,AttributeError,UnicodeError):return None
 
 def publishable_hint(hint,bound,now,status,challenge=None):

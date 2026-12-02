@@ -46,9 +46,9 @@ class ContinuityObserver:
         known = identify(reg,snap)
         if known['status'] != 'KNOWN_POPULATION_STATE' or (known['matches'][0]['sha'],known['matches'][0]['career']) != (gate.get('checkpoint'),gate.get('career')):
             return
-        self.anchor = (deepcopy(snap),dict(ch),now)
+        self.anchor = (deepcopy(snap),deepcopy(ch),now)
 
-    def propose(self, reg, gate, snap, ch, now):
+    def propose(self, reg, gate, snap, ch, now, event_trace=None):
         from registro import hex_valid
         def held(status):
             return dict(status=status,native_lineage_verified=False,native_save_identity_verified=False,write_authorized=False,registration_authorized=False)
@@ -73,7 +73,14 @@ class ContinuityObserver:
         # descendant exists. Explicit enrollment remains the only route.
         if reg.execute('SELECT 1 FROM checkpoint WHERE parent=?',(r['parent'],)).fetchone():
             self.reset();return held('PARENT_HAS_REGISTERED_DESCENDANT')
-        return dict(r,checkpoint=sha,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],observed_utc=now)
+        evidence=dict(event_cursor_correlated=False)
+        if 'observer_cursor' in old_ch or 'observer_cursor' in ch:
+            from eventos_guardado import read_save_transition
+            hint=read_save_transition(event_trace,gate,old_ch,ch,old_time,now,sha) if event_trace is not None else None
+            if hint is None:
+                self.reset();return held('SAVE_TRANSITION_UNPROVEN')
+            evidence=dict(event_cursor_correlated=True,observer_cursor=hint['observer_cursor'],event_utc=hint['event_utc'],event_session_verified=False)
+        return dict(r,checkpoint=sha,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],observed_utc=now,**evidence)
 
 
 def parent_hint(envelope, ch, now, candidate_sha):
@@ -83,4 +90,14 @@ def parent_hint(envelope, ch, now, candidate_sha):
     if not isinstance(h,dict) or h.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or h.get('checkpoint')!=candidate_sha:return None
     if any(h.get(k) is not False for k in ('registration_authorized','write_authorized','native_save_identity_verified','native_lineage_verified')):return None
     if any(h.get(k)!=ch.get(k) for k in ('pid','nonce','loads')) or type(h.get('observed_utc')) is not int or not 0<=now-h['observed_utc']<=180:return None
+    if not continuity_cursor_valid(h,ch,now):return None
     return h.get('parent')
+
+
+def continuity_cursor_valid(h,ch,now):
+    from eventos_guardado import same_observer_cursor
+    if 'observer_cursor' in ch:
+        return (h.get('event_cursor_correlated') is True and h.get('event_session_verified') is False
+                and same_observer_cursor(h,ch) and type(h.get('event_utc')) is int
+                and 0<=now-h['event_utc']<=180)
+    return h.get('event_cursor_correlated') is not True

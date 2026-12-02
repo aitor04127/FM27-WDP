@@ -1,3 +1,9 @@
+# Continuación actual: ancla de continuidad correlacionada
+
+Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. Base eceeca7 verificada; 813 pruebas Python (11 nuevas). No se instala ni se habilita el escritor. Los objetivos 14 y 15 siguen parciales.
+
+---
+
 # Continuación actual: correlación del cursor con la sesión (código offline)
 
 Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md` y `evidencia/correlacion_sesion_20261202/ENTORNO_PRUEBAS.md`. Base 796df1d verificada; 802 pruebas unitarias Python (7 nuevas), 17 Rust anteriores. C# sin compilar, no desplegado. No repetir A/A2/B, Girona, ni instalar por ahora. Cursor correlacionado no prueba identidad o ascendencia nativa. Escritor de producción deshabilitado.

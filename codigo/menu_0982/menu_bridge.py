@@ -13,6 +13,7 @@ from registro_anual import open_ledger
 from identificar_guardado import make_guard
 from puente_temporada import cycle,menu_projection
 from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_cursor
+from continuidad_observada import continuity_cursor_valid
 
 
 def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None):
@@ -38,7 +39,9 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
             if g['status']=='UNREGISTERED_POPULATION_CANDIDATE' and continuity.anchor is not None:
                 try:
                     snap=guarded_read();observed=checked_ch()
-                    result['continuity']=continuity.propose(reg,g,snap,observed,clock())
+                    if same_observer_cursor(ch,observed):
+                        result['continuity']=continuity.propose(reg,g,snap,observed,clock(),event_trace=event_trace)
+                    else:continuity.reset()
                 except (ValueError,TypeError,KeyError,OSError):
                     continuity.reset()
             elif g['status']!='NO_SAVED_POPULATION_MATCH':continuity.reset()
@@ -60,7 +63,10 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
         if continuity is not None:continuity.reset()
         return fail('FILE_GATE_CHANGED')
     if continuity is not None:
-        try:continuity.observe(reg,g,b,checked_ch(),clock())
+        try:
+            observed=checked_ch()
+            if same_observer_cursor(ch,observed):continuity.observe(reg,g,b,observed,clock())
+            else:continuity.reset()
         except (ValueError,TypeError,KeyError,OSError):continuity.reset()
     state=summarize(reg,base,checked_ch(),clock())
     state=publish_history(reg,state,references,history_path)
@@ -131,7 +137,7 @@ class StatePublisher:
         event_hint=value.get('event_name_candidate')
         if event_hint is not None and not publishable_hint(event_hint,self.bound,self.clock(),status,self.challenge):value.pop('event_name_candidate',None)
         hint=value.get('continuity')
-        if hint is not None and (status!='UNREGISTERED_POPULATION_CANDIDATE' or not isinstance(hint,dict) or hint.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or self.bound!=tuple(hint.get(k) for k in ('pid','nonce','loads')) or type(hint.get('observed_utc')) is not int or not 0<=self.clock()-hint['observed_utc']<=180 or any(hint.get(k) is not False for k in ('write_authorized','registration_authorized','native_lineage_verified','native_save_identity_verified'))):
+        if hint is not None and (status!='UNREGISTERED_POPULATION_CANDIDATE' or not isinstance(hint,dict) or hint.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or self.bound!=tuple(hint.get(k) for k in ('pid','nonce','loads')) or type(hint.get('observed_utc')) is not int or not 0<=self.clock()-hint['observed_utc']<=180 or any(hint.get(k) is not False for k in ('write_authorized','registration_authorized','native_lineage_verified','native_save_identity_verified')) or not continuity_cursor_valid(hint,self.challenge or {},self.clock())):
             value.pop('continuity',None)
         if status=='KNOWN_STATE_READ_ONLY':
             if self.bound is None or tuple(value.get(k) for k in ('pid','nonce','loads'))!=self.bound or any(value.get(k) is not False for k in SAFE_FLAGS) or type(value.get('observed_utc')) is not int or not 0<=self.clock()-value['observed_utc']<=180:
@@ -230,10 +236,10 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             try:
                                 state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl')
                                 # Rebind to the latest heartbeat before publishing any event hint.
-                                if 'event_name_candidate' in state:
+                                if 'event_name_candidate' in state or 'continuity' in state:
                                     latest=read_ch()
                                     if not challenge_valid(latest,now()) or session(latest)!=publisher.bound or latest['pid']!=expected_pid:
-                                        state.pop('event_name_candidate',None)
+                                        state.pop('event_name_candidate',None);state.pop('continuity',None)
                                     else:publisher.bind(latest)
                                 publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                             finally:faulthandler.cancel_dump_traceback_later()

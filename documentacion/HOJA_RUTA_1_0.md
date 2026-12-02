@@ -1,0 +1,29 @@
+# Hoja de ruta WDP 1.0
+Estados de seguimiento acordados con el usuario (no certificación de producción).
+
+| Nº | Objetivo | Estado |
+|---|---|---|
+| 1 | Motor de potencial dinámico | Hecho |
+| 2 | Escritor nativo de PA | Hecho |
+| 3 | Conservación del CA | Hecho |
+| 4 | Persistencia real en copia | Hecho |
+| 5 | Registro independiente de carreras | Hecho |
+| 6 | Calendario anual | Hecho |
+| 7 | Menú integrado | Hecho |
+| 8 | Actualizador reversible | Hecho |
+| 9 | Detección real de carga y guardado | Hecho |
+| 10 | Control de notificaciones duplicadas | Hecho |
+| 11 | Comparación de guardados derivados | Hecho |
+| 12 | Reconocimiento de nombres mediante eventos | Hecho |
+| 13 | Separación de carreras A y B | Hecho |
+| 14 | Identificador interno permanente | Parcial |
+| 15 | Ascendencia automática de guardados | Parcial |
+| 16 | Detección universal de divisiones | Parcial |
+| 17 | Generalización estadística | Parcial |
+| 18 | Registro definitivo de producción | Parcial |
+| 19 | Guardado y recuperación automáticos | Parcial |
+| 20 | Escritor completamente automático | Parcial |
+| 21 | Instalador definitivo | Parcial |
+| 22 | WDP 1.0 Beta universal jugable | Pendiente |
+
+Avance actual: diagnóstico de continuidad correlacionado (14/15). No sustituye una identidad nativa ni habilita escrituras. No requiere instalar el paquete.
