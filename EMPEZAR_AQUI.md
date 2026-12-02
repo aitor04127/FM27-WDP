@@ -1,3 +1,9 @@
+# Continuación vigente: fases y prueba controlada de reinicio
+
+Leer `documentacion/FASES_PERIODOS_Y_REINICIO.md` y `documentacion/HOJA_RUTA_1_0.md` antes de continuar. 864 pruebas Python; pendiente recibir dos guardados nuevos de la prueba A2 -> A3 y A2 -> A4. No instalar este ZIP, repetir escrituras anteriores ni promover la palabra opaca a identificador verificado.
+
+---
+
 # Continuación actual: ancla de continuidad correlacionada
 
 Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. Base eceeca7 verificada; 813 pruebas Python (11 nuevas). No se instala ni se habilita el escritor. Los objetivos 14 y 15 siguen parciales.

@@ -24,3 +24,6 @@ Decisión posterior del usuario: fecha anual predeterminada 20 de junio del cale
 
 
 Última continuación: leer documentacion/MENU_CANDIDATA_1_0.md y evidencia/beta_47b5193/replay_austria_guard.json. El alta de Austria y la compilación Rust 47b5193 ya se validaron. Corregida interferencia B/C por evidencia positiva sin reducir cobertura; nuevo calendario y fuente C# en código, no instalado. 642 Python. No repetir pruebas de escritura ni compilar Rust sin cambios. Preparar despliegue seguro y automatización, no autorizar escritura en originales.
+
+
+Última prioridad vigente: leer documentacion/FASES_PERIODOS_Y_REINICIO.md. Base 6d3e8f2; 864 pruebas Python. No reiniciar el proyecto ni repetir A/A2/B. El usuario realiza únicamente el reinicio y bifurcación de A2 documentados; el análisis posterior es offline.
