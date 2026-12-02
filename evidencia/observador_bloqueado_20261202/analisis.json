@@ -1,0 +1,11 @@
+{
+  "status": "OBSERVER_BLOCKED",
+  "run": "12f8a403d8534081a287f1a884643129",
+  "pid": 24024,
+  "event_count": 1,
+  "matched_steps": [],
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

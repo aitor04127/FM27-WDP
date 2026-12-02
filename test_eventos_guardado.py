@@ -34,3 +34,21 @@ class Observer(unittest.TestCase):
         x=json.loads((ROOT/'evidencia/interop_identidad_estatica.json').read_text());source=(ROOT/'codigo/menu_1_0/SaveTrace.cs').read_text();self.assertEqual(x['events'],{'EventFmxLoadGame':8,'EventFmxLoadedSaveGame':10,'EventFmxSaveGame':14,'EventFmxSaveGameCompleted':15})
         for n,v in x['assemblies'].items():self.assertIn(f'("{n}","{v["sha256"]}")',source)
         self.assertIn('if(!File.Exists(marker))return;',source);self.assertNotIn('SendEvent(',source)
+
+    def test_real_blocked_log(self):
+        rows=[json.loads(line) for line in (ROOT/'evidencia/observador_bloqueado_20261202/wdp_eventos_guardado.jsonl').read_text(encoding='utf-8-sig').splitlines()]
+        result=analyze(rows,self.expected)
+        self.assertEqual(result['status'],'OBSERVER_BLOCKED');self.assertEqual(result['event_count'],1)
+        self.assertFalse(result['native_save_identity_verified']);self.assertEqual(result['game_writes'],0)
+    def test_retry_after_blocked_run(self):
+        old=[json.loads(line) for line in (ROOT/'evidencia/observador_bloqueado_20261202/wdp_eventos_guardado.jsonl').read_text(encoding='utf-8-sig').splitlines()]
+        result=analyze(old+self.events(),self.expected)
+        self.assertEqual(result['status'],'EXPECTED_EVENT_SEQUENCE_OBSERVED');self.assertFalse(result['write_authorized'])
+    def test_patch_resolution_source_guard(self):
+        source=(ROOT/'codigo/menu_1_0/SaveTrace.cs').read_text()
+        self.assertNotIn('.Single(',source)
+        self.assertIn('var patch=ResolvePatch(ht,hm)',source)
+        self.assertIn('if(matches.Length==1)return matches[0]',source)
+        self.assertIn('if(matches.Length>1)throw',source)
+        self.assertIn('patch_signatures=patchSignatures',source)
+        self.assertIn('stage="attach_hooks"',source)

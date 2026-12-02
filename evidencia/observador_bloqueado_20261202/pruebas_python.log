@@ -1,0 +1,32 @@
+test_blocked (test_eventos_guardado.Observer.test_blocked) ... ok
+test_exact (test_eventos_guardado.Observer.test_exact) ... ok
+test_missing_completion (test_eventos_guardado.Observer.test_missing_completion) ... ok
+test_patch_resolution_source_guard (test_eventos_guardado.Observer.test_patch_resolution_source_guard) ... ok
+test_pins_match_evidence (test_eventos_guardado.Observer.test_pins_match_evidence) ... ok
+test_real_blocked_log (test_eventos_guardado.Observer.test_real_blocked_log) ... ok
+test_reject_approval (test_eventos_guardado.Observer.test_reject_approval) ... ok
+test_reject_gap (test_eventos_guardado.Observer.test_reject_gap) ... ok
+test_reject_pid (test_eventos_guardado.Observer.test_reject_pid) ... ok
+test_retry_after_blocked_run (test_eventos_guardado.Observer.test_retry_after_blocked_run) ... ok
+test_wrong_event_id (test_eventos_guardado.Observer.test_wrong_event_id) ... ok
+test_wrong_name (test_eventos_guardado.Observer.test_wrong_name) ... ok
+test_bad_native_manifest (test_actualizar_menu_beta.Upgrade.test_bad_native_manifest) ... ok
+test_concurrent_upgrade_lock (test_actualizar_menu_beta.Upgrade.test_concurrent_upgrade_lock) ... ok
+test_dll_failure_rollback (test_actualizar_menu_beta.Upgrade.test_dll_failure_rollback) ... ok
+test_duplicate (test_actualizar_menu_beta.Upgrade.test_duplicate) ... ok
+test_extra_writer_rejected_even_rehashed (test_actualizar_menu_beta.Upgrade.test_extra_writer_rejected_even_rehashed) ... ok
+test_interrupted_after_rename_recover (test_actualizar_menu_beta.Upgrade.test_interrupted_after_rename_recover) ... RECUPERACION PENDIENTE: NO abras FM. Ejecuta RESTAURAR_ACTUALIZACION_MENU.cmd. Respaldo: /tmp/tmpxfb_gr1l/game/BepInEx/WDP-backups/menu-1_0-updates/bfe466075a0b4a1f883bf78b7f565de8 FM running
+ok
+test_old_changed (test_actualizar_menu_beta.Upgrade.test_old_changed) ... ok
+test_old_pycache_preserved_on_restore (test_actualizar_menu_beta.Upgrade.test_old_pycache_preserved_on_restore) ... ok
+test_rename_failure_rollback (test_actualizar_menu_beta.Upgrade.test_rename_failure_rollback) ... ok
+test_restore_refuses_tampered_backup (test_actualizar_menu_beta.Upgrade.test_restore_refuses_tampered_backup) ... ok
+test_restore_refuses_unknown_active_files (test_actualizar_menu_beta.Upgrade.test_restore_refuses_unknown_active_files) ... ok
+test_same_dll_different_payload (test_actualizar_menu_beta.Upgrade.test_same_dll_different_payload) ... ok
+test_sequential_upgrades (test_actualizar_menu_beta.Upgrade.test_sequential_upgrades) ... ok
+test_upgrade_restore (test_actualizar_menu_beta.Upgrade.test_upgrade_restore) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.788s
+
+OK

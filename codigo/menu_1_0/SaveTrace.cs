@@ -78,6 +78,25 @@ namespace WorldwideDynamicPotentialMenu {
                 Emit(id==10?"LOAD_COMPLETED_EVENT":"SAVE_COMPLETED_EVENT",new {source,id,value=Typed(Prop(e,"Value"))});
             }catch(Exception ex){Emit("EVENT_READ_FAILED",new {source,error=ex.GetBaseException().GetType().Name});}
         }
+        // Harmony and HarmonyX can expose both the five-argument Patch overload and
+        // the six-argument variant with an IL manipulator. Only recognize the exact
+        // supported shapes; prefer the traditional overload when present. Never
+        // select by reflection enumeration order or call an unknown overload.
+        private static MethodInfo ResolvePatch(Type harmonyType,Type harmonyMethod){
+            var candidates=harmonyType.GetMethods(Flags|BindingFlags.DeclaredOnly)
+                .Where(m=>m.Name=="Patch"&&!m.IsStatic&&!m.IsGenericMethod).ToArray();
+            foreach(var names in new[]{new[]{"original","prefix","postfix","transpiler","finalizer"},new[]{"original","prefix","postfix","transpiler","finalizer","ilmanipulator"}}){
+                var matches=candidates.Where(m=>{
+                    var ps=m.GetParameters();
+                    if(ps.Length!=names.Length||ps[0].ParameterType!=typeof(MethodBase))return false;
+                    for(int i=1;i<ps.Length;i++)if(ps[i].ParameterType!=harmonyMethod||!String.Equals(ps[i].Name,names[i],StringComparison.OrdinalIgnoreCase))return false;
+                    return true;
+                }).ToArray();
+                if(matches.Length==1)return matches[0];
+                if(matches.Length>1)throw new InvalidOperationException("Ambiguous exact Harmony.Patch signature");
+            }
+            throw new InvalidOperationException("No supported exact Harmony.Patch signature");
+        }
         internal static void TryInstall(string root){
             if(attempted)return;
             var marker=Path.Combine(root,"wdp_observar_guardados.flag");
@@ -87,34 +106,45 @@ namespace WorldwideDynamicPotentialMenu {
             if(ui==null||save==null)return;
             attempted=true;folder=root;run=Guid.NewGuid().ToString("N");
             object? harmony=null;MethodInfo? undo=null;var installed=new List<(MethodBase original,MethodInfo prefix)>();
+            string stage="verify_opt_in";string? hook=null;int? patchArity=null;
+            string[] patchSignatures=Array.Empty<string>();
             try{
                 if(File.ReadAllText(marker).Trim()!="DIAGNOSTIC_ONLY:"+FileHash(typeof(SaveTrace).Assembly.Location))throw new InvalidOperationException("Observer opt-in does not match this menu build");
+                stage="verify_interop";
                 var interop=Path.GetFullPath(Path.Combine(root,"..","..","interop"));
                 foreach(var (file,hash) in Pins)if(FileHash(Path.Combine(interop,file))!=hash)throw new InvalidOperationException("Interop build mismatch");
+                stage="resolve_harmony";
                 var ht=Find("HarmonyLib.Harmony");var hm=Find("HarmonyLib.HarmonyMethod");
                 if(ht==null||hm==null)throw new InvalidOperationException("Harmony unavailable");
                 harmony=Activator.CreateInstance(ht,Owner)??throw new InvalidOperationException("Harmony unavailable");
-                var patch=ht.GetMethods(Flags).Single(m=>m.Name=="Patch"&&!m.IsStatic&&m.GetParameters().Length>=2&&m.GetParameters()[0].ParameterType==typeof(MethodBase)&&m.GetParameters()[1].ParameterType==hm&&m.GetParameters()[1].Name=="prefix");
+                stage="resolve_patch";
+                patchSignatures=ht.GetMethods(Flags|BindingFlags.DeclaredOnly).Where(m=>m.Name=="Patch").Select(m=>m.ToString()??"").OrderBy(x=>x,StringComparer.Ordinal).Take(20).ToArray();
+                var patch=ResolvePatch(ht,hm);patchArity=patch.GetParameters().Length;
+                stage="resolve_rollback";
                 undo=ht.GetMethod("Unpatch",new[]{typeof(MethodBase),typeof(MethodInfo)})??throw new InvalidOperationException("No targeted rollback API");
+                stage="resolve_targets";
                 var nested=ui.GetNestedType("__c__DisplayClass28_0",Flags)??throw new InvalidOperationException("Load callback unavailable");
                 var targets=new[]{(ui,"StartLoadingSave",typeof(Record),"LoadRequest"),(save,"DoSaveGame",typeof(Record),"SaveRequest"),(nested,"_Init_b__4",typeof(EventFromPlugin),"LoadEvent"),(save,"_Init_b__10_0",typeof(EventFromPlugin),"SaveEvent")};
                 var resolved=new List<(MethodBase original,MethodInfo prefix)>();
                 foreach(var (t,n,arg,prefix) in targets){
+                    hook=t.FullName+"."+n;
                     var original=t.GetMethod(n,Flags,null,new[]{arg},null)??throw new InvalidOperationException("Exact hook unavailable");
                     if(original.ReturnType!=typeof(void))throw new InvalidOperationException("Unexpected return type");
                     var pre=typeof(SaveTrace).GetMethod(prefix,Flags,null,new[]{arg},null)??throw new InvalidOperationException("Prefix unavailable");
                     resolved.Add((original,pre));
                 }
+                stage="attach_hooks";
                 foreach(var item in resolved){
+                    hook=item.original.DeclaringType?.FullName+"."+item.original.Name;
                     var args=new object?[patch.GetParameters().Length];args[0]=item.original;args[1]=Activator.CreateInstance(hm,item.prefix);
                     // Track before patch invocation in case backend throws after applying a detour.
                     installed.Add(item);patch.Invoke(harmony,args);
                 }
-                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only"});
+                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only",patch_arity=patchArity});
             }catch(Exception e){
                 active=false;bool rollback=true;
                 if(harmony!=null&&undo!=null)foreach(var item in installed.AsEnumerable().Reverse())try{undo.Invoke(harmony,new object[]{item.original,item.prefix});}catch{rollback=false;}
-                Emit("OBSERVER_BLOCKED",new {error=e.GetBaseException().GetType().Name,reason=e is InvalidOperationException?e.Message:"backend_error",rollback});
+                Emit("OBSERVER_BLOCKED",new {error=e.GetBaseException().GetType().Name,reason=e is InvalidOperationException?e.Message:"backend_error",stage,hook,patch_arity=patchArity,patch_signatures=patchSignatures,rollback});
             }
         }
     }
