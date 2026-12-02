@@ -1,3 +1,9 @@
+# Continuación actual: correlación del cursor con la sesión (código offline)
+
+Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md` y `evidencia/correlacion_sesion_20261202/ENTORNO_PRUEBAS.md`. Base 796df1d verificada; 802 pruebas unitarias Python (7 nuevas), 17 Rust anteriores. C# sin compilar, no desplegado. No repetir A/A2/B, Girona, ni instalar por ahora. Cursor correlacionado no prueba identidad o ascendencia nativa. Escritor de producción deshabilitado.
+
+---
+
 # Continuación actual: observación de nombres validada
 
 Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. Secuencia real A/A2/B y B no registrada comprobadas. 795 pruebas Python; diagnóstico de candidato de nombre integrado en Python, aún no desplegado. No repetir prueba ni instalar por ahora. Identidad y ascendencia nativas no verificadas; escritor de producción deshabilitado.

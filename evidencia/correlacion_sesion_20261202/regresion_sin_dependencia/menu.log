@@ -1,0 +1,69 @@
+.........EE......................................................................................................................................................................................................................................................
+======================================================================
+ERROR: test_alcance_resumen (unittest.loader._FailedTest.test_alcance_resumen)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_alcance_resumen
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/codigo/menu_0982/test_alcance_resumen.py", line 3, in <module>
+    from alcance_resumen import BUILD, HEADER, parse_summary
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/codigo/menu_0982/alcance_resumen.py", line 4, in <module>
+    from fmsave._errors import FmsaveError
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/__init__.py", line 17, in <module>
+    from fmsave._save import Save
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_save.py", line 11, in <module>
+    from fmsave import _checks
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_checks.py", line 34, in <module>
+    from fmsave._context import closed_save_error
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_context.py", line 20, in <module>
+    from fmsave._container import (
+    ...<6 lines>...
+    )
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_container.py", line 35, in <module>
+    from backports import zstd
+ModuleNotFoundError: No module named 'backports'
+
+
+======================================================================
+ERROR: test_alcance_seleccionado (unittest.loader._FailedTest.test_alcance_seleccionado)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_alcance_seleccionado
+Traceback (most recent call last):
+  File "/usr/lib/python3.13/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "/usr/lib/python3.13/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/codigo/menu_0982/test_alcance_seleccionado.py", line 2, in <module>
+    from alcance_seleccionado import selected_male_settings, classify_group, inventory, POLICY
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/codigo/menu_0982/alcance_seleccionado.py", line 11, in <module>
+    from alcance_resumen import read_summary, BUILD
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/codigo/menu_0982/alcance_resumen.py", line 5, in <module>
+    from fmsave._container import read_index, read_section
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/__init__.py", line 17, in <module>
+    from fmsave._save import Save
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_save.py", line 11, in <module>
+    from fmsave import _checks
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_checks.py", line 34, in <module>
+    from fmsave._context import closed_save_error
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_context.py", line 20, in <module>
+    from fmsave._container import (
+    ...<6 lines>...
+    )
+  File "/mnt/data/wdp_work/WDP_Migracion_Work/dependencias/fmsave_01410/fmsave/_container.py", line 35, in <module>
+    from backports import zstd
+ModuleNotFoundError: No module named 'backports'
+
+
+----------------------------------------------------------------------
+Ran 257 tests in 3.134s
+
+FAILED (errors=2)
+WDP 0.9.78: lector actualizado. DLL, partidas, escritor y bases de datos intactos.
+Parche ya instalado.
+Puente original restaurado. Respaldo conservado.
+WDP 0.9.78: lector actualizado. DLL, partidas, escritor y bases de datos intactos.

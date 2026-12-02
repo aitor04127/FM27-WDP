@@ -12,7 +12,7 @@ from coordinador_temporada import cache_open
 from registro_anual import open_ledger
 from identificar_guardado import make_guard
 from puente_temporada import cycle,menu_projection
-from eventos_guardado import read_candidate_hint,publishable_hint
+from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_cursor
 
 
 def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None):
@@ -46,8 +46,8 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
             try:
                 observed=checked_ch()
                 hint=read_candidate_hint(event_trace,g,observed,clock())
-                checked_ch()
-                if hint is not None:result['event_name_candidate']=hint
+                after=checked_ch()
+                if hint is not None and same_observer_cursor(ch,observed) and same_observer_cursor(observed,after):result['event_name_candidate']=hint
             except (OSError,ValueError,TypeError,KeyError,AttributeError):pass
         return result
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
@@ -119,16 +119,17 @@ TRANSIENT=('CHECKING','WAITING_SESSION','WAITING_OR_READ_FAILED')
 
 class StatePublisher:
     def __init__(self,write,clock=now):
-        self.write=write;self.clock=clock;self.last=None;self.bound=None;self.last_output=None
+        self.write=write;self.clock=clock;self.last=None;self.bound=None;self.last_output=None;self.challenge=None
     def bind(self,ch):
         key=session(ch)
+        self.challenge=copy.deepcopy(ch)
         if key!=self.bound:self.last=None;self.bound=key
     def publish(self,s):
         value=copy.deepcopy(s)
         value.pop('last_read_only',None)
         status=value.get('status')
         event_hint=value.get('event_name_candidate')
-        if event_hint is not None and not publishable_hint(event_hint,self.bound,self.clock(),status):value.pop('event_name_candidate',None)
+        if event_hint is not None and not publishable_hint(event_hint,self.bound,self.clock(),status,self.challenge):value.pop('event_name_candidate',None)
         hint=value.get('continuity')
         if hint is not None and (status!='UNREGISTERED_POPULATION_CANDIDATE' or not isinstance(hint,dict) or hint.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or self.bound!=tuple(hint.get(k) for k in ('pid','nonce','loads')) or type(hint.get('observed_utc')) is not int or not 0<=self.clock()-hint['observed_utc']<=180 or any(hint.get(k) is not False for k in ('write_authorized','registration_authorized','native_lineage_verified','native_save_identity_verified'))):
             value.pop('continuity',None)
@@ -228,6 +229,12 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             faulthandler.dump_traceback_later(900,file=watchdog,exit=True)
                             try:
                                 state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl')
+                                # Rebind to the latest heartbeat before publishing any event hint.
+                                if 'event_name_candidate' in state:
+                                    latest=read_ch()
+                                    if not challenge_valid(latest,now()) or session(latest)!=publisher.bound or latest['pid']!=expected_pid:
+                                        state.pop('event_name_candidate',None)
+                                    else:publisher.bind(latest)
                                 publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                             finally:faulthandler.cancel_dump_traceback_later()
                     except Exception as e:

@@ -69,3 +69,35 @@ class EventNameCandidate(unittest.TestCase):
     def test_interleaved_process_runs_invalid(self):
         rows=self.rows[:-1]+[dict(self.rows[1],seq=10,utc=self.rows[-1]['utc']),self.rows[-1]]
         with self.assertRaises(ValueError):latest_run(rows)
+
+    def correlated_challenge(self):
+        return dict(self.ch,observer_cursor=dict(run=self.rows[-1]['run'],seq=self.rows[-1]['seq']))
+    def test_cursor_correlates_without_native_identity(self):
+        ch=self.correlated_challenge();r=candidate_hint(self.rows,self.g,ch,self.t)
+        self.assertTrue(r['event_cursor_correlated']);self.assertEqual(r['observer_cursor'],ch['observer_cursor'])
+        self.assertFalse(r['event_session_verified']);self.assertTrue(all(r[k]==v for k,v in FLAGS.items()))
+    def test_legacy_is_not_correlated(self):
+        self.assertFalse(candidate_hint(self.rows,self.g,self.ch,self.t)['event_cursor_correlated'])
+    def test_cursor_missing_invalid_or_different_blocks(self):
+        for cursor in (None,{},dict(run='b'*32,seq=9),dict(run=self.rows[-1]['run'],seq=8),dict(run=self.rows[-1]['run'],seq=True)):
+            with self.subTest(cursor=cursor):
+                self.assertIsNone(candidate_hint(self.rows,self.g,dict(self.ch,observer_cursor=cursor),self.t))
+    def test_heartbeat_older_than_completion_blocks(self):
+        ch=self.correlated_challenge();ch['utc']=self.rows[-1]['utc']//1000-1
+        self.assertIsNone(candidate_hint(self.rows,self.g,ch,self.t))
+    def test_publication_requires_same_cursor_even_when_session_same(self):
+        ch=self.correlated_challenge();hint=candidate_hint(self.rows,self.g,ch,self.t)
+        pub=StatePublisher(lambda _:None,lambda:self.t);pub.bind(ch)
+        state=closed_state(self.g['status'],event_name_candidate=hint)
+        self.assertIn('event_name_candidate',pub.publish(state))
+        for updated in (dict(ch,observer_cursor=None),dict(ch,observer_cursor=dict(ch['observer_cursor'],seq=10)),self.ch):
+            pub.bind(updated);self.assertNotIn('event_name_candidate',pub.publish(state))
+    def test_new_heartbeat_cannot_promote_legacy_hint(self):
+        pub=StatePublisher(lambda _:None,lambda:self.t);pub.bind(self.correlated_challenge())
+        self.assertNotIn('event_name_candidate',pub.publish(closed_state(self.g['status'],event_name_candidate=candidate_hint(self.rows,self.g,self.ch,self.t))))
+    def test_cursor_change_during_gate_drops_hint(self):
+        ch=self.correlated_challenge();old=dict(ch,observer_cursor=dict(ch['observer_cursor'],seq=6));calls=iter([old,ch,ch])
+        with tempfile.TemporaryDirectory() as td:
+            path=Path(td)/'events.jsonl';path.write_text('\n'.join(map(json.dumps,self.rows))+'\n')
+            result=integrated_tick(None,None,None,Path(td),None,lambda:None,lambda:next(calls),lambda p:True,{},lambda r:self.fail('Unexpected publish'),Path(td)/'history',clock=lambda:self.t,gate_factory=lambda r,f:lambda read,state:self.g,event_trace=path)
+        self.assertEqual(result['status'],self.g['status']);self.assertNotIn('event_name_candidate',result)

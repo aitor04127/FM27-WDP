@@ -41,6 +41,10 @@ namespace WorldwideDynamicPotentialMenu {
             // bounded log; no raw game strings, names or paths; no writes to saved games
             try{lock(Gate){if(seq>=512)return;var entry=new {schema=1,run,pid=Environment.ProcessId,seq=++seq,utc=DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(),kind,detail,native_save_identity_verified=false,native_lineage_verified=false,write_authorized=false,game_writes=0};File.AppendAllText(Path.Combine(folder,"wdp_eventos_guardado.jsonl"),JsonSerializer.Serialize(entry)+Environment.NewLine);}}catch{}
         }
+        // A cursor is a snapshot of this diagnostic stream, not a game identity.
+        internal static (string run,long seq)? Cursor(){
+            lock(Gate){return active&&seq>0&&seq<512?(run,seq):null;}
+        }
         // A bare extension is not a filename. Only match bare names against
         // a finite opt-in set of local save names; never hash arbitrary text.
         private static readonly HashSet<string> CandidateNames=new HashSet<string>(StringComparer.OrdinalIgnoreCase);

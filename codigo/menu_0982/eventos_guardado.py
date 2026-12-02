@@ -120,6 +120,18 @@ def analyze(rows,expected):
 HINT_STATES={'UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'}
 HINT_TTL=180
 
+def observer_cursor(ch):
+    value=ch.get('observer_cursor')
+    if not isinstance(value,dict) or not isinstance(value.get('run'),str) or not re.fullmatch('[0-9a-f]{32}',value['run']) or type(value.get('seq')) is not int or not 1<=value['seq']<512:return None
+    return (value['run'],value['seq'])
+
+def same_observer_cursor(a,b):
+    # Old heartbeats lack the field; retain their weaker diagnostic semantics.
+    if 'observer_cursor' not in a and 'observer_cursor' not in b:return True
+    cursor=observer_cursor(a)
+    return cursor is not None and cursor==observer_cursor(b)
+
+
 def candidate_hint(rows,gate,ch,now):
     from puente_temporada import valid
     if not valid(ch,now) or gate.get('status') not in HINT_STATES or gate.get('uncertain')!=[] or gate.get('loads')!=ch['loads']:return None
@@ -128,7 +140,11 @@ def candidate_hint(rows,gate,ch,now):
     if g[0]['pid']!=ch['pid'] or g[0]['detail'].get('name_evidence_version')!=2:return None
     ops,_,complete=parse_operations(g)
     if not complete or not ops or len(g)>=512:return None
+    cursor=observer_cursor(ch)
+    correlated='observer_cursor' in ch
+    if correlated and cursor!=(g[0]['run'],g[-1]['seq']):return None
     last=ops[-1];when=last['completion_utc_ms']//1000
+    if correlated and ch['utc']<when:return None
     if not 0<=now-when<=HINT_TTL:return None
     # The last operation must identify exactly one basename on the observed key.
     names=last['observed_name_hashes']
@@ -147,7 +163,7 @@ def candidate_hint(rows,gate,ch,now):
     if len(chosen)!=1:return None
     return dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',operation=last['operation'],checkpoint_candidate=sha,
                 request_seq=last['request_seq'],completion_seqs=last['completion_seqs'],run=g[0]['run'],
-                event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,**FLAGS)
+                event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,event_cursor_correlated=correlated,observer_cursor=dict(run=cursor[0],seq=cursor[1]) if correlated else None,**FLAGS)
 
 def read_candidate_hint(path,gate,ch,now):
     # Stable bounded snapshot, advisory failures do not change the main gate.
@@ -160,7 +176,11 @@ def read_candidate_hint(path,gate,ch,now):
         return candidate_hint([json.loads(l) for l in raw.decode('utf-8-sig').splitlines() if l.strip()],gate,ch,now)
     except (OSError,ValueError,TypeError,KeyError,AttributeError,UnicodeError):return None
 
-def publishable_hint(hint,bound,now,status):
+def publishable_hint(hint,bound,now,status,challenge=None):
+    if not isinstance(hint,dict):return False
+    if challenge is not None and 'observer_cursor' in challenge:
+        if hint.get('event_cursor_correlated') is not True or not same_observer_cursor(hint,challenge):return False
+    elif hint.get('event_cursor_correlated') is True:return False
     return (status in HINT_STATES and isinstance(hint,dict) and hint.get('status')=='EVENT_NAME_POPULATION_CANDIDATE_ONLY'
             and bound is not None and bound==tuple(hint.get(k) for k in ('pid','nonce','loads'))
             and type(hint.get('event_utc')) is int and type(hint.get('observed_utc')) is int

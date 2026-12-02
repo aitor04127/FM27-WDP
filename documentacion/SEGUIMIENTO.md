@@ -131,3 +131,7 @@ Ver `OBSERVADOR_GUARDADOS_1_0.md`. 759 pruebas Python; se conserva el bloqueo de
 
 ### 2/12 — Evidencia de copia A y extensión de los eventos
 Ver último apartado de OBSERVADOR_GUARDADOS_1_0.md. Copia A: 15.941 coincidencias exactas, B/C presentan contradicciones; dos palabras opacas de game_info muestran comportamiento compatible con identificador y contador sin semántica demostrada. La huella común del evento es la extensión `.fm`; se corrige el diagnóstico y se admite coincidencia candidata de nombre sin extensión. 782 pruebas Python pasan; C# pendiente de Windows. Sin registro, escrituras, simulación ni autorización automática. Próximo paso: una prueba combinada de carga A, guardar nueva copia A2 y cargar B; capturar estado final no CHECKING. No repetir pruebas de potencial de Girona.
+
+
+### 2/12 — Correlación de cursor (base 796df1d)
+Se vincula el cursor de eventos al heartbeat del menú de solo lectura y se descartan sugerencias ante cambios del cursor en el ciclo o antes de publicar. Candidato correlacionado no equivale a identidad nativa. 802 pruebas Python offline (7 nuevas), adaptador de importación temporal documentado; 17 Rust previas, C# sin compilar. Sin escrituras, despliegue ni cambios en el escritor. Ver OBSERVADOR_GUARDADOS_1_0.md y evidencia/correlacion_sesion_20261202.

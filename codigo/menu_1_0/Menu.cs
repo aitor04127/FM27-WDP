@@ -46,10 +46,15 @@ namespace WorldwideDynamicPotentialMenu {
         private void Publish(string name,object value){var path=P(name);File.WriteAllText(path+".tmp",JsonSerializer.Serialize(value));File.Move(path+".tmp",path,true);}
         private void LogError(Exception e){string msg=e.GetBaseException().Message;if(msg==lastError)return;lastError=msg;try{File.AppendAllText(P("menu_error.log"),DateTime.UtcNow.ToString("O")+" "+msg+Environment.NewLine);}catch{}}
         private void Session(){
+            var before=SaveTrace.Cursor();
             try{var s=ReadSession();if(current==null||current.Value!=s){current=s;nonce=Guid.NewGuid().ToString("N");}}
             catch(Exception e){current=null;nonce="";try{File.Delete(P("menu_sesion.json"));}catch{}LogError(e);return;}
             // A sharing collision publishing the heartbeat is not a native session change.
-            try{Publish("menu_sesion.json",new {schema=1,pid=Environment.ProcessId,nonce,loads=current!.Value.loads,utc=Now()});}
+            var after=SaveTrace.Cursor();
+            // Publish a cursor only if no diagnostic event occurred during the session read.
+            // This relates two observations, not the native identity of a saved game.
+            object? observer_cursor=before.HasValue&&after.HasValue&&before.Value==after.Value?new {run=after.Value.run,seq=after.Value.seq}:null;
+            try{Publish("menu_sesion.json",new {schema=1,pid=Environment.ProcessId,nonce,loads=current!.Value.loads,utc=Now(),observer_cursor});}
             catch(Exception e){LogError(e);}
         }
         // Candidate API metadata ONLY. No native getter, method invocation, field
