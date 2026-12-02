@@ -110,7 +110,7 @@ def summarize(records):
 
 
 class DiagnosticRecorder:
-    def __init__(self,folder):self.path=Path(folder)/NAME
+    def __init__(self,folder,registry=None):self.path=Path(folder)/NAME;self.registry=registry
     def load(self):
         if not self.path.exists():return []
         with zipfile.ZipFile(self.path) as z:
@@ -139,10 +139,18 @@ class DiagnosticRecorder:
             menu=r['menu'];h=r.get('hint') or {}
             return (session(r['challenge']),observer_cursor(r['challenge']),r['gate'],
                     menu.get('status'),menu.get('evaluation_diagnostic'),h.get('checkpoint_candidate'),h.get('observed_save_pair'))
-        if records and signature(records[-1])==signature(record):return False
-        records=(records+[record])[-LIMIT:]
+        duplicate=bool(records and signature(records[-1])==signature(record))
+        if duplicate and self.registry is None:return False
+        if not duplicate:records=(records+[record])[-LIMIT:]
         items={f'observaciones/{i+1:02d}.json':encoded(r) for i,r in enumerate(records)}
-        items['resumen.json']=encoded(summarize(records))
+        summary=summarize(records)
+        if self.registry is not None:
+            from registro_observado import project
+            summary['registry_projection']=project(self.path.parent,records,self.registry)
+        items['resumen.json']=encoded(summary)
+        if duplicate:
+            with zipfile.ZipFile(self.path) as old:
+                if old.read('resumen.json')==items['resumen.json']:return False
         manifest=dict(schema=1,observations=[n for n in items if n.startswith('observaciones/')],
                       sha256={n:hashlib.sha256(v).hexdigest() for n,v in items.items()},
                       registration_authorized=False,**FLAGS)

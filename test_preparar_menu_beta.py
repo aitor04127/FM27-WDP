@@ -8,6 +8,7 @@ class Staging(unittest.TestCase):
             self.assertTrue((payload/'menu'/'menu_bridge.py').is_file())
             self.assertTrue((payload/'menu'/'eventos_guardado.py').is_file())
             self.assertTrue((payload/'menu'/'diagnostico_sesion.py').is_file())
+            self.assertTrue((payload/'menu'/'registro_observado.py').is_file())
             self.assertTrue((payload/'engine'/'integrado_0969.py').is_file())
             self.assertTrue((payload/'menu'/'evidencia_0982'/'escritura.json').is_file())
             self.assertFalse(any(f.suffix in ('.fm','.sqlite3','.exe','.dll') for f in p.rglob('*') if f.is_file()))

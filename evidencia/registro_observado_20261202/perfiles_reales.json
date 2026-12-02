@@ -1,0 +1,2743 @@
+{
+  "profiles": [
+    {
+      "file": "GIRONA_TEST_2028v086(1).fm",
+      "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "date": "2028-06-21",
+      "clubs": [
+        {
+          "name": "Girona",
+          "uid": 814089
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 757,
+          "sex": "MALE",
+          "division_label": "Profvoetbal 1A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 761,
+          "sex": "MALE",
+          "division_label": "HNL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "MALE",
+          "division_label": "EFL Championship",
+          "raw_values": [
+            1,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "FEMALE",
+          "division_label": "WSL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "MALE",
+          "division_label": "Ligue 1",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "FEMALE",
+          "division_label": "Première Ligue",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "FEMALE",
+          "division_label": "Frauen-Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "MALE",
+          "division_label": "Serie A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "FEMALE",
+          "division_label": "Serie A Women",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 784,
+          "sex": "MALE",
+          "division_label": "Eredivisie",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 788,
+          "sex": "MALE",
+          "division_label": "Liga Portugal",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "Segunda Federación",
+          "raw_values": [
+            3,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 799,
+          "sex": "MALE",
+          "division_label": "Süper Lig",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1649,
+          "sex": "MALE",
+          "division_label": "Liga Profesional",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1651,
+          "sex": "MALE",
+          "division_label": "Brasileirão",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": null,
+      "playable_modes_verified": false,
+      "word_candidate": 7180255,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "sha": "69383d2a9714b3d0b9131608848eda9ec1eee4e1e497e1644a671320a02edb5d",
+      "date": "2027-07-21",
+      "clubs": [
+        {
+          "name": "Girona",
+          "uid": 814089
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 757,
+          "sex": "MALE",
+          "division_label": "Profvoetbal 1A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 761,
+          "sex": "MALE",
+          "division_label": "HNL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "MALE",
+          "division_label": "EFL Championship",
+          "raw_values": [
+            1,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "FEMALE",
+          "division_label": "WSL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "MALE",
+          "division_label": "Ligue 1",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "FEMALE",
+          "division_label": "Première Ligue",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "FEMALE",
+          "division_label": "Frauen-Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "MALE",
+          "division_label": "Serie A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "FEMALE",
+          "division_label": "Serie A Women",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 784,
+          "sex": "MALE",
+          "division_label": "Eredivisie",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 788,
+          "sex": "MALE",
+          "division_label": "Liga Portugal",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "Segunda Federación",
+          "raw_values": [
+            3,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 799,
+          "sex": "MALE",
+          "division_label": "Süper Lig",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1649,
+          "sex": "MALE",
+          "division_label": "Liga Profesional",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1651,
+          "sex": "MALE",
+          "division_label": "Brasileirão",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": null,
+      "playable_modes_verified": false,
+      "word_candidate": 7180255,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+      "date": "2027-06-21",
+      "clubs": [
+        {
+          "name": "Girona",
+          "uid": 814089
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 757,
+          "sex": "MALE",
+          "division_label": "Profvoetbal 1A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 761,
+          "sex": "MALE",
+          "division_label": "HNL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "MALE",
+          "division_label": "EFL Championship",
+          "raw_values": [
+            1,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "FEMALE",
+          "division_label": "WSL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "MALE",
+          "division_label": "Ligue 1",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "FEMALE",
+          "division_label": "Première Ligue",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "FEMALE",
+          "division_label": "Frauen-Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "MALE",
+          "division_label": "Serie A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "FEMALE",
+          "division_label": "Serie A Women",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 784,
+          "sex": "MALE",
+          "division_label": "Eredivisie",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 788,
+          "sex": "MALE",
+          "division_label": "Liga Portugal",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "Segunda Federación",
+          "raw_values": [
+            3,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 799,
+          "sex": "MALE",
+          "division_label": "Süper Lig",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1649,
+          "sex": "MALE",
+          "division_label": "Liga Profesional",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1651,
+          "sex": "MALE",
+          "division_label": "Brasileirão",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": null,
+      "playable_modes_verified": false,
+      "word_candidate": 7180255,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_BETA_COPY(1).fm",
+      "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+      "date": "2028-06-21",
+      "clubs": [
+        {
+          "name": "Girona",
+          "uid": 814089
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 757,
+          "sex": "MALE",
+          "division_label": "Profvoetbal 1A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 761,
+          "sex": "MALE",
+          "division_label": "HNL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "MALE",
+          "division_label": "EFL Championship",
+          "raw_values": [
+            1,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "FEMALE",
+          "division_label": "WSL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "MALE",
+          "division_label": "Ligue 1",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "FEMALE",
+          "division_label": "Première Ligue",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "FEMALE",
+          "division_label": "Frauen-Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "MALE",
+          "division_label": "Serie A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "FEMALE",
+          "division_label": "Serie A Women",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 784,
+          "sex": "MALE",
+          "division_label": "Eredivisie",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 788,
+          "sex": "MALE",
+          "division_label": "Liga Portugal",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "Segunda Federación",
+          "raw_values": [
+            3,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 799,
+          "sex": "MALE",
+          "division_label": "Süper Lig",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1649,
+          "sex": "MALE",
+          "division_label": "Liga Profesional",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1651,
+          "sex": "MALE",
+          "division_label": "Brasileirão",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": null,
+      "playable_modes_verified": false,
+      "word_candidate": 7180255,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_BETA_RESULT(1).fm",
+      "sha": "6c95d865e6d79ae8e5cade0ad0f6333e2e175dd14f01cf980d4660f9948efbe2",
+      "date": "2028-06-21",
+      "clubs": [
+        {
+          "name": "Girona",
+          "uid": 814089
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 757,
+          "sex": "MALE",
+          "division_label": "Profvoetbal 1A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 761,
+          "sex": "MALE",
+          "division_label": "HNL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "MALE",
+          "division_label": "EFL Championship",
+          "raw_values": [
+            1,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 765,
+          "sex": "FEMALE",
+          "division_label": "WSL",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "MALE",
+          "division_label": "Ligue 1",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 769,
+          "sex": "FEMALE",
+          "division_label": "Première Ligue",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 771,
+          "sex": "FEMALE",
+          "division_label": "Frauen-Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "MALE",
+          "division_label": "Serie A",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 776,
+          "sex": "FEMALE",
+          "division_label": "Serie A Women",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 784,
+          "sex": "MALE",
+          "division_label": "Eredivisie",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 788,
+          "sex": "MALE",
+          "division_label": "Liga Portugal",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "Segunda Federación",
+          "raw_values": [
+            3,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 799,
+          "sex": "MALE",
+          "division_label": "Süper Lig",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1649,
+          "sex": "MALE",
+          "division_label": "Liga Profesional",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 1651,
+          "sex": "MALE",
+          "division_label": "Brasileirão",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": null,
+      "playable_modes_verified": false,
+      "word_candidate": 7180255,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_DIAG_EVENTOS_A(1).fm",
+      "sha": "41469c80ac0ee79776ef582d4d563d666528f1ebcf42c2044d1458391114c9a2",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_DIAG_EVENTOS_A2.fm",
+      "sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_MODO_A(1).fm",
+      "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_MODO_B(1).fm",
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15938,
+      "playable_modes_verified": false,
+      "word_candidate": 8212930,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_MODO_C(1).fm",
+      "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 13525,
+      "playable_modes_verified": false,
+      "word_candidate": 2019353,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "sha": "8ec946c6eae0d511e8dd060972c45cde06fa835beace6dd7f7349d45adce5d75",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_RAMA_A4(1).fm",
+      "sha": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+      "date": "2026-07-14",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "file": "WDP_REINICIO_A3.fm",
+      "sha": "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0",
+      "date": "2026-07-13",
+      "clubs": [
+        {
+          "name": "Real Madrid",
+          "uid": 1736
+        }
+      ],
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "population": 15941,
+      "playable_modes_verified": false,
+      "word_candidate": 9694864,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    }
+  ],
+  "pairs": [
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_BETA_COPY(1).fm",
+      "status": "EXACT_FILE_BYTES",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_BETA_RESULT(1).fm",
+      "status": "INCOMPLETE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_2028v086(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_BETA_COPY(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_BETA_RESULT(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_TEST_EVOLUCION_v086(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_BETA_COPY(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_BETA_RESULT(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "GIRONA_TEST_MUNDIAL_v086(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_BETA_RESULT(1).fm",
+      "status": "INCOMPLETE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_COPY(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_BETA_RESULT(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": false,
+        "date": false,
+        "clubs": false,
+        "population": null
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_DIAG_EVENTOS_A2.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_MODO_A(1).fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_A(1).fm",
+      "b": "WDP_MODO_B(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_A(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_A(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_A(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_A(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_B(1).fm",
+      "b": "WDP_MODO_C(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_B(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_B(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_B(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_C(1).fm",
+      "b": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_C(1).fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_MODO_C(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": false
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "INDISTINGUISHABLE_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": true,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    {
+      "a": "WDP_RAMA_A4(1).fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "status": "DIFFERENT_OBSERVED_PROFILE",
+      "fields": {
+        "settings": true,
+        "date": false,
+        "clubs": true,
+        "population": true
+      },
+      "modes_verified": false,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    }
+  ],
+  "counts": {
+    "DIFFERENT_OBSERVED_PROFILE": 65,
+    "EXACT_FILE_BYTES": 1,
+    "INCOMPLETE_OBSERVED_PROFILE": 2,
+    "INDISTINGUISHABLE_OBSERVED_PROFILE": 10
+  },
+  "registration_authorized": false,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

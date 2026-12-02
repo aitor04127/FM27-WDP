@@ -146,3 +146,5 @@ Base afd5fd3. 20 nuevas pruebas, 833 Python superadas con shim de importación t
 
 ## Diagnóstico automático (base b6f1feb)
 943 pruebas Python. Recopilador persistente, un ZIP local en lugar de estados manuales, correlación de evidencias observadas y análisis al completar eventos. No certificado de identidad nativa, registro de producción ni permiso de escritura. No instalar ahora, se cancela A5; próximas pruebas agrupadas. Ver DIAGNOSTICO_AUTOMATICO_1_0.md.
+
+Registro observado persistente y perfil contextual: 964 pruebas Python superadas; 13 guardados comparados. No instalación ni escritura. Ver PERFIL_Y_REGISTRO_OBSERVADO_1_0.md.

@@ -171,7 +171,6 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from continuidad_observada import ContinuityObserver
     continuity=ContinuityObserver()
     from diagnostico_sesion import DiagnosticRecorder,completed_cursor
-    diagnostics=DiagnosticRecorder(folder)
     from wdp_read_guard_0978 import Trace
     from wdp_cache_0982 import DiskCache
     trace=Trace(folder/'wdp_0978_etapas.log')
@@ -207,6 +206,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     with exclusive_worker(folder/'beta_worker.lock'):
      try:
         with closing(connect(db)) as reg,closing(cache_open(folder/'beta_propuestas.sqlite3')) as cache,closing(open_ledger(folder/'beta_anual.sqlite3')) as ledger:
+            diagnostics=DiagnosticRecorder(folder,reg)
             references=read(folder/'indices_historial.json')
             while True:
                 t=now()
