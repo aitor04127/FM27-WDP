@@ -13,6 +13,30 @@ pub(super) fn trial_plan(raw:&Value,m:&Plan,before:&BTreeMap<u32,Value>)->Result
     reference["loads"]=json!(1);
     ensure!(sha(&reference)?==TRIAL_PLAN,"not the previously verified plan"); Ok(())
 }
+#[cfg(feature="sports-copy-trial")]
+fn sports_gate(raw:&Value,m:&Plan,count:usize)->Result<()> {
+    ensure!(m.checkpoint==TRIAL_CHECKPOINT && m.career=="fa9aeba8-7eac-5abc-adb3-7f614495edc7" && m.date==20280621 && m.cycle_year==2028 && m.due_date=="2028-06-20" && m.loads>=2 && count==64327 && m.changes.len()==13,"not the fixed sports Girona trial");
+    ensure!(sha(&raw["changes"])?=="9d87bce611f1bf7d5d9175b484847c5329a6573f620b44b7fa2843f6a1d61bcd","sports targets differ");
+    Ok(())
+}
+#[cfg(feature="sports-copy-trial")]
+fn historical_projection(before:&BTreeMap<u32,Value>,intents:&Value)->Result<String> {
+    let mut after=before.clone();let mut seen=HashSet::new();
+    for t in intents.as_array().context("invalid historical intents")? {
+        let u=uid(t)?;
+        let p=after.get_mut(&u).context("missing historical UID")?;
+        ensure!(t["status"]=="INTENT" && t["field"]=="pa" && seen.insert(u) && p["potentialAbility"]==t["old"],"historical population mismatch");
+        p["potentialAbility"]=t["new"].clone();
+    }
+    sha(&Value::Array(after.into_values().collect()))
+}
+#[cfg(feature="sports-copy-trial")]
+fn sports_reference(before:&BTreeMap<u32,Value>)->Result<()> {
+    let intents:Value=serde_json::from_str(include_str!("../fixtures/historical_pa_intents.json"))?;
+    ensure!(intents.as_array().context("invalid historical intents")?.len()==184 &&
+        historical_projection(before,&intents)?=="064d90f4bd6400e58f103794ab71b1faa430481cb0f41c61e8f5cdaefe6ba2b8","population differs from prior native trial");
+    Ok(())
+}
 fn file_sha(p:&std::path::Path)->Result<String>{
     use std::io::Read;
     let mut f=File::open(p)?;let mut h=Sha256::new();let mut b=[0u8;65536];
@@ -29,7 +53,17 @@ fn registered_gate(m:&Plan,original:&std::path::Path,copy:&std::path::Path,root:
 }
 pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Result<()> {
     ensure!(cfg!(windows),"Windows disposable trial only");
-    if !cli.registered_copy {
+    let sports=cli.trial_confirm.as_deref()==Some("SOLO_COPIA_DEPORTIVA_GIRONA");
+    if sports {
+        ensure!(!cli.registered_copy,"incompatible trial modes");
+        #[cfg(not(feature="sports-copy-trial"))]
+        anyhow::bail!("sports copy trial feature is disabled");
+        #[cfg(feature="sports-copy-trial")]
+        {
+            sports_gate(&raw,m,before.len())?;
+            sports_reference(before)?;
+        }
+    } else if !cli.registered_copy {
         trial_plan(&raw,m,before)?;
         ensure!(cli.trial_confirm.as_deref()==Some("SOLO_COPIA_GIRONA_2028"),"explicit disposable trial confirmation required");
     } else {
@@ -51,9 +85,14 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
         registered_gate(m,&original,&copy,&root)?;
     }
     let folder=copy.parent().context("copy folder required")?;
+    if sports {
+        let local=std::env::var_os("LOCALAPPDATA").context("LOCALAPPDATA required")?;
+        let root=PathBuf::from(local).join("WDP").join("beta_deportiva_nativa").canonicalize()?;
+        ensure!(folder==root.join("ensayo_2028").as_path() && !original.starts_with(&root),"invalid sports copy workspace");
+    }
     let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
     let reservation=cli.trial_reservation.as_ref().context("staging reservation required")?.canonicalize()?;
-    ensure!(folder==journal_parent.as_path() && reservation.parent()==Some(folder) && (cli.registered_copy || folder.file_name().and_then(|n|n.to_str())==Some("beta_copia_girona_2028")) && cli.journal.file_name().and_then(|n|n.to_str())==Some("native.jsonl") && reservation.file_name().and_then(|n|n.to_str())==Some("reservation.json"),"invalid trial directory or journal");
+    ensure!(folder==journal_parent.as_path() && reservation.parent()==Some(folder) && (cli.registered_copy || sports || folder.file_name().and_then(|n|n.to_str())==Some("beta_copia_girona_2028")) && cli.journal.file_name().and_then(|n|n.to_str())==Some("native.jsonl") && reservation.file_name().and_then(|n|n.to_str())==Some("reservation.json"),"invalid trial directory or journal");
     let receipt:Value=serde_json::from_reader(File::open(reservation)?)?;
     ensure!(receipt==json!({"status":"RESERVED_STAGING_ONLY","plan_sha":m.plan_sha,"write_authorized":false,"permanent_write_authorized":false,"game_writes_by_ledger":0}),"staging receipt mismatch");
     let checkpoint=if cli.registered_copy {m.checkpoint.as_str()} else {TRIAL_CHECKPOINT};
@@ -81,5 +120,38 @@ mod registered_tests {
         assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,&root).is_err());
         m.career="fa9aeba8-7eac-5abc-adb3-7f614495edc7".into();let copy=root.join(&m.career).join(m.cycle_year.to_string()).join("WDP_BETA_COPY.fm");
         assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,&root).is_err());
+    }
+}
+
+#[cfg(all(test,feature="sports-copy-trial"))]
+mod sports_tests {
+    use super::*;
+    fn fixture()->(Value,Plan) {
+        let mut raw:Value=serde_json::from_str(include_str!("../fixtures/python_plan.json")).unwrap();
+        raw["career"]=json!("fa9aeba8-7eac-5abc-adb3-7f614495edc7");
+        raw["checkpoint"]=json!(TRIAL_CHECKPOINT);
+        raw["date"]=json!(20280621);raw["cycle_year"]=json!(2028);
+        raw["due_date"]=json!("2028-06-20");raw["loads"]=json!(2);
+        raw["changes"]=serde_json::from_str(include_str!("../fixtures/sports_targets.json")).unwrap();
+        let plan:Plan=serde_json::from_value(raw.clone()).unwrap();
+        (raw,plan)
+    }
+    #[test] fn historical_projection_is_read_only_and_strict() {
+        let before=BTreeMap::from([(1,json!({"uid":1,"potentialAbility":150}))]);
+        let intents=json!([{"uid":1,"field":"pa","status":"INTENT","old":150,"new":151}]);
+        let expected=json!([{"uid":1,"potentialAbility":151}]);
+        assert_eq!(historical_projection(&before,&intents).unwrap(),sha(&expected).unwrap());
+        assert_eq!(before[&1]["potentialAbility"],json!(150));
+        let bad=json!([{"uid":1,"field":"pa","status":"INTENT","old":149,"new":151}]);
+        assert!(historical_projection(&before,&bad).is_err());
+    }
+    #[test] fn exact_sports_targets() {
+        let(raw,m)=fixture();assert!(sports_gate(&raw,&m,64327).is_ok());
+    }
+    #[test] fn wrong_targets_and_population_blocked() {
+        let(mut raw,mut m)=fixture();assert!(sports_gate(&raw,&m,64326).is_err());
+        m.loads=1;assert!(sports_gate(&raw,&m,64327).is_err());m.loads=2;
+        raw["changes"][0]["new_pa"]=json!(164);
+        assert!(sports_gate(&raw,&m,64327).is_err());
     }
 }

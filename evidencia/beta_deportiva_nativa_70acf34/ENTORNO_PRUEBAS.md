@@ -1,0 +1,7 @@
+# Evidencia de regresión · base 70acf34
+
+- 1.093 pruebas Python superadas en la regresión general (`validar_release.py`), de ellas 11 nuevas (8 en `test_beta_anual_nativa`, 3 en el flujo de copia). Se conserva la prueba anual simulada ya incluida en 70acf34. El grupo específico de 35 pruebas se ejecutó por separado y no se suma de nuevo.
+- Python 3.13.5 en Linux. Para la regresión general se utilizó un shim temporal de importación `backports.zstd` que falla si se solicita descompresión. No forma parte de la entrega. No se leyeron archivos .fm ni se ejecutó el juego. La prueba específica no necesitó el shim.
+- Los objetivos de Girona proceden de las capturas reales archivadas; la población del test de contrato es un subconjunto reconstruido con datos sintéticos para los demás campos de identidad. Las pruebas de flujo usan sesiones y ejecutable simulados, registro SQLite temporal real y archivos de ensayo sintéticos. La evidencia histórica de 184 PA solo se reutiliza como datos de referencia para una proyección en memoria.
+- Cargo y Windows no están disponibles; Rust nuevo y enlace con FM no verificados. Tres pruebas Rust nuevas quedan preparadas. No se altera ni se instala el menú ni se modifica una partida original.
+- `regresion/release_report.json` y los logs de cada grupo corresponden a esta ejecución; `pruebas_especificas.log` registra la ejecución combinada prevista para Windows. `NOT_READY_FOR_PRODUCTION` se conserva deliberadamente.

@@ -1,3 +1,9 @@
+# Continuación vigente · integración deportiva nativa supervisada
+
+Base ZIP `70acf34`. Leer [BETA_DEPORTIVA_NATIVA.md](documentacion/BETA_DEPORTIVA_NATIVA.md), el último apartado de [SEGUIMIENTO.md](documentacion/SEGUIMIENTO.md) y [HOJA_RUTA_1_0.md](documentacion/HOJA_RUTA_1_0.md). Las 13 propuestas deportivas se conectan al escritor existente con registro experimental separado, sin alterar los 22 objetivos. No repetir el ensayo de 184 PA ni reinstalar. Primero `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd`; solo con PASS y autorización explícita, `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No hay prueba real de esta integración aún. Producción deshabilitada.
+
+---
+
 # Inicio actual · beta deportiva supervisada
 
 Ejecuta **PROBAR_BETA_DEPORTIVA.cmd** para recalcular la muestra del Girona. Para usar dos copias anuales, consulta [la guía de la beta deportiva](documentacion/BETA_DEPORTIVA_SUPERVISADA.md). Las instrucciones inferiores documentan hitos anteriores.

@@ -62,7 +62,7 @@ class BetaCopy(unittest.TestCase):
             with self.assertRaises(FileExistsError):beta.save_json(p,{'x':2})
             self.assertEqual(json.loads(p.read_text()),{'x':1})
 
-    def exercise(self, cancel=False, fail_writer=False, registered=False):
+    def exercise(self, cancel=False, fail_writer=False, registered=False, sports=False):
         from test_transaccion_anual import fixture
         from contrato_nativo_anual import compact_plan
         from transaccion_anual import apply_expected, population, ordered
@@ -80,11 +80,15 @@ class BetaCopy(unittest.TestCase):
                 reg.executescript('CREATE TABLE career(id,enabled); CREATE TABLE checkpoint(sha,career,parent,date,build,count);')
                 reg.execute('INSERT INTO career VALUES(?,1)',(plan['career'],));reg.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?)',(plan['checkpoint'],plan['career'],None,plan['date'],plan['build'],3))
                 policy=dict(plan_sha=plan['plan_sha'],checkpoint=plan['checkpoint'],career=plan['career'],baseline=sha(base),plugin=root,ledger_path=root/'registered_copy_cycles.sqlite3',registry=reg,files_guard=lambda:None)
+            if sports:
+                import beta_anual_nativa
+                policy['sports_trial']=True
+                stack.enter_context(patch.object(beta_anual_nativa,'check_sports_plan',lambda p:p))
             ch={'pid':7,'nonce':'a','loads':1};current=copy.deepcopy(snap);calls=[]
             def session(c):return c['pid'],c['nonce'],c['loads']
             def new_load(a,b):return a[0]==b[0] and a[1]!=b[1] and a[2]+1==b[2]
             def confirm(text,token):
-                if token in ('SOLO COPIA GIRONA 2028','SOLO COPIA REGISTRADA'):
+                if token in ('SOLO COPIA GIRONA 2028','SOLO COPIA REGISTRADA','SOLO COPIA DEPORTIVA GIRONA'):
                     if cancel:raise ValueError('cancelled')
                     return
                 ch['loads']+=1;ch['nonce']+= 'a';current['saves_loaded']=ch['loads']
@@ -132,8 +136,14 @@ class BetaCopy(unittest.TestCase):
                 else:self.assertFalse((policy['ledger_path'] if registered else work/'native_annual_staging.sqlite3').exists())
             else:
                 self.assertEqual(beta.trial(report,plan,snap,dict(ch),exe,native,base,cur,lambda:None,work,registered=policy),0)
-                self.assertTrue(report['duplicate_blocked']);self.assertEqual(report['status'],'REGISTERED_COPY_PERSISTENCE_VERIFIED' if registered else beta.SUCCESS)
-                if registered:self.assertEqual(report['verified_copy']['status'],'COPY_VERIFIED');self.assertIn('--registered-copy',calls[1])
+                self.assertTrue(report['duplicate_blocked']);self.assertEqual(report['status'],'SPORTS_COPY_PERSISTENCE_VERIFIED' if sports else 'REGISTERED_COPY_PERSISTENCE_VERIFIED' if registered else beta.SUCCESS)
+                if registered:
+                    self.assertEqual(report['verified_copy']['status'],'COPY_VERIFIED')
+                    self.assertEqual('--registered-copy' in calls[1],not sports)
+                    if sports:
+                        self.assertIn('SOLO_COPIA_DEPORTIVA_GIRONA',calls[1])
+                        with beta.closing(CopyCycleLedger(policy['ledger_path'])) as reopened:
+                            self.assertEqual(reopened.status(plan,policy['registry']),'BLOCKED_CYCLE_ALREADY_VERIFIED')
                 self.assertFalse(report['production_eligible']);self.assertEqual(len(calls),2)
             self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual((work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
     def test_simulated_full_flow(self):self.exercise()
@@ -142,5 +152,8 @@ class BetaCopy(unittest.TestCase):
     def test_registered_full_flow(self):self.exercise(registered=True)
     def test_registered_cancel(self):self.exercise(registered=True,cancel=True)
     def test_registered_failed_write(self):self.exercise(registered=True,fail_writer=True)
+    def test_sports_full_flow(self):self.exercise(registered=True,sports=True)
+    def test_sports_cancel(self):self.exercise(registered=True,sports=True,cancel=True)
+    def test_sports_failed_write(self):self.exercise(registered=True,sports=True,fail_writer=True)
 
 if __name__=='__main__':unittest.main()

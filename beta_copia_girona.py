@@ -83,6 +83,10 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         require(len(before)==len(plan['baseline']) and before=={p['uid']:p for p in plan['baseline']},'Poblacion inicial distinta')
         rebase_plan=rebase_registered;base_sha,current_sha=registered['baseline'],plan['checkpoint'];plugin=registered['plugin']
         token,trial_token='SOLO COPIA REGISTRADA','SOLO_COPIA_REGISTRADA'
+        if registered.get('sports_trial') is True:
+            from beta_anual_nativa import check_sports_plan
+            check_sports_plan(plan)
+            token,trial_token='SOLO COPIA DEPORTIVA GIRONA','SOLO_COPIA_DEPORTIVA_GIRONA'
         target_count=len(plan['changes'])
     rebase_plan(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
     original_session=session(ch);native_sha=sha_file(native)[0]
@@ -136,7 +140,7 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         save_json(work/'intent_report.json',report)
         # No retry on timeout, error or interruption. Ledger stays reserved.
         try:
-            run_native(command('--journal',str(journal),'--trial-original',str(cur),'--trial-copy',str(dest),'--trial-confirm',trial_token,'--trial-reservation',str(reservation_path),*(['--registered-copy'] if registered is not None else [])),work/'writer.log')
+            run_native(command('--journal',str(journal),'--trial-original',str(cur),'--trial-copy',str(dest),'--trial-confirm',trial_token,'--trial-reservation',str(reservation_path),*(['--registered-copy'] if registered is not None and not registered.get('sports_trial') else [])),work/'writer.log')
         finally:
             if journal.is_file():
                 rows=[json.loads(line) for line in journal.read_text(encoding='utf-8').splitlines()]
@@ -176,7 +180,8 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
                 reader=lambda path,full:decoded_before if path==cur else decoded_result)
             files_ok();require(compact(live(after_session))==want,'Sesion posterior distinta; revisar copia verificada')
             require(ledger.reserve(plan,receipt,registered['registry'])['status']=='BLOCKED_CYCLE_ALREADY_VERIFIED','No se bloqueo la repeticion')
-            status='REGISTERED_COPY_PERSISTENCE_VERIFIED'
+            status=('SPORTS_COPY_PERSISTENCE_VERIFIED' if registered.get('sports_trial') is True
+                    else 'REGISTERED_COPY_PERSISTENCE_VERIFIED')
         report.update(stage='complete',status=status,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,production_eligible=False)
     return 0
 

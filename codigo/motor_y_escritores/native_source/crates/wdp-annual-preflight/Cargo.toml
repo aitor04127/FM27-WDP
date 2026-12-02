@@ -10,6 +10,7 @@ authors.workspace = true
 [features]
 disposable-trial = []
 registered-copy-trial = ["disposable-trial"]
+sports-copy-trial = ["disposable-trial"]
 
 [dependencies]
 fmlibre-core.workspace = true

@@ -65,3 +65,6 @@ Avance de continuidad oficial (17): acumular todas las etapas de clubes de un ju
 Beta deportiva supervisada (16/17): lectura anual reproducible de dos copias con divisiones declaradas, contraste de minutos parciales por partidos fechados y motivos de retención por jugador vinculado. Ver BETA_DEPORTIVA_SUPERVISADA.md. La validación no certifica el escritor, la ascendencia automática ni la beta universal jugable.
 
 Integración de los objetivos 18 y 20: las 13 propuestas del Girona pasan por la transacción anual simulada y se bloquean al intentar repetir el ciclo tras reabrir el registro. Ambos objetivos siguen parciales. La persistencia nativa en copia del objetivo 4 ya cuenta con evidencia independiente. Ver el último apartado de SEGUIMIENTO.md.
+
+
+Integración deportiva nativa supervisada (18/19/20, base 70acf34): plan de 13 PA enlazado al escritor nativo existente, preflight, reserva y diario de copia separados, auditoría y recarga previstas, bloqueo de repetición probado en simulación. La población completa se ancla a la evidencia previa sin repetir el ensayo de 184 PA. No hay compilación nueva ni ejecución real en Windows; los 22 objetivos y sus estados no cambian. Ver `BETA_DEPORTIVA_NATIVA.md`.

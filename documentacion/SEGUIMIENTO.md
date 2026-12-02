@@ -162,3 +162,12 @@ Motor oficial offline: `MOTOR_RENDIMIENTO_OFICIAL_1_0.md`, extracción de 48 clu
 - Regresión con los datos deportivos del Girona: se ensayan las 13 propuestas, se rechaza una huella ajena y el mismo ciclo queda bloqueado tras cerrar y reabrir el registro de ensayo. Prueba: `python -B -m unittest test_beta_deportiva.AnnualBridge`.
 - Estado: se conserva la persistencia nativa demostrada anteriormente sobre una copia. Este nuevo enlace se verificó con sesión, recarga y registro simulados. Falta integrar el enlace con la sesión nativa y comprobar su comportamiento en una copia autorizada en Windows. El registro de ensayo no debe usarse como historial aplicado.
 - En cada avance, actualizar este seguimiento y anotar en el commit qué cambió, qué pruebas se ejecutaron y qué sigue pendiente. Mantener los 22 objetivos y sus identificadores en la hoja de ruta.
+
+
+## 2/12 — Integración deportiva con escritor nativo (base 70acf34)
+
+- Se reutiliza el puente de evaluación anual: `beta_changes` compartido entre simulación y plan nativo. Girona mantiene 13 subidas (+37 PA), 217 sin cambio, 0 bajadas y CA intacta. Huella exacta de objetivos comprobada en Python y preparada para Rust.
+- `beta_anual_nativa.py` comprueba dos lecturas, registro de solo lectura, calendario, huellas y población completa mediante la proyección en datos del diario anterior de 184 PA, sin ejecutar ese ensayo. Se reutilizan el coordinador de copias y `CopyCycleLedger`, con nueva feature Rust restringida, espacio de ensayo y registro independientes. No se habilita producción ni se marca APPLIED.
+- 35 pruebas específicas Python superadas; tres nuevas pruebas Rust preparadas, sin ejecutar por ausencia de Cargo. La prueba de integración real está pendiente de Windows. Ver `BETA_DEPORTIVA_NATIVA.md` y `evidencia/beta_deportiva_nativa_70acf34/`. No repetir la persistencia histórica ni instalar nada. En Windows, validar primero y después, solo bajo autorización explícita, probar una copia nueva con los 13 objetivos. No borrar la reserva ni repetir si hay fallo.
+- Se mantienen los estados de los 22 objetivos (13 hechos, 8 parciales, 1 pendiente). Avanzan los objetivos 18/19/20 mediante conexión del plan al escritor existente y persistencia experimental por ciclo, aún no confirmada en ejecución real.
+- Regresión general: 1.093 pruebas Python superadas, 11 nuevas respecto a las 1.082 de la base (1.081 del hito de beta deportiva más el puente anual). Logs conservados; adaptador de importación temporal sin descompresión real, no distribuido. Rust/C# sin ejecutar.

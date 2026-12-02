@@ -35,3 +35,8 @@ La lectura de las dos copias y el cálculo a partir de sus capturas coinciden en
 El lector devolvió 10.465 registros individuales de partidos retenidos en la copia final. En la muestra se pudieron atribuir minutos fechados a 76 jugadores. Para 17 se observaron al menos 900 minutos. Cuatro de esos 17 quedaron fuera de los 500 vinculados en la evaluación anual. Esto explica por qué la ausencia de una fila anual no acredita inactividad. Entre los 57 jugadores con ambas fuentes disponibles, en ninguno los minutos fechados aceptados superaron el acumulado oficial.
 
 Se ejecutaron 1.081 pruebas Python en Linux. Para el contraste directo de los archivos se usó Python 3.13, el lector incluido y un adaptador temporal de laboratorio a libzstd; el adaptador no se distribuye. Se conservó la lectura estricta de fmsave. El lector advierte de cobertura parcial de la compilación de FM. Los resultados y los registros están en evidencia/beta_deportiva_supervisada. Quedan pendientes la compilación nativa y la prueba del menú en Windows.
+
+
+## Continuación
+
+La evaluación de 13 propuestas se conecta al plan nativo mediante el mismo puente que la simulación. La nueva ruta experimental no sustituye la previsualización ni cambia las fórmulas; la escritura deportiva real está pendiente de Windows. Ver `BETA_DEPORTIVA_NATIVA.md` para los comandos separados de validación y ensayo autorizado.
