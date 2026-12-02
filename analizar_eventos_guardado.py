@@ -6,17 +6,25 @@ KINDS={'OBSERVER_ATTACHED','OBSERVER_BLOCKED','LOAD_REQUEST','SAVE_REQUEST','LOA
 
 def name_hash(name):
     n=PureWindowsPath(name).name
-    if not n.lower().endswith('.fm'):raise ValueError('Expected .fm name')
+    if len(n)<=3 or not n.lower().endswith('.fm'):raise ValueError('Expected .fm name')
     return hashlib.sha256(n.lower().encode()).hexdigest()
 
-def hashes(row):
+EXTENSION_HASH=hashlib.sha256(b'.fm').hexdigest()
+
+def hashes(row,kind=None):
     d=row['detail'];fields=d.get('fields',[])
     if d.get('status')!='RECORD_OBSERVED' or not isinstance(fields,list):return set()
     result=set()
     for f in fields:
         v=f.get('value',{}).get('evidence',{})
-        if v.get('kind')=='fm_name_hash' and re.fullmatch('[0-9a-f]{64}',v.get('sha256','')):result.add(v['sha256'])
+        if v.get('kind') in ('fm_name_hash','fm_candidate_name_hash') and (kind is None or v.get('kind')==kind) and re.fullmatch('[0-9a-f]{64}',v.get('sha256','')) and v['sha256']!=EXTENSION_HASH:result.add(v['sha256'])
     return result
+
+def extension_only(row):
+    fields=row['detail'].get('fields',[])
+    if not isinstance(fields,list):return False
+    return any(v.get('kind')=='fm_extension_only' or (v.get('kind')=='fm_name_hash' and v.get('sha256')==EXTENSION_HASH)
+               for v in (f.get('value',{}).get('evidence',{}) for f in fields))
 
 def _completion(row, op):
     return row['kind']==op+'_COMPLETED_EVENT' and row['detail'].get('id')==(10 if op=='LOAD' else 15)
@@ -58,9 +66,11 @@ def analyze(rows,expected):
             if exact:matched.append(op)
             operations.append(dict(operation=op,request_seq=req['seq'],completion_seqs=notifications,
                 duration_ms=done['utc']-req['utc'],expected_name_hash=wanted,observed_name_hashes=sorted(observed),
-                name_match=exact))
+                name_match=exact,extension_only_observed=extension_only(req),
+                literal_filename_hashes=sorted(hashes(req,'fm_name_hash')),candidate_filename_hashes=sorted(hashes(req,'fm_candidate_name_hash'))))
         if len(operations)==len(expected) and pos==len(g):
-            if len(matched)==len(expected):status='EXPECTED_EVENT_SEQUENCE_OBSERVED'
+            if len(matched)==len(expected):
+                status=('EXPECTED_CANDIDATE_SEQUENCE_OBSERVED' if any(op['candidate_filename_hashes'] for op in operations) else 'EXPECTED_EVENT_SEQUENCE_OBSERVED')
             else:status='OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED'
     # matched_steps is retained for existing consumers, with a stricter prefix
     # meaning: do not claim a later match if an earlier operation was unresolved.

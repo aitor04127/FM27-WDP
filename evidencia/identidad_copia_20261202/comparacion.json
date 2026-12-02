@@ -1,0 +1,153 @@
+{
+  "copy": {
+    "file": "WDP_DIAG_EVENTOS_A.fm",
+    "sha": "41469c80ac0ee79776ef582d4d563d666528f1ebcf42c2044d1458391114c9a2",
+    "date": 20260713,
+    "rows": 15941,
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "words": {
+      "status": "OPAQUE_WORDS_OBSERVED",
+      "word_at_36": 9694864,
+      "word_at_46": 2,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "sha": "41469c80ac0ee79776ef582d4d563d666528f1ebcf42c2044d1458391114c9a2",
+      "reader_warnings": [
+        "UnknownBuildWarning"
+      ]
+    }
+  },
+  "comparisons": [
+    {
+      "file": "WDP_MODO_A.fm",
+      "status": "EXACT_DECODED_POPULATION",
+      "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+      "date": 20260713,
+      "rows": 15941,
+      "decoded": 15941,
+      "undecoded": 0,
+      "copy_undecoded": 0,
+      "common": 15941,
+      "only_original": 0,
+      "only_copy": 0,
+      "differences": {
+        "birth": 0,
+        "ca": 0,
+        "pa": 0,
+        "index": 0,
+        "name": 0
+      },
+      "contradictions": 0,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      },
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 1,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "reader_warnings": [
+          "UnknownBuildWarning"
+        ]
+      }
+    },
+    {
+      "file": "WDP_MODO_B.fm",
+      "status": "CONTRADICTORY_POPULATION",
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "date": 20260713,
+      "rows": 15938,
+      "decoded": 15938,
+      "undecoded": 0,
+      "copy_undecoded": 0,
+      "common": 15936,
+      "only_original": 2,
+      "only_copy": 5,
+      "differences": {
+        "birth": 597,
+        "ca": 543,
+        "pa": 3730,
+        "index": 0,
+        "name": 548
+      },
+      "contradictions": 3763,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      },
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 8212930,
+        "word_at_46": 1,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0,
+        "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+        "reader_warnings": [
+          "UnknownBuildWarning"
+        ]
+      }
+    },
+    {
+      "file": "WDP_MODO_C.fm",
+      "status": "CONTRADICTORY_POPULATION",
+      "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+      "date": 20260713,
+      "rows": 13525,
+      "decoded": 13525,
+      "undecoded": 0,
+      "copy_undecoded": 0,
+      "common": 13295,
+      "only_original": 230,
+      "only_copy": 2646,
+      "differences": {
+        "birth": 272,
+        "ca": 267,
+        "pa": 2691,
+        "index": 13294,
+        "name": 229
+      },
+      "contradictions": 2717,
+      "warnings": {
+        "UnknownBuildWarning": 2
+      },
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 2019353,
+        "word_at_46": 1,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0,
+        "sha": "6109169f62675c2920b051a3f32eb0473d986c3a038b7a95e01c8afb800112f1",
+        "reader_warnings": [
+          "UnknownBuildWarning"
+        ]
+      }
+    }
+  ],
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

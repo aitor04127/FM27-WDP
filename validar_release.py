@@ -20,7 +20,8 @@ GROUPS=(('motor','codigo/motor_y_escritores',['discover','-p','test_*.py']),
         ('menu_installer','.',['test_instalar_menu_beta']),
         ('copy_link','.',['test_confirmar_resultado_anual']),
         ('menu_upgrade','.',['test_actualizar_menu_beta']),
-        ('save_observer','.',['test_eventos_guardado']))
+        ('save_observer','.',['test_eventos_guardado']),
+        ('disk_identity','.',['test_identidad_disco']))
 BLOCKERS=('native_windows_build_and_live_preflight','native_career_identity_and_lineage',
           'production_writer_and_real_applied_ledger','automatic_selected_division_mapping',
           'rolling_12_month_stats_and_generic_historical_model','menu_and_installation_end_to_end')

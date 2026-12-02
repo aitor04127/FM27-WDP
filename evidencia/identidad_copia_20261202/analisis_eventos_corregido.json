@@ -1,0 +1,58 @@
+{
+  "status": "OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED",
+  "run": "adf7162ab7614f9ab2850b7ab76ca667",
+  "pid": 18424,
+  "event_count": 9,
+  "matched_steps": [],
+  "operations": [
+    {
+      "operation": "LOAD",
+      "request_seq": 2,
+      "completion_seqs": [
+        3
+      ],
+      "duration_ms": 4243,
+      "expected_name_hash": "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918",
+      "observed_name_hashes": [],
+      "name_match": false,
+      "extension_only_observed": true,
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": []
+    },
+    {
+      "operation": "SAVE",
+      "request_seq": 4,
+      "completion_seqs": [
+        5,
+        6
+      ],
+      "duration_ms": 1158,
+      "expected_name_hash": "d47748741cfaaf472679ef0797827fdc683f91bbc8740c0cb809d72bd73ae6bf",
+      "observed_name_hashes": [],
+      "name_match": false,
+      "extension_only_observed": false,
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": []
+    },
+    {
+      "operation": "LOAD",
+      "request_seq": 7,
+      "completion_seqs": [
+        8,
+        9
+      ],
+      "duration_ms": 4071,
+      "expected_name_hash": "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d",
+      "observed_name_hashes": [],
+      "name_match": false,
+      "extension_only_observed": true,
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": []
+    }
+  ],
+  "mirror_notifications": 2,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

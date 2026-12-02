@@ -1,0 +1,54 @@
+{
+  "WDP_BETA_COPY.fm": {
+    "status": "OPAQUE_WORDS_OBSERVED",
+    "word_at_36": 7180255,
+    "word_at_46": 113,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0,
+    "sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+    "reader_warnings": [
+      "UnknownBuildWarning"
+    ]
+  },
+  "WDP_BETA_RESULT.fm": {
+    "status": "OPAQUE_WORDS_OBSERVED",
+    "word_at_36": 7180255,
+    "word_at_46": 114,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0,
+    "sha": "6c95d865e6d79ae8e5cade0ad0f6333e2e175dd14f01cf980d4660f9948efbe2",
+    "reader_warnings": [
+      "UnknownBuildWarning"
+    ]
+  },
+  "WDP_ORIGEN_0976_2026120.fm": {
+    "status": "OPAQUE_WORDS_OBSERVED",
+    "word_at_36": 7180255,
+    "word_at_46": 114,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0,
+    "sha": "3678576bcad57755a8442948ef67d3f8676dcc50c9c88215e2042f17e05400a2",
+    "reader_warnings": [
+      "UnknownBuildWarning"
+    ]
+  },
+  "WDP_RESULTADO_0974.fm": {
+    "status": "OPAQUE_WORDS_OBSERVED",
+    "word_at_36": 7180255,
+    "word_at_46": 114,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0,
+    "sha": "fd885e44cfb9c4a6a3475da71819ff033690650888028fd5bbe388336fad86b7",
+    "reader_warnings": [
+      "UnknownBuildWarning"
+    ]
+  }
+}

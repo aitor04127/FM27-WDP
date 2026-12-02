@@ -1,6 +1,6 @@
 import json,unittest
 from pathlib import Path
-from analizar_eventos_guardado import analyze,name_hash,FLAGS
+from analizar_eventos_guardado import analyze,name_hash,FLAGS,EXTENSION_HASH
 ROOT=Path(__file__).parent
 class Observer(unittest.TestCase):
     expected=[('LOAD','WDP_MODO_A.fm'),('SAVE','WDP_DIAG_EVENTOS_A.fm'),('LOAD','WDP_MODO_B.fm')]
@@ -63,6 +63,28 @@ class Observer(unittest.TestCase):
         self.assertEqual([x['completion_seqs'] for x in r['operations']],[[3],[5,6],[8,9]])
         self.assertEqual(r['matched_steps'],[])
         self.assertTrue(all(r[k]==v for k,v in FLAGS.items()))
+    def test_real_extension_not_filename(self):
+        r=analyze(self.real_events(),self.expected)
+        self.assertEqual([x['observed_name_hashes'] for x in r['operations']],[[],[],[]])
+        self.assertEqual([x['extension_only_observed'] for x in r['operations']],[True,False,True])
+        with self.assertRaises(ValueError):name_hash('.fm')
+    def test_candidate_stem_advisory_only(self):
+        rows=self.events()
+        for row in rows:
+            if row['kind'].endswith('_REQUEST'):
+                row['detail']['fields'][0]['value']['evidence']['kind']='fm_candidate_name_hash'
+        r=analyze(rows,self.expected)
+        self.assertEqual(r['status'],'EXPECTED_CANDIDATE_SEQUENCE_OBSERVED')
+        self.assertFalse(r['native_save_identity_verified']);self.assertFalse(r['native_lineage_verified']);self.assertFalse(r['write_authorized'])
+    def test_explicit_extension_not_filename(self):
+        rows=self.events();rows[1]['detail']['fields'][0]['value']['evidence']={'kind':'fm_extension_only'}
+        r=analyze(rows,self.expected);self.assertEqual(r['status'],'OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED');self.assertTrue(r['operations'][0]['extension_only_observed'])
+    def test_extension_and_candidate_source_guards(self):
+        source=(ROOT/'codigo/menu_1_0/SaveTrace.cs').read_text()
+        self.assertIn('kind="fm_extension_only"',source)
+        self.assertIn('CandidateNames.Contains(candidate)',source)
+        self.assertIn('SearchOption.TopDirectoryOnly).Take(256)',source)
+        self.assertIn('name_evidence_version=2',source)
     def test_same_handler_not_collapsed(self):
         rows=self.real_events();rows[6]['detail']['source']='load_handler'
         self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')

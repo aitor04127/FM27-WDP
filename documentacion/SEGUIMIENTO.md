@@ -128,3 +128,6 @@ Se vincula el resultado verificado a su carrera/año mediante el alta explícita
 
 ## Observación de eventos de guardado
 Ver `OBSERVADOR_GUARDADOS_1_0.md`. 759 pruebas Python; se conserva el bloqueo de producción. Pendiente prueba única en Windows de carga A, guardar como copia nueva y carga B.
+
+### 2/12 — Evidencia de copia A y extensión de los eventos
+Ver último apartado de OBSERVADOR_GUARDADOS_1_0.md. Copia A: 15.941 coincidencias exactas, B/C presentan contradicciones; dos palabras opacas de game_info muestran comportamiento compatible con identificador y contador sin semántica demostrada. La huella común del evento es la extensión `.fm`; se corrige el diagnóstico y se admite coincidencia candidata de nombre sin extensión. 782 pruebas Python pasan; C# pendiente de Windows. Sin registro, escrituras, simulación ni autorización automática. Próximo paso: una prueba combinada de carga A, guardar nueva copia A2 y cargar B; capturar estado final no CHECKING. No repetir pruebas de potencial de Girona.

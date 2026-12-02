@@ -41,11 +41,34 @@ namespace WorldwideDynamicPotentialMenu {
             // bounded log; no raw game strings, names or paths; no writes to saved games
             try{lock(Gate){if(seq>=512)return;var entry=new {schema=1,run,pid=Environment.ProcessId,seq=++seq,utc=DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(),kind,detail,native_save_identity_verified=false,native_lineage_verified=false,write_authorized=false,game_writes=0};File.AppendAllText(Path.Combine(folder,"wdp_eventos_guardado.jsonl"),JsonSerializer.Serialize(entry)+Environment.NewLine);}}catch{}
         }
+        // A bare extension is not a filename. Only match bare names against
+        // a finite opt-in set of local save names; never hash arbitrary text.
+        private static readonly HashSet<string> CandidateNames=new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        private static void PrepareCandidateNames(string root){
+            CandidateNames.Clear();
+            // Fixed disposable diagnostic names, including the next test copy.
+            foreach(var name in new[]{"WDP_MODO_A.fm","WDP_MODO_B.fm","WDP_MODO_C.fm","WDP_DIAG_EVENTOS_A.fm","WDP_DIAG_EVENTOS_A2.fm"})CandidateNames.Add(name);
+            try{
+                using var doc=JsonDocument.Parse(File.ReadAllText(Path.Combine(root,"menu_config.json")));
+                var dir=doc.RootElement.GetProperty("saves").GetString();
+                if(String.IsNullOrEmpty(dir)||!Directory.Exists(dir))return;
+                // Bound enumeration; no recursion, no reads of saved games here.
+                foreach(var path in Directory.EnumerateFiles(dir,"*.fm",SearchOption.TopDirectoryOnly).Take(256)){
+                    var name=Path.GetFileName(path);
+                    if(!String.IsNullOrEmpty(name)&&name.Length<=255&&name.EndsWith(".fm",StringComparison.OrdinalIgnoreCase)&&name.Length>3)CandidateNames.Add(name);
+                }
+            }catch{}
+        }
         private static object StringEvidence(string? s){
-            if(String.IsNullOrWhiteSpace(s)||s.Length>1024||s.IndexOfAny(new[]{'\r','\n','\0'})>=0||!s.EndsWith(".fm",StringComparison.OrdinalIgnoreCase))return new {kind="string_redacted"};
+            if(String.IsNullOrWhiteSpace(s)||s.Length>1024||s.IndexOfAny(new[]{'\r','\n','\0'})>=0)return new {kind="string_redacted"};
+            if(String.Equals(s,".fm",StringComparison.OrdinalIgnoreCase))return new {kind="fm_extension_only"};
             var name=Path.GetFileName(s.Replace('/','\\'));
-            if(String.IsNullOrWhiteSpace(name)||!name.EndsWith(".fm",StringComparison.OrdinalIgnoreCase))return new {kind="string_redacted"};
-            return new {kind="fm_name_hash",sha256=Hash(Encoding.UTF8.GetBytes(name.ToLowerInvariant()))};
+            if(String.IsNullOrWhiteSpace(name)||String.Equals(name,".fm",StringComparison.OrdinalIgnoreCase))return new {kind="string_redacted"};
+            if(name.EndsWith(".fm",StringComparison.OrdinalIgnoreCase)&&name.Length>3)return new {kind="fm_name_hash",sha256=Hash(Encoding.UTF8.GetBytes(name.ToLowerInvariant()))};
+            // A match is a candidate name, not a confirmed path or native ID.
+            var candidate=name+".fm";
+            if(CandidateNames.Contains(candidate))return new {kind="fm_candidate_name_hash",sha256=Hash(Encoding.UTF8.GetBytes(candidate.ToLowerInvariant()))};
+            return new {kind="string_redacted"};
         }
         private static object Typed(object? value){
             if(value==null||value.GetType().FullName!="SI.Core.TypedValue")return new {type="unavailable"};
@@ -110,6 +133,7 @@ namespace WorldwideDynamicPotentialMenu {
             string[] patchSignatures=Array.Empty<string>();
             try{
                 if(File.ReadAllText(marker).Trim()!="DIAGNOSTIC_ONLY:"+FileHash(typeof(SaveTrace).Assembly.Location))throw new InvalidOperationException("Observer opt-in does not match this menu build");
+                stage="prepare_candidate_names";PrepareCandidateNames(root);
                 stage="verify_interop";
                 var interop=Path.GetFullPath(Path.Combine(root,"..","..","interop"));
                 foreach(var (file,hash) in Pins)if(FileHash(Path.Combine(interop,file))!=hash)throw new InvalidOperationException("Interop build mismatch");
@@ -140,7 +164,7 @@ namespace WorldwideDynamicPotentialMenu {
                     // Track before patch invocation in case backend throws after applying a detour.
                     installed.Add(item);patch.Invoke(harmony,args);
                 }
-                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only",patch_arity=patchArity});
+                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only",patch_arity=patchArity,name_evidence_version=2,candidate_names_count=CandidateNames.Count});
             }catch(Exception e){
                 active=false;bool rollback=true;
                 if(harmony!=null&&undo!=null)foreach(var item in installed.AsEnumerable().Reverse())try{undo.Invoke(harmony,new object[]{item.original,item.prefix});}catch{rollback=false;}
