@@ -1,0 +1,51 @@
+{
+  "status": "UNREGISTERED_POPULATION_CANDIDATE",
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "ui_authorized": false,
+  "write_authorized": false,
+  "schema": 1,
+  "uncertain": [],
+  "candidates": [
+    {
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "aliases": [
+        "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games\\WDP_MODO_B.fm"
+      ],
+      "matched": 15938,
+      "undecoded": 0,
+      "registered": false,
+      "career": null,
+      "disk_identity_candidate": 8212930
+    }
+  ],
+  "distinct_files": 20,
+  "excluded": 19,
+  "event_name_candidate": {
+    "status": "EVENT_NAME_POPULATION_CANDIDATE_ONLY",
+    "operation": "LOAD",
+    "checkpoint_candidate": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+    "request_seq": 7,
+    "completion_seqs": [
+      8,
+      9
+    ],
+    "run": "733d8235f5ca464a83bab54d191e1063",
+    "event_utc": 1796234143,
+    "observed_utc": 1796234174,
+    "pid": 21492,
+    "nonce": "a2dc46958cf74d5c85cfb9dae14c43e5",
+    "loads": 2,
+    "registration_authorized": false,
+    "event_session_verified": false,
+    "event_cursor_correlated": true,
+    "observer_cursor": {
+      "run": "733d8235f5ca464a83bab54d191e1063",
+      "seq": 9
+    },
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0
+  }
+}

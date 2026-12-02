@@ -31,7 +31,7 @@ def name_key_hashes(row):
     return hashes({'detail':{'status':'RECORD_OBSERVED','fields':selected}})
 
 def structural_name_hashes(row):
-    # Separate evidence, never consumed by candidate_hint or save_transition.
+    # Separate structural evidence, only promoted to advisory by candidate_hint after live validation.
     d=row['detail'];fields=d.get('fields')
     if d.get('status')!='RECORD_OBSERVED' or d.get('count')!=6 or not isinstance(fields,list) or len(fields)!=6:return set()
     if not all(isinstance(f,dict) and type(f.get('key')) is int for f in fields):return set()
@@ -161,7 +161,18 @@ def candidate_hint(rows,gate,ch,now):
     if not 0<=now-when<=HINT_TTL:return None
     # The last operation must identify exactly one basename on the observed key.
     names=last['observed_name_hashes']
-    if len(names)!=1 or names!=last['name_key_hashes']:return None
+    structural=last['structural_filename_hashes']
+    if structural:
+        # Validated on a real Windows SAVE to a previously unknown filename.
+        # Do not mix the two evidence classes, accept it on LOAD, or use an
+        # old heartbeat without a matching observer cursor.
+        if names or last['name_key_hashes'] or len(structural)!=1 or last['operation']!='SAVE' or not correlated:return None
+        req=g[last['request_seq']-1]
+        fields=req['detail']['fields']
+        expected=[(1818715758,'System.String'),(1129214285,'System.String'),(1718052462,'System.String'),(2037395809,'SI.Core.DynamicNumber'),(1094201376,'SI.Core.DynamicNumber'),(1131498817,'SI.Core.DateTime')]
+        if [(f['key'],f['value'].get('type')) for f in fields]!=expected:return None
+        names=structural
+    elif len(names)!=1 or names!=last['name_key_hashes']:return None
     wanted=names[0];inventory=gate.get('inventory');candidates=gate.get('candidates')
     if not isinstance(inventory,dict) or not isinstance(candidates,list):return None
     # Identical names at different paths are ambiguous even when bytes coincide.
@@ -175,6 +186,7 @@ def candidate_hint(rows,gate,ch,now):
     chosen=[c for c in candidates if c.get('sha')==sha and path in c.get('aliases',[]) and c.get('undecoded')==0 and c.get('matched')==gate.get('players')]
     if len(chosen)!=1:return None
     return dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',operation=last['operation'],checkpoint_candidate=sha,
+                name_evidence='structural_save' if structural else 'known_candidate',
                 request_seq=last['request_seq'],completion_seqs=last['completion_seqs'],run=g[0]['run'],
                 event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,event_cursor_correlated=correlated,observer_cursor=dict(run=cursor[0],seq=cursor[1]) if correlated else None,**FLAGS)
 

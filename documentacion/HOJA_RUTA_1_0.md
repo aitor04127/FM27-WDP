@@ -39,3 +39,5 @@ Avance reinicio real (14/15) y estadísticas (17): 9/9 criterios controlados; A2
 Regresión de este avance: 881 pruebas Python superadas.
 
 Avance de contraste UI y nombres nuevos (14–17): 18 configuraciones y 4 filas de 3 jugadores contrastadas; 17 niveles masculinos. 49 eventos/7 ejecuciones, 16 operaciones completas, 10 espejos, A2 reconocido en 4 reinicios y nuevos destinos sin nombre. Se añade evidencia estructural aislada (C# sin compilar) y cálculo de acumulados candidatos para 12 filas brasileñas, sin atribución de competición ni autorización. 903 pruebas Python. Estados sin cambio. Ver `CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md`.
+
+Avance de nombre nuevo real (12/14/15): observador estructural validado en Windows; 61 eventos en 8 ejecuciones, último LOAD A2 → SAVE nombre nuevo → LOAD B, tres nombres cotejados, B con 15.938 jugadores y SHA/cursor coincidentes. Se integra la evidencia estructural en la sugerencia de solo lectura bajo cursor y estructura estrictos, 915 pruebas Python. Pendiente cotejar el archivo nuevo; no alta automática ni escritura. Estados sin cambio. Ver `NOMBRE_NUEVO_REAL_1_0.md`.

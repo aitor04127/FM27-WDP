@@ -1,0 +1,92 @@
+{
+  "total_events": 61,
+  "runs": 8,
+  "last_run": "733d8235f5ca464a83bab54d191e1063",
+  "last_pid": 21492,
+  "event_count": 9,
+  "structural_marker": 1,
+  "complete": true,
+  "mirrors": 2,
+  "operations": [
+    {
+      "operation": "LOAD",
+      "request_seq": 2,
+      "completion_seqs": [
+        3
+      ],
+      "duration_ms": 4217,
+      "completion_utc_ms": 1796234102680,
+      "observed_name_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "extension_only_observed": true,
+      "name_key_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "structural_filename_hashes": []
+    },
+    {
+      "operation": "SAVE",
+      "request_seq": 4,
+      "completion_seqs": [
+        5,
+        6
+      ],
+      "duration_ms": 1152,
+      "completion_utc_ms": 1796234130747,
+      "observed_name_hashes": [],
+      "extension_only_observed": true,
+      "name_key_hashes": [],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [],
+      "structural_filename_hashes": [
+        "11efd9bbee0002424d201f59a55fc03447edde2c0f848a19b0f8ba7f7c4ca0d3"
+      ]
+    },
+    {
+      "operation": "LOAD",
+      "request_seq": 7,
+      "completion_seqs": [
+        8,
+        9
+      ],
+      "duration_ms": 4182,
+      "completion_utc_ms": 1796234143611,
+      "observed_name_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "extension_only_observed": true,
+      "name_key_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "structural_filename_hashes": []
+    }
+  ],
+  "expected_names": [
+    "WDP_DIAG_EVENTOS_A2.fm",
+    "WDP_PRUEBA_NOMBRE_NUEVO_01.fm",
+    "WDP_MODO_B.fm"
+  ],
+  "name_matches": [
+    true,
+    true,
+    true
+  ],
+  "b_disk_sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+  "b_sha_matches": true,
+  "b_cursor_matches": true,
+  "menu_event_session_verified": false,
+  "new_save_file_available": false,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}
