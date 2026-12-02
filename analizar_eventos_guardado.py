@@ -18,6 +18,19 @@ def hashes(row):
         if v.get('kind')=='fm_name_hash' and re.fullmatch('[0-9a-f]{64}',v.get('sha256','')):result.add(v['sha256'])
     return result
 
+def _completion(row, op):
+    return row['kind']==op+'_COMPLETED_EVENT' and row['detail'].get('id')==(10 if op=='LOAD' else 15)
+
+def _mirror(first, second):
+    # Only collapse adjacent mirror notifications: exact timestamp, ID and
+    # payload, one from each known handler. No time tolerance or inference
+    # across requests. This is diagnostic grouping, not native proof.
+    a,b=first['detail'],second['detail']
+    return (first['kind']==second['kind'] and first['utc']==second['utc']
+            and {a.get('source'),b.get('source')}=={'load_handler','save_handler'}
+            and 'value' in a and 'value' in b
+            and {k:v for k,v in a.items() if k!='source'}=={k:v for k,v in b.items() if k!='source'})
+
 def analyze(rows,expected):
     if not rows:raise ValueError('No diagnostic events')
     groups={}
@@ -29,18 +42,34 @@ def analyze(rows,expected):
         if r['seq']!=len(g)+1 or (g and (r['pid']!=g[-1]['pid'] or r['utc']<g[-1]['utc'])):raise ValueError('Inconsistent event stream')
         g.append(r)
     g=list(groups.values())[-1];status='OBSERVATION_INCOMPLETE';matched=[];pos=1
+    operations=[];mirrors=0
     if g[0]['kind']=='OBSERVER_BLOCKED':status='OBSERVER_BLOCKED'
     elif g[0]['kind']!='OBSERVER_ATTACHED' or g[0]['detail'].get('hooks')!=4:raise ValueError('Attachment not demonstrated')
     else:
         for op,name in expected:
-            request=op+'_REQUEST';complete=op+'_COMPLETED_EVENT';wanted=name_hash(name)
+            request=op+'_REQUEST';wanted=name_hash(name)
             if pos>=len(g) or g[pos]['kind']!=request:break
-            if hashes(g[pos])!={wanted}:break
-            pos+=1
-            if pos>=len(g) or g[pos]['kind']!=complete or g[pos]['detail'].get('id')!=(10 if op=='LOAD' else 15):break
-            matched.append(op);pos+=1
-        if len(matched)==len(expected) and pos==len(g):status='EXPECTED_EVENT_SEQUENCE_OBSERVED'
-    return dict(status=status,run=g[0]['run'],pid=g[0]['pid'],event_count=len(g),matched_steps=matched,**FLAGS)
+            req=g[pos];observed=hashes(req);pos+=1
+            if pos>=len(g) or not _completion(g[pos],op):break
+            done=g[pos];pos+=1;notifications=[done['seq']]
+            if pos<len(g) and _mirror(done,g[pos]):
+                notifications.append(g[pos]['seq']);pos+=1;mirrors+=1
+            exact=observed=={wanted}
+            if exact:matched.append(op)
+            operations.append(dict(operation=op,request_seq=req['seq'],completion_seqs=notifications,
+                duration_ms=done['utc']-req['utc'],expected_name_hash=wanted,observed_name_hashes=sorted(observed),
+                name_match=exact))
+        if len(operations)==len(expected) and pos==len(g):
+            if len(matched)==len(expected):status='EXPECTED_EVENT_SEQUENCE_OBSERVED'
+            else:status='OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED'
+    # matched_steps is retained for existing consumers, with a stricter prefix
+    # meaning: do not claim a later match if an earlier operation was unresolved.
+    prefix=[]
+    for op in operations:
+        if not op['name_match']:break
+        prefix.append(op['operation'])
+    return dict(status=status,run=g[0]['run'],pid=g[0]['pid'],event_count=len(g),matched_steps=prefix,
+                operations=operations,mirror_notifications=mirrors,**FLAGS)
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('log',type=Path);p.add_argument('--first',default='WDP_MODO_A.fm');p.add_argument('--copy',default='WDP_DIAG_EVENTOS_A.fm');p.add_argument('--second',default='WDP_MODO_B.fm');a=p.parse_args()

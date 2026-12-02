@@ -16,7 +16,7 @@ class Observer(unittest.TestCase):
         r=analyze(self.events(),self.expected);self.assertEqual(r['status'],'EXPECTED_EVENT_SEQUENCE_OBSERVED');self.assertFalse(r['native_save_identity_verified']);self.assertFalse(r['write_authorized'])
     def test_missing_completion(self):self.assertEqual(analyze(self.events()[:-1],self.expected)['status'],'OBSERVATION_INCOMPLETE')
     def test_wrong_name(self):
-        rows=self.events();rows[1]['detail']['fields'][0]['value']['evidence']['sha256']='f'*64;self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+        rows=self.events();rows[1]['detail']['fields'][0]['value']['evidence']['sha256']='f'*64;self.assertEqual(analyze(rows,self.expected)['status'],'OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED')
     def test_wrong_event_id(self):
         rows=self.events();rows[2]['detail']['id']=15;self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
     def test_reject_approval(self):
@@ -52,3 +52,29 @@ class Observer(unittest.TestCase):
         self.assertIn('if(matches.Length>1)throw',source)
         self.assertIn('patch_signatures=patchSignatures',source)
         self.assertIn('stage="attach_hooks"',source)
+
+    def real_events(self):
+        return [json.loads(line) for line in (ROOT/'evidencia/observador_real_20261202/wdp_eventos_guardado.jsonl').read_text(encoding='utf-8-sig').splitlines()]
+    def test_real_sequence_without_identity(self):
+        r=analyze(self.real_events(),self.expected)
+        self.assertEqual(r['status'],'OPERATION_SEQUENCE_OBSERVED_IDENTITY_UNRESOLVED')
+        self.assertEqual(r['mirror_notifications'],2)
+        self.assertEqual([x['operation'] for x in r['operations']],['LOAD','SAVE','LOAD'])
+        self.assertEqual([x['completion_seqs'] for x in r['operations']],[[3],[5,6],[8,9]])
+        self.assertEqual(r['matched_steps'],[])
+        self.assertTrue(all(r[k]==v for k,v in FLAGS.items()))
+    def test_same_handler_not_collapsed(self):
+        rows=self.real_events();rows[6]['detail']['source']='load_handler'
+        self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_different_timestamp_not_collapsed(self):
+        rows=self.real_events();rows[6]['utc']+=1
+        self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_different_payload_not_collapsed(self):
+        rows=self.real_events();rows[6]['detail']['value']={'type':'unknown'}
+        self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_unknown_extra_event_not_accepted(self):
+        rows=self.real_events();extra=dict(rows[-1],seq=10,kind='EVENT_READ_FAILED');rows.append(extra)
+        self.assertEqual(analyze(rows,self.expected)['status'],'OBSERVATION_INCOMPLETE')
+    def test_real_truncated_stream(self):
+        r=analyze(self.real_events()[:-2],self.expected)
+        self.assertEqual(r['status'],'OBSERVATION_INCOMPLETE')
