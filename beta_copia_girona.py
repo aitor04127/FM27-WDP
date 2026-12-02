@@ -110,8 +110,16 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
     print('\nDESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.',flush=True)
     confirm('Carga mediante Cargar partida (NO Guardar como) esta copia exacta:\n'+str(dest)+'\nVerifica el nombre en FM y abre WDP.', 'COPIA CARGADA')
     c=challenge();current=session(c);require(new_load(original_session,current),'No consta exactamente una nueva carga de la copia')
-    p=live(current);require(population(p)==before,'Poblacion de la copia distinta');files_ok()
-    plan=rebase_plan(plan,c['loads']);report.update(plan_sha=plan['plan_sha'],stage='copy_preflight')
+    p=live(current);files_ok()
+    if registered is not None and registered.get('sports_rebase') is not None:
+        require(registered.get('sports_trial') is True,'Rebase exclusivo del ensayo deportivo')
+        plan=registered['sports_rebase'](plan,p)
+        before=population(p)
+        require(before=={row['uid']:row for row in plan['baseline']},'Rebase distinto de copia real')
+    else:
+        require(population(p)==before,'Poblacion de la copia distinta')
+        plan=rebase_plan(plan,c['loads'])
+    report.update(plan_sha=plan['plan_sha'],stage='copy_preflight')
     mp=work/'plan.json';pre=work/'preflight.json';journal=work/'native.jsonl';save_json(mp,plan)
     def command(*extra):
         return [str(native),'--pid',str(c['pid']),'--input',str(mp),*extra]

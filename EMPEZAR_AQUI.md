@@ -1,3 +1,9 @@
+# Continuación vigente · nombres cortos verificados en el Girona 2028
+
+El diagnóstico Windows comparó el plan histórico auténtico con las 64.327 filas vivas: 64.325 idénticas, dos diferencias exclusivamente en `name` (UID 2002100857 y 2002120123), cero altas/bajas ni diferencias CA/PA. Huella histórica igual al registro. Nueva vía **solo para el ensayo deportivo supervisado**: contrasta los dos nombres con el plan histórico, exige igualdad de todos los otros campos y repite el filtro completo de archivos; conserva los nombres reales en el contrato de escritura. No se toca el registro ni el menú instalado (puede seguir mostrando REGISTRY_CONFLICT); la identidad nativa universal no está demostrada. Ejecutar `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd`; solo con PASS y autorización expresa, `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No borrar registros, reinstalar ni repetir los 184 PA. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.
+
+---
+
 # Continuación vigente · diagnóstico de conflicto poblacional (base GitHub dfc1217)
 
 Validación Windows PASS confirmada por el usuario. El ensayo deportivo se bloqueó antes de crear copia por REGISTRY_CONFLICT. El Girona 2028 tiene 64.327 jugadores, dos lecturas iguales, 184/184 objetivos históricos y 13/13 deportivos compatibles; la huella completa no coincide. Ejecutar únicamente `python -B diagnosticar_poblacion_historica.py` con FM pausado y WDP abierto: compara el plan histórico auténtico de AppData (o staging SQLite de solo lectura) con la lectura actual y enumera diferencias por campo. No reinstalar, modificar registro ni ejecutar escritor. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.

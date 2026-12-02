@@ -74,3 +74,8 @@ Corrección del preflight deportivo (base a48ba97): rechazo temprano del checkpo
 
 
 Diagnóstico poblacional (14/15/20, base dfc1217): PASS Windows comunicado por el usuario; REGISTRY_CONFLICT antes del ensayo deportivo. Se mantienen los 22 objetivos y estados. Se prepara contraste de campos con plan histórico autenticado; no se modifica la política de identificación ni se habilita el escritor.
+
+
+Corrección acotada de identidad para el ensayo deportivo (14/15/18/20): el contraste real autenticado demuestra que 64.325/64.327 jugadores coinciden exactamente y solo difiere `name` en los UID 2002100857/2002120123. Se valida una proyección temporal con los nombres históricos de esos dos UID, manteniendo igualdad de todos los demás campos y la identificación única de disco; contrato de escritura de la copia usa filas reales. Se mantiene la política estricta general y no se modifica SQLite ni menú instalado. 47 pruebas específicas Python; Windows/Rust y ensayo real pendientes. Los 22 objetivos y sus estados no cambian.
+
+Regresión de esta corrección: 1.105/1.105 pruebas Python, incluidas las específicas y el diagnóstico anterior que ahora forma parte de `validar_release.py`. Ver `evidencia/correccion_nombres_girona_2028/`.

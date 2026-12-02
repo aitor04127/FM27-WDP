@@ -1,0 +1,6 @@
+# Evidencia de corrección de los nombres cortos (02/12/2026)
+
+- Windows: salida `READ_ONLY_COMPARISON` aportada por el usuario. 64.327 UID en ambos lados, 64.325 filas idénticas, dos diferencias de `name` (2002100857 y 2002120123), cero diferencias restantes, cero escrituras. La huella histórica coincide con el registro. No se conocen los valores de los nombres ni la causa interna de su variación. No se copian datos de jugadores al repositorio.
+- Linux Python 3.13.5: 47/47 pruebas específicas, 5 nuevas respecto a las 42 anteriores (37 deportivas y 5 de diagnóstico). Se incluyen casos de campos ajenos, registro ambiguo/deshabilitado y ensayo de copia con nombres diferentes simulados; no se lee ni modifica FM.
+- Regresión general: 1.105/1.105 pruebas (1.095 anteriores + 5 de diagnóstico ahora incluidas en `validar_release.py` + 5 nuevas); las 47 específicas están incluidas en esa cifra. Se utilizó el shim temporal de importación Zstandard de los ensayos anteriores, que falla si se solicita descompresión. No se distribuye. No se abren archivos .fm reales.
+- Rust: una prueba adicional preparada y no ejecutada; Cargo no disponible. Validar en Windows. El menú instalado y SQLite de carreras se conservan; el ensayo no acredita aún persistencia real de las 13 propuestas ni identidad nativa universal.

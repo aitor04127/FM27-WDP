@@ -98,6 +98,80 @@ class SportsNative(unittest.TestCase):
         for bad in ([dict(intent,old=149)], [intent,intent]):
             with self.assertRaises(ValueError):native.historical_projection(source,bad)
 
+    def alias_fixture(self):
+        rows=copy.deepcopy(self.snapshot['players'])
+        existing={p['uid'] for p in rows}
+        for uid in native.HISTORICAL_NAME_UIDS:
+            if uid not in existing:
+                rows.append(dict(copy.deepcopy(rows[0]),uid=uid))
+        for p in rows:
+            if p['uid'] in native.HISTORICAL_NAME_UIDS:p['name']='Historical '+str(p['uid'])
+        rows.sort(key=lambda p:p['uid'])
+        snap=dict(self.snapshot,players=rows)
+        ref=dict(date=snap['game_date'],build=snap['build'],baseline=copy.deepcopy(rows))
+        return snap,ref,native.historical_names(ref)
+
+    def test_name_projection_keeps_live_rows_and_proves_all_other_fields(self):
+        snap,ref,names=self.alias_fixture();actual=copy.deepcopy(snap)
+        for p in actual['players']:
+            if p['uid'] in native.HISTORICAL_NAME_UIDS:p['name']='Live '+str(p['uid'])
+        original=copy.deepcopy(actual)
+        with patch.object(native,'verify_reference_population') as verify:
+            projected=native.reference_snapshot(actual,ref,names)
+        self.assertEqual(projected,snap);self.assertEqual(actual,original)
+        verify.assert_called_once_with({'baseline':ref['baseline']})
+
+    def test_projection_blocks_other_field_uid_or_wrong_reference_name(self):
+        snap,ref,names=self.alias_fixture()
+        for field in ('fullName','clubUid','currentAbility','potentialAbility','dateOfBirth','positions','age','contractExpires','nationUid'):
+            bad=copy.deepcopy(snap);p=next(x for x in bad['players'] if x['uid']==native.HISTORICAL_NAME_UIDS[0])
+            if field=='currentAbility':p[field]=max(1,p[field]-1)
+            elif field=='potentialAbility':p[field]=p[field]+1 if p[field]<200 else p[field]-1
+            elif field=='dateOfBirth':p[field]=dict(year=1990,month=1,day=1)
+            else:p[field]='DIFFERENT'
+            with self.subTest(field=field),self.assertRaises(ValueError):native.reference_snapshot(bad,ref,names)
+        for bad in (dict(names,**{'999':'Other'}), {str(native.HISTORICAL_NAME_UIDS[0]):'Wrong'}):
+            with self.assertRaises(ValueError):native.reference_snapshot(snap,ref,bad)
+        wrong=dict(names);wrong[str(native.HISTORICAL_NAME_UIDS[0])]='Wrong'
+        with self.assertRaisesRegex(ValueError,'Diferencias fuera'):native.reference_snapshot(snap,ref,wrong)
+        extra=copy.deepcopy(snap);extra['players'][0]['name']='Changed outside the observed UIDs'
+        if extra['players'][0]['uid'] not in native.HISTORICAL_NAME_UIDS:
+            with self.assertRaisesRegex(ValueError,'Diferencias fuera'):native.reference_snapshot(extra,ref,names)
+        missing=copy.deepcopy(snap);missing['players']=[p for p in missing['players'] if p['uid']!=native.HISTORICAL_NAME_UIDS[0]]
+        with self.assertRaises(ValueError):native.reference_snapshot(missing,ref,names)
+
+    def test_copy_rebase_uses_actual_names_and_exact_targets(self):
+        snap,ref,names=self.alias_fixture();state=dict(self.state,count=len(snap['players']))
+        with patch.object(native,'NATIVE_COUNT',state['count']):
+            plan,_=native.prepare_sports(self.schedule,state,snap,snap)
+            actual=copy.deepcopy(snap);actual['saves_loaded']=2
+            for p in actual['players']:
+                if p['uid'] in native.HISTORICAL_NAME_UIDS:p['name']='Copy '+str(p['uid'])
+            result=native.rebase_sports_copy(plan,actual,names)
+            self.assertEqual(result['baseline'],actual['players']);self.assertEqual(result['changes'],plan['changes'])
+            self.assertNotEqual(result['plan_sha'],plan['plan_sha']);self.assertNotEqual(result['expected_sha'],plan['expected_sha'])
+            native.check_sports_plan(result)
+            actual['players'][0]['clubUid']+=1
+            with self.assertRaisesRegex(ValueError,'Poblacion de la copia distinta'):native.rebase_sports_copy(plan,actual,names)
+            actual=copy.deepcopy(snap);actual['saves_loaded']=3
+            with self.assertRaises(ValueError):native.rebase_sports_copy(plan,actual,names)
+
+    def test_registry_state_requires_unique_exact_enabled_career(self):
+        import sqlite3
+        snap,ref,names=self.alias_fixture()
+        with sqlite3.connect(':memory:') as reg:
+            reg.row_factory=sqlite3.Row
+            reg.executescript('CREATE TABLE career(id,enabled); CREATE TABLE checkpoint(sha,career,provenance,population,date,build,count);')
+            date,build,digest,count=native.w.snapshot_state(snap)
+            reg.execute('INSERT INTO career VALUES(?,1)',(native.w.pf.CAREER,))
+            reg.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?,?)',(native.w.pf.CURRENT,native.w.pf.CAREER,'test',digest,date,build,count))
+            self.assertEqual(native.registered_state(reg,snap)['checkpoint'],native.w.pf.CURRENT)
+            reg.execute('UPDATE career SET enabled=0')
+            with self.assertRaisesRegex(ValueError,'no habilitada'):native.registered_state(reg,snap)
+            reg.execute('UPDATE career SET enabled=1')
+            reg.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?,?)',('a'*64,native.w.pf.CAREER,'test',digest,date,build,count))
+            with self.assertRaisesRegex(ValueError,'ambiguo'):native.registered_state(reg,snap)
+
     def test_feature_does_not_replace_old_gate(self):
         root=native.w.pf.MOTOR/'native_source/crates/wdp-annual-preflight'
         source=(root/'src/disposable_trial.rs').read_text()

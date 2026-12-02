@@ -31,10 +31,24 @@ fn historical_projection(before:&BTreeMap<u32,Value>,intents:&Value)->Result<Str
     sha(&Value::Array(after.into_values().collect()))
 }
 #[cfg(feature="sports-copy-trial")]
-fn sports_reference(before:&BTreeMap<u32,Value>)->Result<()> {
+fn restore_historical_names(before:&BTreeMap<u32,Value>,names:&Value)->Result<BTreeMap<u32,Value>> {
+    let names=names.as_object().context("invalid historical names proof")?;
+    ensure!(names.len()==2,"invalid historical name proof size");
+    let mut restored=before.clone();
+    for u in [2002100857_u32,2002120123_u32] {
+        let old=names.get(&u.to_string()).and_then(Value::as_str).context("missing historical name")?;
+        let row=restored.get_mut(&u).context("missing historical name UID")?;
+        ensure!(row["name"].is_string(),"invalid live short name");
+        row["name"]=json!(old);
+    }
+    Ok(restored)
+}
+#[cfg(feature="sports-copy-trial")]
+fn sports_reference(before:&BTreeMap<u32,Value>,names:&Value)->Result<()> {
+    let restored=restore_historical_names(before,names)?;
     let intents:Value=serde_json::from_str(include_str!("../fixtures/historical_pa_intents.json"))?;
     ensure!(intents.as_array().context("invalid historical intents")?.len()==184 &&
-        historical_projection(before,&intents)?=="064d90f4bd6400e58f103794ab71b1faa430481cb0f41c61e8f5cdaefe6ba2b8","population differs from prior native trial");
+        historical_projection(&restored,&intents)?=="064d90f4bd6400e58f103794ab71b1faa430481cb0f41c61e8f5cdaefe6ba2b8","population differs from prior native trial");
     Ok(())
 }
 fn file_sha(p:&std::path::Path)->Result<String>{
@@ -61,7 +75,6 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
         #[cfg(feature="sports-copy-trial")]
         {
             sports_gate(&raw,m,before.len())?;
-            sports_reference(before)?;
         }
     } else if !cli.registered_copy {
         trial_plan(&raw,m,before)?;
@@ -89,6 +102,11 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
         let local=std::env::var_os("LOCALAPPDATA").context("LOCALAPPDATA required")?;
         let root=PathBuf::from(local).join("WDP").join("beta_deportiva_nativa").canonicalize()?;
         ensure!(folder==root.join("ensayo_2028").as_path() && !original.starts_with(&root),"invalid sports copy workspace");
+        #[cfg(feature="sports-copy-trial")]
+        {
+            let proof:Value=serde_json::from_reader(File::open(folder.join("historical_names.json"))?)?;
+            sports_reference(before,&proof)?;
+        }
     }
     let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
     let reservation=cli.trial_reservation.as_ref().context("staging reservation required")?.canonicalize()?;
@@ -144,6 +162,18 @@ mod sports_tests {
         assert_eq!(before[&1]["potentialAbility"],json!(150));
         let bad=json!([{"uid":1,"field":"pa","status":"INTENT","old":149,"new":151}]);
         assert!(historical_projection(&before,&bad).is_err());
+    }
+    #[test] fn historical_name_projection_is_narrow_and_read_only() {
+        let before=BTreeMap::from([
+            (2002100857,json!({"uid":2002100857_u32,"name":"Live A","fullName":"Full A","potentialAbility":150})),
+            (2002120123,json!({"uid":2002120123_u32,"name":"Live B","fullName":"Full B","potentialAbility":151}))]);
+        let names=json!({"2002100857":"Old A","2002120123":"Old B"});
+        let restored=restore_historical_names(&before,&names).unwrap();
+        assert_eq!(restored[&2002100857],json!({"uid":2002100857_u32,"name":"Old A","fullName":"Full A","potentialAbility":150}));
+        assert_eq!(before[&2002100857]["name"],"Live A");
+        assert!(restore_historical_names(&before,&json!({"2002100857":"Old A","3":"Old B"})).is_err());
+        assert!(restore_historical_names(&before,&json!({"2002100857":"Old A","2002120123":42})).is_err());
+        assert!(restore_historical_names(&before,&json!({"2002100857":"Old A","2002120123":"Old B","3":"Other"})).is_err());
     }
     #[test] fn exact_sports_targets() {
         let(raw,m)=fixture();assert!(sports_gate(&raw,&m,64327).is_ok());

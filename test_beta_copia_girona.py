@@ -62,7 +62,7 @@ class BetaCopy(unittest.TestCase):
             with self.assertRaises(FileExistsError):beta.save_json(p,{'x':2})
             self.assertEqual(json.loads(p.read_text()),{'x':1})
 
-    def exercise(self, cancel=False, fail_writer=False, registered=False, sports=False):
+    def exercise(self, cancel=False, fail_writer=False, registered=False, sports=False, alias=False):
         from test_transaccion_anual import fixture
         from contrato_nativo_anual import compact_plan
         from transaccion_anual import apply_expected, population, ordered
@@ -84,6 +84,10 @@ class BetaCopy(unittest.TestCase):
                 import beta_anual_nativa
                 policy['sports_trial']=True
                 stack.enter_context(patch.object(beta_anual_nativa,'check_sports_plan',lambda p:p))
+                if alias:
+                    stack.enter_context(patch.object(beta_anual_nativa,'HISTORICAL_NAME_UIDS',(1,2)))
+                    names=beta_anual_nativa.historical_names(plan)
+                    policy['sports_rebase']=lambda p,s:beta_anual_nativa.rebase_sports_copy(p,s,names)
             ch={'pid':7,'nonce':'a','loads':1};current=copy.deepcopy(snap);calls=[]
             def session(c):return c['pid'],c['nonce'],c['loads']
             def new_load(a,b):return a[0]==b[0] and a[1]!=b[1] and a[2]+1==b[2]
@@ -92,6 +96,9 @@ class BetaCopy(unittest.TestCase):
                     if cancel:raise ValueError('cancelled')
                     return
                 ch['loads']+=1;ch['nonce']+= 'a';current['saves_loaded']=ch['loads']
+                if alias and token=='COPIA CARGADA':
+                    for p in current['players']:
+                        if p['uid'] in (1,2):p['name']='Copy display '+str(p['uid'])
             def fake_input(text):
                 r=work/'result.fm';r.write_bytes(b'changed');return str(r)
             def read(f):
@@ -99,6 +106,7 @@ class BetaCopy(unittest.TestCase):
                 return json.loads(f.read_text())
             def runner(args,**kw):
                 payload=json.loads(Path(args[args.index('--input')+1]).read_text());journal=Path(args[args.index('--journal')+1]);calls.append(args)
+                if alias:self.assertEqual(payload['baseline'][0]['name'],'Copy display 1')
                 if '--trial-confirm' not in args:
                     journal.write_text(json.dumps(dict(status='ANNUAL_LIVE_PREFLIGHT_MATCH',plan_sha=payload['plan_sha'],players=3,targets=3,batches=1,writes=0,native_save_identity_verified=False,permanent_write_authorized=False,write_authorized=False)))
                 elif fail_writer:return types.SimpleNamespace(returncode=1)
@@ -153,6 +161,7 @@ class BetaCopy(unittest.TestCase):
     def test_registered_cancel(self):self.exercise(registered=True,cancel=True)
     def test_registered_failed_write(self):self.exercise(registered=True,fail_writer=True)
     def test_sports_full_flow(self):self.exercise(registered=True,sports=True)
+    def test_sports_copy_with_observed_name_aliases(self):self.exercise(registered=True,sports=True,alias=True)
     def test_sports_cancel(self):self.exercise(registered=True,sports=True,cancel=True)
     def test_sports_failed_write(self):self.exercise(registered=True,sports=True,fail_writer=True)
 

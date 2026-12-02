@@ -2,6 +2,7 @@
 Separate experimental ledger, no installation or production authorization.
 """
 import argparse
+import copy
 import os
 import sqlite3
 import time
@@ -13,7 +14,7 @@ from ensayar_beta_anual import beta_changes
 from contrato_nativo_anual import compact_plan
 from registro_diario_nativo import checked_plan
 from registro_copia_anual import CopyCycleLedger, lineage
-from transaccion_anual import native_digest, ordered
+from transaccion_anual import native_digest, ordered, population, apply_expected
 from registro import identify
 from beta_copia_girona import trial, confirm, save_json
 
@@ -21,6 +22,7 @@ TARGET_SHA = '9d87bce611f1bf7d5d9175b484847c5329a6573f620b44b7fa2843f6a1d61bcd'
 NATIVE_COUNT = 64327
 HISTORICAL_AFTER_SHA = "064d90f4bd6400e58f103794ab71b1faa430481cb0f41c61e8f5cdaefe6ba2b8"
 HISTORICAL_INTENTS = w.pf.MOTOR/"native_source/crates/wdp-annual-preflight/fixtures/historical_pa_intents.json"
+HISTORICAL_NAME_UIDS = (2002100857, 2002120123)
 FLAGS = dict(write_authorized=False, permanent_write_authorized=False,
              native_save_identity_verified=False, production_eligible=False, game_writes=0)
 
@@ -53,6 +55,66 @@ def verify_reference_population(plan):
               'Poblacion completa distinta de la prueba nativa historica')
 
 
+def historical_names(reference):
+    """Only the two UIDs observed in the real field-level comparison."""
+    rows = {p['uid']: p for p in reference['baseline']}
+    result = {str(u): rows[u]['name'] for u in HISTORICAL_NAME_UIDS}
+    w.require(all(isinstance(n, str) for n in result.values()), 'Nombres historicos invalidos')
+    return result
+
+
+def restore_reference_names(rows, names):
+    """Projection for historical proof ONLY; never use as a writer baseline."""
+    w.require(set(names) == {str(u) for u in HISTORICAL_NAME_UIDS} and
+              all(isinstance(n, str) for n in names.values()), 'Excepcion de nombres no autorizada')
+    restored = copy.deepcopy(rows)
+    found = set()
+    for p in restored:
+        k = str(p['uid'])
+        if k in names:
+            w.require(k not in found and isinstance(p.get('name'), str), 'Nombre de referencia invalido')
+            p['name'] = names[k]; found.add(k)
+    w.require(found == set(names), 'UID de nombre historico ausente')
+    return restored
+
+
+def reference_snapshot(s, reference, names):
+    """Prove all fields against authenticated historical plan, except two display names."""
+    w.require((s['game_date'], s['build']) == (reference['date'], reference['build']), 'Fecha o build historico distinto')
+    rows = ordered(population(s))
+    restored = restore_reference_names(rows, names)
+    w.require(restored == reference['baseline'], 'Diferencias fuera de los dos nombres cortos comprobados')
+    verify_reference_population({'baseline': restored})
+    return dict(s, players=restored)
+
+
+def registered_state(reg, projected):
+    match = identify(reg, projected)
+    w.require(match['status'] == 'KNOWN_POPULATION_STATE' and
+              (match['matches'][0]['career'], match['matches'][0]['sha']) == (w.pf.CAREER,w.pf.CURRENT),
+              'Checkpoint historico ambiguo o ajeno')
+    row = reg.execute('SELECT enabled FROM career WHERE id=?',(w.pf.CAREER,)).fetchone()
+    w.require(row is not None and row[0] == 1, 'Carrera no habilitada')
+    return dict(status='KNOWN_STATE_READ_ONLY',local_enabled=True,write_authorized=False,
+                career=w.pf.CAREER,checkpoint=w.pf.CURRENT,date=projected['game_date'],
+                loads=projected['saves_loaded'],count=len(projected['players']))
+
+
+def rebase_sports_copy(plan, snapshot, names):
+    """After one new load, retain the actual full copy rows, not projected names."""
+    from beta_copia_girona import rebase_registered
+    actual = ordered(population(snapshot))
+    w.require((snapshot['game_date'], snapshot['build']) == (plan['date'], plan['build']), 'Copia de otra fecha o build')
+    w.require(restore_reference_names(actual,names) == restore_reference_names(plan['baseline'],names),
+              'Poblacion de la copia distinta fuera de nombres cortos')
+    rebased = rebase_registered(plan,snapshot['saves_loaded'])
+    rebased.pop('plan_sha')
+    rebased['baseline'] = actual
+    rebased['expected_sha'] = native_digest(ordered(apply_expected(population(snapshot), rebased['changes'])))
+    rebased['plan_sha'] = native_digest(rebased)
+    return check_sports_plan(rebased)
+
+
 def prepare_sports(schedule, state, first, second):
     w.require(w.same(first,second),'Lecturas nativas distintas')
     old,cur,before,after,selection = [load(SAMPLE/(n+'.json')) for n in
@@ -82,14 +144,13 @@ def run(folder, root, report):
                   'Guardados de referencia o ejecutables distintos')
     files_ok()
     print('Carga el Girona original 2028, mantenlo en pausa y abre WDP > Temporada. No guardes ni avances.',flush=True)
+    # The installed menu stays strict. This one supervised trial establishes
+    # its own fresh, historical-proof-backed state without changing the menu DB.
     deadline=time.monotonic()+240
     while True:
         try:
             ch=w.pf.read(folder/'menu_sesion.json')
-            state=w.current_state(w.pf.read(folder/'menu_estado.json'),ch,w.now())
             w.require(w.challenge_valid(ch,w.now()) and w.single_game(ch['pid']), 'Sesion no vigente')
-            w.require((state['career'],state['checkpoint'],state['date'],state['count'])==
-                      (w.pf.CAREER,w.pf.CURRENT,20280621,NATIVE_COUNT),'No es el Girona de referencia')
             break
         except (OSError,ValueError,TypeError,KeyError) as e:
             w.require(time.monotonic()<deadline,str(e));time.sleep(2)
@@ -103,19 +164,33 @@ def run(folder, root, report):
         w.require(s['saves_loaded']==ch['loads'],'Carga cambiada');return s
     with closing(sqlite3.connect(db.resolve().as_uri()+'?mode=ro',uri=True)) as reg:
         reg.row_factory=sqlite3.Row
+        from diagnosticar_poblacion_historica import reference_plan
+        reference,origin=reference_plan(root.parent/'beta_copia_girona_2028')
+        names=historical_names(reference)
+        first,second=live(),live();files_ok()
+        w.require(w.same(first,second),'Lecturas nativas distintas')
+        projected=reference_snapshot(second,reference,names)
+        state=registered_state(reg,projected)
+        print('Poblacion historica contrastada. Comprobando todos los guardados del directorio (solo lectura)...',flush=True)
+        def projected_read():
+            actual=live()
+            w.require(w.same(second,actual),'Poblacion real cambiada durante cotejo')
+            return reference_snapshot(actual,reference,names)
+        gate=w.match_registry(reg,saves,projected_read)
+        w.require(gate.get('status')=='REGISTERED_POPULATION_CANDIDATE' and
+                  (gate.get('career'),gate.get('checkpoint'))==(w.pf.CAREER,w.pf.CURRENT),
+                  'Guardado no identificado sin ambiguedad: '+gate.get('status','?'))
         schedule=w.assess_date(reg,state,folder/'fecha_anual.json')
         chain=w.ancestors(reg,state['checkpoint'])
         w.require(w.pf.BASE in {x['sha'] for x in chain[1:]},'Base no es antecesora registrada')
-        first,second=live(),live();files_ok()
-        match=identify(reg,second)
-        w.require(match['status']=='KNOWN_POPULATION_STATE' and
-                  (match['matches'][0]['career'],match['matches'][0]['sha'])==(w.pf.CAREER,w.pf.CURRENT),
-                  'Checkpoint poblacional ambiguo o ajeno')
         plan,sports=prepare_sports(schedule,state,first,second)
         lineage(reg,plan)
-        verify_reference_population(plan)
+        report['historical_name_proof']=dict(source=origin,reference_plan_sha=reference['plan_sha'],
+            allowed_name_uids=list(HISTORICAL_NAME_UIDS),historical_registry_match=True,
+            other_fields_exact=True,disk_gate=gate['status'],native_save_identity_verified=False)
         def files_guard():
             files_ok();lineage(reg,plan)
+            w.require(registered_state(reg,projected)==state,'Registro cambiado')
             w.require(w.assess_date(reg,state,folder/'fecha_anual.json')==schedule,'Calendario cambiado')
         report.update(stage='sports_plan',career=plan['career'],checkpoint=plan['checkpoint'],date=plan['date'],
                       targets=len(plan['changes']),sports_target_sha=TARGET_SHA,schedule=schedule)
@@ -126,9 +201,11 @@ def run(folder, root, report):
         work.mkdir(parents=True,exist_ok=False)
         save_json(work/'sports_preview.json',sports)
         save_json(work/'source_plan.json',plan)
+        save_json(work/'historical_names.json',names)
         policy=dict(plan_sha=plan['plan_sha'],checkpoint=plan['checkpoint'],career=plan['career'],
                     baseline=w.pf.BASE,plugin=folder,ledger_path=ledger_path,registry=reg,
-                    files_guard=files_guard,sports_trial=True)
+                    files_guard=files_guard,sports_trial=True,
+                    sports_rebase=lambda p,s: rebase_sports_copy(p,s,names))
         return trial(report,plan,second,ch,exe,native,base,cur,guard,work,registered=policy)
 
 
