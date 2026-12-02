@@ -94,3 +94,49 @@ class ConsoleBeta(unittest.TestCase):
         run=subprocess.run([sys.executable,'-B',str(Path(__file__).with_name('beta_deportiva.py')),
                             '--capturas',str(SAMPLE)],capture_output=True)
         self.assertEqual(run.returncode,2)
+
+
+class AnnualBridge(unittest.TestCase):
+    def test_girona_rehearsal_reserves_once_and_rejects_stale_checkpoint(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from beta_deportiva import load
+        from ensayar_beta_anual import rehearse_beta
+        from transaccion_anual import RehearsalLedger, BUILD
+
+        old, cur, before, after, selection = [load(SAMPLE / (name + '.json')) for name in
+            ('old_players', 'current_players', 'old_stats', 'current_stats', 'selection')]
+        inputs = old, cur, before, after, load(CALENDAR), selection
+        # The source player values are real; the session and annual ledger are simulated.
+        rows = [dict(uid=p['uid'], dateOfBirth=dict(zip(('year','month','day'),
+                     map(int,p['birth'].split('-')))), currentAbility=p['ca'],
+                     potentialAbility=p['pa']) for p in cur['players']
+                if p['uid'] and p['birth'] and 1 <= p['ca'] <= p['pa'] <= 200]
+        rows = list({p['uid']:p for p in rows}.values())
+        career = 'fa9aeba8-7eac-5abc-adb3-7f614495edc7'
+        snapshot = dict(schema=1, build=BUILD, game_date=20280621, saves_loaded=1, players=rows)
+        state = dict(status='KNOWN_STATE_READ_ONLY', local_enabled=True, write_authorized=False,
+                     career=career, checkpoint=cur['sha'], date=20280621, loads=1, count=len(rows))
+        schedule = dict(policy='ANNUAL_GAME_DATE', status='DATE_REACHED_READ_ONLY',
+                        write_authorized=False, closure_required=False, career=career,
+                        checkpoint=cur['sha'], month=6, day=20, cycle_year=2028,
+                        game_date='2028-06-21', first_registered_date='2027-06-21',
+                        due_date='2028-06-20')
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)/'annual_rehearsal.sqlite3'
+            ledger = RehearsalLedger(path)
+            try:
+                with self.assertRaisesRegex(ValueError, 'otro guardado'):
+                    rehearse_beta(ledger,schedule,dict(state,checkpoint='a'*64),snapshot,*inputs)
+                result = rehearse_beta(ledger,schedule,state,snapshot,*inputs)
+                self.assertEqual(result['status'],'VERIFIED_SIMULATION_ONLY')
+                self.assertEqual(result['game_writes'],0)
+                self.assertEqual(result['targets'],13)
+            finally:
+                ledger.close()
+            ledger = RehearsalLedger(path)
+            try:
+                self.assertEqual(rehearse_beta(ledger,schedule,state,snapshot,*inputs)['status'],
+                                 'BLOCKED_CYCLE_ALREADY_REHEARSED')
+            finally:
+                ledger.close()

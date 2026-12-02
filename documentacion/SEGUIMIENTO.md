@@ -154,3 +154,11 @@ Registro observado persistente y perfil contextual: 964 pruebas Python superadas
 2026-12-02 — Rendimiento oficial global: criterio del usuario incorporado al diagnóstico, dos guardados reales releídos, 58/97 acumulados candidatos; total de club contrastado y no duplicado. 1025 pruebas Python. Ver RENDIMIENTO_OFICIAL_1_0.md. Sin escritura, sin integración PA y sin instalación; identidad pospuesta.
 
 Motor oficial offline: `MOTOR_RENDIMIENTO_OFICIAL_1_0.md`, extracción de 48 clubes y replay real, CA intacta en las 230 propuestas. Pendiente cronología exacta, cobertura y producción; no requiere intervención manual aislada.
+
+## Integración anual de la evaluación deportiva
+
+- Base Git: `12b1895`. El informe de Windows coincidió con la demostración del Girona: 230 evaluados, 13 subidas propuestas y 0 escrituras.
+- `ensayar_beta_anual.rehearse_beta` conecta esta evaluación con la transacción anual existente en memoria. Comprueba huella, fecha y ciclo antes de preparar los objetivos. El contrato existente comprueba UID, nacimiento, CA y PA contra la sesión simulada y conserva CA.
+- Regresión con los datos deportivos del Girona: se ensayan las 13 propuestas, se rechaza una huella ajena y el mismo ciclo queda bloqueado tras cerrar y reabrir el registro de ensayo. Prueba: `python -B -m unittest test_beta_deportiva.AnnualBridge`.
+- Estado: se conserva la persistencia nativa demostrada anteriormente sobre una copia. Este nuevo enlace se verificó con sesión, recarga y registro simulados. Falta integrar el enlace con la sesión nativa y comprobar su comportamiento en una copia autorizada en Windows. El registro de ensayo no debe usarse como historial aplicado.
+- En cada avance, actualizar este seguimiento y anotar en el commit qué cambió, qué pruebas se ejecutaron y qué sigue pendiente. Mantener los 22 objetivos y sus identificadores en la hoja de ruta.
