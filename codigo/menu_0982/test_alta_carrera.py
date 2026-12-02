@@ -18,6 +18,29 @@ class Alta(unittest.TestCase):
   d,s=copy.deepcopy((self.d,self.s));d['sha']='b'*64;d['date']=s['game_date']=20290621;return d,s
  def test_register(self):
   r=self.root();self.assertEqual(identify(self.c,self.s)['status'],'KNOWN_POPULATION_STATE');self.assertEqual(history(self.c,r['checkpoint']),[]);self.assertFalse(r['write_authorized']);self.assertEqual(self.c.execute('select enabled from career').fetchone()[0],0)
+ def disk_word(self,d,word=9694864,counter=2):
+  from lectura_guardado import FLAGS
+  d['words']=dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=word,word_at_46=counter,**FLAGS)
+ def test_disk_word_persisted_with_sha(self):
+  self.disk_word(self.d);r=self.root();row=self.c.execute('select evidence_json from enrolled_reference').fetchone();e=json.loads(row[0]);self.assertEqual(e['disk_identity_observation']['sha'],r['checkpoint']);self.assertFalse(e['native_save_identity_verified'])
+ def test_disk_word_mismatch_blocks_child(self):
+  self.disk_word(self.d);root=self.root();d,s=self.child();self.disk_word(d,8212930)
+  with self.assertRaisesRegex(ValueError,'contradictoria'):enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+  self.assertEqual(self.c.execute('select count(*) from checkpoint').fetchone()[0],1)
+ def test_missing_word_blocks_known_child(self):
+  self.disk_word(self.d);root=self.root();d,s=self.child();d.pop('words')
+  with self.assertRaisesRegex(ValueError,'ausente'):enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+ def test_counter_not_parent(self):
+  self.disk_word(self.d,counter=4);root=self.root();d,s=self.child();self.disk_word(d,counter=2);child=enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True);self.assertEqual(child['career'],root['career']);self.assertFalse(child['native_lineage_verified'])
+ def test_same_word_does_not_merge_explicit_roots(self):
+  self.disk_word(self.d);root=self.root();d,s=self.child();self.disk_word(d);other=enroll(self.c,d,s,s,label='Otra',confirmed=True);self.assertNotEqual(root['career'],other['career'])
+ def test_legacy_parent_no_word_backwards_compatible(self):
+  root=self.root();d,s=self.child();self.disk_word(d);r=enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True);self.assertEqual(r['career'],root['career'])
+ def test_conflict_after_unobserved_legacy_checkpoint(self):
+  self.disk_word(self.d);root=self.root();d,s=self.child();r=enroll(self.c,d,s,s,parent=root['checkpoint'],confirmed=True)
+  e=json.loads(self.c.execute('select evidence_json from enrolled_reference where checkpoint=?',(r['checkpoint'],)).fetchone()[0]);e.pop('disk_identity_observation');self.c.execute('update enrolled_reference set evidence_json=? where checkpoint=?',(json.dumps(e),r['checkpoint']));self.c.commit()
+  d['date']=s['game_date']=20300621;d['sha']='c'*64;self.disk_word(d,8212930)
+  with self.assertRaisesRegex(ValueError,'contradictoria'):enroll(self.c,d,s,s,parent=r['checkpoint'],confirmed=True)
  def test_no_confirmation(self):
   with self.assertRaises(ValueError):enroll(self.c,self.d,self.s,self.s,label='Nueva')
  def test_duplicate(self):

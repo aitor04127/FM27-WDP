@@ -24,6 +24,17 @@ class Observer(unittest.TestCase):
         r=self.propose();self.assertEqual(r['parent'],self.root['checkpoint']);self.assertEqual(r['checkpoint'],'b'*64)
         self.assertFalse(r['registration_authorized']);self.assertFalse(r['write_authorized']);self.assertFalse(r['native_lineage_verified'])
         self.assertEqual(self.reg.execute('select count(*) from checkpoint').fetchone()[0],1)
+    def disk_anchor(self):
+        g=self.gate(self.s,True);g['candidates']=[dict(sha=self.root['checkpoint'],registered=True,disk_identity_candidate=9694864)]
+        self.o.observe(self.reg,g,self.s,self.ch,self.t)
+    def test_disk_word_matches_only_advisory(self):
+        self.disk_anchor();r=self.propose(candidates=[dict(sha='b'*64,registered=False,disk_identity_candidate=9694864)])
+        self.assertTrue(r['disk_identity_candidate_correlated']);self.assertFalse(r['native_lineage_verified']);self.assertFalse(r['registration_authorized'])
+    def test_disk_word_conflicts(self):
+        self.disk_anchor();r=self.propose(candidates=[dict(sha='b'*64,registered=False,disk_identity_candidate=8212930)])
+        self.assertEqual(r['status'],'DISK_IDENTITY_CANDIDATE_CONFLICT_OR_MISSING');self.assertIsNone(self.o.anchor)
+    def test_disk_word_missing(self):
+        self.disk_anchor();self.assertEqual(self.propose()['status'],'DISK_IDENTITY_CANDIDATE_CONFLICT_OR_MISSING')
     def test_stale(self):
         self.t+=181;self.ch['utc']=self.t;self.assertEqual(self.propose()['status'],'SESSION_CONTINUITY_UNPROVEN');self.assertIsNone(self.o.anchor)
     def test_reload(self):

@@ -46,7 +46,9 @@ class ContinuityObserver:
         known = identify(reg,snap)
         if known['status'] != 'KNOWN_POPULATION_STATE' or (known['matches'][0]['sha'],known['matches'][0]['career']) != (gate.get('checkpoint'),gate.get('career')):
             return
-        self.anchor = (deepcopy(snap),deepcopy(ch),now)
+        candidates=gate.get('candidates',[])
+        word=candidates[0].get('disk_identity_candidate') if len(candidates)==1 and candidates[0].get('sha')==gate.get('checkpoint') else None
+        self.anchor = (deepcopy(snap),deepcopy(ch),now,word)
 
     def propose(self, reg, gate, snap, ch, now, event_trace=None):
         from registro import hex_valid
@@ -63,7 +65,10 @@ class ContinuityObserver:
         d,b,p,n=snapshot_state(snap)
         if (d,p,n,snap['saves_loaded']) != (gate.get('date'),gate.get('population'),gate.get('players'),gate.get('loads')):
             self.reset();return held('CANDIDATE_CHANGED')
-        previous,old_ch,old_time = self.anchor
+        previous,old_ch,old_time,old_word = self.anchor
+        word=chosen.get('disk_identity_candidate')
+        if old_word is not None and (type(old_word) is not int or type(word) is not int or not 0<old_word<2**32 or word!=old_word):
+            self.reset();return held('DISK_IDENTITY_CANDIDATE_CONFLICT_OR_MISSING')
         r=suggest_parent(reg,previous,snap,old_ch,ch,old_time,now)
         if r['status'] != 'PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED':
             self.reset();return r
@@ -73,13 +78,13 @@ class ContinuityObserver:
         # descendant exists. Explicit enrollment remains the only route.
         if reg.execute('SELECT 1 FROM checkpoint WHERE parent=?',(r['parent'],)).fetchone():
             self.reset();return held('PARENT_HAS_REGISTERED_DESCENDANT')
-        evidence=dict(event_cursor_correlated=False)
+        evidence=dict(event_cursor_correlated=False,disk_identity_candidate_correlated=old_word is not None)
         if 'observer_cursor' in old_ch or 'observer_cursor' in ch:
             from eventos_guardado import read_save_transition
             hint=read_save_transition(event_trace,gate,old_ch,ch,old_time,now,sha) if event_trace is not None else None
             if hint is None:
                 self.reset();return held('SAVE_TRANSITION_UNPROVEN')
-            evidence=dict(event_cursor_correlated=True,observer_cursor=hint['observer_cursor'],event_utc=hint['event_utc'],event_session_verified=False)
+            evidence=dict(event_cursor_correlated=True,disk_identity_candidate_correlated=old_word is not None,observer_cursor=hint['observer_cursor'],event_utc=hint['event_utc'],event_session_verified=False)
         return dict(r,checkpoint=sha,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],observed_utc=now,**evidence)
 
 

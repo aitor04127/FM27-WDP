@@ -15,6 +15,20 @@ class Matching(unittest.TestCase):
   (self.f.folder/'copy.fm').write_bytes(b'new');r=self.go();self.assertEqual(r['status'],'REGISTERED_POPULATION_CANDIDATE');self.assertEqual(len(r['candidates'][0]['aliases']),2)
  def test_ambiguous(self):
   (self.f.folder/'different.fm').write_bytes(b'different');self.assertEqual(self.go()['status'],'AMBIGUOUS_SAVED_POPULATION')
+ def test_real_restart_ambiguity_shape(self):
+  from lectura_guardado import FLAGS
+  (self.f.folder/'different.fm').write_bytes(b'different')
+  def d(p):
+   x=self.decoded(p);x['words']=dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=9694864,word_at_46=2 if p.name!='different.fm' else 3,**FLAGS);return x
+  r=self.go(decode_file=d);self.assertEqual(r['status'],'AMBIGUOUS_SAVED_POPULATION');self.assertEqual(r['disk_identity_relation'],'SHARED_CANDIDATE_WORD');self.assertFalse(r['write_authorized']);self.assertNotIn('checkpoint',r)
+ def test_distinct_words_do_not_resolve_live_identity(self):
+  from lectura_guardado import FLAGS
+  (self.f.folder/'different.fm').write_bytes(b'different')
+  def d(p):
+   x=self.decoded(p);x['words']=dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=1 if p.name!='different.fm' else 2,word_at_46=2,**FLAGS);return x
+  r=self.go(decode_file=d);self.assertEqual(r['disk_identity_relation'],'DISTINCT_CANDIDATE_WORDS');self.assertEqual(r['status'],'AMBIGUOUS_SAVED_POPULATION')
+ def test_missing_word_is_not_common_identity(self):
+  (self.f.folder/'different.fm').write_bytes(b'different');self.assertEqual(self.go()['disk_identity_relation'],'UNKNOWN')
  def test_unknown(self):
   self.f.b.write_bytes(b'unknown');self.assertEqual(self.go()['status'],'UNREGISTERED_POPULATION_CANDIDATE');self.assertEqual(self.f.reg.execute('select count(*) from checkpoint').fetchone()[0],2)
  def test_same_day_mismatch(self):

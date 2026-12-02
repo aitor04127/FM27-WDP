@@ -1,3 +1,9 @@
+# Continuación vigente: reinicio real y estadísticas archivadas
+
+Leer `documentacion/REINICIO_REAL_ESTADISTICAS_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. Prueba A2 -> A3 y A2 -> A4 superada 9/9; replay real con snapshot reconstruido 9/9. No repetir ni instalar; falta contrastar log existente y pantallas Girona 2028. No autorizar escrituras.
+
+---
+
 # Continuación vigente: fases y prueba controlada de reinicio
 
 Leer `documentacion/FASES_PERIODOS_Y_REINICIO.md` y `documentacion/HOJA_RUTA_1_0.md` antes de continuar. 864 pruebas Python; pendiente recibir dos guardados nuevos de la prueba A2 -> A3 y A2 -> A4. No instalar este ZIP, repetir escrituras anteriores ni promover la palabra opaca a identificador verificado.

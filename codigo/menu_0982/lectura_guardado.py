@@ -3,6 +3,25 @@ import collections, warnings
 from registro import snapshot_state,sha_file
 SAVE_BUILD='27.1.1+2511875'
 
+FLAGS=dict(native_save_identity_verified=False,native_lineage_verified=False,write_authorized=False,game_writes=0)
+# Only this observed layout: prefix, separators, and build are pinned. The
+# two words at 36 and 46 are opaque, not a declared career ID/save sequence.
+PREFIX=bytes.fromhex('03 01 74 61 64 2e 2f 00 08 00 00 00 32 37 2e 30 2e 30 2b 30 00 20 6d 66 2e 00 00 00 00 00 ff 01 ff ff 7f ff')
+BETWEEN=bytes.fromhex('01 00 6c 07 00 00')
+def opaque_words(raw,build):
+    if build!=SAVE_BUILD or len(raw)!=7359 or raw[:36]!=PREFIX or raw[40:46]!=BETWEEN:
+        return dict(status='LAYOUT_NOT_RECOGNIZED',**FLAGS)
+    return dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=int.from_bytes(raw[36:40],'little'),word_at_46=int.from_bytes(raw[46:50],'little'),**FLAGS)
+
+
+def candidate_word(words):
+    """Only a nonzero, build-scoped observation; never a career ID or parent."""
+    if not isinstance(words,dict) or words.get('status')!='OPAQUE_WORDS_OBSERVED' or any(type(words.get(k)) is not type(v) or words[k]!=v for k,v in FLAGS.items()):
+        return None
+    a,b=words.get('word_at_36'),words.get('word_at_46')
+    return a if type(a) is int and 0<a<2**32 and type(b) is int and 0<=b<2**32 else None
+
+
 def birthday(p):
     d=p['dateOfBirth']; return d['year']*10000+d['month']*100+d['day'] if d else None
 
@@ -16,13 +35,15 @@ def decode(path):
             info=s.info
             if info.game!='FM27' or info.build!=SAVE_BUILD or not info.game_date:raise ValueError('Guardado no compatible')
             date=int(info.game_date.strftime('%Y%m%d'))
+            with s._context.section('game_info') as raw:
+                words=opaque_words(bytes(raw),info.build)
             with s._context.section('game_db'):
                 rec=s._context.player_records();rows=[]
                 for p in s.players():
                     ix=int(rec.pindexes[rec.position_by_uid[p.uid]])+1
                     rows.append(dict(index=ix,uid=p.unique_id,birth=int(p.birth_date.strftime('%Y%m%d')) if p.birth_date else None,ca=p.ability.current,pa=p.ability.potential,name=p.name))
     if sha_file(path)[0]!=sha:raise ValueError('Guardado cambiado durante lectura')
-    return dict(sha=sha,date=date,build=SAVE_BUILD,rows=rows,warnings=dict(collections.Counter(w.category.__name__ for w in captured)))
+    return dict(sha=sha,date=date,build=SAVE_BUILD,rows=rows,words=words,warnings=dict(collections.Counter(w.category.__name__ for w in captured)))
 
 def compare(decoded,first,second):
     d,b,p,n=snapshot_state(second)

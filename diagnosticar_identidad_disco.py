@@ -10,18 +10,9 @@ import warnings
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/'codigo/menu_0982'))
 sys.path.insert(0,str(ROOT/'dependencias/fmsave_01410'))
-from lectura_guardado import decode, SAVE_BUILD
+from lectura_guardado import decode, SAVE_BUILD, FLAGS, PREFIX, BETWEEN, opaque_words
 from registro import sha_file, date_valid, hex_valid
 
-FLAGS=dict(native_save_identity_verified=False,native_lineage_verified=False,write_authorized=False,game_writes=0)
-# Only this observed layout: prefix, separators, and build are pinned. The
-# two words at 36 and 46 are opaque, not a declared career ID/save sequence.
-PREFIX=bytes.fromhex('03 01 74 61 64 2e 2f 00 08 00 00 00 32 37 2e 30 2e 30 2b 30 00 20 6d 66 2e 00 00 00 00 00 ff 01 ff ff 7f ff')
-BETWEEN=bytes.fromhex('01 00 6c 07 00 00')
-def opaque_words(raw,build):
-    if build!=SAVE_BUILD or len(raw)!=7359 or raw[:36]!=PREFIX or raw[40:46]!=BETWEEN:
-        return dict(status='LAYOUT_NOT_RECOGNIZED',**FLAGS)
-    return dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=int.from_bytes(raw[36:40],'little'),word_at_46=int.from_bytes(raw[46:50],'little'),**FLAGS)
 
 def read_words(path):
     import fmsave

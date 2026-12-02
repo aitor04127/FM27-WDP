@@ -31,6 +31,22 @@ class Evidence(unittest.TestCase):
     def raw(self):return PREFIX+(123).to_bytes(4,'little')+BETWEEN+(2).to_bytes(4,'little')+bytes(7309)
     def test_words(self):
         r=opaque_words(self.raw(),SAVE_BUILD);self.assertEqual((r['word_at_36'],r['word_at_46']),(123,2));self.assertTrue(all(r[k]==v for k,v in FLAGS.items()))
+    def test_valid_candidate(self):
+        from lectura_guardado import candidate_word
+        self.assertEqual(candidate_word(opaque_words(self.raw(),SAVE_BUILD)),123)
+    def test_zero_bool_and_out_of_range_candidate(self):
+        from lectura_guardado import candidate_word
+        for x in (0,True,-1,2**32,'123'):
+            self.assertIsNone(candidate_word(dict(opaque_words(self.raw(),SAVE_BUILD),word_at_36=x)))
+    def test_invalid_counter_or_flags(self):
+        from lectura_guardado import candidate_word
+        r=opaque_words(self.raw(),SAVE_BUILD)
+        for fields in (dict(word_at_46=True),dict(word_at_46=-1),dict(write_authorized=True),dict(game_writes=False),dict(native_lineage_verified=0)):
+            self.assertIsNone(candidate_word(dict(r,**fields)))
+    def test_unknown_candidate_layout(self):
+        from lectura_guardado import candidate_word
+        self.assertIsNone(candidate_word(opaque_words(self.raw(),'other')))
+        self.assertIsNone(candidate_word(None))
     def test_unsupported_layout(self):
         for raw,build in [(self.raw()[:-1],SAVE_BUILD),(b'X'+self.raw()[1:],SAVE_BUILD),(self.raw(),'other')]:
             self.assertEqual(opaque_words(raw,build)['status'],'LAYOUT_NOT_RECOGNIZED')

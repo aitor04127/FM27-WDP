@@ -1,0 +1,59 @@
+{
+  "status": "SAMPLE_EVIDENCE_NOT_ANNUAL_STATS",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "common_archive_rows": 44,
+  "identical_common_archive_rows": 44,
+  "current_to_archive_sample_matches": 17,
+  "current_to_archive_player_uids": [
+    16254092,
+    27128912,
+    67232110,
+    67245416,
+    67258407,
+    67260439,
+    67278253,
+    67281885,
+    83206392,
+    2000130564,
+    2000210763,
+    2000227433,
+    2000271667,
+    2000320995,
+    2000397234,
+    2000447535,
+    2000490966
+  ],
+  "brazil_candidate_max_matches": 38,
+  "brazil_sample_exceeding_limit": [
+    {
+      "player_uid": 19219772,
+      "player_name": "Léo Pereira",
+      "appearances": 42
+    },
+    {
+      "player_uid": 19260170,
+      "player_name": "Léo Ortiz",
+      "appearances": 39
+    },
+    {
+      "player_uid": 19270227,
+      "player_name": "Hugo Souza",
+      "appearances": 48
+    },
+    {
+      "player_uid": 19281137,
+      "player_name": "Ayrton Lucas",
+      "appearances": 41
+    },
+    {
+      "player_uid": 67103216,
+      "player_name": "Saúl",
+      "appearances": 41
+    }
+  ],
+  "annual_stats_verified": false,
+  "division_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

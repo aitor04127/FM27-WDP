@@ -1,0 +1,191 @@
+{
+  "status": "PASS_OFFLINE_REPLAY_NOT_LIVE",
+  "criteria": {
+    "ambiguous_same_population": true,
+    "no_automatic_checkpoint": true,
+    "independent_save_excluded": true,
+    "exact_candidate": true,
+    "duplicate_blocked": true,
+    "explicit_child_keeps_uuid": true,
+    "only_two_registered": true,
+    "disabled": true,
+    "no_write": true
+  },
+  "root": {
+    "status": "REGISTERED_READ_ONLY",
+    "checkpoint": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+    "career": "39f2ce4f-9c0d-437d-91ac-fd739eb4a5fc",
+    "matched": 15941,
+    "undecoded": 0,
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "user_declared": true,
+    "disk_identity_observation": {
+      "sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 2,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    }
+  },
+  "child": {
+    "status": "REGISTERED_READ_ONLY",
+    "checkpoint": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+    "career": "39f2ce4f-9c0d-437d-91ac-fd739eb4a5fc",
+    "matched": 15941,
+    "undecoded": 0,
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "user_declared": true,
+    "overlap": 15941,
+    "parent_reference_count": 15941,
+    "historical_pa_checked": 0,
+    "disk_identity_observation": {
+      "sha": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 4,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    }
+  },
+  "ambiguous": {
+    "status": "AMBIGUOUS_SAVED_POPULATION",
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "ui_authorized": false,
+    "write_authorized": false,
+    "registration_authorized": false,
+    "native_lineage_verified": false,
+    "live_writes": 0,
+    "disk_identity_relation": "SHARED_CANDIDATE_WORD",
+    "date": 20260713,
+    "players": 15941,
+    "population": "6d8d78c9ab905fdee2bd22d236db0f727f197ff308c463036c9affbee52777ee",
+    "loads": 1,
+    "distinct_files": 4,
+    "excluded": 2,
+    "exclusions": [
+      {
+        "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+        "reason": "KNOWN_PLAYER_CONTRADICTION",
+        "contradictions": 3763,
+        "decoded": 15938
+      }
+    ],
+    "candidates": [
+      {
+        "sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+        "aliases": [
+          "/mnt/data/WDP_DIAG_EVENTOS_A2.fm"
+        ],
+        "matched": 15941,
+        "undecoded": 0,
+        "registered": true,
+        "career": "39f2ce4f-9c0d-437d-91ac-fd739eb4a5fc",
+        "disk_identity_candidate": 9694864
+      },
+      {
+        "sha": "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0",
+        "aliases": [
+          "/mnt/data/WDP_REINICIO_A3.fm"
+        ],
+        "matched": 15941,
+        "undecoded": 0,
+        "registered": false,
+        "career": null,
+        "disk_identity_candidate": 9694864
+      }
+    ],
+    "uncertain": [],
+    "inventory": {
+      "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761": [
+        "/mnt/data/WDP_DIAG_EVENTOS_A2.fm"
+      ],
+      "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0": [
+        "/mnt/data/WDP_REINICIO_A3.fm"
+      ],
+      "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a": [
+        "/mnt/data/WDP_RAMA_A4(1).fm"
+      ],
+      "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91": [
+        "/mnt/data/WDP_MODO_B(1).fm"
+      ]
+    }
+  },
+  "exact": {
+    "status": "REGISTERED_POPULATION_CANDIDATE",
+    "native_save_identity_verified": false,
+    "season_closure_verified": false,
+    "ui_authorized": false,
+    "write_authorized": false,
+    "registration_authorized": false,
+    "native_lineage_verified": false,
+    "live_writes": 0,
+    "checkpoint": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+    "career": "39f2ce4f-9c0d-437d-91ac-fd739eb4a5fc",
+    "date": 20260713,
+    "players": 15941,
+    "population": "6d8d78c9ab905fdee2bd22d236db0f727f197ff308c463036c9affbee52777ee",
+    "loads": 1,
+    "distinct_files": 3,
+    "excluded": 2,
+    "exclusions": [
+      {
+        "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+        "reason": "KNOWN_PLAYER_CONTRADICTION",
+        "contradictions": 3763,
+        "decoded": 15938
+      }
+    ],
+    "candidates": [
+      {
+        "sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+        "aliases": [
+          "/mnt/data/WDP_DIAG_EVENTOS_A2.fm"
+        ],
+        "matched": 15941,
+        "undecoded": 0,
+        "registered": true,
+        "career": "39f2ce4f-9c0d-437d-91ac-fd739eb4a5fc",
+        "disk_identity_candidate": 9694864
+      }
+    ],
+    "uncertain": [],
+    "inventory": {
+      "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761": [
+        "/mnt/data/WDP_DIAG_EVENTOS_A2.fm"
+      ],
+      "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a": [
+        "/mnt/data/WDP_RAMA_A4(1).fm"
+      ],
+      "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91": [
+        "/mnt/data/WDP_MODO_B(1).fm"
+      ]
+    }
+  },
+  "duplicate": "Estado poblacional ya registrado; no crear ambiguedad",
+  "reconstructed_snapshot": true,
+  "temporary_registry": true,
+  "write_authorized": false,
+  "game_writes": 0
+}

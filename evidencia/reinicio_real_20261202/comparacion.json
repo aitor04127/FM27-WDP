@@ -1,0 +1,286 @@
+{
+  "status": "CONSISTENT_WITH_REPORTED_EXPERIMENT",
+  "criteria": {
+    "same_restart_day": true,
+    "branch_next_day": true,
+    "same_settings": true,
+    "distinct_files": true,
+    "restart_word_retained": true,
+    "branch_word_retained": true,
+    "siblings_word_retained": true,
+    "independent_word_differs": true,
+    "supported_build": true
+  },
+  "comparisons": {
+    "restart": {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_REINICIO_A3.fm",
+      "sha_a": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "sha_b": "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0",
+      "date_delta_days": 0,
+      "same_settings": true,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "status": "SAME_CANDIDATE_WORD_NOT_LINEAGE",
+      "word_at_36": 9694864,
+      "word_at_46_delta": 1
+    },
+    "branch": {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "sha_a": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "sha_b": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+      "date_delta_days": 1,
+      "same_settings": true,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "status": "SAME_CANDIDATE_WORD_NOT_LINEAGE",
+      "word_at_36": 9694864,
+      "word_at_46_delta": 2
+    },
+    "siblings": {
+      "a": "WDP_REINICIO_A3.fm",
+      "b": "WDP_RAMA_A4(1).fm",
+      "sha_a": "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0",
+      "sha_b": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+      "date_delta_days": 1,
+      "same_settings": true,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "status": "SAME_CANDIDATE_WORD_NOT_LINEAGE",
+      "word_at_36": 9694864,
+      "word_at_46_delta": 1
+    },
+    "negative_control": {
+      "a": "WDP_DIAG_EVENTOS_A2.fm",
+      "b": "WDP_MODO_B(1).fm",
+      "sha_a": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "sha_b": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "date_delta_days": 0,
+      "same_settings": true,
+      "registration_authorized": false,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0,
+      "status": "CANDIDATE_WORD_DIFFERS"
+    }
+  },
+  "procedure_independently_verified": false,
+  "registration_authorized": false,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0,
+  "captures": [
+    {
+      "file": "WDP_DIAG_EVENTOS_A2.fm",
+      "sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+      "game_date": "2026-07-13",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 2,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "warnings": {
+        "UnknownBuildWarning": 1
+      }
+    },
+    {
+      "file": "WDP_REINICIO_A3.fm",
+      "sha": "ba058264573bb54944b0695e9ac3aecba4b43e9795ae377f5cfb9b51c659c0b0",
+      "game_date": "2026-07-13",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 3,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "warnings": {
+        "UnknownBuildWarning": 1
+      }
+    },
+    {
+      "file": "WDP_RAMA_A4(1).fm",
+      "sha": "8f613f05af7df938bdc6e461cab85323a54097c19fbba15ed8cbb16ec61ca94a",
+      "game_date": "2026-07-14",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 9694864,
+        "word_at_46": 4,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "warnings": {
+        "UnknownBuildWarning": 1
+      }
+    },
+    {
+      "file": "WDP_MODO_B(1).fm",
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "game_date": "2026-07-13",
+      "build": "27.1.1+2511875",
+      "words": {
+        "status": "OPAQUE_WORDS_OBSERVED",
+        "word_at_36": 8212930,
+        "word_at_46": 1,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "settings": [
+        {
+          "nation_code": 755,
+          "sex": "MALE",
+          "division_label": "Bundesliga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "MALE",
+          "division_label": "LaLiga",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        },
+        {
+          "nation_code": 796,
+          "sex": "FEMALE",
+          "division_label": "Liga F",
+          "raw_values": [
+            0,
+            0
+          ],
+          "playable_mode": "UNKNOWN"
+        }
+      ],
+      "warnings": {
+        "UnknownBuildWarning": 1
+      }
+    }
+  ]
+}

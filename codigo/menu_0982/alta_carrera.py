@@ -2,10 +2,10 @@
 import argparse, json, sqlite3, uuid, warnings, collections
 from pathlib import Path
 from contextlib import closing
-from registro import connect, snapshot_state, sha_file, hex_valid, history, BUILD
+from registro import connect, snapshot_state, sha_file, hex_valid, history, ancestors, BUILD
 from automatizacion import probe
 from identificar_guardado import match_registry,inventory
-from lectura_guardado import decode,compare
+from lectura_guardado import decode,compare,candidate_word
 from menu_bridge import challenge_valid, session, single_game, now
 SAVE_BUILD='27.1.1+2511875'
 
@@ -55,6 +55,21 @@ def enroll(c,decoded,first,second,*,label=None,parent=None,confirmed=False,seed=
     with c:
         c.execute('BEGIN IMMEDIATE')
         if c.execute('SELECT 1 FROM checkpoint WHERE sha=? OR (population=? AND date=? AND build=? AND count=?)',(sha,report['population'],report['date'],BUILD,report['count'])).fetchone():raise ValueError('Estado registrado durante el alta')
+        # Persist only an observation tied to exact bytes and the explicit UUID.
+        # Never choose a parent from an opaque word, including its second counter.
+        word=candidate_word(decoded.get('words'))
+        if parent:
+            for ancestor in ancestors(c,parent):
+                row=c.execute('SELECT evidence_json FROM enrolled_reference WHERE checkpoint=?',(ancestor['sha'],)).fetchone()
+                if row is None:continue
+                recorded=json.loads(row[0]).get('disk_identity_observation')
+                if recorded is None:continue  # old checkpoint, no observation
+                if not isinstance(recorded,dict) or recorded.get('sha')!=ancestor['sha'] or recorded.get('build')!=SAVE_BUILD or candidate_word(recorded.get('words')) is None:
+                    raise ValueError('Evidencia de identidad registrada incompatible')
+                if word is None or candidate_word(recorded['words'])!=word:
+                    raise ValueError('Palabra de identidad ausente o contradictoria con ascendencia declarada')
+        if word is not None:
+            evidence['disk_identity_observation']=dict(sha=sha,build=SAVE_BUILD,words=decoded['words'])
         if not parent:c.execute('INSERT INTO career VALUES(?,?,0)',(cid,label.strip()))
         c.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?,?,?,?)',(sha,cid,parent,report['date'],BUILD,decoded.get('name','Guardado registrado'),prov,report['population'],report['count']))
         c.execute('INSERT INTO enrolled_reference VALUES(?,?,?)',(sha,json.dumps(dict(date=report['date'],count=report['count'],rows=report['rows']),ensure_ascii=False),json.dumps(evidence,ensure_ascii=False)))

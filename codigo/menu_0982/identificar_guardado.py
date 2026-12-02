@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import defaultdict
 from registro import snapshot_state,sha_file,identify,date_valid
 from automatizacion import closed_state
-from lectura_guardado import compare,decode
+from lectura_guardado import compare,decode,candidate_word
 import warnings
 
 SAVE_BUILD='27.1.1+2511875'
@@ -76,7 +76,7 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
                     excluded+=1;continue
                 ref=compare(decoded,first,first)
                 registered=bool(ck and (ck['date'],ck['build'],ck['population'],ck['count'])==(d,b,p,n))
-                candidates.append(dict(sha=h,aliases=[str(a) for a in paths],matched=ref['matched'],undecoded=ref['undecoded'],registered=registered,career=ck['career'] if registered else None))
+                candidates.append(dict(sha=h,aliases=[str(a) for a in paths],matched=ref['matched'],undecoded=ref['undecoded'],registered=registered,career=ck['career'] if registered else None, disk_identity_candidate=candidate_word(decoded.get('words'))))
             except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
                 uncertain.append(dict(sha=h,error=str(e)[:200],aliases=[str(a) for a in paths]))
         after=scan(folder);last=read()
@@ -105,7 +105,12 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
             return finish('STATE_OR_FILES_CHANGED', differences=differences)
         info=dict(date=d,players=n,population=p,loads=first['saves_loaded'],distinct_files=len(before),excluded=excluded,exclusions=exclusions,candidates=candidates,uncertain=uncertain,inventory={h:[str(a) for a in paths] for h,paths in before.items()})
         if uncertain:return finish('UNRESOLVED_FILES',**info)
-        if len(candidates)>1:return finish('AMBIGUOUS_SAVED_POPULATION',**info)
+        if len(candidates)>1:
+            # Equal opaque words can group observations, not identify the loaded
+            # checkpoint: A2/A3 are distinct real files with equal populations.
+            words={c['disk_identity_candidate'] for c in candidates}
+            hint='UNKNOWN' if None in words else 'SHARED_CANDIDATE_WORD' if len(words)==1 else 'DISTINCT_CANDIDATE_WORDS'
+            return finish('AMBIGUOUS_SAVED_POPULATION',disk_identity_relation=hint,**info)
         if not candidates:return finish('NO_SAVED_POPULATION_MATCH',**info)
         chosen=candidates[0]
         if not chosen['registered']:

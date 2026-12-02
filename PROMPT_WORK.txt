@@ -1,3 +1,5 @@
+CONTINUACION VIGENTE: leer documentacion/REINICIO_REAL_ESTADISTICAS_1_0.md y usar HEAD. Reinicio real A2/A3/A4 9/9; poblaciones completas y replay 9/9; evidencia de estadísticas archivadas 2027/2028. No repetir reinicios, no crear carreras ni instalar. Siguiente intervención única: log existente y capturas de interfaz de Girona 2028, sin avanzar o guardar.
+
 CONTINUACION ACTUAL: usar HEAD, leer último apartado de documentacion/OBSERVADOR_GUARDADOS_1_0.md. Cursor del observador correlacionado con heartbeat en código offline; 802 Python (shim temporal de importación documentado), 17 Rust anteriores, C# no compilado. No instalar ni repetir A/A2/B o Girona. Continuar evidencia independiente de identidad/ascendencia y continuidad entre fechas. No convertir correlación en autorización.
 
 CONTINUACION ACTUAL: leer documentacion/ALCANCE_ROBUSTO_IDENTIDAD_API.md y usar HEAD. 750 Python, 17 Rust anteriores. Una actualización acumulada RO para validar Windows y obtener metadatos de API de identidad. No repetir escritura Girona, no tocar partidas originales.
