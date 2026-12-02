@@ -105,3 +105,6 @@ El contrato anual de escritura y antiduplicados de laboratorio está en `documen
 
 ## Menú candidato reversible
 Ver `documentacion/INSTALACION_MENU_BETA.md`. `INSTALAR_MENU_BETA.cmd` compila y, solo con autorización expresa, instala exclusivamente el menú candidato de solo lectura. `RESTAURAR_MENU_BETA.cmd` revierte la DLL sin sustituir el registro. No habilita el escritor ni convierte el proyecto en beta de producción.
+
+## Diagnóstico de recuperación anual
+Ver `documentacion/RECUPERACION_ANUAL_1_0.md`. No instalar ni ejecutar el escritor; la herramienta nueva solo compara evidencias de una reserva de copia. Hoja de ruta oficial: `documentacion/HOJA_RUTA_1_0.md`.

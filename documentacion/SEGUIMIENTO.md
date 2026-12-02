@@ -140,3 +140,6 @@ Se vincula el cursor de eventos al heartbeat del menú de solo lectura y se desc
 ## Continuidad correlacionada (2 diciembre 2026)
 
 Ancla y guardado contrastados por cursor; 813 Python, 17 Rust anteriores. Identidad y ascendencia nativas no verificadas; no se autoriza producción. Ver OBSERVADOR_GUARDADOS_1_0.md.
+
+## Diagnóstico de recuperación anual (2 diciembre 2026)
+Base afd5fd3. 20 nuevas pruebas, 833 Python superadas con shim de importación temporal; diagnóstico de reserva/diario/población exclusivamente de lectura, sin restauración ni permiso. Punto 19 avanza, todos los estados de hoja de ruta se mantienen. No se abre FM ni se modifican guardados. Ver RECUPERACION_ANUAL_1_0.md para el siguiente contraste mínimo de guardados existentes.

@@ -27,3 +27,5 @@ Estados de seguimiento acordados con el usuario (no certificación de producció
 | 22 | WDP 1.0 Beta universal jugable | Pendiente |
 
 Avance actual: diagnóstico de continuidad correlacionado (14/15). No sustituye una identidad nativa ni habilita escrituras. No requiere instalar el paquete.
+
+Avance posterior: diagnóstico de recuperación anual de una reserva de copia (19), sin guardado automático, restauración ni reintento. Los 13 objetivos hechos, 8 parciales y 1 pendiente no cambian. Ver `RECUPERACION_ANUAL_1_0.md`.
