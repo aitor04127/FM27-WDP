@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "utc": "2026-12-02T18:03:50.910713+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "checks": {
+    "motor": {
+      "exit_code": 0,
+      "tests": 460,
+      "log": "motor.log",
+      "status": "PASS"
+    },
+    "menu": {
+      "exit_code": 0,
+      "tests": 315,
+      "log": "menu.log",
+      "status": "PASS"
+    },
+    "beta_copia": {
+      "exit_code": 0,
+      "tests": 15,
+      "log": "beta_copia.log",
+      "status": "PASS"
+    },
+    "preflight_carrera": {
+      "exit_code": 0,
+      "tests": 8,
+      "log": "preflight_carrera.log",
+      "status": "PASS"
+    },
+    "menu_staging": {
+      "exit_code": 0,
+      "tests": 1,
+      "log": "menu_staging.log",
+      "status": "PASS"
+    },
+    "menu_installer": {
+      "exit_code": 0,
+      "tests": 11,
+      "log": "menu_installer.log",
+      "status": "PASS"
+    },
+    "copy_link": {
+      "exit_code": 0,
+      "tests": 13,
+      "log": "copy_link.log",
+      "status": "PASS"
+    },
+    "menu_upgrade": {
+      "exit_code": 0,
+      "tests": 14,
+      "log": "menu_upgrade.log",
+      "status": "PASS"
+    },
+    "save_observer": {
+      "exit_code": 0,
+      "tests": 22,
+      "log": "save_observer.log",
+      "status": "PASS"
+    },
+    "disk_identity": {
+      "exit_code": 0,
+      "tests": 67,
+      "log": "disk_identity.log",
+      "status": "PASS"
+    },
+    "rust_test": {
+      "status": "NOT_RUN",
+      "reason": "Not requested"
+    }
+  },
+  "release_status": "NOT_READY_FOR_PRODUCTION",
+  "remaining": [
+    "native_windows_build_and_live_preflight",
+    "native_career_identity_and_lineage",
+    "production_writer_and_real_applied_ledger",
+    "automatic_selected_division_mapping",
+    "rolling_12_month_stats_and_generic_historical_model",
+    "menu_and_installation_end_to_end"
+  ],
+  "write_authorized": false,
+  "game_writes": 0
+}

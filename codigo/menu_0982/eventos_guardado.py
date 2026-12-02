@@ -173,7 +173,35 @@ def candidate_hint(rows,gate,ch,now):
         if [(f['key'],f['value'].get('type')) for f in fields]!=expected:return None
         names=structural
     elif len(names)!=1 or names!=last['name_key_hashes']:return None
-    wanted=names[0];inventory=gate.get('inventory');candidates=gate.get('candidates')
+    selected=unique_population_name(gate,names[0])
+    if selected is None:return None
+    sha,chosen=selected
+    result=dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',operation=last['operation'],checkpoint_candidate=sha,
+                name_evidence='structural_save' if structural else 'known_candidate',
+                request_seq=last['request_seq'],completion_seqs=last['completion_seqs'],run=g[0]['run'],
+                event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,event_cursor_correlated=correlated,observer_cursor=dict(run=cursor[0],seq=cursor[1]) if correlated else None,**FLAGS)
+    # Same-day Save As can yield multiple fully identical decoded populations.
+    # Correlate a directly preceding LOAD with the destination, without claiming
+    # the current source bytes are the ones actually loaded or selecting a branch.
+    if correlated and structural and len(ops)>=2:
+        previous=ops[-2]
+        if (previous['operation']=='LOAD' and previous['completion_seqs'][-1]+1==last['request_seq']
+                and len(previous['name_key_hashes'])==1 and previous['name_key_hashes']==previous['observed_name_hashes']
+                and not previous['structural_filename_hashes']
+                and 0<=when-previous['completion_utc_ms']//1000<=HINT_TTL):
+            source=unique_population_name(gate,previous['name_key_hashes'][0])
+            if source is not None:
+                source_sha,source_row=source;word=chosen.get('disk_identity_candidate')
+                if source_sha!=sha and type(word) is int and 0<word<2**32 and type(source_row.get('disk_identity_candidate')) is int and source_row['disk_identity_candidate']==word:
+                    result['observed_save_pair']=dict(status='LOAD_SAVE_PAIR_CANDIDATE_ONLY',source_sha=source_sha,destination_sha=sha,
+                        disk_identity_candidate=word,load_request_seq=previous['request_seq'],load_completion_seqs=previous['completion_seqs'],
+                        save_request_seq=last['request_seq'],save_completion_seqs=last['completion_seqs'],
+                        source_bytes_at_load_verified=False,registration_authorized=False,**FLAGS)
+    return result
+
+
+def unique_population_name(gate,wanted):
+    inventory=gate.get('inventory');candidates=gate.get('candidates')
     if not isinstance(inventory,dict) or not isinstance(candidates,list):return None
     # Identical names at different paths are ambiguous even when bytes coincide.
     paths=[]
@@ -185,10 +213,8 @@ def candidate_hint(rows,gate,ch,now):
     sha,path=paths[0]
     chosen=[c for c in candidates if c.get('sha')==sha and path in c.get('aliases',[]) and c.get('undecoded')==0 and c.get('matched')==gate.get('players')]
     if len(chosen)!=1:return None
-    return dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',operation=last['operation'],checkpoint_candidate=sha,
-                name_evidence='structural_save' if structural else 'known_candidate',
-                request_seq=last['request_seq'],completion_seqs=last['completion_seqs'],run=g[0]['run'],
-                event_utc=when,observed_utc=now,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],registration_authorized=False,event_session_verified=False,event_cursor_correlated=correlated,observer_cursor=dict(run=cursor[0],seq=cursor[1]) if correlated else None,**FLAGS)
+    return sha,chosen[0]
+
 
 def read_event_rows(path):
     # Stable bounded snapshot. Reject truncated, growing or unavailable logs.
