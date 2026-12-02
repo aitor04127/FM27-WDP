@@ -175,7 +175,6 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from wdp_cache_0982 import DiskCache
     trace=Trace(folder/'wdp_0978_etapas.log')
     trace('worker_start')
-    disk_gate=DiskCache(trace)
     profile_dir=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'profiles' if os.name=='nt' and 'LOCALAPPDATA' in os.environ else None
     engine=engine_root or folder/'wdp0969_engine'
     advanced_worker=UnifiedWorker(engine,config_root=folder,profile_dir=profile_dir,copy_ledger=profile_dir.parent/'registered_copy_cycles.sqlite3' if profile_dir else None,native_runner=NativePreflight(engine.parent/'native'))
@@ -200,6 +199,15 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
             except (OSError,ValueError):
                 if attempt==2:raise
                 time.sleep(.1)
+    def preferred_name():
+        from eventos_guardado import observed_filename,read_event_rows
+        try:
+            first=read_ch();rows=read_event_rows(folder/'wdp_eventos_guardado.jsonl');last=read_ch()
+            if session(first)!=session(last) or not same_observer_cursor(first,last) or last['pid']!=expected_pid:return None
+            event=observed_filename(rows,last,now())
+            return event[-1] if event and event[4] else None
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
+    disk_gate=DiskCache(trace,preferred_name=preferred_name)
     def intermediate(s):
         nonlocal state
         state=s;publisher.intermediate(s)

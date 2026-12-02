@@ -31,14 +31,19 @@ def same(a,b):
     return (a['saves_loaded']==b['saves_loaded'] and snapshot_state(a)==snapshot_state(b)
             and sorted(a['players'],key=lambda x:x['uid'])==sorted(b['players'],key=lambda x:x['uid']))
 
-def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=inventory):
+def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=inventory,preferred_name=None):
     """A different hash matching the same decoded population is ambiguous, not a save identity."""
     def finish(status,**kw):return closed_state(status,registration_authorized=False,native_lineage_verified=False,live_writes=0,**kw)
     try:
         first=read();d,b,p,n=snapshot_state(first);before=scan(folder)
         candidates=[];uncertain=[];excluded=0; exclusions=[]
         live={x['uid']:x for x in first['players']}
-        for h,paths in sorted(before.items()):
+        from eventos_guardado import name_hash
+        # Name first for lookup order only. All other candidates still checked.
+        def priority(item):
+            h,paths=item
+            return (not (preferred_name and any(name_hash(str(path))==preferred_name for path in paths)),h)
+        for h,paths in sorted(before.items(),key=priority):
             path=paths[0]
             try:
                 hd=read_header(path)
@@ -79,6 +84,7 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
                 candidates.append(dict(sha=h,aliases=[str(a) for a in paths],matched=ref['matched'],undecoded=ref['undecoded'],registered=registered,career=ck['career'] if registered else None, disk_identity_candidate=candidate_word(decoded.get('words'))))
             except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
                 uncertain.append(dict(sha=h,error=str(e)[:200],aliases=[str(a) for a in paths]))
+        for group in (candidates,uncertain,exclusions):group.sort(key=lambda x:x['sha'])
         after=scan(folder);last=read()
         if not same(first,last) or before != after:
             differences = {"metadata": [], "files": [], "player_fields": {}}
@@ -122,13 +128,13 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
     except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
         return finish('BLOCKED',error=str(e)[:300])
 
-def make_guard(reg,folder,*,decode_file=decode,read_header=header,scan=inventory):
+def make_guard(reg,folder,*,decode_file=decode,read_header=header,scan=inventory,preferred_name=None):
     """One gate per coordinator cycle; rehash and reread before any annual reservation."""
     previous=None
     def guard(read,state):
         nonlocal previous
         if state is None:
-            previous=match_registry(reg,folder,read,decode_file=decode_file,read_header=read_header,scan=scan)
+            previous=match_registry(reg,folder,read,decode_file=decode_file,read_header=read_header,scan=scan,preferred_name=preferred_name)
             return previous
         if previous is None or previous['status']!='REGISTERED_POPULATION_CANDIDATE':return closed_state('FILE_GATE_NOT_ESTABLISHED')
         try:

@@ -90,10 +90,21 @@ def summarize(records):
             if old['captured_utc']>r['events'][h['request_seq']-1]['utc']//1000:continue
             if ow!=word or old['gate'].get('date',0)>r['gate'].get('date',0):continue
             if oc['sha']==c['sha']:continue
-            # Same source name and bytes still in the later inventory, unique
-            # path at both captures. A changed/removed source is not inferred.
+            # Save As: require the old bytes at their old path in both captures.
+            # Normal Save: permit a *diagnostic* edge only when the independently
+            # observed destination is the same absolute path, now a different SHA.
+            # It is never a proof of native parentage or authorization.
             aliases=oc.get('aliases',[])
-            if len(aliases)!=1 or old['gate'].get('inventory',{}).get(oc['sha'])!=aliases or r['gate'].get('inventory',{}).get(oc['sha'])!=aliases:continue
+            retained=(len(aliases)==1 and old['gate'].get('inventory',{}).get(oc['sha'])==aliases and r['gate'].get('inventory',{}).get(oc['sha'])==aliases)
+            overwrite=False
+            if not retained:
+                from registro_observado import observed_path,path_key
+                a,b=observed_path(old),observed_path(r)
+                if a is None or b is None or a[0]!=b[0]:continue
+                def at_path(g,key):
+                    return [sha for sha,paths in g['inventory'].items() for path in paths if path_key(path)==key]
+                if at_path(old['gate'],a[0])!=[oc['sha']] or at_path(r['gate'],b[0])!=[c['sha']]:continue
+                overwrite=True
             pair=h.get('observed_save_pair')
             if pair and (pair['source_sha'],pair['destination_sha'])!=(oc['sha'],c['sha']):continue
             edge=dict(source_sha=oc['sha'],destination_sha=c['sha'],disk_identity_candidate=word,
@@ -101,6 +112,7 @@ def summarize(records):
                       source_observed_utc=old['captured_utc'],destination_observed_utc=r['captured_utc'],
                       status='PERSISTED_OBSERVED_TRANSITION_ONLY',source_bytes_at_load_verified=False,
                       registration_authorized=False,**FLAGS)
+            if overwrite:edge['transition_kind']='SAME_PATH_NEW_CONTENT_CANDIDATE'
             if edge not in edges:edges.append(edge)
             break
         else:rejected.append(dict(run=h['run'],save_seq=h['completion_seqs'][-1],reason='NO_MATCHING_PRIOR_OBSERVATION'))

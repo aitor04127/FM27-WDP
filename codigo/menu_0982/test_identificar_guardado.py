@@ -9,6 +9,16 @@ class Matching(unittest.TestCase):
  def header(self,p):return 20270721 if p.name=='old.fm' else 20280621
  def decoded(self,p):return dict(sha=sha_file(p)[0],date=20280621,build='27.1.1+2511875',rows=[dict(index=1,uid=1,birth=20000101,ca=110,pa=130,name='Test')])
  def go(self,**kw):return match_registry(self.f.reg,self.f.folder,kw.pop('read',self.f.read),decode_file=kw.pop('decode_file',self.decoded),read_header=kw.pop('read_header',self.header),**kw)
+ def test_name_priority_does_not_skip_other_files(self):
+  from eventos_guardado import name_hash
+  extra=self.f.folder/'different.fm';extra.write_bytes(b'different');order=[]
+  def d(p):order.append(p.name);return self.decoded(p)
+  r=self.go(decode_file=d,preferred_name=name_hash(extra.name))
+  self.assertEqual(order[0],extra.name);self.assertEqual(len(order),2)
+  self.assertEqual(r['status'],'AMBIGUOUS_SAVED_POPULATION');self.assertFalse(r['write_authorized'])
+  self.assertEqual(r,self.go())
+
+
  def test_match(self):
   r=self.go();self.assertEqual(r['status'],'REGISTERED_POPULATION_CANDIDATE');self.assertEqual(r['checkpoint'],self.f.bh);self.assertFalse(r['native_save_identity_verified']);self.assertFalse(r['registration_authorized']);self.assertFalse(r['write_authorized'])
  def test_alias(self):

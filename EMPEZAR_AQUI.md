@@ -126,3 +126,6 @@ Continuar desde `documentacion/CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md`, no repetir A
 
 ### Última continuación vigente: diagnóstico automático
 Leer `documentacion/DIAGNOSTICO_AUTOMATICO_1_0.md` y usar HEAD. 943 pruebas Python, recopilación integrada offline. Cancelada la prueba aislada A5. No instalar todavía; agrupar cambios y futuras validaciones en una única intervención con `WDP_DIAGNOSTICO.zip`. Mantener la hoja de ruta original y el bloqueo de escrituras.
+
+### Última continuación vigente: filtro por nombre y ruta
+Leer `documentacion/FILTRO_NOMBRE_RUTA_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. 973 pruebas Python. Nombre prioriza el análisis; ruta y SHA distinguen versiones, UUID candidato mantiene carrera. Guardado normal diagnosticado con dos observaciones. No instalar ni repetir pruebas aisladas. Seguir por bloques, con escritura bloqueada.

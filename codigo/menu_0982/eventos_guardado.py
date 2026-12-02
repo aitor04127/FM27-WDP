@@ -145,14 +145,14 @@ def same_observer_cursor(a,b):
     return cursor is not None and cursor==observer_cursor(b)
 
 
-def candidate_hint(rows,gate,ch,now,*,diagnostic_max_age=None):
+def observed_filename(rows,ch,now,*,diagnostic_max_age=None):
+    """Validated event basename hint; not a path or proof of loaded bytes."""
     # Extended age is exclusively for archived evidence; live publication
     # independently enforces HINT_TTL and cannot use an expired observation.
     max_age=HINT_TTL if diagnostic_max_age is None else diagnostic_max_age
     if type(max_age) is not int or not HINT_TTL<=max_age<=900:return None
     from puente_temporada import valid
-    if not valid(ch,now) or gate.get('status') not in HINT_STATES or gate.get('uncertain')!=[] or gate.get('loads')!=ch['loads']:return None
-    if not all(gate.get(k) is False for k in ('native_save_identity_verified','write_authorized','registration_authorized','native_lineage_verified')):return None
+    if not valid(ch,now):return None
     g=latest_run(rows)
     if g[0]['pid']!=ch['pid'] or g[0]['detail'].get('name_evidence_version')!=2:return None
     ops,_,complete=parse_operations(g)
@@ -177,7 +177,16 @@ def candidate_hint(rows,gate,ch,now,*,diagnostic_max_age=None):
         if [(f['key'],f['value'].get('type')) for f in fields]!=expected:return None
         names=structural
     elif len(names)!=1 or names!=last['name_key_hashes']:return None
-    selected=unique_population_name(gate,names[0])
+    return g,ops,last,when,correlated,cursor,structural,names[0]
+
+
+def candidate_hint(rows,gate,ch,now,*,diagnostic_max_age=None):
+    if gate.get('status') not in HINT_STATES or gate.get('uncertain')!=[] or gate.get('loads')!=ch.get('loads'):return None
+    if not all(gate.get(k) is False for k in ('native_save_identity_verified','write_authorized','registration_authorized','native_lineage_verified')):return None
+    event=observed_filename(rows,ch,now,diagnostic_max_age=diagnostic_max_age)
+    if event is None:return None
+    g,ops,last,when,correlated,cursor,structural,wanted=event
+    selected=unique_population_name(gate,wanted)
     if selected is None:return None
     sha,chosen=selected
     result=dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',operation=last['operation'],checkpoint_candidate=sha,

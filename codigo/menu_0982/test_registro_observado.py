@@ -49,3 +49,72 @@ class ObservedRegistry(unittest.TestCase):
   for r in self.records:rec.append(r)
   cid=self.anchor(self.a);self.assertTrue(rec.append(self.records[-1]));self.assertFalse(rec.append(self.records[-1]))
   with zipfile.ZipFile(rec.path) as z:self.assertEqual(json.loads(z.read('resumen.json'))['registry_projection']['components'][0]['career_candidate'],cid)
+
+class PathRegistry(unittest.TestCase):
+ setUp=ObservedRegistry.setUp
+ anchor=ObservedRegistry.anchor
+ def absolute_records(self):
+  from diagnostico_sesion import make_observation
+  out=[]
+  for r in copy.deepcopy(self.records):
+   g=r['gate'];prefix='C:\\FM\\games\\'
+   g['inventory']={h:[prefix+p for p in paths] for h,paths in g['inventory'].items()}
+   for c in g['candidates']:c['aliases']=[prefix+p for p in c['aliases']]
+   out.append(make_observation(g,r['menu'],r['events'],r['challenge'],r['challenge'],r['captured_utc']))
+  return out
+ def test_path_index_persists(self):
+  records=self.absolute_records();cid=self.anchor(self.a);p=project(self.folder,records,self.reg)
+  self.assertEqual(len(p['path_index']),2)
+  self.assertEqual({v['versions'][0]['career_candidate'] for v in p['path_index'].values()},{cid})
+  self.assertEqual(project(self.folder,[],self.reg),p)
+  self.assertEqual(project(self.folder,records,self.reg),p)
+ def test_no_absolute_path_claim_on_old_replay(self):
+  self.assertEqual(project(self.folder,self.records,self.reg)['path_index'],{})
+ def test_overwritten_path_versions(self):
+  from registro_observado import path_summary
+  nodes={A:(9,DATE),B:(9,DATE+1)};components=resolve(nodes,[],set(),self.reg)['components']
+  result=path_summary([('k',A,'C:/games/test.fm',1,1),('k',B,'C:/games/test.fm',2,2)],nodes,components)['k']
+  self.assertEqual(result['status'],'MULTIPLE_VERSIONS_RECHECK_CONTENT');self.assertEqual([x['sha'] for x in result['versions']],[B,A]);self.assertFalse(result['write_authorized']);self.assertIsNone(result['versions'][0]['career_candidate'])
+ def test_overwritten_by_other_career(self):
+  from registro_observado import path_summary
+  self.anchor(A);self.anchor(B)
+  nodes={A:(9,DATE),B:(10,DATE)};components=resolve(nodes,[],set(),self.reg)['components']
+  result=path_summary([('k',A,'C:/games/test.fm',1,1),('k',B,'C:/games/test.fm',2,2)],nodes,components)['k']
+  self.assertEqual(result['status'],'PATH_CONFLICT_RECHECK_CONTENT');self.assertFalse(result['registration_authorized'])
+ def test_windows_path_normalization(self):
+  from registro_observado import path_key
+  self.assertEqual(path_key('C:/Games/A.FM'),path_key(r'c:\games\a.fm'))
+  self.assertNotEqual(path_key('C:/Games/A.fm'),path_key('D:/Games/A.fm'))
+  self.assertNotEqual(path_key('C:/Games/A.fm'),path_key('C:/Other/A.fm'))
+  self.assertIsNone(path_key('A.fm'));self.assertIsNone(path_key('C:A.fm'));self.assertIsNone(path_key('C:/A.fm:stream'))
+  self.assertIsNone(path_key(r'\\?\C:\A.fm'))
+ def test_same_content_different_paths_remain_aliases(self):
+  from registro_observado import path_summary
+  cid=self.anchor(A);nodes={A:(9,DATE)};components=resolve(nodes,[],set(),self.reg)['components']
+  result=path_summary([('k',A,'C:/games/a.fm',1,1),('j',A,'D:/games/a.fm',2,2)],nodes,components)
+  self.assertEqual(len(result),2);self.assertEqual({x['versions'][0]['career_candidate'] for x in result.values()},{cid})
+ def overwrite_records(self,word=None):
+  from diagnostico_sesion import make_observation
+  from eventos_guardado import name_hash
+  a,b=self.absolute_records();g=b['gate'];rows=b['events'];oldpath=a['gate']['inventory'][self.a][0]
+  del g['inventory'][self.a];g['candidates']=[c for c in g['candidates'] if c['sha']!=self.a]
+  g['inventory'][self.b]=[oldpath]
+  for c in g['candidates']:
+   if c['sha']==self.b:
+    c['aliases']=[oldpath]
+    if word is not None:c['disk_identity_candidate']=word
+  for field in rows[3]['detail']['fields']:
+   if field['key']==1818715758:field['value']['evidence']['sha256']=name_hash(oldpath)
+  b=make_observation(g,b['menu'],rows,b['challenge'],b['challenge'],b['captured_utc'])
+  return a,b
+ def test_normal_save_same_path_observed_edge(self):
+  from diagnostico_sesion import summarize
+  a,b=self.overwrite_records();self.assertEqual(b['hint']['checkpoint_candidate'],self.b)
+  s=summarize([a,b]);self.assertEqual(len(s['observed_transitions']),1)
+  edge=s['observed_transitions'][0];self.assertEqual(edge['transition_kind'],'SAME_PATH_NEW_CONTENT_CANDIDATE');self.assertFalse(edge['write_authorized']);self.assertFalse(edge['source_bytes_at_load_verified'])
+  cid=self.anchor(self.a);p=project(self.folder,[a,b],self.reg);self.assertEqual(p['components'][0]['career_candidate'],cid);self.assertEqual(len(p['path_index']),1)
+  path=next(iter(p['path_index'].values()));self.assertEqual(path['status'],'MULTIPLE_VERSIONS_RECHECK_CONTENT');self.assertEqual(len(path['versions']),2)
+ def test_same_path_different_word_never_links(self):
+  from diagnostico_sesion import summarize
+  a,b=self.overwrite_records(word=8212930);self.assertEqual(summarize([a,b])['observed_transitions'],[])
+  p=project(self.folder,[a,b],self.reg);self.assertEqual(len(p['components']),2);self.assertEqual(next(iter(p['path_index'].values()))['status'],'PATH_CONFLICT_RECHECK_CONTENT')

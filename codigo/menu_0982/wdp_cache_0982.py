@@ -8,9 +8,9 @@ from registro import sha_file
 from wdp_read_guard_0978 import BoundedDisk
 
 class DiskCache:
-    def __init__(self, trace, *, scan=inventory, disk_factory=BoundedDisk, hasher=sha_file):
+    def __init__(self, trace, *, scan=inventory, disk_factory=BoundedDisk, hasher=sha_file,preferred_name=lambda:None):
         self.trace=trace;self.scan=scan;self.disk_factory=disk_factory;self.hasher=hasher
-        self.headers=OrderedDict();self.decoded=OrderedDict()
+        self.headers=OrderedDict();self.decoded=OrderedDict();self.preferred_name=preferred_name
     @staticmethod
     def store(cache,key,value,limit):
         cache[key]=value;cache.move_to_end(key)
@@ -30,7 +30,7 @@ class DiskCache:
                 if self.hasher(path)[0]!=key:raise ValueError('Cabecera de archivo cambiado')
             elif value.get('sha')!=key:raise ValueError('Decodificacion de archivo cambiado')
             self.store(cache,key,value,limit);return value
-        inner=make_guard(reg,folder,decode_file=lambda p:read_cached('decode',p),read_header=lambda p:read_cached('header',p),scan=scan)
+        inner=make_guard(reg,folder,decode_file=lambda p:read_cached('decode',p),read_header=lambda p:read_cached('header',p),scan=scan,preferred_name=self.preferred_name())
         def guard(reader,state):
             self.trace('gate_start',initial=state is None)
             r=inner(reader,state)
