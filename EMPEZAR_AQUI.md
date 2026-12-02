@@ -1,3 +1,9 @@
+# Continuación vigente · diagnóstico de conflicto poblacional (base GitHub dfc1217)
+
+Validación Windows PASS confirmada por el usuario. El ensayo deportivo se bloqueó antes de crear copia por REGISTRY_CONFLICT. El Girona 2028 tiene 64.327 jugadores, dos lecturas iguales, 184/184 objetivos históricos y 13/13 deportivos compatibles; la huella completa no coincide. Ejecutar únicamente `python -B diagnosticar_poblacion_historica.py` con FM pausado y WDP abierto: compara el plan histórico auténtico de AppData (o staging SQLite de solo lectura) con la lectura actual y enumera diferencias por campo. No reinstalar, modificar registro ni ejecutar escritor. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.
+
+---
+
 # Continuación vigente · corrección del preflight deportivo (base GitHub a48ba97)
 
 Windows ejecutó 35 pruebas: 34 correctas y `test_wrong_checkpoint` con `TypeError` antes de la compilación Rust. Se adelanta el rechazo por checkpoint, fecha y ciclo antes del cálculo deportivo, conservando el contraste posterior. 37 pruebas específicas y 1.095 de regresión pasan en Linux. Repetir únicamente `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd` y enviar el resultado (incluida la versión de Python); todavía no ejecutar `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No hubo escrituras ni cambios de estados en los 22 objetivos. Ver el último apartado de [SEGUIMIENTO.md](documentacion/SEGUIMIENTO.md) y [BETA_DEPORTIVA_NATIVA.md](documentacion/BETA_DEPORTIVA_NATIVA.md).

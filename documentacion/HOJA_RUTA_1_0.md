@@ -71,3 +71,6 @@ Integración deportiva nativa supervisada (18/19/20, base 70acf34): plan de 13 P
 
 
 Corrección del preflight deportivo (base a48ba97): rechazo temprano del checkpoint, fecha y ciclo, con verificación posterior conservada. 37 pruebas específicas y 1.095 Python en Linux; la prueba Windows anterior se detuvo con 34/35 antes de Cargo. Validación Windows pendiente, ninguna escritura real nueva. Los 22 objetivos y estados permanecen intactos.
+
+
+Diagnóstico poblacional (14/15/20, base dfc1217): PASS Windows comunicado por el usuario; REGISTRY_CONFLICT antes del ensayo deportivo. Se mantienen los 22 objetivos y estados. Se prepara contraste de campos con plan histórico autenticado; no se modifica la política de identificación ni se habilita el escritor.
