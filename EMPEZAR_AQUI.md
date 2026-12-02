@@ -1,3 +1,9 @@
+# Continuación vigente · corrección del preflight deportivo (base GitHub a48ba97)
+
+Windows ejecutó 35 pruebas: 34 correctas y `test_wrong_checkpoint` con `TypeError` antes de la compilación Rust. Se adelanta el rechazo por checkpoint, fecha y ciclo antes del cálculo deportivo, conservando el contraste posterior. 37 pruebas específicas y 1.095 de regresión pasan en Linux. Repetir únicamente `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd` y enviar el resultado (incluida la versión de Python); todavía no ejecutar `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No hubo escrituras ni cambios de estados en los 22 objetivos. Ver el último apartado de [SEGUIMIENTO.md](documentacion/SEGUIMIENTO.md) y [BETA_DEPORTIVA_NATIVA.md](documentacion/BETA_DEPORTIVA_NATIVA.md).
+
+---
+
 # Continuación vigente · integración deportiva nativa supervisada
 
 Base ZIP `70acf34`. Leer [BETA_DEPORTIVA_NATIVA.md](documentacion/BETA_DEPORTIVA_NATIVA.md), el último apartado de [SEGUIMIENTO.md](documentacion/SEGUIMIENTO.md) y [HOJA_RUTA_1_0.md](documentacion/HOJA_RUTA_1_0.md). Las 13 propuestas deportivas se conectan al escritor existente con registro experimental separado, sin alterar los 22 objetivos. No repetir el ensayo de 184 PA ni reinstalar. Primero `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd`; solo con PASS y autorización explícita, `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No hay prueba real de esta integración aún. Producción deshabilitada.

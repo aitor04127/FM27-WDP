@@ -68,3 +68,6 @@ Integración de los objetivos 18 y 20: las 13 propuestas del Girona pasan por la
 
 
 Integración deportiva nativa supervisada (18/19/20, base 70acf34): plan de 13 PA enlazado al escritor nativo existente, preflight, reserva y diario de copia separados, auditoría y recarga previstas, bloqueo de repetición probado en simulación. La población completa se ancla a la evidencia previa sin repetir el ensayo de 184 PA. No hay compilación nueva ni ejecución real en Windows; los 22 objetivos y sus estados no cambian. Ver `BETA_DEPORTIVA_NATIVA.md`.
+
+
+Corrección del preflight deportivo (base a48ba97): rechazo temprano del checkpoint, fecha y ciclo, con verificación posterior conservada. 37 pruebas específicas y 1.095 Python en Linux; la prueba Windows anterior se detuvo con 34/35 antes de Cargo. Validación Windows pendiente, ninguna escritura real nueva. Los 22 objetivos y estados permanecen intactos.

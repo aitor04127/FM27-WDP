@@ -49,8 +49,29 @@ class SportsNative(unittest.TestCase):
 
     def test_wrong_checkpoint(self):
         state=dict(self.state,checkpoint='a'*64)
-        with self.assertRaisesRegex(ValueError,'otro guardado'):
-            native.prepare_sports(self.schedule,state,self.snapshot,self.snapshot)
+        with patch('ensayar_beta_anual.build_report', side_effect=AssertionError('No calcular estadísticas')) as compute:
+            with self.assertRaisesRegex(ValueError,'otro guardado'):
+                native.prepare_sports(self.schedule,state,self.snapshot,self.snapshot)
+            compute.assert_not_called()
+
+    def test_wrong_date_and_cycle_rejected_before_statistics(self):
+        cases = ((self.schedule,dict(self.state,date=20280622),'otra fecha'),
+                 (dict(self.schedule,cycle_year=2029),self.state,'otro ciclo anual'))
+        for schedule,state,error in cases:
+            with self.subTest(error=error):
+                with patch('ensayar_beta_anual.build_report', side_effect=AssertionError('No calcular estadísticas')) as compute:
+                    with self.assertRaisesRegex(ValueError,error):
+                        native.prepare_sports(schedule,state,self.snapshot,self.snapshot)
+                    compute.assert_not_called()
+
+    def test_calculated_report_still_checked(self):
+        for result,error in ((dict(final='a'*64,ventana=['2027-06-21','2028-06-21']),'otro guardado'),
+                             (dict(final=self.state['checkpoint'],ventana=['2027-06-21','2028-06-22']),'otra fecha')):
+            with self.subTest(error=error):
+                with patch('ensayar_beta_anual.build_report', return_value=result) as compute:
+                    with self.assertRaisesRegex(ValueError,error):
+                        native.prepare_sports(self.schedule,self.state,self.snapshot,self.snapshot)
+                    compute.assert_called_once()
 
     def test_rejects_recomputed_but_different_valid_targets(self):
         plan,_=self.prepare()
