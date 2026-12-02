@@ -135,3 +135,6 @@ Leer `documentacion/DIAGNOSTICO_AUTOMATICO_1_0.md` y usar HEAD. 943 pruebas Pyth
 
 ### Última continuación vigente: filtro por nombre y ruta
 Leer `documentacion/FILTRO_NOMBRE_RUTA_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. 973 pruebas Python. Nombre prioriza el análisis; ruta y SHA distinguen versiones, UUID candidato mantiene carrera. Guardado normal diagnosticado con dos observaciones. No instalar ni repetir pruebas aisladas. Seguir por bloques, con escritura bloqueada.
+
+### Última continuación vigente: alcance y ventana anual
+Usar HEAD y leer `documentacion/ALCANCE_VENTANA_ANUAL_1_0.md`. 998 pruebas Python; corregida cobertura mínima por niveles candidatos y diagnóstico de tres rutas estadísticas con guardados reales. Posponer bloque 14/15/18 hasta casi el final; avanzar 16/17 y luego 19/20. Mantener escrituras bloqueadas y agrupar pruebas Windows; no instalar este árbol.

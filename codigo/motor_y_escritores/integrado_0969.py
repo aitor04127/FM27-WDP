@@ -17,7 +17,7 @@ from movilidad_cantera import audit as mobility_audit, isolated_previews
 from equilibrio_anual import annual_preview
 from alcance_configurable import known_selection, parse_selection
 from alcance_anual import resolve_annual, selected_settings
-from perfil_alcance_anual import reuse_profile
+from perfil_alcance_anual import reuse_profile, depth_coverage
 
 FLAGS=dict(write_authorized=False,native_save_identity_verified=False,season_closure_verified=False,automatic_playable_detection=False)
 
@@ -44,9 +44,11 @@ def scope_coverage(settings, selection, diagnostics, profile_held):
     active=[d for d in diagnostics.values() if d['status']=='annual_membership_candidate']
     held=[dict(competition=c,reason=d['status']) for c,d in diagnostics.items() if d['status']!='annual_membership_candidate']
     missing=sorted(expected-{d['nation_code'] for d in active})
-    return dict(status='SCOPE_PARTIAL_OR_UNAVAILABLE' if held or profile_held or missing else 'SCOPE_CANDIDATES_COVER_CONFIRMED_PROFILE',
+    depth=depth_coverage(settings,[dict(nation_code=d['nation_code'],database_id=c) for c,d in diagnostics.items() if d['status']=='annual_membership_candidate'])
+    short=[r for r in depth if r['missing_minimum']]
+    return dict(status='SCOPE_PARTIAL_OR_UNAVAILABLE' if held or profile_held or missing or short else 'SCOPE_CANDIDATES_COVER_CONFIRMED_PROFILE',
                 selected=len(selection)+len(profile_held),available=len(active),held=len(held)+len(profile_held),
-                held_competitions=held,unresolved_profile=profile_held,missing_country_candidates=missing,
+                held_competitions=held,unresolved_profile=profile_held,missing_country_candidates=missing,depth_candidates=depth,missing_level_candidates=short,
                 division_scope_verified=False,rolling_period_verified=False,write_authorized=False)
 
 

@@ -36,3 +36,28 @@ class Profiles(unittest.TestCase):
     def test_no_authorization(self):
         self.assertFalse(self.profile['write_authorized']);self.profile['write_authorized']=True
         with self.assertRaises(ValueError):reuse_profile(self.profile,self.cid,self.settings,[self.row])
+
+class DepthCoverage(unittest.TestCase):
+    setUp=Profiles.setUp
+    def test_partial_depth_create(self):
+        self.settings[0]['raw_values']=[1,0]
+        with self.assertRaisesRegex(ValueError,'profundidad'):create_profile(self.cid,self.settings,[self.row],{'901:2030':('Bundesliga',4)})
+    def test_partial_depth_reuse(self):
+        self.settings[0]['raw_values']=[1,0]
+        self.profile['settings']=self.settings
+        with self.assertRaisesRegex(ValueError,'profundidad'):reuse_profile(self.profile,self.cid,self.settings,[self.row])
+    def test_groups_do_not_claim_tiers(self):
+        from perfil_alcance_anual import depth_coverage
+        self.settings[0]['raw_values']=[1,0]
+        rows=[dict(nation_code=755,database_id=1),dict(nation_code=755,database_id=1),dict(nation_code=755,database_id=2)]
+        r=depth_coverage(self.settings,rows)[0]
+        self.assertEqual(r['distinct_competitions'],2);self.assertEqual(r['missing_minimum'],0);self.assertFalse(r['tier_mapping_verified'])
+    def test_depth_unavailable(self):
+        from perfil_alcance_anual import depth_coverage
+        r=depth_coverage([dict(nation_code=755)],[])[0]
+        self.assertIsNone(r['minimum_levels_candidate']);self.assertIsNone(r['missing_minimum'])
+    def test_scope_reports_missing_levels(self):
+        from integrado_0969 import scope_coverage
+        self.settings[0]['raw_values']=[2,0]
+        r=scope_coverage(self.settings,{'1:2026':('test',4)},{1:dict(status='annual_membership_candidate',nation_code=755)},[])
+        self.assertEqual(r['status'],'SCOPE_PARTIAL_OR_UNAVAILABLE');self.assertEqual(r['missing_level_candidates'][0]['missing_minimum'],2)
