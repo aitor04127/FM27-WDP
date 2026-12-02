@@ -55,7 +55,12 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
                 observed=checked_ch()
                 hint=read_candidate_hint(event_trace,g,observed,clock())
                 after=checked_ch()
-                if hint is not None and same_observer_cursor(ch,observed) and same_observer_cursor(observed,after):result['event_name_candidate']=hint
+                if hint is not None and same_observer_cursor(ch,observed) and same_observer_cursor(observed,after):
+                    if reg is not None:
+                        from registro import event_registered_history
+                        registered=event_registered_history(reg,g,hint)
+                        if registered is not None:hint['registered_history_candidate']=registered
+                    result['event_name_candidate']=hint
             except (OSError,ValueError,TypeError,KeyError,AttributeError):pass
         return result
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)

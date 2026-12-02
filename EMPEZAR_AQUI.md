@@ -1,3 +1,9 @@
+# Continuación vigente: registro de checkpoints exactos
+
+Base 3398b3d, 981 pruebas Python. Leer `documentacion/REGISTRO_CHECKPOINT_EXACTO_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. Alta explícita de descendientes de población idéntica; consulta candidata por evento, sin autorizar evaluación ambigua o escritura. No instalar este paquete ni repetir pruebas de identificación. Priorizar alcance de divisiones y estadísticas y agrupar futuras pruebas Windows. Los 22 objetivos y estados acordados se mantienen.
+
+---
+
 # Continuación vigente: reinicio real y estadísticas archivadas
 
 Leer `documentacion/REINICIO_REAL_ESTADISTICAS_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. Prueba A2 -> A3 y A2 -> A4 superada 9/9; replay real con snapshot reconstruido 9/9. No repetir ni instalar; falta contrastar log existente y pantallas Girona 2028. No autorizar escrituras.

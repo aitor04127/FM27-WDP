@@ -82,6 +82,24 @@ def identify(c,s):
  rows=c.execute('SELECT sha,career,provenance FROM checkpoint WHERE population=? AND date=? AND build=? AND count=?',(p,d,b,n)).fetchall()
  return dict(status='KNOWN_POPULATION_STATE' if len(rows)==1 else 'AMBIGUOUS' if rows else 'UNKNOWN_STATE',matches=[dict(x) for x in rows],date=d,count=n,native_save_identity_verified=False,write_authorized=False,ui_authorized=False)
 
+def event_registered_history(c,gate,hint):
+ """Resolve one exact registered checkpoint for diagnostic display only.
+ The caller must recompute the hint from fresh correlated events; do not
+ use this projection to select a parent, schedule or authorize the writer.
+ """
+ if gate.get('status')!='AMBIGUOUS_SAVED_POPULATION' or gate.get('uncertain')!=[] or not isinstance(hint,dict):return None
+ if hint.get('status')!='EVENT_NAME_POPULATION_CANDIDATE_ONLY' or hint.get('event_cursor_correlated') is not True or hint.get('loads')!=gate.get('loads'):return None
+ if any(hint.get(k) is not False for k in ('registration_authorized','native_save_identity_verified','native_lineage_verified','write_authorized')):return None
+ sha=hex_valid(hint['checkpoint_candidate'])
+ matches=[x for x in gate['candidates'] if x['sha']==sha and x.get('registered') is True and x.get('undecoded')==0 and x.get('matched')==gate['players']]
+ if len(matches)!=1:return None
+ ck=c.execute('SELECT * FROM checkpoint WHERE sha=?',(sha,)).fetchone()
+ if not ck or (ck['career'],ck['date'],ck['build'],ck['population'],ck['count'])!=(matches[0].get('career'),gate['date'],BUILD,gate['population'],gate['players']):return None
+ chain=ancestors(c,sha)
+ if any(x['career']!=ck['career'] or x['build']!=BUILD for x in chain):return None
+ rows=history(c,sha)
+ return dict(status='REGISTERED_HISTORY_CANDIDATE_ONLY',checkpoint_candidate=sha,career_candidate=ck['career'],parent_candidate=ck['parent'],history_count=len(rows),history_seasons=sorted({x['season'] for x in rows}),registration_authorized=False,native_save_identity_verified=False,native_lineage_verified=False,ui_authorized=False,write_authorized=False)
+
 def history(c,sha,uid=None,birth=None):
  chain=ancestors(c,sha);ids=[r['sha'] for r in chain];q='SELECT * FROM history WHERE checkpoint IN ('+','.join('?'*len(ids))+')';args=ids[:]
  if (uid is None)!=(birth is None):raise ValueError('UID and birthday required together')

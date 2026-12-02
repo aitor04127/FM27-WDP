@@ -40,3 +40,29 @@ class PairEvidence(unittest.TestCase):
    state=integrated_tick(None,None,None,folder,None,lambda:None,lambda:self.ch,lambda p:True,{},lambda r:self.fail('Unexpected publish'),folder/'history.json',clock=lambda:self.t,gate_factory=lambda r,f:lambda read,st:self.g,event_trace=log,advanced_worker=lambda *args:self.fail('Unexpected engine'))
    self.assertEqual(state['status'],'AMBIGUOUS_SAVED_POPULATION');self.assertEqual(state['event_name_candidate']['observed_save_pair']['source_sha'],self.a);self.assertFalse(state['write_authorized'])
    pub=StatePublisher(lambda _:None,lambda:self.t);pub.bind(self.ch);self.assertIn('observed_save_pair',pub.publish(state)['event_name_candidate']);pub.bind(dict(self.ch,observer_cursor=dict(self.ch['observer_cursor'],seq=9)));self.assertNotIn('event_name_candidate',pub.publish(state))
+
+ def test_explicit_enrollment_selects_real_event_destination(self):
+  from alta_carrera import select_enrollment_candidate
+  for x in self.g['candidates']:x['registered']=False
+  h=self.hint();self.assertEqual(select_enrollment_candidate(self.g,self.a,h)['sha'],self.d)
+  with self.assertRaises(ValueError):select_enrollment_candidate(self.g,self.c,h)
+  with self.assertRaises(ValueError):select_enrollment_candidate(self.g,None,h)
+  with self.assertRaises(ValueError):select_enrollment_candidate(self.g,self.a,dict(h,event_cursor_correlated=False))
+  with self.assertRaises(ValueError):select_enrollment_candidate(self.g,self.a,dict(h,loads=2))
+  self.g['candidates'][-1]['registered']=True
+  with self.assertRaises(ValueError):select_enrollment_candidate(self.g,self.a,h)
+
+ def test_integrated_registered_event_history_real_replay(self):
+  import tempfile
+  from registro import create,new_career,register,BUILD
+  from menu_bridge import integrated_tick,StatePublisher
+  with tempfile.TemporaryDirectory() as td:
+   folder=Path(td);log=folder/'events.jsonl';log.write_text(''.join(json.dumps(r)+'\n' for r in self.prefix))
+   reg=create(folder/'db');self.addCleanup(reg.close)
+   cid=new_career(reg,'A');self.g.update(date=20260713,population='f'*64)
+   register(reg,self.a,cid,None,20260713,BUILD,'A2','explicit_new_root','f'*64,self.g['players'])
+   register(reg,self.d,cid,self.a,20260713,BUILD,'New','explicit_descendant','f'*64,self.g['players'])
+   for x in self.g['candidates']:x.update(registered=x['sha'] in (self.a,self.d),career=cid if x['sha'] in (self.a,self.d) else None)
+   state=integrated_tick(reg,None,None,folder,None,lambda:None,lambda:self.ch,lambda p:True,{},lambda r:self.fail('Unexpected publish'),folder/'history.json',clock=lambda:self.t,gate_factory=lambda r,f:lambda read,st:self.g,event_trace=log,advanced_worker=lambda *args:self.fail('Unexpected engine'))
+   out=state['event_name_candidate']['registered_history_candidate'];self.assertEqual(out['checkpoint_candidate'],self.d);self.assertEqual(out['career_candidate'],cid);self.assertEqual(out['parent_candidate'],self.a);self.assertFalse(out['write_authorized']);self.assertFalse((folder/'history.json').exists())
+   pub=StatePublisher(lambda _:None,lambda:self.t);pub.bind(self.ch);self.assertIn('registered_history_candidate',pub.publish(state)['event_name_candidate']);pub.bind(dict(self.ch,observer_cursor=dict(self.ch['observer_cursor'],seq=9)));self.assertNotIn('event_name_candidate',pub.publish(state))

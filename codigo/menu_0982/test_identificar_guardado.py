@@ -106,6 +106,11 @@ class Matching(unittest.TestCase):
   self.assertFalse(result['write_authorized'])
  def test_no_match(self):
   self.f.snap['players'][0]['potentialAbility']=131;self.assertEqual(self.go()['status'],'NO_SAVED_POPULATION_MATCH')
+ def test_registered_duplicate_population_missing_other_file(self):
+  from registro import register,BUILD
+  ck=self.f.reg.execute('select * from checkpoint where sha=?',(self.f.bh,)).fetchone()
+  register(self.f.reg,'f'*64,ck['career'],ck['sha'],ck['date'],BUILD,'Previous','explicit_descendant',ck['population'],ck['count'])
+  r=self.go();self.assertEqual(r['status'],'AMBIGUOUS_SAVED_POPULATION');self.assertTrue(r['registry_population_ambiguous']);self.assertEqual(len(r['candidates']),1);self.assertNotIn('checkpoint',r);self.assertFalse(r['write_authorized'])
  def test_registry_conflict(self):
   self.f.reg.execute('update checkpoint set population=? where sha=?',('f'*64,self.f.bh));self.f.reg.commit();self.assertEqual(self.go()['status'],'REGISTRY_CONFLICT')
 

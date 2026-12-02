@@ -49,6 +49,31 @@ class Alta(unittest.TestCase):
  def test_same_population(self):
   self.root();self.d['sha']='b'*64
   with self.assertRaises(ValueError):self.root()
+ def test_identical_population_distinct_descendant(self):
+  self.disk_word(self.d);root=self.root();d=copy.deepcopy(self.d);d['sha']='b'*64;self.disk_word(d,counter=3)
+  r=enroll(self.c,d,self.s,self.s,parent=root['checkpoint'],confirmed=True)
+  self.assertTrue(r['identical_population_distinct_checkpoint']);self.assertEqual(r['career'],root['career']);self.assertFalse(r['write_authorized'])
+  self.assertEqual(identify(self.c,self.s)['status'],'AMBIGUOUS')
+  self.assertEqual(resolve(self.c,self.s,self.s,[dict(path='b.fm',sha=d['sha'],status='REGISTERED_FILE')])['status'],'AMBIGUOUS')
+ def test_identical_population_no_word(self):
+  root=self.root();d=copy.deepcopy(self.d);d['sha']='b'*64
+  with self.assertRaises(ValueError):enroll(self.c,d,self.s,self.s,parent=root['checkpoint'],confirmed=True)
+ def test_identical_population_wrong_word(self):
+  self.disk_word(self.d);root=self.root();d=copy.deepcopy(self.d);d['sha']='b'*64;self.disk_word(d,8212930)
+  with self.assertRaises(ValueError):enroll(self.c,d,self.s,self.s,parent=root['checkpoint'],confirmed=True)
+  self.assertEqual(self.c.execute('select count(*) from checkpoint').fetchone()[0],1)
+ def test_identical_population_partial_decode(self):
+  self.disk_word(self.d);root=self.root();d=copy.deepcopy(self.d);d['sha']='b'*64;d['rows'][0]['uid']=None
+  with self.assertRaises(ValueError):enroll(self.c,d,self.s,self.s,parent=root['checkpoint'],confirmed=True)
+ def test_event_history_exact_branch_only(self):
+  from registro import event_registered_history,snapshot_state
+  self.disk_word(self.d);root=self.root();d=copy.deepcopy(self.d);d['sha']='b'*64;r=enroll(self.c,d,self.s,self.s,parent=root['checkpoint'],confirmed=True)
+  self.c.execute('insert into history values(?,?,?,?,?,?,?,?,?,?,?,?)',(r['checkpoint'],'2027/28',1,20000101,'Jugador 0',100,130,100,130,0,0,'test'));self.c.commit()
+  date,_,pop,count=snapshot_state(self.s)
+  g=dict(status='AMBIGUOUS_SAVED_POPULATION',uncertain=[],loads=1,date=date,population=pop,players=count,candidates=[dict(sha=x['checkpoint'],registered=True,career=x['career'],undecoded=0,matched=count) for x in (root,r)])
+  h=dict(status='EVENT_NAME_POPULATION_CANDIDATE_ONLY',checkpoint_candidate=r['checkpoint'],event_cursor_correlated=True,loads=1,registration_authorized=False,native_save_identity_verified=False,native_lineage_verified=False,write_authorized=False)
+  before=self.c.serialize();out=event_registered_history(self.c,g,h);self.assertEqual(out['history_count'],1);self.assertFalse(out['write_authorized']);self.assertEqual(event_registered_history(self.c,g,dict(h,checkpoint_candidate=root['checkpoint']))['history_count'],0);self.assertEqual(before,self.c.serialize())
+  self.assertIsNone(event_registered_history(self.c,g,dict(h,event_cursor_correlated=False)));self.assertIsNone(event_registered_history(self.c,g,dict(h,loads=2)));self.assertIsNone(event_registered_history(self.c,dict(g,population='f'*64),h));self.assertIsNone(event_registered_history(self.c,g,dict(h,checkpoint_candidate='c'*64)))
  def test_changed_load(self):
   s=copy.deepcopy(self.s);s['saves_loaded']=2
   with self.assertRaises(ValueError):compare(self.d,self.s,s)

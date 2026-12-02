@@ -123,6 +123,10 @@ def match_registry(reg,folder,read,*,decode_file=decode,read_header=header,scan=
             if reg.execute('SELECT 1 FROM checkpoint WHERE sha=?',(chosen['sha'],)).fetchone():return finish('REGISTRY_CONFLICT',**info)
             return finish('UNREGISTERED_POPULATION_CANDIDATE',**info)
         state=identify(reg,last)
+        if state['status']=='AMBIGUOUS' and any(x['sha']==chosen['sha'] for x in state['matches']):
+            # A historical checkpoint may no longer be on disk. A matching
+            # event can suggest the exact registered SHA for display only.
+            return finish('AMBIGUOUS_SAVED_POPULATION',registry_population_ambiguous=True,**info)
         if state['status']!='KNOWN_POPULATION_STATE' or state['matches'][0]['sha']!=chosen['sha']:return finish('REGISTRY_CONFLICT',**info)
         return finish('REGISTERED_POPULATION_CANDIDATE',checkpoint=chosen['sha'],career=chosen['career'],**info)
     except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
