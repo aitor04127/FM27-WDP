@@ -8,6 +8,12 @@ def row(uid=1,rating=70,ca=130,pa=160,**kw):
     parts=dict(league=counts(30,rating,2,2),cup=counts(10,rating,1,1),continental=counts(12,rating,2,2))
     return dict(uid=uid,competition=51,ca=ca,pa=pa,start_ca=ca,start_pa=pa,age=23,age_start=22,position='MC',season=2028,statistics_mode=MODE,write_authorized=False,by_kind=parts,combined={k:sum(t[k] for t in parts.values()) for k in FIELDS},**kw)
 class OfficialMotor(unittest.TestCase):
+    def test_zero_competition_is_valid_and_sentinels_are_rejected(self):
+        self.assertEqual(project(dict(row(),competition=0))['competition'],0)
+        for ref in (-1,65535,4294967295,False):
+            with self.assertRaisesRegex(ValueError,'INVALID_IDENTITY'):
+                project(dict(row(),competition=ref))
+
     def test_no_league_limit(self):
         p=project(row());self.assertEqual(p['league_matches'],52);self.assertNotIn('fixture_count',p)
         self.assertFalse(valid(dict(p,fixture_count=38)))

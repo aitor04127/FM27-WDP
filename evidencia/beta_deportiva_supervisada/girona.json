@@ -1,0 +1,6286 @@
+{
+  "estado": "PREVISUALIZACION_SUPERVISADA",
+  "seleccion": [
+    [
+      152,
+      293
+    ],
+    [
+      154,
+      293
+    ],
+    [
+      155,
+      293
+    ],
+    [
+      156,
+      293
+    ],
+    [
+      158,
+      293
+    ],
+    [
+      159,
+      293
+    ],
+    [
+      313,
+      124
+    ],
+    [
+      316,
+      124
+    ],
+    [
+      318,
+      124
+    ],
+    [
+      321,
+      124
+    ],
+    [
+      322,
+      124
+    ],
+    [
+      323,
+      124
+    ],
+    [
+      324,
+      124
+    ],
+    [
+      329,
+      124
+    ],
+    [
+      335,
+      124
+    ],
+    [
+      337,
+      124
+    ],
+    [
+      338,
+      124
+    ],
+    [
+      339,
+      124
+    ],
+    [
+      1664,
+      51
+    ],
+    [
+      1682,
+      51
+    ],
+    [
+      1685,
+      51
+    ],
+    [
+      1686,
+      51
+    ],
+    [
+      1688,
+      51
+    ],
+    [
+      1701,
+      51
+    ],
+    [
+      1707,
+      51
+    ],
+    [
+      1708,
+      51
+    ],
+    [
+      1710,
+      51
+    ],
+    [
+      1717,
+      51
+    ],
+    [
+      1724,
+      51
+    ],
+    [
+      1725,
+      51
+    ],
+    [
+      1729,
+      51
+    ],
+    [
+      1730,
+      51
+    ],
+    [
+      1734,
+      51
+    ],
+    [
+      1742,
+      51
+    ],
+    [
+      1754,
+      51
+    ],
+    [
+      1773,
+      51
+    ],
+    [
+      1777,
+      51
+    ],
+    [
+      101152,
+      293
+    ],
+    [
+      104750,
+      124
+    ],
+    [
+      104776,
+      124
+    ],
+    [
+      106191,
+      293
+    ],
+    [
+      107206,
+      124
+    ],
+    [
+      137959,
+      293
+    ],
+    [
+      318914,
+      124
+    ],
+    [
+      814087,
+      51
+    ],
+    [
+      16034542,
+      293
+    ],
+    [
+      16285453,
+      293
+    ],
+    [
+      16314056,
+      293
+    ]
+  ],
+  "cobertura_anual_verificada": false,
+  "identidad_carrera_verificada": false,
+  "avisos_lector": {
+    "inicio": {
+      "UnknownBuildWarning": 2
+    },
+    "final": {
+      "UnknownBuildWarning": 2
+    }
+  },
+  "ventana": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "origen": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "final": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "clubes": 48,
+  "claves_club_examinadas": 1393,
+  "retenidos_estadisticas": {
+    "MISSING_ACTIVE_CHECKPOINT": 810,
+    "DUPLICATE_CATEGORY": 2,
+    "NO_OFFICIAL_APPEARANCES": 6,
+    "OTHER_TEAM_ACTIVITY": 73
+  },
+  "retenidos_identidad": {
+    "MISSING_NATIVE_UID": 2
+  },
+  "vinculados": 500,
+  "evaluados": 230,
+  "retenidos_motor": {
+    "INSUFFICIENT_OFFICIAL_SAMPLE": 105,
+    "INSUFFICIENT_DIVISION_PEERS": 39,
+    "INSUFFICIENT_COMPARABLE_PEERS": 126
+  },
+  "reparto": {
+    "up": 13,
+    "same": 217,
+    "down": 0
+  },
+  "jugadores": [
+    {
+      "uid": 91143690,
+      "nombre": "Johannes Eggestein",
+      "club": 152,
+      "minutos": 4015,
+      "ca": 129,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000070595,
+      "nombre": "Julian Hettwer",
+      "club": 152,
+      "minutos": 1491,
+      "ca": 114,
+      "pa_actual": 132,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000103094,
+      "nombre": "Daniel Nnodim",
+      "club": 152,
+      "minutos": 4740,
+      "ca": 120,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000259405,
+      "nombre": "Jonas Feddersen",
+      "club": 152,
+      "minutos": 3594,
+      "ca": 120,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000259556,
+      "nombre": "Philipp Maybach",
+      "club": 152,
+      "minutos": 3462,
+      "ca": 127,
+      "pa_actual": 141,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000330505,
+      "nombre": "Hasan Deshishku",
+      "club": 152,
+      "minutos": 2971,
+      "ca": 124,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000368347,
+      "nombre": "Vasilije Marković",
+      "club": 152,
+      "minutos": 3100,
+      "ca": 124,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 16037392,
+      "nombre": "Karim Onisiwo",
+      "club": 154,
+      "minutos": 2405,
+      "ca": 100,
+      "pa_actual": 134,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 16093911,
+      "nombre": "Sascha Horvath",
+      "club": 154,
+      "minutos": 3017,
+      "ca": 129,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 16197824,
+      "nombre": "Saša Kalajdžić",
+      "club": 154,
+      "minutos": 3028,
+      "ca": 129,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37080993,
+      "nombre": "Xavier Mbuyamba",
+      "club": 154,
+      "minutos": 3105,
+      "ca": 125,
+      "pa_actual": 132,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49037796,
+      "nombre": "Claudy M'Buyi",
+      "club": 155,
+      "minutos": 2810,
+      "ca": 116,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49045916,
+      "nombre": "Serge-Philippe Raux-Yao",
+      "club": 155,
+      "minutos": 2683,
+      "ca": 122,
+      "pa_actual": 129,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000103231,
+      "nombre": "Nikolaus Wurmbrand",
+      "club": 155,
+      "minutos": 2802,
+      "ca": 136,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000104631,
+      "nombre": "Jakob Schöller",
+      "club": 155,
+      "minutos": 3090,
+      "ca": 143,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 59092399,
+      "nombre": "Otar Kiteishvili",
+      "club": 156,
+      "minutos": 2579,
+      "ca": 122,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000063201,
+      "nombre": "Gizo Mamageishvili",
+      "club": 156,
+      "minutos": 2704,
+      "ca": 122,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 13218304,
+      "nombre": "Abubakr Barry",
+      "club": 158,
+      "minutos": 1103,
+      "ca": 124,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 16014123,
+      "nombre": "Stefan Lainer",
+      "club": 158,
+      "minutos": 191,
+      "ca": 99,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 37074626,
+      "nombre": "Yorbe Vertessen",
+      "club": 158,
+      "minutos": 200,
+      "ca": 123,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 49061694,
+      "nombre": "Kévin Boma",
+      "club": 158,
+      "minutos": 2128,
+      "ca": 124,
+      "pa_actual": 139,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 62123746,
+      "nombre": "Jon Gorenc Stankovič",
+      "club": 158,
+      "minutos": 2950,
+      "ca": 123,
+      "pa_actual": 134,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67038643,
+      "nombre": "Jonathan dos Santos",
+      "club": 158,
+      "minutos": 293,
+      "ca": 92,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 80030203,
+      "nombre": "Andrés Andrade",
+      "club": 158,
+      "minutos": 3152,
+      "ca": 127,
+      "pa_actual": 139,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 91172526,
+      "nombre": "Christian Früchtl",
+      "club": 158,
+      "minutos": 360,
+      "ca": 119,
+      "pa_actual": 130,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 98029083,
+      "nombre": "Haris Tabaković",
+      "club": 158,
+      "minutos": 994,
+      "ca": 121,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000020220,
+      "nombre": "Damir Redžić",
+      "club": 158,
+      "minutos": 1475,
+      "ca": 125,
+      "pa_actual": 132,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000062031,
+      "nombre": "Sota Kitano",
+      "club": 158,
+      "minutos": 199,
+      "ca": 118,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000065727,
+      "nombre": "Frans Krätzig",
+      "club": 158,
+      "minutos": 1837,
+      "ca": 123,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000100665,
+      "nombre": "Leandro Morgalla",
+      "club": 158,
+      "minutos": 1428,
+      "ca": 121,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000180848,
+      "nombre": "Tim Drexler",
+      "club": 158,
+      "minutos": 2995,
+      "ca": 144,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000199069,
+      "nombre": "Christian Zawieschitzky",
+      "club": 158,
+      "minutos": 3420,
+      "ca": 125,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000203147,
+      "nombre": "Valentin Zabransky",
+      "club": 158,
+      "minutos": 2261,
+      "ca": 127,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000239327,
+      "nombre": "Soumaïla Diabaté",
+      "club": 158,
+      "minutos": 3025,
+      "ca": 148,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000314725,
+      "nombre": "Bartosz Mazurek",
+      "club": 158,
+      "minutos": 2451,
+      "ca": 129,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000330067,
+      "nombre": "Gaoussou Diakité",
+      "club": 158,
+      "minutos": 3045,
+      "ca": 146,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000349187,
+      "nombre": "Edmund Baidoo",
+      "club": 158,
+      "minutos": 1953,
+      "ca": 142,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 91171748,
+      "nombre": "Oliver Steurer",
+      "club": 159,
+      "minutos": 2831,
+      "ca": 111,
+      "pa_actual": 121,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000332475,
+      "nombre": "Conrad Scholl",
+      "club": 159,
+      "minutos": 377,
+      "ca": 102,
+      "pa_actual": 120,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 19139020,
+      "nombre": "Gustavo Scarpa",
+      "club": 313,
+      "minutos": 3595,
+      "ca": 109,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19159362,
+      "nombre": "Fred",
+      "club": 313,
+      "minutos": 3028,
+      "ca": 117,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19259027,
+      "nombre": "Renan Lodi",
+      "club": 313,
+      "minutos": 4154,
+      "ca": 141,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19292703,
+      "nombre": "André Clovis",
+      "club": 313,
+      "minutos": 3415,
+      "ca": 124,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19410458,
+      "nombre": "Clayton",
+      "club": 313,
+      "minutos": 2686,
+      "ca": 126,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67153647,
+      "nombre": "Léo Baptistão",
+      "club": 313,
+      "minutos": 2226,
+      "ca": 102,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 71105521,
+      "nombre": "Luiz Felipe",
+      "club": 313,
+      "minutos": 1394,
+      "ca": 109,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78063165,
+      "nombre": "Sergio Rochet",
+      "club": 313,
+      "minutos": 4006,
+      "ca": 117,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86066841,
+      "nombre": "Alan Franco",
+      "club": 313,
+      "minutos": 4367,
+      "ca": 126,
+      "pa_actual": 131,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86066845,
+      "nombre": "Ángelo Preciado",
+      "club": 313,
+      "minutos": 3333,
+      "ca": 130,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000048774,
+      "nombre": "Alan Minda",
+      "club": 313,
+      "minutos": 4776,
+      "ca": 125,
+      "pa_actual": 132,
+      "pa_propuesta": 132,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000460990,
+      "nombre": "Mamady Cissé",
+      "club": 313,
+      "minutos": 2521,
+      "ca": 122,
+      "pa_actual": 129,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2114068,
+      "nombre": "David Luiz",
+      "club": 316,
+      "minutos": 1687,
+      "ca": 101,
+      "pa_actual": 157,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 8832889,
+      "nombre": "Willian",
+      "club": 316,
+      "minutos": 1149,
+      "ca": 94,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14185468,
+      "nombre": "Nahuel Ferraresi",
+      "club": 316,
+      "minutos": 4147,
+      "ca": 129,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19000030,
+      "nombre": "Renan Ribeiro",
+      "club": 316,
+      "minutos": 3870,
+      "ca": 103,
+      "pa_actual": 134,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19090354,
+      "nombre": "Edenílson",
+      "club": 316,
+      "minutos": 1545,
+      "ca": 93,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19101228,
+      "nombre": "Allan",
+      "club": 316,
+      "minutos": 1874,
+      "ca": 101,
+      "pa_actual": 158,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19162830,
+      "nombre": "Alex Telles",
+      "club": 316,
+      "minutos": 3875,
+      "ca": 116,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19273472,
+      "nombre": "Vitinho",
+      "club": 316,
+      "minutos": 3952,
+      "ca": 134,
+      "pa_actual": 141,
+      "pa_propuesta": 141,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19335633,
+      "nombre": "Rafael Elias",
+      "club": 316,
+      "minutos": 4374,
+      "ca": 135,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37040604,
+      "nombre": "Hakim Ziyech",
+      "club": 316,
+      "minutos": 1446,
+      "ca": 96,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 43192191,
+      "nombre": "Matias Antonini",
+      "club": 316,
+      "minutos": 3394,
+      "ca": 120,
+      "pa_actual": 129,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55013011,
+      "nombre": "Josué",
+      "club": 316,
+      "minutos": 2858,
+      "ca": 106,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 95073319,
+      "nombre": "Domingos Andrade",
+      "club": 316,
+      "minutos": 4118,
+      "ca": 117,
+      "pa_actual": 123,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000188763,
+      "nombre": "Álvaro Montoro",
+      "club": 316,
+      "minutos": 2751,
+      "ca": 139,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000482325,
+      "nombre": "Kadir Barría",
+      "club": 316,
+      "minutos": 1797,
+      "ca": 114,
+      "pa_actual": 121,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 18101803,
+      "nombre": "Francis Amuzu",
+      "club": 318,
+      "minutos": 3080,
+      "ca": 125,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19028171,
+      "nombre": "Ganso",
+      "club": 318,
+      "minutos": 2544,
+      "ca": 97,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19127830,
+      "nombre": "Gabriel Paulista",
+      "club": 318,
+      "minutos": 3246,
+      "ca": 115,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19273534,
+      "nombre": "Oberdan",
+      "club": 318,
+      "minutos": 4924,
+      "ca": 125,
+      "pa_actual": 133,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19303820,
+      "nombre": "Lucas Rosa",
+      "club": 318,
+      "minutos": 4395,
+      "ca": 131,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28047560,
+      "nombre": "Jesse Lingard",
+      "club": 318,
+      "minutos": 3615,
+      "ca": 109,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37018928,
+      "nombre": "Zakaria Labyad",
+      "club": 318,
+      "minutos": 3005,
+      "ca": 95,
+      "pa_actual": 127,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86057914,
+      "nombre": "Félix Torres",
+      "club": 318,
+      "minutos": 4454,
+      "ca": 123,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86067902,
+      "nombre": "Diego Palacios",
+      "club": 318,
+      "minutos": 4018,
+      "ca": 114,
+      "pa_actual": 133,
+      "pa_propuesta": 133,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000112357,
+      "nombre": "Kauã Santos",
+      "club": 318,
+      "minutos": 5670,
+      "ca": 145,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000273902,
+      "nombre": "André",
+      "club": 318,
+      "minutos": 4033,
+      "ca": 129,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14080638,
+      "nombre": "Gabriel Rojas",
+      "club": 321,
+      "minutos": 5112,
+      "ca": 127,
+      "pa_actual": 127,
+      "pa_propuesta": 127,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19184263,
+      "nombre": "Walace",
+      "club": 321,
+      "minutos": 4493,
+      "ca": 120,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19217413,
+      "nombre": "Gérson",
+      "club": 321,
+      "minutos": 3561,
+      "ca": 140,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19225861,
+      "nombre": "Fabrício Bruno",
+      "club": 321,
+      "minutos": 4332,
+      "ca": 131,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19260170,
+      "nombre": "Marco Túlio",
+      "club": 321,
+      "minutos": 3470,
+      "ca": 125,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19263862,
+      "nombre": "Matheus Henrique",
+      "club": 321,
+      "minutos": 3193,
+      "ca": 127,
+      "pa_actual": 141,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19348862,
+      "nombre": "Kaio Jorge",
+      "club": 321,
+      "minutos": 3883,
+      "ca": 141,
+      "pa_actual": 149,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 30035404,
+      "nombre": "Gabriel Barbosa",
+      "club": 321,
+      "minutos": 2749,
+      "ca": 132,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55070289,
+      "nombre": "Matheus Pereira",
+      "club": 321,
+      "minutos": 3881,
+      "ca": 139,
+      "pa_actual": 143,
+      "pa_propuesta": 143,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 76047347,
+      "nombre": "Luis Sinisterra",
+      "club": 321,
+      "minutos": 3439,
+      "ca": 134,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 79035287,
+      "nombre": "Fabrizio Peralta",
+      "club": 321,
+      "minutos": 3453,
+      "ca": 106,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000075038,
+      "nombre": "Bernardo Fontes",
+      "club": 321,
+      "minutos": 5651,
+      "ca": 140,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000238729,
+      "nombre": "Keny Arroyo",
+      "club": 321,
+      "minutos": 2973,
+      "ca": 147,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000443913,
+      "nombre": "Zé Lucas",
+      "club": 321,
+      "minutos": 3118,
+      "ca": 141,
+      "pa_actual": 156,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19219840,
+      "nombre": "Léo Pereira",
+      "club": 322,
+      "minutos": 4663,
+      "ca": 128,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19226741,
+      "nombre": "Lucas Paquetá",
+      "club": 322,
+      "minutos": 3864,
+      "ca": 145,
+      "pa_actual": 161,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19258642,
+      "nombre": "Bruno Henrique",
+      "club": 322,
+      "minutos": 2373,
+      "ca": 112,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19259566,
+      "nombre": "Pedro",
+      "club": 322,
+      "minutos": 3659,
+      "ca": 144,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19260885,
+      "nombre": "Léo Ortiz",
+      "club": 322,
+      "minutos": 4498,
+      "ca": 135,
+      "pa_actual": 141,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19270232,
+      "nombre": "Hugo Souza",
+      "club": 322,
+      "minutos": 6240,
+      "ca": 135,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19284037,
+      "nombre": "Ayrton Lucas",
+      "club": 322,
+      "minutos": 5542,
+      "ca": 126,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19320258,
+      "nombre": "Samuel Lino",
+      "club": 322,
+      "minutos": 4100,
+      "ca": 144,
+      "pa_actual": 150,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19325045,
+      "nombre": "Emerson Royal",
+      "club": 322,
+      "minutos": 4052,
+      "ca": 137,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 43036641,
+      "nombre": "Jorginho",
+      "club": 322,
+      "minutos": 3557,
+      "ca": 132,
+      "pa_actual": 165,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67103336,
+      "nombre": "Saúl",
+      "club": 322,
+      "minutos": 3434,
+      "ca": 120,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 75030706,
+      "nombre": "Erick Pulgar",
+      "club": 322,
+      "minutos": 2989,
+      "ca": 122,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 76040911,
+      "nombre": "Jorge Carrascal",
+      "club": 322,
+      "minutos": 2488,
+      "ca": 131,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78059800,
+      "nombre": "Giorgian De Arrascaeta",
+      "club": 322,
+      "minutos": 3223,
+      "ca": 122,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78079444,
+      "nombre": "Nicolás de la Cruz",
+      "club": 322,
+      "minutos": 365,
+      "ca": 129,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 78081848,
+      "nombre": "Matías Viña",
+      "club": 322,
+      "minutos": 1538,
+      "ca": 123,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86066846,
+      "nombre": "Gonzalo Plata",
+      "club": 322,
+      "minutos": 3250,
+      "ca": 132,
+      "pa_actual": 145,
+      "pa_propuesta": 147,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86066857,
+      "nombre": "Anthony Valencia",
+      "club": 322,
+      "minutos": 1110,
+      "ca": 121,
+      "pa_actual": 126,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000278286,
+      "nombre": "Joaquín Freitas",
+      "club": 322,
+      "minutos": 728,
+      "ca": 115,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2105510,
+      "nombre": "Hulk",
+      "club": 323,
+      "minutos": 893,
+      "ca": 102,
+      "pa_actual": 161,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 8833628,
+      "nombre": "Thiago Silva",
+      "club": 323,
+      "minutos": 4023,
+      "ca": 104,
+      "pa_actual": 174,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14031418,
+      "nombre": "Luciano Acosta",
+      "club": 323,
+      "minutos": 3645,
+      "ca": 114,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19232508,
+      "nombre": "Guilherme Arana",
+      "club": 323,
+      "minutos": 2896,
+      "ca": 128,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19273277,
+      "nombre": "Dodo",
+      "club": 323,
+      "minutos": 4797,
+      "ca": 141,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19296898,
+      "nombre": "Matheus Mendes",
+      "club": 323,
+      "minutos": 2610,
+      "ca": 116,
+      "pa_actual": 130,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 76062954,
+      "nombre": "Santiago Moreno",
+      "club": 323,
+      "minutos": 3463,
+      "ca": 133,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78084523,
+      "nombre": "Agustín Canobbio",
+      "club": 323,
+      "minutos": 3396,
+      "ca": 134,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 83278923,
+      "nombre": "Kevin Serna",
+      "club": 323,
+      "minutos": 3415,
+      "ca": 132,
+      "pa_actual": 132,
+      "pa_propuesta": 132,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86039716,
+      "nombre": "Jefferson Savarino",
+      "club": 323,
+      "minutos": 2048,
+      "ca": 127,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86040729,
+      "nombre": "Yeferson Soteldo",
+      "club": 323,
+      "minutos": 1289,
+      "ca": 130,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 75055397,
+      "nombre": "Alexander Aravena",
+      "club": 324,
+      "minutos": 2792,
+      "ca": 138,
+      "pa_actual": 143,
+      "pa_propuesta": 143,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19202603,
+      "nombre": "John Victor",
+      "club": 329,
+      "minutos": 5220,
+      "ca": 128,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19233491,
+      "nombre": "Raphael Veiga",
+      "club": 329,
+      "minutos": 1431,
+      "ca": 121,
+      "pa_actual": 141,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19302476,
+      "nombre": "Paulinho",
+      "club": 329,
+      "minutos": 2973,
+      "ca": 135,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19362860,
+      "nombre": "Talles Magno",
+      "club": 329,
+      "minutos": 3956,
+      "ca": 137,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19380455,
+      "nombre": "Maurício",
+      "club": 329,
+      "minutos": 1643,
+      "ca": 133,
+      "pa_actual": 139,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28085588,
+      "nombre": "Andreas Pereira",
+      "club": 329,
+      "minutos": 4575,
+      "ca": 133,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 76053760,
+      "nombre": "Jhon Arias",
+      "club": 329,
+      "minutos": 3563,
+      "ca": 139,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78077014,
+      "nombre": "Joaquín Piquerez",
+      "club": 329,
+      "minutos": 4729,
+      "ca": 133,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78095755,
+      "nombre": "Emiliano Martínez",
+      "club": 329,
+      "minutos": 4735,
+      "ca": 129,
+      "pa_actual": 132,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 79010306,
+      "nombre": "Gustavo Gómez",
+      "club": 329,
+      "minutos": 4590,
+      "ca": 127,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000017278,
+      "nombre": "Ramón Sosa",
+      "club": 329,
+      "minutos": 3451,
+      "ca": 133,
+      "pa_actual": 138,
+      "pa_propuesta": 138,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000044680,
+      "nombre": "Agustín Giay",
+      "club": 329,
+      "minutos": 4348,
+      "ca": 137,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19024412,
+      "nombre": "Neymar",
+      "club": 335,
+      "minutos": 2564,
+      "ca": 103,
+      "pa_actual": 190,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000206863,
+      "nombre": "Gabriel Bontempo",
+      "club": 335,
+      "minutos": 3049,
+      "ca": 132,
+      "pa_actual": 153,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19054339,
+      "nombre": "Cassiano",
+      "club": 337,
+      "minutos": 1178,
+      "ca": 88,
+      "pa_actual": 115,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19149016,
+      "nombre": "Wendell",
+      "club": 337,
+      "minutos": 4184,
+      "ca": 106,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19184434,
+      "nombre": "Carlos Coronel",
+      "club": 337,
+      "minutos": 5400,
+      "ca": 122,
+      "pa_actual": 129,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19375656,
+      "nombre": "Pablo Maia",
+      "club": 337,
+      "minutos": 4294,
+      "ca": 122,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55012984,
+      "nombre": "Cédric Soares",
+      "club": 337,
+      "minutos": 3612,
+      "ca": 104,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55063355,
+      "nombre": "Domingos Duarte",
+      "club": 337,
+      "minutos": 3672,
+      "ca": 117,
+      "pa_actual": 153,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55070291,
+      "nombre": "Aurélio Buta",
+      "club": 337,
+      "minutos": 3693,
+      "ca": 118,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000084596,
+      "nombre": "Damián Bobadilla",
+      "club": 337,
+      "minutos": 4714,
+      "ca": 132,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19380037,
+      "nombre": "Lucas Piton",
+      "club": 339,
+      "minutos": 2340,
+      "ca": 128,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49052213,
+      "nombre": "Robert Navarro",
+      "club": 1664,
+      "minutos": 2929,
+      "ca": 141,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67088157,
+      "nombre": "Íñigo Ruiz de Galarreta",
+      "club": 1664,
+      "minutos": 2812,
+      "ca": 126,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67157520,
+      "nombre": "Álex Berenguer",
+      "club": 1664,
+      "minutos": 1625,
+      "ca": 131,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67184349,
+      "nombre": "Iñaki Williams",
+      "club": 1664,
+      "minutos": 940,
+      "ca": 119,
+      "pa_actual": 161,
+      "pa_propuesta": 161,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67192475,
+      "nombre": "Yeray",
+      "club": 1664,
+      "minutos": 380,
+      "ca": 119,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67200923,
+      "nombre": "Unai Simón",
+      "club": 1664,
+      "minutos": 4410,
+      "ca": 167,
+      "pa_actual": 168,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67200930,
+      "nombre": "Gorka Guruzeta",
+      "club": 1664,
+      "minutos": 3831,
+      "ca": 141,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67256097,
+      "nombre": "Jesús Areso",
+      "club": 1664,
+      "minutos": 3100,
+      "ca": 139,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67256618,
+      "nombre": "Dani Vivian",
+      "club": 1664,
+      "minutos": 4576,
+      "ca": 150,
+      "pa_actual": 158,
+      "pa_propuesta": 158,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67260204,
+      "nombre": "Oihan Sancet",
+      "club": 1664,
+      "minutos": 3393,
+      "ca": 153,
+      "pa_actual": 162,
+      "pa_propuesta": 162,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67276230,
+      "nombre": "Nico Williams",
+      "club": 1664,
+      "minutos": 3814,
+      "ca": 164,
+      "pa_actual": 171,
+      "pa_propuesta": 171,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67276232,
+      "nombre": "Aitor Paredes",
+      "club": 1664,
+      "minutos": 1969,
+      "ca": 139,
+      "pa_actual": 148,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67277835,
+      "nombre": "Beñat Prados",
+      "club": 1664,
+      "minutos": 3675,
+      "ca": 140,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295206,
+      "nombre": "Nico Serrano",
+      "club": 1664,
+      "minutos": 184,
+      "ca": 118,
+      "pa_actual": 134,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 85085378,
+      "nombre": "Aymeric Laporte",
+      "club": 1664,
+      "minutos": 3897,
+      "ca": 135,
+      "pa_actual": 170,
+      "pa_propuesta": 170,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000065884,
+      "nombre": "Álex Padilla",
+      "club": 1664,
+      "minutos": 810,
+      "ca": 123,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000065892,
+      "nombre": "Hugo Rincón",
+      "club": 1664,
+      "minutos": 2100,
+      "ca": 138,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000125164,
+      "nombre": "Beñat Gerenabarrena",
+      "club": 1664,
+      "minutos": 821,
+      "ca": 123,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000134186,
+      "nombre": "Mikel Jauregizar",
+      "club": 1664,
+      "minutos": 2129,
+      "ca": 160,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000150854,
+      "nombre": "Peio Canales",
+      "club": 1664,
+      "minutos": 2338,
+      "ca": 135,
+      "pa_actual": 162,
+      "pa_propuesta": 162,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 219032,
+      "nombre": "Jandro Orellana",
+      "club": 1682,
+      "minutos": 891,
+      "ca": 115,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 43206176,
+      "nombre": "Gaetano Castrovilli",
+      "club": 1682,
+      "minutos": 90,
+      "ca": 108,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 49044763,
+      "nombre": "Marc-Olivier Doué",
+      "club": 1682,
+      "minutos": 591,
+      "ca": 116,
+      "pa_actual": 124,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 59138491,
+      "nombre": "Iuri Tabatadze",
+      "club": 1682,
+      "minutos": 3156,
+      "ca": 124,
+      "pa_actual": 136,
+      "pa_propuesta": 136,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 59138495,
+      "nombre": "Giorgi Gocholeishvili",
+      "club": 1682,
+      "minutos": 2651,
+      "ca": 125,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67154285,
+      "nombre": "David Gil",
+      "club": 1682,
+      "minutos": 3510,
+      "ca": 118,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67211745,
+      "nombre": "Javi Ontiveros",
+      "club": 1682,
+      "minutos": 758,
+      "ca": 107,
+      "pa_actual": 143,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67256679,
+      "nombre": "Urko Izeta",
+      "club": 1682,
+      "minutos": 3027,
+      "ca": 128,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67293677,
+      "nombre": "Manu Fernández",
+      "club": 1682,
+      "minutos": 3153,
+      "ca": 129,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 91199263,
+      "nombre": "Henning Matriciani",
+      "club": 1682,
+      "minutos": 5,
+      "ca": 101,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000056746,
+      "nombre": "Javi Castro",
+      "club": 1682,
+      "minutos": 3029,
+      "ca": 127,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000134778,
+      "nombre": "Bojan Kovačević",
+      "club": 1682,
+      "minutos": 1741,
+      "ca": 125,
+      "pa_actual": 136,
+      "pa_propuesta": 136,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000182741,
+      "nombre": "Ibon Sánchez",
+      "club": 1682,
+      "minutos": 347,
+      "ca": 112,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000269422,
+      "nombre": "Efe Aghama",
+      "club": 1682,
+      "minutos": 2478,
+      "ca": 110,
+      "pa_actual": 127,
+      "pa_propuesta": 127,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000292486,
+      "nombre": "Borja Vázquez",
+      "club": 1682,
+      "minutos": 361,
+      "ca": 110,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000324205,
+      "nombre": "Sergio Arribas",
+      "club": 1682,
+      "minutos": 999,
+      "ca": 111,
+      "pa_actual": 127,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 24003746,
+      "nombre": "Ante Budimir",
+      "club": 1685,
+      "minutos": 3062,
+      "ca": 127,
+      "pa_actual": 147,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 29219115,
+      "nombre": "Flavien-Enzo Boyomo",
+      "club": 1685,
+      "minutos": 3578,
+      "ca": 149,
+      "pa_actual": 161,
+      "pa_propuesta": 161,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 43612084,
+      "nombre": "Raúl Moro",
+      "club": 1685,
+      "minutos": 2690,
+      "ca": 142,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48036653,
+      "nombre": "Romain Del Castillo",
+      "club": 1685,
+      "minutos": 2379,
+      "ca": 132,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67054783,
+      "nombre": "Aitor Fernández",
+      "club": 1685,
+      "minutos": 120,
+      "ca": 120,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67142544,
+      "nombre": "Moi Gómez",
+      "club": 1685,
+      "minutos": 568,
+      "ca": 113,
+      "pa_actual": 154,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67149986,
+      "nombre": "Diego Rico",
+      "club": 1685,
+      "minutos": 672,
+      "ca": 113,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67158501,
+      "nombre": "Lucas Torró",
+      "club": 1685,
+      "minutos": 3110,
+      "ca": 135,
+      "pa_actual": 142,
+      "pa_propuesta": 142,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67181753,
+      "nombre": "Sergio Herrera",
+      "club": 1685,
+      "minutos": 3900,
+      "ca": 132,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67210735,
+      "nombre": "Alejandro Catena",
+      "club": 1685,
+      "minutos": 1284,
+      "ca": 133,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67257319,
+      "nombre": "Raúl García",
+      "club": 1685,
+      "minutos": 878,
+      "ca": 132,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67267209,
+      "nombre": "Jorge Herrando",
+      "club": 1685,
+      "minutos": 3716,
+      "ca": 130,
+      "pa_actual": 138,
+      "pa_propuesta": 138,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67267210,
+      "nombre": "Jon Moncayola",
+      "club": 1685,
+      "minutos": 2357,
+      "ca": 132,
+      "pa_actual": 147,
+      "pa_propuesta": 147,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67276375,
+      "nombre": "Aimar",
+      "club": 1685,
+      "minutos": 3299,
+      "ca": 143,
+      "pa_actual": 156,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67288317,
+      "nombre": "Iker Muñoz",
+      "club": 1685,
+      "minutos": 1229,
+      "ca": 125,
+      "pa_actual": 148,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67288450,
+      "nombre": "Abel Bretones",
+      "club": 1685,
+      "minutos": 3109,
+      "ca": 143,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000050421,
+      "nombre": "Jonathan Dubasin",
+      "club": 1685,
+      "minutos": 1688,
+      "ca": 134,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000194136,
+      "nombre": "Asier Osambela",
+      "club": 1685,
+      "minutos": 625,
+      "ca": 119,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000269966,
+      "nombre": "Rockson Yeboah",
+      "club": 1685,
+      "minutos": 249,
+      "ca": 119,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000396758,
+      "nombre": "Íñigo Arguibide",
+      "club": 1685,
+      "minutos": 1011,
+      "ca": 120,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14048328,
+      "nombre": "Juan Musso",
+      "club": 1686,
+      "minutos": 360,
+      "ca": 136,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 14130029,
+      "nombre": "Cristian Romero",
+      "club": 1686,
+      "minutos": 4142,
+      "ca": 157,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14183207,
+      "nombre": "Julián Álvarez",
+      "club": 1686,
+      "minutos": 3209,
+      "ca": 172,
+      "pa_actual": 175,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14250859,
+      "nombre": "Giuliano Simeone",
+      "club": 1686,
+      "minutos": 3186,
+      "ca": 160,
+      "pa_actual": 161,
+      "pa_propuesta": 161,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 27132703,
+      "nombre": "Morten Hjulmand",
+      "club": 1686,
+      "minutos": 2228,
+      "ca": 152,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 29141828,
+      "nombre": "Ademola Lookman",
+      "club": 1686,
+      "minutos": 3290,
+      "ca": 159,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48037162,
+      "nombre": "Robin Le Normand",
+      "club": 1686,
+      "minutos": 1372,
+      "ca": 141,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 53063430,
+      "nombre": "Alexander Sørloth",
+      "club": 1686,
+      "minutos": 2431,
+      "ca": 147,
+      "pa_actual": 152,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 63029353,
+      "nombre": "Dávid Hancko",
+      "club": 1686,
+      "minutos": 3706,
+      "ca": 150,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 64016316,
+      "nombre": "Jan Oblak",
+      "club": 1686,
+      "minutos": 4650,
+      "ca": 158,
+      "pa_actual": 178,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67047092,
+      "nombre": "Koke",
+      "club": 1686,
+      "minutos": 3504,
+      "ca": 142,
+      "pa_actual": 162,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67153376,
+      "nombre": "Alejandro Grimaldo",
+      "club": 1686,
+      "minutos": 2635,
+      "ca": 154,
+      "pa_actual": 162,
+      "pa_propuesta": 162,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67196198,
+      "nombre": "Marcos Llorente",
+      "club": 1686,
+      "minutos": 3679,
+      "ca": 156,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67260506,
+      "nombre": "Kang-In Lee",
+      "club": 1686,
+      "minutos": 2095,
+      "ca": 157,
+      "pa_actual": 161,
+      "pa_propuesta": 161,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67287665,
+      "nombre": "Álex Baena",
+      "club": 1686,
+      "minutos": 3298,
+      "ca": 164,
+      "pa_actual": 170,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86080170,
+      "nombre": "Jon Aramburu",
+      "club": 1686,
+      "minutos": 738,
+      "ca": 143,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000050573,
+      "nombre": "Romano Floriani Mussolini",
+      "club": 1686,
+      "minutos": 208,
+      "ca": 131,
+      "pa_actual": 147,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000101248,
+      "nombre": "Marc Pubill",
+      "club": 1686,
+      "minutos": 2570,
+      "ca": 157,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000125958,
+      "nombre": "Pablo Barrios",
+      "club": 1686,
+      "minutos": 3705,
+      "ca": 172,
+      "pa_actual": 174,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000130406,
+      "nombre": "Arnau Ortiz",
+      "club": 1686,
+      "minutos": 169,
+      "ca": 129,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 14110829,
+      "nombre": "Lucas Boyé",
+      "club": 1688,
+      "minutos": 2329,
+      "ca": 133,
+      "pa_actual": 141,
+      "pa_propuesta": 141,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14153906,
+      "nombre": "Nahuel Tenaglia",
+      "club": 1688,
+      "minutos": 3048,
+      "ca": 130,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14187538,
+      "nombre": "Facundo Garcés",
+      "club": 1688,
+      "minutos": 3240,
+      "ca": 128,
+      "pa_actual": 133,
+      "pa_propuesta": 133,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 33080849,
+      "nombre": "Ville Koski",
+      "club": 1688,
+      "minutos": 3246,
+      "ca": 131,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37048153,
+      "nombre": "Donny van de Beek",
+      "club": 1688,
+      "minutos": 215,
+      "ca": 123,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67107819,
+      "nombre": "Denis Suárez",
+      "club": 1688,
+      "minutos": 640,
+      "ca": 106,
+      "pa_actual": 156,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67186869,
+      "nombre": "Antonio Sivera",
+      "club": 1688,
+      "minutos": 3150,
+      "ca": 141,
+      "pa_actual": 149,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67216151,
+      "nombre": "Toni Martínez",
+      "club": 1688,
+      "minutos": 2864,
+      "ca": 145,
+      "pa_actual": 147,
+      "pa_propuesta": 147,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67246381,
+      "nombre": "Ander Guevara",
+      "club": 1688,
+      "minutos": 2785,
+      "ca": 130,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67256515,
+      "nombre": "Antonio Blanco",
+      "club": 1688,
+      "minutos": 3240,
+      "ca": 146,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67279610,
+      "nombre": "Miguel Rodríguez",
+      "club": 1688,
+      "minutos": 3103,
+      "ca": 142,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000033089,
+      "nombre": "Pablo Ibañez",
+      "club": 1688,
+      "minutos": 883,
+      "ca": 132,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000053956,
+      "nombre": "Abde Rebbach",
+      "club": 1688,
+      "minutos": 1328,
+      "ca": 125,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000149186,
+      "nombre": "Ángel Pérez",
+      "club": 1688,
+      "minutos": 1417,
+      "ca": 127,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000219415,
+      "nombre": "Mikel Rodríguez",
+      "club": 1688,
+      "minutos": 1149,
+      "ca": 118,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000219705,
+      "nombre": "Yusi",
+      "club": 1688,
+      "minutos": 2795,
+      "ca": 133,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67198395,
+      "nombre": "Christian Carracedo",
+      "club": 1701,
+      "minutos": 2631,
+      "ca": 126,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67222432,
+      "nombre": "Rubén Alves",
+      "club": 1701,
+      "minutos": 2922,
+      "ca": 112,
+      "pa_actual": 121,
+      "pa_propuesta": 121,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67263275,
+      "nombre": "Diego Percan",
+      "club": 1701,
+      "minutos": 1513,
+      "ca": 118,
+      "pa_actual": 125,
+      "pa_propuesta": 125,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67269372,
+      "nombre": "Juan Gutiérrez",
+      "club": 1701,
+      "minutos": 2176,
+      "ca": 119,
+      "pa_actual": 128,
+      "pa_propuesta": 128,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67277462,
+      "nombre": "Theo",
+      "club": 1701,
+      "minutos": 3070,
+      "ca": 120,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67280848,
+      "nombre": "Kevin Medina",
+      "club": 1701,
+      "minutos": 117,
+      "ca": 112,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67287663,
+      "nombre": "Dani Tasende",
+      "club": 1701,
+      "minutos": 822,
+      "ca": 110,
+      "pa_actual": 122,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67293549,
+      "nombre": "Enol Rodríguez",
+      "club": 1701,
+      "minutos": 88,
+      "ca": 108,
+      "pa_actual": 123,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67295097,
+      "nombre": "Isma Ruiz",
+      "club": 1701,
+      "minutos": 3207,
+      "ca": 135,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000031756,
+      "nombre": "Diego Bri",
+      "club": 1701,
+      "minutos": 2462,
+      "ca": 128,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000049494,
+      "nombre": "Salim El Jebari",
+      "club": 1701,
+      "minutos": 194,
+      "ca": 110,
+      "pa_actual": 137,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000330664,
+      "nombre": "Víctor Sánchez",
+      "club": 1701,
+      "minutos": 69,
+      "ca": 107,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000331266,
+      "nombre": "Adnane Ghailan",
+      "club": 1701,
+      "minutos": 785,
+      "ca": 119,
+      "pa_actual": 130,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 14221878,
+      "nombre": "Kevin Lomónaco",
+      "club": 1707,
+      "minutos": 3420,
+      "ca": 131,
+      "pa_actual": 138,
+      "pa_propuesta": 138,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14249535,
+      "nombre": "Abiel Osorio",
+      "club": 1707,
+      "minutos": 382,
+      "ca": 121,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 14253394,
+      "nombre": "Federico Redondo",
+      "club": 1707,
+      "minutos": 2453,
+      "ca": 136,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 42101552,
+      "nombre": "Roy Revivo",
+      "club": 1707,
+      "minutos": 2474,
+      "ca": 131,
+      "pa_actual": 138,
+      "pa_propuesta": 138,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258572,
+      "nombre": "Víctor Chust",
+      "club": 1707,
+      "minutos": 3538,
+      "ca": 130,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258829,
+      "nombre": "Fer Niño",
+      "club": 1707,
+      "minutos": 3356,
+      "ca": 142,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258846,
+      "nombre": "Marc Aguado",
+      "club": 1707,
+      "minutos": 2841,
+      "ca": 125,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67278144,
+      "nombre": "Germán Valera",
+      "club": 1707,
+      "minutos": 3201,
+      "ca": 139,
+      "pa_actual": 147,
+      "pa_propuesta": 147,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 83261901,
+      "nombre": "Martim Neto",
+      "club": 1707,
+      "minutos": 1611,
+      "ca": 132,
+      "pa_actual": 142,
+      "pa_propuesta": 142,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000049422,
+      "nombre": "Rubén Sánchez",
+      "club": 1707,
+      "minutos": 2839,
+      "ca": 131,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000049485,
+      "nombre": "Alejandro Iturbe",
+      "club": 1707,
+      "minutos": 390,
+      "ca": 119,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000213590,
+      "nombre": "Matia Barzic",
+      "club": 1707,
+      "minutos": 322,
+      "ca": 114,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000221091,
+      "nombre": "Ali Houary",
+      "club": 1707,
+      "minutos": 478,
+      "ca": 125,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000301767,
+      "nombre": "Buba Sangaré",
+      "club": 1707,
+      "minutos": 524,
+      "ca": 125,
+      "pa_actual": 166,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000447535,
+      "nombre": "Javi Morcillo",
+      "club": 1707,
+      "minutos": 310,
+      "ca": 121,
+      "pa_actual": 132,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 16279486,
+      "nombre": "Karim Adeyemi",
+      "club": 1708,
+      "minutos": 2896,
+      "ca": 160,
+      "pa_actual": 160,
+      "pa_propuesta": 163,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19220266,
+      "nombre": "Gabriel Jesus",
+      "club": 1708,
+      "minutos": 535,
+      "ca": 149,
+      "pa_actual": 175,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 19242277,
+      "nombre": "Raphinha",
+      "club": 1708,
+      "minutos": 4163,
+      "ca": 179,
+      "pa_actual": 179,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 24048100,
+      "nombre": "Dani Olmo",
+      "club": 1708,
+      "minutos": 2773,
+      "ca": 165,
+      "pa_actual": 170,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 27066387,
+      "nombre": "Andreas Christensen",
+      "club": 1708,
+      "minutos": 2283,
+      "ca": 138,
+      "pa_actual": 165,
+      "pa_propuesta": 165,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28116427,
+      "nombre": "Eric García",
+      "club": 1708,
+      "minutos": 3706,
+      "ca": 160,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37047745,
+      "nombre": "Frenkie de Jong",
+      "club": 1708,
+      "minutos": 1131,
+      "ca": 154,
+      "pa_actual": 180,
+      "pa_propuesta": 180,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48036304,
+      "nombre": "Jules Koundé",
+      "club": 1708,
+      "minutos": 1741,
+      "ca": 153,
+      "pa_actual": 175,
+      "pa_propuesta": 175,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55041623,
+      "nombre": "João Cancelo",
+      "club": 1708,
+      "minutos": 130,
+      "ca": 129,
+      "pa_actual": 170,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67217524,
+      "nombre": "Rodri",
+      "club": 1708,
+      "minutos": 3265,
+      "ca": 180,
+      "pa_actual": 180,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67277675,
+      "nombre": "Joan García",
+      "club": 1708,
+      "minutos": 4530,
+      "ca": 160,
+      "pa_actual": 175,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67293495,
+      "nombre": "Pedri",
+      "club": 1708,
+      "minutos": 3570,
+      "ca": 185,
+      "pa_actual": 185,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67296654,
+      "nombre": "Alejandro Balde",
+      "club": 1708,
+      "minutos": 1512,
+      "ca": 147,
+      "pa_actual": 162,
+      "pa_propuesta": 162,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000101061,
+      "nombre": "Gerard Martín",
+      "club": 1708,
+      "minutos": 3945,
+      "ca": 149,
+      "pa_actual": 156,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000141742,
+      "nombre": "Fermín",
+      "club": 1708,
+      "minutos": 3527,
+      "ca": 168,
+      "pa_actual": 177,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000256231,
+      "nombre": "Lamine Yamal",
+      "club": 1708,
+      "minutos": 3547,
+      "ca": 195,
+      "pa_actual": 195,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000295603,
+      "nombre": "Marc Bernal",
+      "club": 1708,
+      "minutos": 983,
+      "ca": 149,
+      "pa_actual": 172,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000296497,
+      "nombre": "Pau Cubarsí",
+      "club": 1708,
+      "minutos": 4114,
+      "ca": 185,
+      "pa_actual": 185,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000298787,
+      "nombre": "Xavi Espart",
+      "club": 1708,
+      "minutos": 2188,
+      "ca": 147,
+      "pa_actual": 170,
+      "pa_propuesta": 170,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 211232,
+      "nombre": "Djéné Dakonam",
+      "club": 1710,
+      "minutos": 2281,
+      "ca": 116,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14252214,
+      "nombre": "Zaid Romero",
+      "club": 1710,
+      "minutos": 3219,
+      "ca": 137,
+      "pa_actual": 141,
+      "pa_propuesta": 141,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 25058195,
+      "nombre": "Jiří Letáček",
+      "club": 1710,
+      "minutos": 300,
+      "ca": 115,
+      "pa_actual": 120,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 29076104,
+      "nombre": "Harrison Reed",
+      "club": 1710,
+      "minutos": 889,
+      "ca": 116,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 62013805,
+      "nombre": "Nemanja Gudelj",
+      "club": 1710,
+      "minutos": 750,
+      "ca": 113,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67011248,
+      "nombre": "David Soria",
+      "club": 1710,
+      "minutos": 3420,
+      "ca": 138,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67139735,
+      "nombre": "Dani Carvajal",
+      "club": 1710,
+      "minutos": 2470,
+      "ca": 130,
+      "pa_actual": 162,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67211912,
+      "nombre": "Borja Mayoral",
+      "club": 1710,
+      "minutos": 1779,
+      "ca": 127,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67257704,
+      "nombre": "Abdelkabir Abqar",
+      "club": 1710,
+      "minutos": 3006,
+      "ca": 130,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67278162,
+      "nombre": "Francho Serrano",
+      "club": 1710,
+      "minutos": 1750,
+      "ca": 125,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 76020280,
+      "nombre": "Johan Mojica",
+      "club": 1710,
+      "minutos": 694,
+      "ca": 111,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 78097218,
+      "nombre": "Martín Satriano",
+      "club": 1710,
+      "minutos": 2982,
+      "ca": 141,
+      "pa_actual": 142,
+      "pa_propuesta": 142,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000063225,
+      "nombre": "Ramón Terrats",
+      "club": 1710,
+      "minutos": 2704,
+      "ca": 142,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000163504,
+      "nombre": "Mario Martín",
+      "club": 1710,
+      "minutos": 2722,
+      "ca": 135,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000304487,
+      "nombre": "Christantus Uche",
+      "club": 1710,
+      "minutos": 2504,
+      "ca": 139,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000369658,
+      "nombre": "Davinchi",
+      "club": 1710,
+      "minutos": 2895,
+      "ca": 139,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 15016604,
+      "nombre": "Mathew Ryan",
+      "club": 1717,
+      "minutos": 3510,
+      "ca": 131,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49046774,
+      "nombre": "Enzo Bardeli",
+      "club": 1717,
+      "minutos": 165,
+      "ca": 130,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67245415,
+      "nombre": "Oriol Rey",
+      "club": 1717,
+      "minutos": 2600,
+      "ca": 127,
+      "pa_actual": 133,
+      "pa_propuesta": 133,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258573,
+      "nombre": "Adrián De La Fuente",
+      "club": 1717,
+      "minutos": 3330,
+      "ca": 135,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67262370,
+      "nombre": "Jon Ander Olasagasti",
+      "club": 1717,
+      "minutos": 978,
+      "ca": 132,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67269465,
+      "nombre": "Roger Brugué",
+      "club": 1717,
+      "minutos": 3315,
+      "ca": 132,
+      "pa_actual": 137,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67270544,
+      "nombre": "Víctor García",
+      "club": 1717,
+      "minutos": 198,
+      "ca": 122,
+      "pa_actual": 128,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67295596,
+      "nombre": "Iván Romero",
+      "club": 1717,
+      "minutos": 2953,
+      "ca": 135,
+      "pa_actual": 142,
+      "pa_propuesta": 142,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000190386,
+      "nombre": "Karl Etta Eyong",
+      "club": 1717,
+      "minutos": 3005,
+      "ca": 138,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000301558,
+      "nombre": "Jorge Cabello",
+      "club": 1717,
+      "minutos": 3420,
+      "ca": 130,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000372676,
+      "nombre": "Paco Cortés",
+      "club": 1717,
+      "minutos": 375,
+      "ca": 114,
+      "pa_actual": 121,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67179156,
+      "nombre": "Aleix Febas",
+      "club": 1724,
+      "minutos": 2340,
+      "ca": 135,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67243881,
+      "nombre": "Javi Galán",
+      "club": 1724,
+      "minutos": 754,
+      "ca": 128,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67263766,
+      "nombre": "Sergio Carreira",
+      "club": 1724,
+      "minutos": 1316,
+      "ca": 142,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67272136,
+      "nombre": "Ferran Jutglà",
+      "club": 1724,
+      "minutos": 2706,
+      "ca": 137,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67279753,
+      "nombre": "Ilaix Moriba",
+      "club": 1724,
+      "minutos": 2767,
+      "ca": 143,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295025,
+      "nombre": "Hugo González",
+      "club": 1724,
+      "minutos": 649,
+      "ca": 126,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 78089358,
+      "nombre": "Sebastián Cáceres",
+      "club": 1724,
+      "minutos": 90,
+      "ca": 132,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000008568,
+      "nombre": "Williot Swedberg",
+      "club": 1724,
+      "minutos": 2686,
+      "ca": 145,
+      "pa_actual": 158,
+      "pa_propuesta": 158,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000022151,
+      "nombre": "Miguel Román",
+      "club": 1724,
+      "minutos": 2553,
+      "ca": 138,
+      "pa_actual": 148,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000051368,
+      "nombre": "Javi Rueda",
+      "club": 1724,
+      "minutos": 523,
+      "ca": 143,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000052525,
+      "nombre": "Hugo Álvarez",
+      "club": 1724,
+      "minutos": 1273,
+      "ca": 137,
+      "pa_actual": 143,
+      "pa_propuesta": 143,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000106795,
+      "nombre": "Pablo Durán",
+      "club": 1724,
+      "minutos": 1008,
+      "ca": 134,
+      "pa_actual": 134,
+      "pa_propuesta": 134,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000124150,
+      "nombre": "Yoel Lago",
+      "club": 1724,
+      "minutos": 3296,
+      "ca": 137,
+      "pa_actual": 137,
+      "pa_propuesta": 137,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000124157,
+      "nombre": "Javi Rodríguez",
+      "club": 1724,
+      "minutos": 3269,
+      "ca": 141,
+      "pa_actual": 148,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000174402,
+      "nombre": "Jones El-Abdellaoui",
+      "club": 1724,
+      "minutos": 2786,
+      "ca": 146,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 29218322,
+      "nombre": "Tyrhys Dolan",
+      "club": 1725,
+      "minutos": 2802,
+      "ca": 135,
+      "pa_actual": 140,
+      "pa_propuesta": 142,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 62038612,
+      "nombre": "Marko Dmitrović",
+      "club": 1725,
+      "minutos": 3330,
+      "ca": 131,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67202652,
+      "nombre": "Andoni Gorosabel",
+      "club": 1725,
+      "minutos": 390,
+      "ca": 132,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67222737,
+      "nombre": "Javi Puado",
+      "club": 1725,
+      "minutos": 2754,
+      "ca": 142,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67224139,
+      "nombre": "Edu Expósito",
+      "club": 1725,
+      "minutos": 2183,
+      "ca": 137,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67231278,
+      "nombre": "Enric Franquesa",
+      "club": 1725,
+      "minutos": 1305,
+      "ca": 123,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67246431,
+      "nombre": "Pol Lozano",
+      "club": 1725,
+      "minutos": 1494,
+      "ca": 135,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67277677,
+      "nombre": "Jofre Carreras",
+      "club": 1725,
+      "minutos": 1462,
+      "ca": 134,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295931,
+      "nombre": "Ángel Fortuño",
+      "club": 1725,
+      "minutos": 360,
+      "ca": 120,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 78027200,
+      "nombre": "Leandro Cabrera",
+      "club": 1725,
+      "minutos": 3329,
+      "ca": 121,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000049425,
+      "nombre": "Omar El Hilali",
+      "club": 1725,
+      "minutos": 3113,
+      "ca": 143,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000054263,
+      "nombre": "Bryan Zaragoza",
+      "club": 1725,
+      "minutos": 845,
+      "ca": 138,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000058330,
+      "nombre": "Urko González",
+      "club": 1725,
+      "minutos": 3234,
+      "ca": 144,
+      "pa_actual": 145,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000069175,
+      "nombre": "Clemens Riedel",
+      "club": 1725,
+      "minutos": 3510,
+      "ca": 138,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000101543,
+      "nombre": "Roberto Fernández",
+      "club": 1725,
+      "minutos": 3410,
+      "ca": 147,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000303558,
+      "nombre": "Rafel Bauzà",
+      "club": 1725,
+      "minutos": 332,
+      "ca": 121,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 13181623,
+      "nombre": "Pathé Ciss",
+      "club": 1729,
+      "minutos": 2994,
+      "ca": 133,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14059327,
+      "nombre": "Augusto Batalla",
+      "club": 1729,
+      "minutos": 3240,
+      "ca": 139,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19225765,
+      "nombre": "Luiz Felipe",
+      "club": 1729,
+      "minutos": 2728,
+      "ca": 133,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19333258,
+      "nombre": "Alemão",
+      "club": 1729,
+      "minutos": 1571,
+      "ca": 128,
+      "pa_actual": 132,
+      "pa_propuesta": 132,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67145056,
+      "nombre": "Unai López",
+      "club": 1729,
+      "minutos": 1606,
+      "ca": 128,
+      "pa_actual": 141,
+      "pa_propuesta": 141,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67156425,
+      "nombre": "Raúl De Tomás",
+      "club": 1729,
+      "minutos": 30,
+      "ca": 96,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67173045,
+      "nombre": "Isi Palazón",
+      "club": 1729,
+      "minutos": 3005,
+      "ca": 134,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67213714,
+      "nombre": "Óscar Valentín",
+      "club": 1729,
+      "minutos": 2266,
+      "ca": 127,
+      "pa_actual": 138,
+      "pa_propuesta": 138,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67225564,
+      "nombre": "Dani Cárdenas",
+      "club": 1729,
+      "minutos": 270,
+      "ca": 126,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67231100,
+      "nombre": "Jorge De Frutos",
+      "club": 1729,
+      "minutos": 2625,
+      "ca": 144,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 71104584,
+      "nombre": "Giorgi Tsitaishvili",
+      "club": 1729,
+      "minutos": 432,
+      "ca": 127,
+      "pa_actual": 130,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 95078306,
+      "nombre": "Fran Pérez",
+      "club": 1729,
+      "minutos": 1059,
+      "ca": 126,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000065731,
+      "nombre": "Seiya Maikuma",
+      "club": 1729,
+      "minutos": 538,
+      "ca": 127,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000144900,
+      "nombre": "Jozhua Vertrouwd",
+      "club": 1729,
+      "minutos": 2803,
+      "ca": 132,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000379469,
+      "nombre": "Rayane Belaid",
+      "club": 1729,
+      "minutos": 488,
+      "ca": 118,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000441366,
+      "nombre": "Gnangoro Bouare",
+      "club": 1729,
+      "minutos": 1023,
+      "ca": 122,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14108651,
+      "nombre": "Giovani Lo Celso",
+      "club": 1730,
+      "minutos": 554,
+      "ca": 132,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 19351985,
+      "nombre": "Natan",
+      "club": 1730,
+      "minutos": 4057,
+      "ca": 145,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28066082,
+      "nombre": "Héctor Bellerín",
+      "club": 1730,
+      "minutos": 708,
+      "ca": 119,
+      "pa_actual": 162,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 28122837,
+      "nombre": "Troy Parrott",
+      "club": 1730,
+      "minutos": 3014,
+      "ca": 139,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67011217,
+      "nombre": "Diego Llorente",
+      "club": 1730,
+      "minutos": 575,
+      "ca": 121,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67063004,
+      "nombre": "Marc Bartra",
+      "club": 1730,
+      "minutos": 3429,
+      "ca": 124,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67202350,
+      "nombre": "Dani Ceballos",
+      "club": 1730,
+      "minutos": 355,
+      "ca": 129,
+      "pa_actual": 163,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67211094,
+      "nombre": "Marc Roca",
+      "club": 1730,
+      "minutos": 2817,
+      "ca": 141,
+      "pa_actual": 144,
+      "pa_propuesta": 144,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67214613,
+      "nombre": "Pablo Fornals",
+      "club": 1730,
+      "minutos": 3477,
+      "ca": 153,
+      "pa_actual": 165,
+      "pa_propuesta": 165,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67216538,
+      "nombre": "Diego Conde",
+      "club": 1730,
+      "minutos": 480,
+      "ca": 136,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67220941,
+      "nombre": "Aitor Ruibal",
+      "club": 1730,
+      "minutos": 3523,
+      "ca": 135,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67222900,
+      "nombre": "Júnior Firpo",
+      "club": 1730,
+      "minutos": 111,
+      "ca": 119,
+      "pa_actual": 149,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67245235,
+      "nombre": "Fran García",
+      "club": 1730,
+      "minutos": 2467,
+      "ca": 145,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67259880,
+      "nombre": "Rodrigo Riquelme",
+      "club": 1730,
+      "minutos": 1980,
+      "ca": 138,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 83227951,
+      "nombre": "Álvaro Djaló",
+      "club": 1730,
+      "minutos": 698,
+      "ca": 131,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 89051923,
+      "nombre": "Álvaro Valles",
+      "club": 1730,
+      "minutos": 4320,
+      "ca": 143,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000054872,
+      "nombre": "Ez Abde",
+      "club": 1730,
+      "minutos": 3295,
+      "ca": 153,
+      "pa_actual": 161,
+      "pa_propuesta": 161,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000077331,
+      "nombre": "Valentín Gómez",
+      "club": 1730,
+      "minutos": 3233,
+      "ca": 146,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000090213,
+      "nombre": "Facundo Bernal",
+      "club": 1730,
+      "minutos": 1113,
+      "ca": 134,
+      "pa_actual": 146,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 18026122,
+      "nombre": "Thibaut Courtois",
+      "club": 1734,
+      "minutos": 4401,
+      "ca": 171,
+      "pa_actual": 181,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19273276,
+      "nombre": "Éder Militão",
+      "club": 1734,
+      "minutos": 5005,
+      "ca": 161,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19302146,
+      "nombre": "Vinícius Júnior",
+      "club": 1734,
+      "minutos": 3887,
+      "ca": 181,
+      "pa_actual": 190,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19306929,
+      "nombre": "Rodrygo",
+      "club": 1734,
+      "minutos": 2130,
+      "ca": 160,
+      "pa_actual": 178,
+      "pa_propuesta": 178,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 29232937,
+      "nombre": "Jude Bellingham",
+      "club": 1734,
+      "minutos": 3477,
+      "ca": 181,
+      "pa_actual": 188,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37052843,
+      "nombre": "Denzel Dumfries",
+      "club": 1734,
+      "minutos": 3388,
+      "ca": 156,
+      "pa_actual": 159,
+      "pa_propuesta": 159,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48037822,
+      "nombre": "Ibrahima Konaté",
+      "club": 1734,
+      "minutos": 693,
+      "ca": 156,
+      "pa_actual": 170,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 48042326,
+      "nombre": "Aurélien Tchouaméni",
+      "club": 1734,
+      "minutos": 3516,
+      "ca": 172,
+      "pa_actual": 172,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49056243,
+      "nombre": "Eduardo Camavinga",
+      "club": 1734,
+      "minutos": 2974,
+      "ca": 161,
+      "pa_actual": 180,
+      "pa_propuesta": 180,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55041632,
+      "nombre": "Bernardo Silva",
+      "club": 1734,
+      "minutos": 1642,
+      "ca": 153,
+      "pa_actual": 180,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67215284,
+      "nombre": "Marc Cucurella",
+      "club": 1734,
+      "minutos": 2617,
+      "ca": 159,
+      "pa_actual": 164,
+      "pa_propuesta": 166,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 71099053,
+      "nombre": "Andriy Lunin",
+      "club": 1734,
+      "minutos": 1089,
+      "ca": 152,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 78074594,
+      "nombre": "Federico Valverde",
+      "club": 1734,
+      "minutos": 4181,
+      "ca": 174,
+      "pa_actual": 176,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000032706,
+      "nombre": "Álvaro Carreras",
+      "club": 1734,
+      "minutos": 2483,
+      "ca": 157,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000077193,
+      "nombre": "Arda Güler",
+      "club": 1734,
+      "minutos": 3434,
+      "ca": 182,
+      "pa_actual": 183,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000109240,
+      "nombre": "Dean Huijsen",
+      "club": 1734,
+      "minutos": 4568,
+      "ca": 151,
+      "pa_actual": 177,
+      "pa_propuesta": 177,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000257209,
+      "nombre": "Givairo Read",
+      "club": 1734,
+      "minutos": 2254,
+      "ca": 152,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000311833,
+      "nombre": "Yan Diomandé",
+      "club": 1734,
+      "minutos": 1075,
+      "ca": 157,
+      "pa_actual": 185,
+      "pa_propuesta": 185,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 39062838,
+      "nombre": "Orri Óskarsson",
+      "club": 1742,
+      "minutos": 3157,
+      "ca": 145,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 45104608,
+      "nombre": "Takefusa Kubo",
+      "club": 1742,
+      "minutos": 2272,
+      "ca": 157,
+      "pa_actual": 166,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 55041710,
+      "nombre": "Gonçalo Guedes",
+      "club": 1742,
+      "minutos": 1906,
+      "ca": 141,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67183918,
+      "nombre": "Álex Remiro",
+      "club": 1742,
+      "minutos": 2970,
+      "ca": 147,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67196204,
+      "nombre": "Carlos Soler",
+      "club": 1742,
+      "minutos": 553,
+      "ca": 143,
+      "pa_actual": 154,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67199408,
+      "nombre": "Álvaro Odriozola",
+      "club": 1742,
+      "minutos": 53,
+      "ca": 112,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67215898,
+      "nombre": "Igor Zubeldia",
+      "club": 1742,
+      "minutos": 1061,
+      "ca": 140,
+      "pa_actual": 147,
+      "pa_propuesta": 147,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258414,
+      "nombre": "Sergio Gómez",
+      "club": 1742,
+      "minutos": 2648,
+      "ca": 146,
+      "pa_actual": 156,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67269422,
+      "nombre": "Jon Pacheco",
+      "club": 1742,
+      "minutos": 342,
+      "ca": 127,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67269425,
+      "nombre": "Unai Marrero",
+      "club": 1742,
+      "minutos": 720,
+      "ca": 138,
+      "pa_actual": 141,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67276474,
+      "nombre": "Beñat Turrientes",
+      "club": 1742,
+      "minutos": 1035,
+      "ca": 137,
+      "pa_actual": 151,
+      "pa_propuesta": 151,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67276482,
+      "nombre": "Ander Barrenetxea",
+      "club": 1742,
+      "minutos": 2502,
+      "ca": 146,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 86047272,
+      "nombre": "Yangel Herrera",
+      "club": 1742,
+      "minutos": 141,
+      "ca": 139,
+      "pa_actual": 155,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000014077,
+      "nombre": "Arsen Zakharyan",
+      "club": 1742,
+      "minutos": 330,
+      "ca": 128,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000131318,
+      "nombre": "Pablo Marín",
+      "club": 1742,
+      "minutos": 42,
+      "ca": 130,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000131424,
+      "nombre": "Jon Gorrotxategi",
+      "club": 1742,
+      "minutos": 3150,
+      "ca": 152,
+      "pa_actual": 153,
+      "pa_propuesta": 153,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000227977,
+      "nombre": "Héctor Fort",
+      "club": 1742,
+      "minutos": 2685,
+      "ca": 136,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000229718,
+      "nombre": "Jon Martín",
+      "club": 1742,
+      "minutos": 3021,
+      "ca": 155,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000258074,
+      "nombre": "Job Ochieng",
+      "club": 1742,
+      "minutos": 391,
+      "ca": 133,
+      "pa_actual": 147,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 19190440,
+      "nombre": "Marcão",
+      "club": 1754,
+      "minutos": 728,
+      "ca": 129,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 49048461,
+      "nombre": "Lucien Agoumé",
+      "club": 1754,
+      "minutos": 3930,
+      "ca": 141,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49062287,
+      "nombre": "Arouna Sanganté",
+      "club": 1754,
+      "minutos": 3865,
+      "ca": 140,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 59115661,
+      "nombre": "Giorgi Kochorashvili",
+      "club": 1754,
+      "minutos": 3220,
+      "ca": 127,
+      "pa_actual": 130,
+      "pa_propuesta": 130,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67157535,
+      "nombre": "Jon Guridi",
+      "club": 1754,
+      "minutos": 2782,
+      "ca": 120,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67235978,
+      "nombre": "Juan Iglesias",
+      "club": 1754,
+      "minutos": 1548,
+      "ca": 135,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67255218,
+      "nombre": "Alfon",
+      "club": 1754,
+      "minutos": 1620,
+      "ca": 130,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295757,
+      "nombre": "Peque",
+      "club": 1754,
+      "minutos": 3001,
+      "ca": 144,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 75037990,
+      "nombre": "Gabriel Suazo",
+      "club": 1754,
+      "minutos": 3453,
+      "ca": 135,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 98041215,
+      "nombre": "Rubén Vargas",
+      "club": 1754,
+      "minutos": 2627,
+      "ca": 144,
+      "pa_actual": 149,
+      "pa_propuesta": 149,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000012800,
+      "nombre": "Robbie Ure",
+      "club": 1754,
+      "minutos": 1335,
+      "ca": 129,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000052955,
+      "nombre": "Andrés Castrín",
+      "club": 1754,
+      "minutos": 223,
+      "ca": 128,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000053930,
+      "nombre": "José Ángel Carmona",
+      "club": 1754,
+      "minutos": 3709,
+      "ca": 155,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000165617,
+      "nombre": "Kike Salas",
+      "club": 1754,
+      "minutos": 4257,
+      "ca": 148,
+      "pa_actual": 156,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000187407,
+      "nombre": "Manu Bueno",
+      "club": 1754,
+      "minutos": 1835,
+      "ca": 124,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000218419,
+      "nombre": "Fran González",
+      "club": 1754,
+      "minutos": 720,
+      "ca": 123,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000273533,
+      "nombre": "Miguel Sierra",
+      "club": 1754,
+      "minutos": 373,
+      "ca": 121,
+      "pa_actual": 130,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 13162806,
+      "nombre": "Aliou Dieng",
+      "club": 1773,
+      "minutos": 1182,
+      "ca": 127,
+      "pa_actual": 135,
+      "pa_propuesta": 135,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14043255,
+      "nombre": "Guido Rodríguez",
+      "club": 1773,
+      "minutos": 2723,
+      "ca": 127,
+      "pa_actual": 162,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 37064598,
+      "nombre": "Justin de Haas",
+      "club": 1773,
+      "minutos": 883,
+      "ca": 131,
+      "pa_actual": 134,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 47022611,
+      "nombre": "Stole Dimitrievski",
+      "club": 1773,
+      "minutos": 2700,
+      "ca": 130,
+      "pa_actual": 144,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48036643,
+      "nombre": "Mouctar Diakhaby",
+      "club": 1773,
+      "minutos": 3240,
+      "ca": 137,
+      "pa_actual": 148,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67178177,
+      "nombre": "José Gayà",
+      "club": 1773,
+      "minutos": 2766,
+      "ca": 126,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67196000,
+      "nombre": "Luis Rioja",
+      "club": 1773,
+      "minutos": 665,
+      "ca": 118,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67207683,
+      "nombre": "Pepelu",
+      "club": 1773,
+      "minutos": 1848,
+      "ca": 139,
+      "pa_actual": 152,
+      "pa_propuesta": 152,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67216778,
+      "nombre": "Dani Raba",
+      "club": 1773,
+      "minutos": 236,
+      "ca": 116,
+      "pa_actual": 135,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67246343,
+      "nombre": "Cristian Rivero",
+      "club": 1773,
+      "minutos": 1110,
+      "ca": 123,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67257035,
+      "nombre": "José Copete",
+      "club": 1773,
+      "minutos": 255,
+      "ca": 129,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67274349,
+      "nombre": "Hugo Duro",
+      "club": 1773,
+      "minutos": 2795,
+      "ca": 136,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295021,
+      "nombre": "César Tárrega",
+      "club": 1773,
+      "minutos": 3720,
+      "ca": 135,
+      "pa_actual": 143,
+      "pa_propuesta": 146,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 92056736,
+      "nombre": "Janik Haberer",
+      "club": 1773,
+      "minutos": 37,
+      "ca": 113,
+      "pa_actual": 138,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 95078288,
+      "nombre": "Jesús Vázquez",
+      "club": 1773,
+      "minutos": 889,
+      "ca": 133,
+      "pa_actual": 145,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 98041219,
+      "nombre": "Filip Ugrinić",
+      "club": 1773,
+      "minutos": 941,
+      "ca": 131,
+      "pa_actual": 139,
+      "pa_propuesta": 139,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000034344,
+      "nombre": "Javi Guerra",
+      "club": 1773,
+      "minutos": 2754,
+      "ca": 150,
+      "pa_actual": 163,
+      "pa_propuesta": 163,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000055904,
+      "nombre": "Diego López",
+      "club": 1773,
+      "minutos": 3201,
+      "ca": 140,
+      "pa_actual": 148,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000062512,
+      "nombre": "Arnau Martínez",
+      "club": 1773,
+      "minutos": 3254,
+      "ca": 139,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000283704,
+      "nombre": "Ryunosuke Sato",
+      "club": 1773,
+      "minutos": 2963,
+      "ca": 155,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14186894,
+      "nombre": "Juan Foyth",
+      "club": 1777,
+      "minutos": 3360,
+      "ca": 145,
+      "pa_actual": 157,
+      "pa_propuesta": 157,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28018193,
+      "nombre": "Péter Gulácsi",
+      "club": 1777,
+      "minutos": 4770,
+      "ca": 141,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 28115798,
+      "nombre": "Fisayo Dele-Bashiru",
+      "club": 1777,
+      "minutos": 3456,
+      "ca": 133,
+      "pa_actual": 141,
+      "pa_propuesta": 144,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 48043484,
+      "nombre": "Pape Guèye",
+      "club": 1777,
+      "minutos": 3480,
+      "ca": 152,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49039003,
+      "nombre": "Logan Costa",
+      "club": 1777,
+      "minutos": 1216,
+      "ca": 144,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49043189,
+      "nombre": "Georges Mikautadze",
+      "club": 1777,
+      "minutos": 1996,
+      "ca": 150,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67115823,
+      "nombre": "Gerard Moreno",
+      "club": 1777,
+      "minutos": 3500,
+      "ca": 134,
+      "pa_actual": 161,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67172040,
+      "nombre": "Ayoze Pérez",
+      "club": 1777,
+      "minutos": 1291,
+      "ca": 129,
+      "pa_actual": 160,
+      "pa_propuesta": 160,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67224142,
+      "nombre": "Santi Comesaña",
+      "club": 1777,
+      "minutos": 3013,
+      "ca": 148,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67294055,
+      "nombre": "Sergi Cardona",
+      "club": 1777,
+      "minutos": 1435,
+      "ca": 145,
+      "pa_actual": 148,
+      "pa_propuesta": 148,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 72052880,
+      "nombre": "Tajon Buchanan",
+      "club": 1777,
+      "minutos": 2267,
+      "ca": 142,
+      "pa_actual": 144,
+      "pa_propuesta": 144,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 83320123,
+      "nombre": "Renato Veiga",
+      "club": 1777,
+      "minutos": 3705,
+      "ca": 149,
+      "pa_actual": 167,
+      "pa_propuesta": 167,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000019413,
+      "nombre": "Carlos Romero",
+      "club": 1777,
+      "minutos": 3645,
+      "ca": 149,
+      "pa_actual": 154,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000028320,
+      "nombre": "Alberto Moleiro",
+      "club": 1777,
+      "minutos": 3407,
+      "ca": 168,
+      "pa_actual": 168,
+      "pa_propuesta": 168,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000056415,
+      "nombre": "Ilias Akhomach",
+      "club": 1777,
+      "minutos": 3130,
+      "ca": 155,
+      "pa_actual": 165,
+      "pa_propuesta": 165,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000069115,
+      "nombre": "Nathan-Dylan Saliba",
+      "club": 1777,
+      "minutos": 458,
+      "ca": 139,
+      "pa_actual": 159,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000090622,
+      "nombre": "Santiago Mouriño",
+      "club": 1777,
+      "minutos": 1999,
+      "ca": 150,
+      "pa_actual": 158,
+      "pa_propuesta": 158,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000180831,
+      "nombre": "Max Scholze",
+      "club": 1777,
+      "minutos": 76,
+      "ca": 129,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 2000395112,
+      "nombre": "Pau Navarro",
+      "club": 1777,
+      "minutos": 4225,
+      "ca": 156,
+      "pa_actual": 165,
+      "pa_propuesta": 165,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000395751,
+      "nombre": "Alassane Diatta",
+      "club": 1777,
+      "minutos": 66,
+      "ca": 128,
+      "pa_actual": 160,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 19058671,
+      "nombre": "Dudu",
+      "club": 104776,
+      "minutos": 2557,
+      "ca": 95,
+      "pa_actual": 146,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 49062642,
+      "nombre": "Sacha Delaye",
+      "club": 106191,
+      "minutos": 1693,
+      "ca": 108,
+      "pa_actual": 122,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 91190734,
+      "nombre": "Lenn Jastremski",
+      "club": 106191,
+      "minutos": 1905,
+      "ca": 103,
+      "pa_actual": 120,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000273619,
+      "nombre": "Phillip Böhm",
+      "club": 106191,
+      "minutos": 1650,
+      "ca": 103,
+      "pa_actual": 117,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 14221545,
+      "nombre": "Bruno Zapelli",
+      "club": 107206,
+      "minutos": 2237,
+      "ca": 131,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 19360962,
+      "nombre": "Gabriel Veron",
+      "club": 107206,
+      "minutos": 1694,
+      "ca": 116,
+      "pa_actual": 142,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 16254093,
+      "nombre": "Luka Sučić",
+      "club": 814087,
+      "minutos": 3051,
+      "ca": 157,
+      "pa_actual": 164,
+      "pa_propuesta": 164,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 27128916,
+      "nombre": "Abdul Mumin",
+      "club": 814087,
+      "minutos": 100,
+      "ca": 128,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 61093336,
+      "nombre": "Karamoko Dembélé",
+      "club": 814087,
+      "minutos": 555,
+      "ca": 117,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67232115,
+      "nombre": "Fran Beltrán",
+      "club": 814087,
+      "minutos": 1278,
+      "ca": 135,
+      "pa_actual": 156,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67245418,
+      "nombre": "Abel Ruiz",
+      "club": 814087,
+      "minutos": 2620,
+      "ca": 136,
+      "pa_actual": 151,
+      "pa_propuesta": 154,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67258408,
+      "nombre": "Mateu Morey",
+      "club": 814087,
+      "minutos": 112,
+      "ca": 126,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67260440,
+      "nombre": "Bryan Gil",
+      "club": 814087,
+      "minutos": 2600,
+      "ca": 142,
+      "pa_actual": 156,
+      "pa_propuesta": 156,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67278254,
+      "nombre": "Iker Losada",
+      "club": 814087,
+      "minutos": 509,
+      "ca": 127,
+      "pa_actual": 140,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_OFFICIAL_SAMPLE",
+      "continuidad": "HELD_LOW_PARTICIPATION_UNVERIFIED"
+    },
+    {
+      "uid": 67281886,
+      "nombre": "Alejandro Francés",
+      "club": 814087,
+      "minutos": 2966,
+      "ca": 134,
+      "pa_actual": 155,
+      "pa_propuesta": 155,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 67295653,
+      "nombre": "Iván Morante",
+      "club": 814087,
+      "minutos": 1053,
+      "ca": 118,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 83206395,
+      "nombre": "Francisco Moura",
+      "club": 814087,
+      "minutos": 1845,
+      "ca": 128,
+      "pa_actual": 136,
+      "pa_propuesta": 136,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000130568,
+      "nombre": "Javier Boñar",
+      "club": 814087,
+      "minutos": 3258,
+      "ca": 119,
+      "pa_actual": 140,
+      "pa_propuesta": 140,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000210771,
+      "nombre": "Vladyslav Krapyvtsov",
+      "club": 814087,
+      "minutos": 2790,
+      "ca": 148,
+      "pa_actual": 151,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000227523,
+      "nombre": "Lass Kourouma",
+      "club": 814087,
+      "minutos": 2315,
+      "ca": 123,
+      "pa_actual": 145,
+      "pa_propuesta": 145,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000271703,
+      "nombre": "Jastin",
+      "club": 814087,
+      "minutos": 1130,
+      "ca": 123,
+      "pa_actual": 143,
+      "pa_propuesta": 143,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000320997,
+      "nombre": "Dani Fernández",
+      "club": 814087,
+      "minutos": 2343,
+      "ca": 140,
+      "pa_actual": 148,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000397242,
+      "nombre": "Mauro Furtado",
+      "club": 814087,
+      "minutos": 2870,
+      "ca": 127,
+      "pa_actual": 150,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000447536,
+      "nombre": "Izan González",
+      "club": 814087,
+      "minutos": 3190,
+      "ca": 149,
+      "pa_actual": 150,
+      "pa_propuesta": 150,
+      "motivo_retencion": null,
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000490976,
+      "nombre": "Holmes Júnior",
+      "club": 814087,
+      "minutos": 3157,
+      "ca": 131,
+      "pa_actual": 152,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_COMPARABLE_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 91204830,
+      "nombre": "Yannick Oberleitner",
+      "club": 16285453,
+      "minutos": 2160,
+      "ca": 110,
+      "pa_actual": 123,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000116941,
+      "nombre": "Ismaël Guerti",
+      "club": 16285453,
+      "minutos": 2609,
+      "ca": 107,
+      "pa_actual": 126,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000143446,
+      "nombre": "Anthony Smits",
+      "club": 16285453,
+      "minutos": 1970,
+      "ca": 106,
+      "pa_actual": 125,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    },
+    {
+      "uid": 2000208216,
+      "nombre": "Beres Owusu",
+      "club": 16285453,
+      "minutos": 2880,
+      "ca": 115,
+      "pa_actual": 136,
+      "pa_propuesta": null,
+      "motivo_retencion": "INSUFFICIENT_DIVISION_PEERS",
+      "continuidad": "NOT_LOW_MINUTES"
+    }
+  ],
+  "write_authorized": false,
+  "game_writes": 0,
+  "participacion_fechada_parcial": {
+    "observed": [
+      {
+        "uid": 219032,
+        "clubs": {
+          "1682": 465
+        },
+        "minutes": 465
+      },
+      {
+        "uid": 13162806,
+        "clubs": {
+          "1773": 464
+        },
+        "minutes": 464
+      },
+      {
+        "uid": 13181623,
+        "clubs": {
+          "1729": 75
+        },
+        "minutes": 75
+      },
+      {
+        "uid": 16254093,
+        "clubs": {
+          "814087": 1549
+        },
+        "minutes": 1549
+      },
+      {
+        "uid": 28122837,
+        "clubs": {
+          "1730": 70
+        },
+        "minutes": 70
+      },
+      {
+        "uid": 47022611,
+        "clubs": {
+          "1773": 90
+        },
+        "minutes": 90
+      },
+      {
+        "uid": 49044763,
+        "clubs": {
+          "1682": 332
+        },
+        "minutes": 332
+      },
+      {
+        "uid": 49046774,
+        "clubs": {
+          "1717": 101
+        },
+        "minutes": 101
+      },
+      {
+        "uid": 61093336,
+        "clubs": {
+          "814087": 375
+        },
+        "minutes": 375
+      },
+      {
+        "uid": 67149986,
+        "clubs": {
+          "1685": 277
+        },
+        "minutes": 277
+      },
+      {
+        "uid": 67158501,
+        "clubs": {
+          "1685": 22
+        },
+        "minutes": 22
+      },
+      {
+        "uid": 67192475,
+        "clubs": {
+          "1664": 99
+        },
+        "minutes": 99
+      },
+      {
+        "uid": 67211094,
+        "clubs": {
+          "1730": 90
+        },
+        "minutes": 90
+      },
+      {
+        "uid": 67216538,
+        "clubs": {
+          "1730": 90
+        },
+        "minutes": 90
+      },
+      {
+        "uid": 67216778,
+        "clubs": {
+          "1773": 127
+        },
+        "minutes": 127
+      },
+      {
+        "uid": 67219031,
+        "clubs": {
+          "1707": 507
+        },
+        "minutes": 507
+      },
+      {
+        "uid": 67225564,
+        "clubs": {
+          "1729": 180
+        },
+        "minutes": 180
+      },
+      {
+        "uid": 67232115,
+        "clubs": {
+          "814087": 791
+        },
+        "minutes": 791
+      },
+      {
+        "uid": 67245418,
+        "clubs": {
+          "814087": 1197
+        },
+        "minutes": 1197
+      },
+      {
+        "uid": 67257035,
+        "clubs": {
+          "1773": 1
+        },
+        "minutes": 1
+      },
+      {
+        "uid": 67257704,
+        "clubs": {
+          "1710": 90
+        },
+        "minutes": 90
+      },
+      {
+        "uid": 67258408,
+        "clubs": {
+          "814087": 47
+        },
+        "minutes": 47
+      },
+      {
+        "uid": 67260440,
+        "clubs": {
+          "814087": 1109
+        },
+        "minutes": 1109
+      },
+      {
+        "uid": 67267209,
+        "clubs": {
+          "1685": 90
+        },
+        "minutes": 90
+      },
+      {
+        "uid": 67277677,
+        "clubs": {
+          "1725": 63
+        },
+        "minutes": 63
+      },
+      {
+        "uid": 67278162,
+        "clubs": {
+          "1710": 1271
+        },
+        "minutes": 1271
+      },
+      {
+        "uid": 67278254,
+        "clubs": {
+          "814087": 206
+        },
+        "minutes": 206
+      },
+      {
+        "uid": 67280848,
+        "clubs": {
+          "1701": 117
+        },
+        "minutes": 117
+      },
+      {
+        "uid": 67281886,
+        "clubs": {
+          "814087": 1620
+        },
+        "minutes": 1620
+      },
+      {
+        "uid": 67295648,
+        "clubs": {
+          "1707": 351
+        },
+        "minutes": 351
+      },
+      {
+        "uid": 67295653,
+        "clubs": {
+          "814087": 338
+        },
+        "minutes": 338
+      },
+      {
+        "uid": 67296654,
+        "clubs": {
+          "1708": 449
+        },
+        "minutes": 449
+      },
+      {
+        "uid": 70099201,
+        "clubs": {
+          "814087": 270
+        },
+        "minutes": 270
+      },
+      {
+        "uid": 78079444,
+        "clubs": {
+          "322": 82
+        },
+        "minutes": 82
+      },
+      {
+        "uid": 83152928,
+        "clubs": {
+          "1773": 37
+        },
+        "minutes": 37
+      },
+      {
+        "uid": 83206395,
+        "clubs": {
+          "814087": 872
+        },
+        "minutes": 872
+      },
+      {
+        "uid": 83261901,
+        "clubs": {
+          "1707": 5
+        },
+        "minutes": 5
+      },
+      {
+        "uid": 89051923,
+        "clubs": {
+          "1730": 180
+        },
+        "minutes": 180
+      },
+      {
+        "uid": 95035991,
+        "clubs": {
+          "1725": 1332
+        },
+        "minutes": 1332
+      },
+      {
+        "uid": 98041219,
+        "clubs": {
+          "1773": 29
+        },
+        "minutes": 29
+      },
+      {
+        "uid": 2000012800,
+        "clubs": {
+          "1754": 58
+        },
+        "minutes": 58
+      },
+      {
+        "uid": 2000031756,
+        "clubs": {
+          "1701": 1235
+        },
+        "minutes": 1235
+      },
+      {
+        "uid": 2000104174,
+        "clubs": {
+          "1717": 18
+        },
+        "minutes": 18
+      },
+      {
+        "uid": 2000124713,
+        "clubs": {
+          "814087": 180
+        },
+        "minutes": 180
+      },
+      {
+        "uid": 2000130406,
+        "clubs": {
+          "1686": 1
+        },
+        "minutes": 1
+      },
+      {
+        "uid": 2000130568,
+        "clubs": {
+          "814087": 1676
+        },
+        "minutes": 1676
+      },
+      {
+        "uid": 2000144900,
+        "clubs": {
+          "1729": 180
+        },
+        "minutes": 180
+      },
+      {
+        "uid": 2000150854,
+        "clubs": {
+          "1664": 485
+        },
+        "minutes": 485
+      },
+      {
+        "uid": 2000180831,
+        "clubs": {
+          "1777": 39
+        },
+        "minutes": 39
+      },
+      {
+        "uid": 2000210771,
+        "clubs": {
+          "814087": 1350
+        },
+        "minutes": 1350
+      },
+      {
+        "uid": 2000212020,
+        "clubs": {
+          "1664": 271
+        },
+        "minutes": 271
+      },
+      {
+        "uid": 2000213590,
+        "clubs": {
+          "1707": 16
+        },
+        "minutes": 16
+      },
+      {
+        "uid": 2000219705,
+        "clubs": {
+          "1688": 115
+        },
+        "minutes": 115
+      },
+      {
+        "uid": 2000221092,
+        "clubs": {
+          "1707": 1035
+        },
+        "minutes": 1035
+      },
+      {
+        "uid": 2000227523,
+        "clubs": {
+          "814087": 994
+        },
+        "minutes": 994
+      },
+      {
+        "uid": 2000241939,
+        "clubs": {
+          "1701": 32
+        },
+        "minutes": 32
+      },
+      {
+        "uid": 2000271703,
+        "clubs": {
+          "814087": 560
+        },
+        "minutes": 560
+      },
+      {
+        "uid": 2000273533,
+        "clubs": {
+          "1754": 84
+        },
+        "minutes": 84
+      },
+      {
+        "uid": 2000299758,
+        "clubs": {
+          "1730": 4
+        },
+        "minutes": 4
+      },
+      {
+        "uid": 2000301767,
+        "clubs": {
+          "1707": 307
+        },
+        "minutes": 307
+      },
+      {
+        "uid": 2000303558,
+        "clubs": {
+          "1725": 61
+        },
+        "minutes": 61
+      },
+      {
+        "uid": 2000304487,
+        "clubs": {
+          "1710": 178
+        },
+        "minutes": 178
+      },
+      {
+        "uid": 2000320997,
+        "clubs": {
+          "814087": 1218
+        },
+        "minutes": 1218
+      },
+      {
+        "uid": 2000369658,
+        "clubs": {
+          "1710": 177
+        },
+        "minutes": 177
+      },
+      {
+        "uid": 2000389038,
+        "clubs": {
+          "1682": 1262
+        },
+        "minutes": 1262
+      },
+      {
+        "uid": 2000395136,
+        "clubs": {
+          "814087": 170
+        },
+        "minutes": 170
+      },
+      {
+        "uid": 2000397242,
+        "clubs": {
+          "814087": 1359
+        },
+        "minutes": 1359
+      },
+      {
+        "uid": 2000441366,
+        "clubs": {
+          "1729": 684
+        },
+        "minutes": 684
+      },
+      {
+        "uid": 2000447536,
+        "clubs": {
+          "814087": 1697
+        },
+        "minutes": 1697
+      },
+      {
+        "uid": 2000490976,
+        "clubs": {
+          "814087": 1453
+        },
+        "minutes": 1453
+      },
+      {
+        "uid": 2000493690,
+        "clubs": {
+          "1717": 4
+        },
+        "minutes": 4
+      },
+      {
+        "uid": 2000497000,
+        "clubs": {
+          "1725": 1256
+        },
+        "minutes": 1256
+      },
+      {
+        "uid": 2002100850,
+        "clubs": {
+          "814087": 277
+        },
+        "minutes": 277
+      },
+      {
+        "uid": 2002100852,
+        "clubs": {
+          "814087": 235
+        },
+        "minutes": 235
+      },
+      {
+        "uid": 2002100854,
+        "clubs": {
+          "814087": 16
+        },
+        "minutes": 16
+      },
+      {
+        "uid": 2002100855,
+        "clubs": {
+          "814087": 16
+        },
+        "minutes": 16
+      }
+    ],
+    "coverage": {
+      "reader_rows": 10465,
+      "selected_players_with_stats_in_window": 1174,
+      "selected_competition_rows": 626
+    },
+    "held": {
+      "ambiguous_or_unusable_player_day": 13
+    },
+    "complete_annual_coverage": false,
+    "write_authorized": false
+  }
+}

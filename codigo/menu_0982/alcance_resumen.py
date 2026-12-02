@@ -1,9 +1,6 @@
 """Read the league list in the supported FM27 summary without inferring playable mode."""
 import struct
 
-from fmsave._errors import FmsaveError
-from fmsave._container import read_index, read_section
-
 HEADER = b"\x03\x01tad.\x1f\x00"
 BUILD = "27.1.1+2511875"
 
@@ -54,6 +51,9 @@ def parse_summary(data):
 
 
 def read_summary(path):
+    from fmsave._errors import FmsaveError
+    from fmsave._container import read_index, read_section
+
     try:
         index = read_index(path)
         section = index.sections.get("save_game_summary")

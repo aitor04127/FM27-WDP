@@ -61,3 +61,5 @@ Avance de motor oficial (16/17): contrato estadístico separado y previsualizaci
 Regresión del motor oficial: 1.050 pruebas Python superadas.
 
 Avance de continuidad oficial (17): acumular todas las etapas de clubes de un jugador durante la ventana anual y penalizar la escasa participación real según aclaración del usuario. Agregador y previsualización aislados, 22 pruebas nuevas; auditoría de 421 cambios de equipo con ambos identificadores presentes y 100 casos de pocos minutos retenidos. 1.072 pruebas Python. Umbrales de penalización provisionales; no acreditadas aún extracción de etapas exactas, disponibilidad e historial. Ver `CONTINUIDAD_OFICIAL_1_0.md`. Estados sin cambio, sin prueba manual.
+
+Beta deportiva supervisada (16/17): lectura anual reproducible de dos copias con divisiones declaradas, contraste de minutos parciales por partidos fechados y motivos de retención por jugador vinculado. Ver BETA_DEPORTIVA_SUPERVISADA.md. La validación no certifica el escritor, la ascendencia automática ni la beta universal jugable.

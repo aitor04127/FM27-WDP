@@ -1,3 +1,7 @@
+# Inicio actual · beta deportiva supervisada
+
+Ejecuta **PROBAR_BETA_DEPORTIVA.cmd** para recalcular la muestra del Girona. Para usar dos copias anuales, consulta [la guía de la beta deportiva](documentacion/BETA_DEPORTIVA_SUPERVISADA.md). Las instrucciones inferiores documentan hitos anteriores.
+
 # Continuación vigente: registro de checkpoints exactos
 
 Base 3398b3d, 981 pruebas Python. Leer `documentacion/REGISTRO_CHECKPOINT_EXACTO_1_0.md` y `documentacion/HOJA_RUTA_1_0.md`. Alta explícita de descendientes de población idéntica; consulta candidata por evento, sin autorizar evaluación ambigua o escritura. No instalar este paquete ni repetir pruebas de identificación. Priorizar alcance de divisiones y estadísticas y agrupar futuras pruebas Windows. Los 22 objetivos y estados acordados se mantienen.

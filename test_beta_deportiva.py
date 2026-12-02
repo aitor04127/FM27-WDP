@@ -1,0 +1,96 @@
+from datetime import date
+from types import SimpleNamespace
+import unittest
+
+from beta_deportiva import evaluate, SAMPLE, CALENDAR
+from participacion_fechada import observed_minutes
+
+START = date(2027,6,21)
+END = date(2028,6,21)
+DAY = date(2028,3,14)
+
+
+def fixture(day=DAY, club=100, **kw):
+    fields = dict(played=True, date=day, stage_id=777, competition_id=16,
+                  home_team_id=10, away_team_id=20, home_club_uid=club,
+                  away_club_uid=200, home_team_slot=0, away_team_slot=0)
+    return SimpleNamespace(**(fields | kw))
+
+
+def match(day=DAY, **kw):
+    fields = dict(player_uid=7, player_name='Uno', has_stats=True, date=day,
+                  competition_id=16, opponent_team_id=20, stats_in_range=True, minutes=90)
+    return SimpleNamespace(**(fields | kw))
+
+
+class DatedEvidence(unittest.TestCase):
+    def observed(self, fixtures, matches):
+        return observed_minutes(fixtures,matches,{7:(9001,'Uno')},{777:16},START,END)['observed']
+
+    def test_move_counts_minimum_once_per_day(self):
+        later = date(2028,4,12)
+        self.assertEqual(self.observed([fixture(),fixture(later,300)], [match(),match(later,minutes=45)]),
+                         [dict(uid=9001,clubs={100:90,300:45},minutes=135)])
+
+    def test_conflicts_and_reserves(self):
+        for fixtures,matches in (([fixture(),fixture(club=300)],[match()]),
+                ([fixture()],[match(),match()]), ([fixture(home_team_slot=1)],[match()]),
+                ([fixture()],[match(stats_in_range=False)]), ([fixture()],[match(player_name='Otro')]),
+                ([fixture(stage_id=16,competition_id=777)],[match()])):
+            with self.subTest(fixtures=fixtures,matches=matches):
+                self.assertEqual(self.observed(fixtures,matches),[])
+
+    def test_missing_and_boundary_records(self):
+        self.assertEqual(self.observed([fixture(START),fixture(END),fixture()],
+            [match(START),match(END),match(has_stats=False)]),[])
+
+    def test_real_archived_preview_explains_every_bound_player(self):
+        r=evaluate(SAMPLE,CALENDAR)
+        self.assertEqual((r['clubes'],r['vinculados'],r['evaluados']),(48,500,230))
+        self.assertEqual(sum(r['retenidos_motor'].values()),270)
+        self.assertEqual(sum(r['retenidos_identidad'].values()),2)
+        self.assertEqual(sum(x['pa_propuesta'] is None for x in r['jugadores']),270)
+        for p in r['jugadores']:
+            self.assertEqual(bool(p['motivo_retencion']),p['pa_propuesta'] is None)
+        self.assertEqual(r['game_writes'],0)
+
+
+class DeclaredScope(unittest.TestCase):
+    def setUp(self):
+        from beta_deportiva import load
+        self.calendar = load(CALENDAR)
+
+    def test_rollover_uses_only_clubs_present_in_both_seasons(self):
+        from capturar_beta_deportiva import choose_clubs
+        fixtures=[fixture(competition_id=124,season_start_year=2027),
+                  fixture(competition_id=124,season_start_year=2028,away_club_uid=300)]
+        self.assertEqual(choose_clubs(self.calendar,fixtures,[124]),[(100,124)])
+
+    def test_repeated_or_unknown_ref_fails(self):
+        from capturar_beta_deportiva import choose_clubs
+        for refs in ([],[51,51],[987654]):
+            with self.assertRaises(ValueError):
+                choose_clubs(self.calendar,[],refs)
+
+
+class ConsoleBeta(unittest.TestCase):
+    def test_existing_report_survives_retry(self):
+        import subprocess
+        import sys
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as tmp:
+            target=Path(tmp)/'previa.json'
+            target.write_bytes(b'previo')
+            run=subprocess.run([sys.executable,'-B',str(Path(__file__).with_name('beta_deportiva.py')),
+                                '--salida',str(target)],capture_output=True)
+            self.assertNotEqual(run.returncode,0)
+            self.assertEqual(target.read_bytes(),b'previo')
+
+    def test_partial_inputs_are_rejected(self):
+        import subprocess
+        import sys
+        from pathlib import Path
+        run=subprocess.run([sys.executable,'-B',str(Path(__file__).with_name('beta_deportiva.py')),
+                            '--capturas',str(SAMPLE)],capture_output=True)
+        self.assertEqual(run.returncode,2)
