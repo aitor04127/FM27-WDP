@@ -59,3 +59,5 @@ Avance de rendimiento oficial (16/17): el usuario aclara que cuentan todas las c
 Avance de motor oficial (16/17): contrato estadístico separado y previsualización con fórmulas congeladas, sin límite de jornadas de liga; 48 clubes candidatos, 502 acumulados, 500 vinculados, 395 elegibles, 230 evaluados (13 subidas, 217 sin cambios, CA intacta). 105 evaluados superan 38 partidos oficiales. No conectar al escritor; reducciones retenidas en diagnóstico por evidencia insuficiente. Ver `MOTOR_RENDIMIENTO_OFICIAL_1_0.md`. Estados sin cambio.
 
 Regresión del motor oficial: 1.050 pruebas Python superadas.
+
+Avance de continuidad oficial (17): acumular todas las etapas de clubes de un jugador durante la ventana anual y penalizar la escasa participación real según aclaración del usuario. Agregador y previsualización aislados, 22 pruebas nuevas; auditoría de 421 cambios de equipo con ambos identificadores presentes y 100 casos de pocos minutos retenidos. 1.072 pruebas Python. Umbrales de penalización provisionales; no acreditadas aún extracción de etapas exactas, disponibilidad e historial. Ver `CONTINUIDAD_OFICIAL_1_0.md`. Estados sin cambio, sin prueba manual.

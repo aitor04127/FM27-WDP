@@ -1,0 +1,25 @@
+{
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "matched_native_identity": 1326,
+  "team_changed": 456,
+  "both_team_ids_present": 421,
+  "other_team_changes": 35,
+  "bound_rows": 500,
+  "participation_status": {
+    "NOT_LOW_MINUTES": 400,
+    "HELD_LOW_PARTICIPATION_UNVERIFIED": 100
+  },
+  "few_ratings_with_sufficient_minutes": 5,
+  "explicit_zero_appearances": 0,
+  "negative_proposals": 0,
+  "write_authorized": false,
+  "game_writes": 0,
+  "notes": [
+    "Different team IDs do not establish transfer type or dates.",
+    "Previously held players are not automatically available or healthy.",
+    "Previously filtered zero appearances are not present in the bound rows."
+  ]
+}
