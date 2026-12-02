@@ -1,0 +1,23 @@
+{
+  "status": "UNREGISTERED_POPULATION_CANDIDATE",
+  "native_save_identity_verified": false,
+  "season_closure_verified": false,
+  "ui_authorized": false,
+  "write_authorized": false,
+  "schema": 1,
+  "uncertain": [],
+  "candidates": [
+    {
+      "sha": "f2bf5da6a4316815c0e22f229d9e9e46c4ac0ee3310d36949df2b9c71c644d91",
+      "aliases": [
+        "C:\\Users\\aitor\\Documents\\Sports Interactive\\Football Manager 27\\games\\WDP_MODO_B.fm"
+      ],
+      "matched": 15938,
+      "undecoded": 0,
+      "registered": false,
+      "career": null
+    }
+  ],
+  "distinct_files": 15,
+  "excluded": 14
+}

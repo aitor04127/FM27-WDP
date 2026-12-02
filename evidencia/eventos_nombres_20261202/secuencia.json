@@ -1,0 +1,86 @@
+{
+  "status": "EXPECTED_CANDIDATE_SEQUENCE_OBSERVED",
+  "run": "0119168aa77644a7a1a59454ba0c163b",
+  "pid": 3444,
+  "event_count": 9,
+  "matched_steps": [
+    "LOAD",
+    "SAVE",
+    "LOAD"
+  ],
+  "operations": [
+    {
+      "operation": "LOAD",
+      "request_seq": 2,
+      "completion_seqs": [
+        3
+      ],
+      "duration_ms": 4280,
+      "completion_utc_ms": 1796229372924,
+      "observed_name_hashes": [
+        "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+      ],
+      "extension_only_observed": true,
+      "name_key_hashes": [
+        "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+      ],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [
+        "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+      ],
+      "expected_name_hash": "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918",
+      "name_match": true
+    },
+    {
+      "operation": "SAVE",
+      "request_seq": 4,
+      "completion_seqs": [
+        5,
+        6
+      ],
+      "duration_ms": 1149,
+      "completion_utc_ms": 1796229415180,
+      "observed_name_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "extension_only_observed": false,
+      "name_key_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [
+        "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+      ],
+      "expected_name_hash": "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b",
+      "name_match": true
+    },
+    {
+      "operation": "LOAD",
+      "request_seq": 7,
+      "completion_seqs": [
+        8,
+        9
+      ],
+      "duration_ms": 4072,
+      "completion_utc_ms": 1796229424876,
+      "observed_name_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "extension_only_observed": true,
+      "name_key_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "literal_filename_hashes": [],
+      "candidate_filename_hashes": [
+        "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+      ],
+      "expected_name_hash": "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d",
+      "name_match": true
+    }
+  ],
+  "mirror_notifications": 2,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

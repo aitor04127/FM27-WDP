@@ -12,9 +12,10 @@ from coordinador_temporada import cache_open
 from registro_anual import open_ledger
 from identificar_guardado import make_guard
 from puente_temporada import cycle,menu_projection
+from eventos_guardado import read_candidate_hint,publishable_hint
 
 
-def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None):
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None):
     ch=challenge()
     def fail(status,**extra):return closed_state(status,schema=1,**extra)
     if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):
@@ -41,6 +42,13 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
                 except (ValueError,TypeError,KeyError,OSError):
                     continuity.reset()
             elif g['status']!='NO_SAVED_POPULATION_MATCH':continuity.reset()
+        if event_trace is not None:
+            try:
+                observed=checked_ch()
+                hint=read_candidate_hint(event_trace,g,observed,clock())
+                checked_ch()
+                if hint is not None:result['event_name_candidate']=hint
+            except (OSError,ValueError,TypeError,KeyError,AttributeError):pass
         return result
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
     base=resolve(reg,a,b,files)
@@ -119,6 +127,8 @@ class StatePublisher:
         value=copy.deepcopy(s)
         value.pop('last_read_only',None)
         status=value.get('status')
+        event_hint=value.get('event_name_candidate')
+        if event_hint is not None and not publishable_hint(event_hint,self.bound,self.clock(),status):value.pop('event_name_candidate',None)
         hint=value.get('continuity')
         if hint is not None and (status!='UNREGISTERED_POPULATION_CANDIDATE' or not isinstance(hint,dict) or hint.get('status')!='PARENT_CANDIDATE_USER_CONFIRMATION_REQUIRED' or self.bound!=tuple(hint.get(k) for k in ('pid','nonce','loads')) or type(hint.get('observed_utc')) is not int or not 0<=self.clock()-hint['observed_utc']<=180 or any(hint.get(k) is not False for k in ('write_authorized','registration_authorized','native_lineage_verified','native_save_identity_verified'))):
             value.pop('continuity',None)
@@ -217,7 +227,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             watchdog.write('Cycle UTC '+str(now())+'\n');watchdog.flush()
                             faulthandler.dump_traceback_later(900,file=watchdog,exit=True)
                             try:
-                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity)
+                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl')
                                 publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                             finally:faulthandler.cancel_dump_traceback_later()
                     except Exception as e:

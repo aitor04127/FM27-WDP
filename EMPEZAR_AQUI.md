@@ -1,3 +1,9 @@
+# Continuación actual: observación de nombres validada
+
+Leer el último apartado de `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. Secuencia real A/A2/B y B no registrada comprobadas. 795 pruebas Python; diagnóstico de candidato de nombre integrado en Python, aún no desplegado. No repetir prueba ni instalar por ahora. Identidad y ascendencia nativas no verificadas; escritor de producción deshabilitado.
+
+---
+
 # Continuación actual: observador diagnóstico de guardados
 
 Leer `documentacion/OBSERVADOR_GUARDADOS_1_0.md`. 759 pruebas Python, 17 Rust previas. Metadatos de siete DLL analizados sin ejecutarlas. Solo una nueva prueba opt-in de eventos en Windows; no ejecutar escritor, no avanzar fecha ni sobrescribir guardados. Las DLL de FM no se distribuyen.
