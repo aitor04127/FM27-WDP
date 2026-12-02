@@ -143,3 +143,6 @@ Ancla y guardado contrastados por cursor; 813 Python, 17 Rust anteriores. Identi
 
 ## Diagnóstico de recuperación anual (2 diciembre 2026)
 Base afd5fd3. 20 nuevas pruebas, 833 Python superadas con shim de importación temporal; diagnóstico de reserva/diario/población exclusivamente de lectura, sin restauración ni permiso. Punto 19 avanza, todos los estados de hoja de ruta se mantienen. No se abre FM ni se modifican guardados. Ver RECUPERACION_ANUAL_1_0.md para el siguiente contraste mínimo de guardados existentes.
+
+## Diagnóstico automático (base b6f1feb)
+943 pruebas Python. Recopilador persistente, un ZIP local en lugar de estados manuales, correlación de evidencias observadas y análisis al completar eventos. No certificado de identidad nativa, registro de producción ni permiso de escritura. No instalar ahora, se cancela A5; próximas pruebas agrupadas. Ver DIAGNOSTICO_AUTOMATICO_1_0.md.

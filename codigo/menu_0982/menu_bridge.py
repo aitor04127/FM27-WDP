@@ -12,11 +12,11 @@ from coordinador_temporada import cache_open
 from registro_anual import open_ledger
 from identificar_guardado import make_guard
 from puente_temporada import cycle,menu_projection
-from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_cursor
+from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_cursor,observer_cursor
 from continuidad_observada import continuity_cursor_valid
 
 
-def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None):
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None,diagnostic_gate=None):
     ch=challenge()
     def fail(status,**extra):return closed_state(status,schema=1,**extra)
     if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):
@@ -33,6 +33,11 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
         return s
     gate=gate_factory(reg,folder)
     g=gate(guarded_read,None)
+    if diagnostic_gate is not None:
+        try:
+            observed=checked_ch()
+            if same_observer_cursor(ch,observed):diagnostic_gate(g,observed)
+        except (ValueError,TypeError,KeyError,OSError):pass
     if g['status']!='REGISTERED_POPULATION_CANDIDATE':
         result=fail(g['status'],**{k:g[k] for k in ('error','uncertain','candidates','distinct_files','excluded') if k in g})
         if continuity is not None:
@@ -165,6 +170,8 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from preflight_nativo_auto import NativePreflight
     from continuidad_observada import ContinuityObserver
     continuity=ContinuityObserver()
+    from diagnostico_sesion import DiagnosticRecorder,completed_cursor
+    diagnostics=DiagnosticRecorder(folder)
     from wdp_read_guard_0978 import Trace
     from wdp_cache_0982 import DiskCache
     trace=Trace(folder/'wdp_0978_etapas.log')
@@ -177,7 +184,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
         trace('engine_start'); result=advanced_worker(*args); trace('engine_result',status=result.get('status'));return result
     def traced_probe():
         trace('live_read_start'); result=probe(exe,expected_pid);trace('live_read_ok',players=len(result.get('players',[])));return result
-    watcher=SaveWatcher(); challenge=folder/'menu_sesion.json'; out=folder/'menu_estado.json'; req=folder/'menu_preferencia.json'; state=None; next_probe=0; last_session=None; missing_since=None
+    watcher=SaveWatcher(); challenge=folder/'menu_sesion.json'; out=folder/'menu_estado.json'; req=folder/'menu_preferencia.json'; state=None; next_probe=0; last_session=None; missing_since=None; last_cursor=None
     def write(s):
         # Windows readers may briefly prevent replacement. Retry only the atomic publication.
         for attempt in range(5):
@@ -206,7 +213,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                 try:ch=read_ch();valid=challenge_valid(ch,t) and ch['pid']==expected_pid
                 except (OSError,ValueError,TypeError):valid=False
                 if not valid:
-                    continuity.reset();state=None;last_session=None;publish(closed_state('WAITING_SESSION',schema=1));missing_since=missing_since or t
+                    continuity.reset();state=None;last_session=None;last_cursor=None;publish(closed_state('WAITING_SESSION',schema=1));missing_since=missing_since or t
                     # Unity can suspend heartbeats when unfocused. Stay alive while the same FM process exists.
                     if t-missing_since>45:
                         try:
@@ -218,6 +225,9 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                 publisher.bind(ch)
                 if session(ch)!=last_session:
                     continuity.reset();state=None;next_probe=0;last_session=session(ch);publisher.checking()
+                cursor=observer_cursor(ch)
+                if cursor is not None and cursor!=last_cursor and completed_cursor(folder/'wdp_eventos_guardado.jsonl',ch):
+                    next_probe=0;last_cursor=cursor
                 if req.exists():
                     try:
                         r=read(req);req.unlink();ch=read_ch()
@@ -234,14 +244,22 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             watchdog.write('Cycle UTC '+str(now())+'\n');watchdog.flush()
                             faulthandler.dump_traceback_later(900,file=watchdog,exit=True)
                             try:
-                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl')
+                                captured=[]
+                                def collect_gate(g,c):captured.append((copy.deepcopy(g),copy.deepcopy(c)))
+                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl',diagnostic_gate=collect_gate)
                                 # Rebind to the latest heartbeat before publishing any event hint.
                                 if 'event_name_candidate' in state or 'continuity' in state:
                                     latest=read_ch()
                                     if not challenge_valid(latest,now()) or session(latest)!=publisher.bound or latest['pid']!=expected_pid:
                                         state.pop('event_name_candidate',None);state.pop('continuity',None)
                                     else:publisher.bind(latest)
-                                publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
+                                published=publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
+                                if captured:
+                                    try:
+                                        g,anchor=captured[-1]
+                                        if diagnostics.capture(g,published,folder/'wdp_eventos_guardado.jsonl',read_ch,anchor,now):trace('diagnostic_bundle_updated')
+                                    except Exception as e:
+                                        trace('diagnostic_bundle_error',error=type(e).__name__,detail=str(e)[:200])
                             finally:faulthandler.cancel_dump_traceback_later()
                     except Exception as e:
                         continuity.reset();trace('cycle_error',error=type(e).__name__,detail=str(e));state=None;publish(closed_state('WAITING_OR_READ_FAILED',schema=1,error=type(e).__name__,detail=str(e)[:300]))

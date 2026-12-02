@@ -1,0 +1,40 @@
+{
+  "evidence": "Real event log and population comparisons; reconstructed heartbeat, inventories and menu states; not Windows observation",
+  "report": {
+    "game_writes": 0,
+    "identity_candidate_groups": {
+      "9694864": [
+        "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+        "8ec946c6eae0d511e8dd060972c45cde06fa835beace6dd7f7349d45adce5d75"
+      ]
+    },
+    "native_lineage_verified": false,
+    "native_save_identity_verified": false,
+    "observations": 2,
+    "observed_transitions": [
+      {
+        "destination_observed_utc": 1796234130,
+        "destination_sha": "8ec946c6eae0d511e8dd060972c45cde06fa835beace6dd7f7349d45adce5d75",
+        "disk_identity_candidate": 9694864,
+        "game_writes": 0,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "registration_authorized": false,
+        "run": "733d8235f5ca464a83bab54d191e1063",
+        "save_seq": 6,
+        "source_bytes_at_load_verified": false,
+        "source_observed_utc": 1796234102,
+        "source_operation": "LOAD",
+        "source_seq": 3,
+        "source_sha": "1d850fdc83363e94ab7ddbac22657dc3a69df8a49c4a580e637c662d83862761",
+        "status": "PERSISTED_OBSERVED_TRANSITION_ONLY",
+        "write_authorized": false
+      }
+    ],
+    "registration_authorized": false,
+    "schema": 1,
+    "status": "LOCAL_DIAGNOSTIC_ONLY",
+    "unresolved_saves": [],
+    "write_authorized": false
+  }
+}

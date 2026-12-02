@@ -31,3 +31,5 @@ Decisión posterior del usuario: fecha anual predeterminada 20 de junio del cale
 Última prioridad vigente: leer documentacion/FASES_PERIODOS_Y_REINICIO.md. Base 6d3e8f2; 864 pruebas Python. No reiniciar el proyecto ni repetir A/A2/B. El usuario realiza únicamente el reinicio y bifurcación de A2 documentados; el análisis posterior es offline.
 
 Continuación posterior a 5dc403d: leer CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md. Capturas y log ya contrastados; no pedir de nuevo los guardados anteriores. 903 pruebas Python; nuevos nombres estructurales solo diagnóstico, requieren prueba Windows. No autorizar escritor por hash de nombre. Mantener los 22 objetivos y la política de ambos modos masculinos.
+
+Última continuación vigente: leer documentacion/DIAGNOSTICO_AUTOMATICO_1_0.md. Base b6f1feb, 943 pruebas Python. El usuario quiere agrupar pruebas y evitar microupdates. Se cancela A5; recopilador automático de observaciones integrado, ZIP local y parentescos candidatos persistentes, sin autoridad de producción. Continuar módulos completos con datos existentes antes de pedir intervención. Mantener 22 objetivos y protecciones.

@@ -145,7 +145,11 @@ def same_observer_cursor(a,b):
     return cursor is not None and cursor==observer_cursor(b)
 
 
-def candidate_hint(rows,gate,ch,now):
+def candidate_hint(rows,gate,ch,now,*,diagnostic_max_age=None):
+    # Extended age is exclusively for archived evidence; live publication
+    # independently enforces HINT_TTL and cannot use an expired observation.
+    max_age=HINT_TTL if diagnostic_max_age is None else diagnostic_max_age
+    if type(max_age) is not int or not HINT_TTL<=max_age<=900:return None
     from puente_temporada import valid
     if not valid(ch,now) or gate.get('status') not in HINT_STATES or gate.get('uncertain')!=[] or gate.get('loads')!=ch['loads']:return None
     if not all(gate.get(k) is False for k in ('native_save_identity_verified','write_authorized','registration_authorized','native_lineage_verified')):return None
@@ -158,7 +162,7 @@ def candidate_hint(rows,gate,ch,now):
     if correlated and cursor!=(g[0]['run'],g[-1]['seq']):return None
     last=ops[-1];when=last['completion_utc_ms']//1000
     if correlated and ch['utc']<when:return None
-    if not 0<=now-when<=HINT_TTL:return None
+    if not 0<=now-when<=max_age:return None
     # The last operation must identify exactly one basename on the observed key.
     names=last['observed_name_hashes']
     structural=last['structural_filename_hashes']

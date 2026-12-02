@@ -123,3 +123,6 @@ Ver `documentacion/RECUPERACION_ANUAL_1_0.md`. No instalar ni ejecutar el escrit
 
 ### Última evidencia: contraste de interfaz y nombres nuevos
 Continuar desde `documentacion/CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md`, no repetir A3/A4 ni el contraste de los tres jugadores. 903 pruebas Python; se requiere validación Windows de la evidencia estructural separada y desglose brasileño si disponible. No habilitar escritura ni instalar en silencio. Hoja de ruta original de 22 objetivos en `documentacion/HOJA_RUTA_1_0.md`.
+
+### Última continuación vigente: diagnóstico automático
+Leer `documentacion/DIAGNOSTICO_AUTOMATICO_1_0.md` y usar HEAD. 943 pruebas Python, recopilación integrada offline. Cancelada la prueba aislada A5. No instalar todavía; agrupar cambios y futuras validaciones en una única intervención con `WDP_DIAGNOSTICO.zip`. Mantener la hoja de ruta original y el bloqueo de escrituras.
