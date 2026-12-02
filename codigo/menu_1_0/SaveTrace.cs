@@ -81,16 +81,34 @@ namespace WorldwideDynamicPotentialMenu {
             if(type=="System.String")return new {type,evidence=StringEvidence(Zero(value,"AsString") as string)};
             return new {type};
         }
+        // A new Save As target does not exist when the observer starts. Observe a
+        // hash only for the already validated six-key schema and explicit .fm field.
+        // This is a separate, unverified diagnostic kind, NOT a path or native ID.
+        private static object? StructuralNameEvidence(string? stem,string? extension){
+            if(!String.Equals(extension,".fm",StringComparison.OrdinalIgnoreCase)||String.IsNullOrWhiteSpace(stem)||stem.Length>251||stem!=stem.Trim()||stem.EndsWith(".",StringComparison.Ordinal)||stem.EndsWith(".fm",StringComparison.OrdinalIgnoreCase)||stem.IndexOfAny(Path.GetInvalidFileNameChars())>=0||stem.IndexOfAny(new[]{'/', '\\', ':'})>=0||stem.Any(Char.IsControl))return null;
+            return new {kind="fm_structural_name_hash",sha256=Hash(Encoding.UTF8.GetBytes((stem+".fm").ToLowerInvariant()))};
+        }
         private static object RecordEvidence(Record? record){
             var fields=new List<object>();
             if(record==null||!(Prop(record,"Count") is int n)||n<0||n>64)return new {status="RECORD_UNAVAILABLE",fields};
             try{
                 var en=Zero(record,"GetEnumerator");
                 if(en==null)return new {status="ENUMERATOR_UNAVAILABLE",fields};
+                var keys=new HashSet<uint>();int stemIndex=-1;string? stem=null,extension=null;bool exact=true;
                 for(int i=0;i<n;i++){
                     if(!(Zero(en,"MoveNext") is bool more)||!more)return new {status="EARLY_END",fields};
-                    var pair=Prop(en,"Current");var key=Prop(pair,"Key");
-                    fields.Add(new {key=key is uint u?(uint?)u:null,index=i,value=Typed(Prop(pair,"Value"))});
+                    var pair=Prop(en,"Current");var key=Prop(pair,"Key");var value=Prop(pair,"Value");
+                    fields.Add(new {key=key is uint u?(uint?)u:null,index=i,value=Typed(value)});
+                    if(!(key is uint k)||!keys.Add(k)){exact=false;continue;}
+                    if(k==1818715758u||k==1129214285u){
+                        if(value==null||value.GetType().FullName!="SI.Core.TypedValue"||(Prop(Prop(value,"DataType"),"FullName") as string)!="System.String"){exact=false;continue;}
+                        var text=Zero(value,"AsString") as string;
+                        if(k==1818715758u){stem=text;stemIndex=i;}else extension=text;
+                    }
+                }
+                if(exact&&n==6&&stemIndex>=0&&keys.SetEquals(new uint[]{1818715758u,2037395809u,1718052462u,1094201376u,1129214285u,1131498817u})&&stem!=null&&!CandidateNames.Contains(stem+".fm")){
+                    var evidence=StructuralNameEvidence(stem,extension);
+                    if(evidence!=null)fields[stemIndex]=new {key=1818715758u,index=stemIndex,value=new {type="System.String",evidence}};
                 }
                 return new {status="RECORD_OBSERVED",count=n,fields};
             }catch(Exception e){return new {status="RECORD_READ_FAILED",error=e.GetBaseException().GetType().Name,fields};}
@@ -168,7 +186,7 @@ namespace WorldwideDynamicPotentialMenu {
                     // Track before patch invocation in case backend throws after applying a detour.
                     installed.Add(item);patch.Invoke(harmony,args);
                 }
-                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only",patch_arity=patchArity,name_evidence_version=2,candidate_names_count=CandidateNames.Count});
+                active=true;Emit("OBSERVER_ATTACHED",new {hooks=installed.Count,scope="diagnostic_only",patch_arity=patchArity,name_evidence_version=2,structural_name_evidence=1,candidate_names_count=CandidateNames.Count});
             }catch(Exception e){
                 active=false;bool rollback=true;
                 if(harmony!=null&&undo!=null)foreach(var item in installed.AsEnumerable().Reverse())try{undo.Invoke(harmony,new object[]{item.original,item.prefix});}catch{rollback=false;}

@@ -30,6 +30,18 @@ def name_key_hashes(row):
     selected=[f for f in fields if f['key']==1818715758 and f.get('value',{}).get('type')=='System.String']
     return hashes({'detail':{'status':'RECORD_OBSERVED','fields':selected}})
 
+def structural_name_hashes(row):
+    # Separate evidence, never consumed by candidate_hint or save_transition.
+    d=row['detail'];fields=d.get('fields')
+    if d.get('status')!='RECORD_OBSERVED' or d.get('count')!=6 or not isinstance(fields,list) or len(fields)!=6:return set()
+    if not all(isinstance(f,dict) and type(f.get('key')) is int for f in fields):return set()
+    if {f['key'] for f in fields}!={1818715758,2037395809,1718052462,1094201376,1129214285,1131498817} or [f.get('index') for f in fields]!=list(range(6)):return set()
+    by_key={f['key']:f.get('value',{}) for f in fields}
+    stem,ext=by_key[1818715758],by_key[1129214285]
+    if stem.get('type')!='System.String' or ext.get('type')!='System.String' or ext.get('evidence',{}).get('kind')!='fm_extension_only':return set()
+    ev=stem.get('evidence',{}); h=ev.get('sha256','')
+    return {h} if ev.get('kind')=='fm_structural_name_hash' and isinstance(h,str) and re.fullmatch('[0-9a-f]{64}',h) and h!=EXTENSION_HASH else set()
+
 def extension_only(row):
     fields=row['detail'].get('fields',[])
     if not isinstance(fields,list):return False
@@ -88,7 +100,8 @@ def parse_operations(g):
         operations.append(dict(operation=op,request_seq=req['seq'],completion_seqs=notifications,
             duration_ms=done['utc']-req['utc'],completion_utc_ms=g[pos-1]['utc'],observed_name_hashes=sorted(hashes(req)),
             extension_only_observed=extension_only(req),name_key_hashes=sorted(name_key_hashes(req)),literal_filename_hashes=sorted(hashes(req,'fm_name_hash')),
-            candidate_filename_hashes=sorted(hashes(req,'fm_candidate_name_hash'))))
+            candidate_filename_hashes=sorted(hashes(req,'fm_candidate_name_hash')),
+            structural_filename_hashes=sorted(structural_name_hashes(req)) if g[0]['detail'].get('structural_name_evidence')==1 else []))
     return operations,mirrors,True
 
 def analyze(rows,expected):

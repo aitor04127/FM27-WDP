@@ -1,0 +1,212 @@
+{
+  "build": "27.1.1+2511875",
+  "date": "2028-06-21",
+  "baseline_sha": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint_sha": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "settings": [
+    {
+      "nation_code": 771,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 1649,
+      "sex": "MALE",
+      "division_label": "Liga Profesional",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 755,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 757,
+      "sex": "MALE",
+      "division_label": "Profvoetbal 1A",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 1651,
+      "sex": "MALE",
+      "division_label": "Brasileirão",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 761,
+      "sex": "MALE",
+      "division_label": "HNL",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 796,
+      "sex": "MALE",
+      "division_label": "Segunda Federación",
+      "levels": 4,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 769,
+      "sex": "MALE",
+      "division_label": "Ligue 1",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 765,
+      "sex": "MALE",
+      "division_label": "EFL Championship",
+      "levels": 2,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 776,
+      "sex": "MALE",
+      "division_label": "Serie A",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 784,
+      "sex": "MALE",
+      "division_label": "Eredivisie",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 788,
+      "sex": "MALE",
+      "division_label": "Liga Portugal",
+      "levels": 1,
+      "mode": "PLAYABLE"
+    },
+    {
+      "nation_code": 799,
+      "sex": "MALE",
+      "division_label": "Süper Lig",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 771,
+      "sex": "FEMALE",
+      "division_label": "Frauen-Bundesliga",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 796,
+      "sex": "FEMALE",
+      "division_label": "Liga F",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 769,
+      "sex": "FEMALE",
+      "division_label": "Première Ligue",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 765,
+      "sex": "FEMALE",
+      "division_label": "WSL",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    },
+    {
+      "nation_code": 776,
+      "sex": "FEMALE",
+      "division_label": "Serie A Women",
+      "levels": 1,
+      "mode": "VIEW_ONLY"
+    }
+  ],
+  "players": [
+    {
+      "uid": 16254092,
+      "section": "current",
+      "stats": {
+        "appearances": 36,
+        "rating": "6.94",
+        "goals": 7,
+        "assists": 10
+      }
+    },
+    {
+      "uid": 2000330022,
+      "section": "history",
+      "archive_year": 2027,
+      "stats": {
+        "appearances": 27,
+        "rating": "6.93",
+        "goals": 13,
+        "assists": 2
+      }
+    },
+    {
+      "uid": 19270227,
+      "section": "history",
+      "archive_year": 2027,
+      "stats": {
+        "appearances": 48,
+        "rating": "7.02",
+        "assists": 0
+      }
+    },
+    {
+      "uid": 19270227,
+      "section": "current",
+      "stats": {
+        "appearances": 22,
+        "rating": "6.96",
+        "goals": 0,
+        "assists": 0
+      }
+    }
+  ],
+  "known_names": [
+    "WDP_MODO_A.fm",
+    "WDP_MODO_B.fm",
+    "WDP_MODO_C.fm",
+    "WDP_DIAG_EVENTOS_A.fm",
+    "WDP_DIAG_EVENTOS_A2.fm",
+    "WDP_REINICIO_A3.fm",
+    "WDP_RAMA_A4.fm"
+  ],
+  "screenshots": [
+    {
+      "name": "image(20261202-173949).png",
+      "sha256": "d16d42f13412dc5b1a42cc29ecb4f8265c4288636155a367f8ca460b894069b7"
+    },
+    {
+      "name": "image(20261202-174006).png",
+      "sha256": "ba5a0d5f1081867053363fe41bc5848ea3556d00116de473c84ea6d789c1befc"
+    },
+    {
+      "name": "image(20261202-174019).png",
+      "sha256": "0e7b5b25b7c24effa75ab766faf0fc1f259c6aa51c4bb0d7cee47cc6cf5a7c30"
+    },
+    {
+      "name": "image(20261202-174048).png",
+      "sha256": "730e09a94bac739fbdb1e178e472cebe3c2f74b96d44383eb84c7fe3940f987c"
+    },
+    {
+      "name": "image(20261202-174123).png",
+      "sha256": "3d82bfa46467e2b0e0b86ecd4935039c2f829b1688523b3b08c04a75b5eb9012"
+    },
+    {
+      "name": "image(20261202-174151).png",
+      "sha256": "edbd03ed6c0d57906af1e2ec0eab63e55129003903e8ac783da8f3dfe46b1840"
+    }
+  ]
+}

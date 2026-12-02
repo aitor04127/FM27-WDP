@@ -1,0 +1,1232 @@
+{
+  "status": "UI_SAMPLE_CONTRAST_ONLY",
+  "settings": [
+    {
+      "nation_code": 771,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 1649,
+      "sex": "MALE",
+      "division_label": "Liga Profesional",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 755,
+      "sex": "MALE",
+      "division_label": "Bundesliga",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 757,
+      "sex": "MALE",
+      "division_label": "Profvoetbal 1A",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 1651,
+      "sex": "MALE",
+      "division_label": "Brasileirão",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 761,
+      "sex": "MALE",
+      "division_label": "HNL",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 796,
+      "sex": "MALE",
+      "division_label": "Segunda Federación",
+      "levels": 4,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        3,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 769,
+      "sex": "MALE",
+      "division_label": "Ligue 1",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 765,
+      "sex": "MALE",
+      "division_label": "EFL Championship",
+      "levels": 2,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        1,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 776,
+      "sex": "MALE",
+      "division_label": "Serie A",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 784,
+      "sex": "MALE",
+      "division_label": "Eredivisie",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 788,
+      "sex": "MALE",
+      "division_label": "Liga Portugal",
+      "levels": 1,
+      "mode": "PLAYABLE",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 799,
+      "sex": "MALE",
+      "division_label": "Süper Lig",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 771,
+      "sex": "FEMALE",
+      "division_label": "Frauen-Bundesliga",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 796,
+      "sex": "FEMALE",
+      "division_label": "Liga F",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 769,
+      "sex": "FEMALE",
+      "division_label": "Première Ligue",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 765,
+      "sex": "FEMALE",
+      "division_label": "WSL",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    },
+    {
+      "nation_code": 776,
+      "sex": "FEMALE",
+      "division_label": "Serie A Women",
+      "levels": 1,
+      "mode": "VIEW_ONLY",
+      "raw_values": [
+        0,
+        0
+      ],
+      "depth_matches_sample": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Luka Sučić",
+      "observed": {
+        "appearances": 36,
+        "rating": "6.94",
+        "assists": 10,
+        "goals": 7
+      },
+      "ui": {
+        "appearances": 36,
+        "rating": "6.94",
+        "goals": 7,
+        "assists": 10
+      },
+      "match": true
+    },
+    {
+      "name": "Gaoussou Diakité",
+      "observed": {
+        "appearances": 27,
+        "rating": "6.93",
+        "assists": 2,
+        "goals": 13
+      },
+      "ui": {
+        "appearances": 27,
+        "rating": "6.93",
+        "goals": 13,
+        "assists": 2
+      },
+      "match": true
+    },
+    {
+      "name": "Hugo Souza",
+      "observed": {
+        "appearances": 48,
+        "rating": "7.02",
+        "assists": 0
+      },
+      "ui": {
+        "appearances": 48,
+        "rating": "7.02",
+        "assists": 0
+      },
+      "match": true
+    },
+    {
+      "name": "Hugo Souza",
+      "observed": {
+        "appearances": 22,
+        "rating": "6.96",
+        "assists": 0,
+        "goals": 0
+      },
+      "ui": {
+        "appearances": 22,
+        "rating": "6.96",
+        "goals": 0,
+        "assists": 0
+      },
+      "match": true
+    }
+  ],
+  "calendar_example": {
+    "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+    "prior_remainder": {
+      "starts": 24,
+      "substitute_appearances": 0,
+      "minutes": 2160,
+      "rated_appearances": 24,
+      "goals": 0,
+      "assists": 0,
+      "rating_tenths": 1674
+    },
+    "current": {
+      "starts": 22,
+      "substitute_appearances": 0,
+      "minutes": 1980,
+      "rated_appearances": 22,
+      "goals": 0,
+      "assists": 0,
+      "rating_tenths": 1531
+    },
+    "combined": {
+      "starts": 46,
+      "substitute_appearances": 0,
+      "minutes": 4140,
+      "rated_appearances": 46,
+      "goals": 0,
+      "assists": 0,
+      "rating_tenths": 3205
+    },
+    "appearances": 46,
+    "average_rating": 6.967391304347826,
+    "competition_reference_candidate": 124,
+    "period_verified": false,
+    "division_verified": false,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0
+  },
+  "flamengo_samples": {
+    "rows": [
+      {
+        "player_uid": 19219772,
+        "player_name": "Léo Pereira",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 19,
+          "substitute_appearances": 0,
+          "minutes": 1681,
+          "rated_appearances": 19,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1355
+        },
+        "current": {
+          "starts": 16,
+          "substitute_appearances": 0,
+          "minutes": 1440,
+          "rated_appearances": 16,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1115
+        },
+        "combined": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 3121,
+          "rated_appearances": 35,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 2470
+        },
+        "appearances": 35,
+        "average_rating": 7.057142857142857,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19250980,
+        "player_name": "Bruno Henrique",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 13,
+          "substitute_appearances": 2,
+          "minutes": 1088,
+          "rated_appearances": 13,
+          "goals": 4,
+          "assists": 1,
+          "rating_tenths": 897
+        },
+        "current": {
+          "starts": 7,
+          "substitute_appearances": 10,
+          "minutes": 700,
+          "rated_appearances": 12,
+          "goals": 6,
+          "assists": 1,
+          "rating_tenths": 837
+        },
+        "combined": {
+          "starts": 20,
+          "substitute_appearances": 12,
+          "minutes": 1788,
+          "rated_appearances": 25,
+          "goals": 10,
+          "assists": 2,
+          "rating_tenths": 1734
+        },
+        "appearances": 32,
+        "average_rating": 6.936,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19259406,
+        "player_name": "Pedro",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 14,
+          "substitute_appearances": 2,
+          "minutes": 1133,
+          "rated_appearances": 14,
+          "goals": 5,
+          "assists": 1,
+          "rating_tenths": 973
+        },
+        "current": {
+          "starts": 14,
+          "substitute_appearances": 1,
+          "minutes": 1169,
+          "rated_appearances": 14,
+          "goals": 8,
+          "assists": 2,
+          "rating_tenths": 1012
+        },
+        "combined": {
+          "starts": 28,
+          "substitute_appearances": 3,
+          "minutes": 2302,
+          "rated_appearances": 28,
+          "goals": 13,
+          "assists": 3,
+          "rating_tenths": 1985
+        },
+        "appearances": 31,
+        "average_rating": 7.089285714285714,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19260170,
+        "player_name": "Léo Ortiz",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 16,
+          "substitute_appearances": 2,
+          "minutes": 1459,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 1182
+        },
+        "current": {
+          "starts": 20,
+          "substitute_appearances": 1,
+          "minutes": 1740,
+          "rated_appearances": 21,
+          "goals": 0,
+          "assists": 4,
+          "rating_tenths": 1464
+        },
+        "combined": {
+          "starts": 36,
+          "substitute_appearances": 3,
+          "minutes": 3199,
+          "rated_appearances": 38,
+          "goals": 0,
+          "assists": 6,
+          "rating_tenths": 2646
+        },
+        "appearances": 39,
+        "average_rating": 6.963157894736842,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19270227,
+        "player_name": "Hugo Souza",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 24,
+          "substitute_appearances": 0,
+          "minutes": 2160,
+          "rated_appearances": 24,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1674
+        },
+        "current": {
+          "starts": 22,
+          "substitute_appearances": 0,
+          "minutes": 1980,
+          "rated_appearances": 22,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1531
+        },
+        "combined": {
+          "starts": 46,
+          "substitute_appearances": 0,
+          "minutes": 4140,
+          "rated_appearances": 46,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 3205
+        },
+        "appearances": 46,
+        "average_rating": 6.967391304347826,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19281137,
+        "player_name": "Ayrton Lucas",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 17,
+          "substitute_appearances": 1,
+          "minutes": 1564,
+          "rated_appearances": 18,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1225
+        },
+        "current": {
+          "starts": 22,
+          "substitute_appearances": 0,
+          "minutes": 1943,
+          "rated_appearances": 22,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 1519
+        },
+        "combined": {
+          "starts": 39,
+          "substitute_appearances": 1,
+          "minutes": 3507,
+          "rated_appearances": 40,
+          "goals": 1,
+          "assists": 3,
+          "rating_tenths": 2744
+        },
+        "appearances": 40,
+        "average_rating": 6.86,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 19321605,
+        "player_name": "Emerson Royal",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 13,
+          "substitute_appearances": 3,
+          "minutes": 1155,
+          "rated_appearances": 14,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 943
+        },
+        "current": {
+          "starts": 16,
+          "substitute_appearances": 2,
+          "minutes": 1441,
+          "rated_appearances": 17,
+          "goals": 2,
+          "assists": 3,
+          "rating_tenths": 1165
+        },
+        "combined": {
+          "starts": 29,
+          "substitute_appearances": 5,
+          "minutes": 2596,
+          "rated_appearances": 31,
+          "goals": 2,
+          "assists": 4,
+          "rating_tenths": 2108
+        },
+        "appearances": 34,
+        "average_rating": 6.8,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 43036636,
+        "player_name": "Jorginho",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 15,
+          "substitute_appearances": 4,
+          "minutes": 1236,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 8,
+          "rating_tenths": 1206
+        },
+        "current": {
+          "starts": 16,
+          "substitute_appearances": 4,
+          "minutes": 1313,
+          "rated_appearances": 20,
+          "goals": 0,
+          "assists": 7,
+          "rating_tenths": 1386
+        },
+        "combined": {
+          "starts": 31,
+          "substitute_appearances": 8,
+          "minutes": 2549,
+          "rated_appearances": 37,
+          "goals": 0,
+          "assists": 15,
+          "rating_tenths": 2592
+        },
+        "appearances": 39,
+        "average_rating": 7.005405405405406,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 67103216,
+        "player_name": "Saúl",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 16,
+          "substitute_appearances": 4,
+          "minutes": 1246,
+          "rated_appearances": 18,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1238
+        },
+        "current": {
+          "starts": 14,
+          "substitute_appearances": 7,
+          "minutes": 1163,
+          "rated_appearances": 19,
+          "goals": 1,
+          "assists": 3,
+          "rating_tenths": 1305
+        },
+        "combined": {
+          "starts": 30,
+          "substitute_appearances": 11,
+          "minutes": 2409,
+          "rated_appearances": 37,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 2543
+        },
+        "appearances": 41,
+        "average_rating": 6.872972972972973,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 75030680,
+        "player_name": "Erick Pulgar",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 9,
+          "substitute_appearances": 5,
+          "minutes": 798,
+          "rated_appearances": 12,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 816
+        },
+        "current": {
+          "starts": 11,
+          "substitute_appearances": 5,
+          "minutes": 938,
+          "rated_appearances": 16,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 1095
+        },
+        "combined": {
+          "starts": 20,
+          "substitute_appearances": 10,
+          "minutes": 1736,
+          "rated_appearances": 28,
+          "goals": 3,
+          "assists": 1,
+          "rating_tenths": 1911
+        },
+        "appearances": 30,
+        "average_rating": 6.825,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 76040741,
+        "player_name": "Jorge Carrascal",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 5,
+          "substitute_appearances": 14,
+          "minutes": 678,
+          "rated_appearances": 14,
+          "goals": 3,
+          "assists": 2,
+          "rating_tenths": 950
+        },
+        "current": {
+          "starts": 8,
+          "substitute_appearances": 10,
+          "minutes": 791,
+          "rated_appearances": 12,
+          "goals": 5,
+          "assists": 3,
+          "rating_tenths": 847
+        },
+        "combined": {
+          "starts": 13,
+          "substitute_appearances": 24,
+          "minutes": 1469,
+          "rated_appearances": 26,
+          "goals": 8,
+          "assists": 5,
+          "rating_tenths": 1797
+        },
+        "appearances": 37,
+        "average_rating": 6.911538461538462,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      {
+        "player_uid": 78059416,
+        "player_name": "Giorgian De Arrascaeta",
+        "status": "CUMULATIVE_LEAGUE_BUCKET_CANDIDATE_ONLY",
+        "prior_remainder": {
+          "starts": 16,
+          "substitute_appearances": 2,
+          "minutes": 1072,
+          "rated_appearances": 16,
+          "goals": 4,
+          "assists": 4,
+          "rating_tenths": 1090
+        },
+        "current": {
+          "starts": 14,
+          "substitute_appearances": 4,
+          "minutes": 1090,
+          "rated_appearances": 15,
+          "goals": 4,
+          "assists": 8,
+          "rating_tenths": 1070
+        },
+        "combined": {
+          "starts": 30,
+          "substitute_appearances": 6,
+          "minutes": 2162,
+          "rated_appearances": 31,
+          "goals": 8,
+          "assists": 12,
+          "rating_tenths": 2160
+        },
+        "appearances": 36,
+        "average_rating": 6.967741935483871,
+        "competition_reference_candidate": 124,
+        "period_verified": false,
+        "division_verified": false,
+        "native_save_identity_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    ],
+    "held": {
+      "MISSING_OR_AMBIGUOUS_SAMPLE": 9
+    },
+    "complete_population": false,
+    "period_verified": false,
+    "division_verified": false,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0
+  },
+  "trace": {
+    "events": 49,
+    "runs": [
+      {
+        "run": "12f8a403d8534081a287f1a884643129",
+        "pid": 24024,
+        "event_count": 1,
+        "complete": false,
+        "blocked": true,
+        "mirrors": 0,
+        "operations": []
+      },
+      {
+        "run": "adf7162ab7614f9ab2850b7ab76ca667",
+        "pid": 18424,
+        "event_count": 9,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 2,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4243,
+            "completion_utc_ms": 1796228066289,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1158,
+            "completion_utc_ms": 1796228101290,
+            "observed_name_hashes": [],
+            "extension_only_observed": false,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          },
+          {
+            "operation": "LOAD",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "duration_ms": 4071,
+            "completion_utc_ms": 1796228110149,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          }
+        ]
+      },
+      {
+        "run": "0119168aa77644a7a1a59454ba0c163b",
+        "pid": 3444,
+        "event_count": 9,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 2,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4280,
+            "completion_utc_ms": 1796229372924,
+            "observed_name_hashes": [
+              "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_MODO_A.fm"
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1149,
+            "completion_utc_ms": 1796229415180,
+            "observed_name_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "extension_only_observed": false,
+            "name_key_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_DIAG_EVENTOS_A2.fm"
+          },
+          {
+            "operation": "LOAD",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "duration_ms": 4072,
+            "completion_utc_ms": 1796229424876,
+            "observed_name_hashes": [
+              "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "e7ad90824f3c97cb1b32bbc60197e7d13b526b526d2d75ae70d4b2b3e43e245d"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_MODO_B.fm"
+          }
+        ]
+      },
+      {
+        "run": "b9904062431a441083a08b175dac3fa8",
+        "pid": 29184,
+        "event_count": 6,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 1,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4135,
+            "completion_utc_ms": 1796232035437,
+            "observed_name_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_DIAG_EVENTOS_A2.fm"
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1141,
+            "completion_utc_ms": 1796232055010,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          }
+        ]
+      },
+      {
+        "run": "06c19184b3364ef096c2794c2330bc8e",
+        "pid": 20084,
+        "event_count": 9,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 2,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4171,
+            "completion_utc_ms": 1796232134386,
+            "observed_name_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_DIAG_EVENTOS_A2.fm"
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1124,
+            "completion_utc_ms": 1796232152339,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "duration_ms": 1158,
+            "completion_utc_ms": 1796232209472,
+            "observed_name_hashes": [],
+            "extension_only_observed": false,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          }
+        ]
+      },
+      {
+        "run": "d3de4c31f5a34b39858617a907ddec6a",
+        "pid": 24400,
+        "event_count": 6,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 1,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4155,
+            "completion_utc_ms": 1796232384698,
+            "observed_name_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_DIAG_EVENTOS_A2.fm"
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1120,
+            "completion_utc_ms": 1796232403702,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          }
+        ]
+      },
+      {
+        "run": "575fde5a412846a69ef9f7e7ce17e47b",
+        "pid": 12228,
+        "event_count": 9,
+        "complete": true,
+        "blocked": false,
+        "mirrors": 2,
+        "operations": [
+          {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "duration_ms": 4212,
+            "completion_utc_ms": 1796232467611,
+            "observed_name_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "extension_only_observed": true,
+            "name_key_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [
+              "335f082c76df1a4b39a6e40a37466c31339a855966fbba83d5b375209097e93b"
+            ],
+            "structural_filename_hashes": [],
+            "known_name_candidate": "WDP_DIAG_EVENTOS_A2.fm"
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "duration_ms": 1154,
+            "completion_utc_ms": 1796232491285,
+            "observed_name_hashes": [],
+            "extension_only_observed": true,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          },
+          {
+            "operation": "SAVE",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "duration_ms": 1142,
+            "completion_utc_ms": 1796232526490,
+            "observed_name_hashes": [],
+            "extension_only_observed": false,
+            "name_key_hashes": [],
+            "literal_filename_hashes": [],
+            "candidate_filename_hashes": [],
+            "structural_filename_hashes": [],
+            "known_name_candidate": null
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "OBSERVER_BLOCKED": 1,
+      "OBSERVER_ATTACHED": 6,
+      "LOAD_REQUEST": 8,
+      "LOAD_COMPLETED_EVENT": 10,
+      "SAVE_REQUEST": 8,
+      "SAVE_COMPLETED_EVENT": 16
+    },
+    "completed_operations": 16,
+    "mirrors": 10,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0
+  },
+  "automatic_division_detection": false,
+  "annual_stats_verified": false,
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

@@ -37,3 +37,5 @@ Avance de fases y períodos (16/17): 294 grupos candidatos en dos capturas; fase
 Avance reinicio real (14/15) y estadísticas (17): 9/9 criterios controlados; A2/A3/A4 conservan candidato y 15.941 jugadores; replay 9/9 con registro temporal. Identidad candidata integrada como evidencia de solo lectura y en alta explícita, no padre ni permiso. Sondeo histórico real: 44 filas comunes idénticas, 17 coincidencias actual/archivo, cinco filas brasileñas exceden 38 apariciones. Próximas evidencias de interfaz y log existente, sin instalación. Ver `REINICIO_REAL_ESTADISTICAS_1_0.md`. Estados sin cambio.
 
 Regresión de este avance: 881 pruebas Python superadas.
+
+Avance de contraste UI y nombres nuevos (14–17): 18 configuraciones y 4 filas de 3 jugadores contrastadas; 17 niveles masculinos. 49 eventos/7 ejecuciones, 16 operaciones completas, 10 espejos, A2 reconocido en 4 reinicios y nuevos destinos sin nombre. Se añade evidencia estructural aislada (C# sin compilar) y cálculo de acumulados candidatos para 12 filas brasileñas, sin atribución de competición ni autorización. 903 pruebas Python. Estados sin cambio. Ver `CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md`.

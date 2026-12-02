@@ -120,3 +120,6 @@ Ver `documentacion/INSTALACION_MENU_BETA.md`. `INSTALAR_MENU_BETA.cmd` compila y
 
 ## Diagnóstico de recuperación anual
 Ver `documentacion/RECUPERACION_ANUAL_1_0.md`. No instalar ni ejecutar el escritor; la herramienta nueva solo compara evidencias de una reserva de copia. Hoja de ruta oficial: `documentacion/HOJA_RUTA_1_0.md`.
+
+### Última evidencia: contraste de interfaz y nombres nuevos
+Continuar desde `documentacion/CONTRASTE_UI_Y_NOMBRE_NUEVO_1_0.md`, no repetir A3/A4 ni el contraste de los tres jugadores. 903 pruebas Python; se requiere validación Windows de la evidencia estructural separada y desglose brasileño si disponible. No habilitar escritura ni instalar en silencio. Hoja de ruta original de 22 objetivos en `documentacion/HOJA_RUTA_1_0.md`.

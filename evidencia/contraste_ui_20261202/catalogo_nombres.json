@@ -1,0 +1,47 @@
+{
+  "status": "CATALOG_READER_SAMPLE_ONLY",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "competitions": 2043,
+  "named": 0,
+  "truthy_database_ids": 1891,
+  "examples": [
+    {
+      "local_id": 0,
+      "database_id": null,
+      "name": null
+    },
+    {
+      "local_id": 7,
+      "database_id": 11,
+      "name": null
+    },
+    {
+      "local_id": 8,
+      "database_id": 12,
+      "name": null
+    },
+    {
+      "local_id": 11,
+      "database_id": 16,
+      "name": null
+    },
+    {
+      "local_id": 16,
+      "database_id": 22,
+      "name": null
+    },
+    {
+      "local_id": 124,
+      "database_id": 102423,
+      "name": null
+    },
+    {
+      "local_id": 293,
+      "database_id": 136543,
+      "name": null
+    }
+  ],
+  "warning_count": 1,
+  "write_authorized": false,
+  "game_writes": 0
+}
