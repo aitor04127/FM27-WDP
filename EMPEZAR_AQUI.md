@@ -1,3 +1,9 @@
+# Continuación vigente · acumulados de movilidad y calendario por perfil (03/12/2026, base Windows 1db52ad)
+
+Windows validó partidos y acumulados; Git limpio y main sincronizada. Leer `documentacion/ACUMULADOS_MOVILIDAD_Y_CALENDARIO.md`, `SEGUIMIENTO.md` y `HOJA_RUTA_1_0.md`. Nuevo diagnóstico por UID/club/equipo/año, con índices del lector separados por checkpoint, y extensión conservadora por perfil de tabla del mismo par de guardados, incluidos grupos sin ID. 456 móviles, 446 con filas, 959 grupos; calendario candidato 356→636, acumulados positivos 16→49 (38 jugadores; 11 multiclub), cero etapas anuales completas acreditadas. 299 pruebas específicas Linux PASS (11 nuevas). No sumar acumulados de distintos clubes sin continuidad verificada ni interpretar ausencias como cero; no repetir escritor ni leer .fm. Validar Windows offline. 22 objetivos y 13/8/1 intactos; siguiente: contrastar continuidad de los 11 casos multiclub y formatos complejos, sin habilitar producción.
+
+---
+
 # Continuación vigente · reproducción deportiva multiplataforma (03/12/2026, base local ae17b16 + parche genérico preparado)
 
 Windows: 60/61 pruebas deportivas superadas; `test_real_divisions_replay` falló en igualdad exacta del informe. La causa exacta de Windows queda pendiente: diferencia decimal sugerida por captura. Se reproduce offline una diferencia de un ULP en exp con decisiones idénticas. La prueba admite exclusivamente residual finito con tolerancia absoluta 1e-12; todos los demás campos y tipos se comparan exactamente, incluido PA/CA, orden, UID y permisos. Dos nuevas pruebas; 63 raíz + 67 menú PASS Linux. No cambia motor, fixtures, ni partidas. Validar ambos grupos Windows antes de confirmar los dos parches juntos; si falla, el test muestra ruta del primer campo discrepante. Mantener 22 objetivos y 13/8/1.

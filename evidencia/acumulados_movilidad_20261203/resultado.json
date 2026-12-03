@@ -1,0 +1,2933 @@
+{
+  "status": "MOVER_CLUB_BUCKET_AUDIT_ONLY",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "movers": 456,
+  "movers_with_buckets": 446,
+  "reader_id_changes": 1,
+  "club_team_groups": 959,
+  "distinct_clubs": 312,
+  "archive_bucket_states": {
+    "BUCKET_CANDIDATE_ONLY": 292,
+    "UNRESOLVED_ARCHIVE_REFERENCE": 12,
+    "DUPLICATE_CATEGORY": 2
+  },
+  "club_window_states": {
+    "MISSING_OR_INVALID_ACTIVE_BUCKET": 585,
+    "CLUB_OUTSIDE_SELECTED_CALENDAR": 323,
+    "CLUB_WINDOW_COUNTERS_CANDIDATE_ONLY": 49,
+    "ZERO_COUNTERS_NOT_INACTIVITY_PROOF": 2
+  },
+  "calendar_origins": {
+    "DECLARED_SELECTION": 356,
+    "NO_CALENDAR": 323,
+    "EXACT_ARCHIVED_TABLE_PROFILE": 47,
+    "EXACT_ARCHIVED_PROFILE_NO_DB_ID": 233
+  },
+  "rejected_rows": {
+    "INVALID_SLOT": 152
+  },
+  "movers_with_multiple_candidate_clubs": 11,
+  "movers_with_positive_window_candidate": 38,
+  "annual_stints_verified": 0,
+  "complete_annual_coverage": false,
+  "period_verified": false,
+  "division_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "game_writes": 0,
+  "positive_club_candidates": [
+    {
+      "uid": 67157152,
+      "club_uid": 1688,
+      "team_id": 1369,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 1,
+            "substitute_appearances": 6,
+            "minutes": 174,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 259
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 45,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 64
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 1,
+          "substitute_appearances": 7,
+          "minutes": 219,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 323
+        },
+        "appearances": 8,
+        "average_rating": 6.46
+      }
+    },
+    {
+      "uid": 2000126484,
+      "club_uid": 1688,
+      "team_id": 1369,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 3,
+            "minutes": 39,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 64
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 3,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 42,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 64
+        },
+        "appearances": 4,
+        "average_rating": 6.4
+      }
+    },
+    {
+      "uid": 2000226399,
+      "club_uid": 1503282,
+      "team_id": 6956,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 35,
+            "substitute_appearances": 1,
+            "minutes": 2944,
+            "rated_appearances": 35,
+            "goals": 6,
+            "assists": 8,
+            "rating_tenths": 2432
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 35,
+          "substitute_appearances": 1,
+          "minutes": 2944,
+          "rated_appearances": 35,
+          "goals": 6,
+          "assists": 8,
+          "rating_tenths": 2432
+        },
+        "appearances": 36,
+        "average_rating": 6.948571428571428
+      }
+    },
+    {
+      "uid": 2000264235,
+      "club_uid": 1725,
+      "team_id": 1389,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 33,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 68
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 33,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 68
+        },
+        "appearances": 1,
+        "average_rating": 6.8
+      }
+    },
+    {
+      "uid": 2000264235,
+      "club_uid": 2097,
+      "team_id": 1679,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 35,
+            "substitute_appearances": 2,
+            "minutes": 2952,
+            "rated_appearances": 36,
+            "goals": 3,
+            "assists": 11,
+            "rating_tenths": 2491
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 35,
+          "substitute_appearances": 2,
+          "minutes": 2952,
+          "rated_appearances": 36,
+          "goals": 3,
+          "assists": 11,
+          "rating_tenths": 2491
+        },
+        "appearances": 37,
+        "average_rating": 6.919444444444444
+      }
+    },
+    {
+      "uid": 2000291726,
+      "club_uid": 1682,
+      "team_id": 1365,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 2,
+            "substitute_appearances": 8,
+            "minutes": 262,
+            "rated_appearances": 5,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 323
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 2,
+          "substitute_appearances": 8,
+          "minutes": 262,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 323
+        },
+        "appearances": 10,
+        "average_rating": 6.46
+      }
+    },
+    {
+      "uid": 2000295465,
+      "club_uid": 4212154,
+      "team_id": 7256,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 14,
+            "minutes": 261,
+            "rated_appearances": 9,
+            "goals": 2,
+            "assists": 0,
+            "rating_tenths": 601
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 14,
+          "minutes": 261,
+          "rated_appearances": 9,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 601
+        },
+        "appearances": 14,
+        "average_rating": 6.677777777777778
+      }
+    },
+    {
+      "uid": 2000299785,
+      "club_uid": 1754,
+      "team_id": 1412,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 7,
+            "minutes": 90,
+            "rated_appearances": 3,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 203
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 7,
+          "minutes": 90,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 203
+        },
+        "appearances": 7,
+        "average_rating": 6.766666666666667
+      }
+    },
+    {
+      "uid": 2000299785,
+      "club_uid": 4200577,
+      "team_id": 7229,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6403,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 1,
+            "substitute_appearances": 3,
+            "minutes": 145,
+            "rated_appearances": 3,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 205
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 1,
+          "substitute_appearances": 3,
+          "minutes": 145,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 205
+        },
+        "appearances": 4,
+        "average_rating": 6.833333333333333
+      }
+    },
+    {
+      "uid": 2000300098,
+      "club_uid": 2092,
+      "team_id": 1674,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 33,
+            "substitute_appearances": 0,
+            "minutes": 2791,
+            "rated_appearances": 33,
+            "goals": 4,
+            "assists": 6,
+            "rating_tenths": 2225
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 33,
+          "substitute_appearances": 0,
+          "minutes": 2791,
+          "rated_appearances": 33,
+          "goals": 4,
+          "assists": 6,
+          "rating_tenths": 2225
+        },
+        "appearances": 33,
+        "average_rating": 6.742424242424242
+      }
+    },
+    {
+      "uid": 2000300122,
+      "club_uid": 4200577,
+      "team_id": 7229,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6403,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 29,
+            "substitute_appearances": 0,
+            "minutes": 2610,
+            "rated_appearances": 29,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 2007
+          },
+          "cup": {
+            "starts": 3,
+            "substitute_appearances": 0,
+            "minutes": 270,
+            "rated_appearances": 3,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 209
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 32,
+          "substitute_appearances": 0,
+          "minutes": 2880,
+          "rated_appearances": 32,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2216
+        },
+        "appearances": 32,
+        "average_rating": 6.925
+      }
+    },
+    {
+      "uid": 2000324215,
+      "club_uid": 1729,
+      "team_id": 1393,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 2,
+            "minutes": 4,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 4,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "appearances": 2,
+        "average_rating": null
+      }
+    },
+    {
+      "uid": 2000325316,
+      "club_uid": 1773,
+      "team_id": 1419,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 2,
+            "minutes": 6,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 6,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "appearances": 2,
+        "average_rating": null
+      }
+    },
+    {
+      "uid": 2000325316,
+      "club_uid": 1776,
+      "team_id": 1420,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 30,
+            "substitute_appearances": 0,
+            "minutes": 2498,
+            "rated_appearances": 30,
+            "goals": 11,
+            "assists": 10,
+            "rating_tenths": 2130
+          },
+          "cup": {
+            "starts": 4,
+            "substitute_appearances": 0,
+            "minutes": 261,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 271
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 34,
+          "substitute_appearances": 0,
+          "minutes": 2759,
+          "rated_appearances": 34,
+          "goals": 11,
+          "assists": 10,
+          "rating_tenths": 2401
+        },
+        "appearances": 34,
+        "average_rating": 7.061764705882353
+      }
+    },
+    {
+      "uid": 2000325319,
+      "club_uid": 1776,
+      "team_id": 1420,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 7,
+            "substitute_appearances": 0,
+            "minutes": 630,
+            "rated_appearances": 7,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 502
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 7,
+          "substitute_appearances": 0,
+          "minutes": 630,
+          "rated_appearances": 7,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 502
+        },
+        "appearances": 7,
+        "average_rating": 7.171428571428572
+      }
+    },
+    {
+      "uid": 2000332665,
+      "club_uid": 1724,
+      "team_id": 1388,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 26,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 67
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 16,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 67
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 42,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 134
+        },
+        "appearances": 2,
+        "average_rating": 6.7
+      }
+    },
+    {
+      "uid": 2000332665,
+      "club_uid": 2092,
+      "team_id": 1674,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 31,
+            "substitute_appearances": 3,
+            "minutes": 2660,
+            "rated_appearances": 32,
+            "goals": 0,
+            "assists": 6,
+            "rating_tenths": 2238
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 31,
+          "substitute_appearances": 3,
+          "minutes": 2660,
+          "rated_appearances": 32,
+          "goals": 0,
+          "assists": 6,
+          "rating_tenths": 2238
+        },
+        "appearances": 34,
+        "average_rating": 6.99375
+      }
+    },
+    {
+      "uid": 2000344533,
+      "club_uid": 4212154,
+      "team_id": 7256,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 36,
+            "substitute_appearances": 0,
+            "minutes": 3121,
+            "rated_appearances": 36,
+            "goals": 1,
+            "assists": 3,
+            "rating_tenths": 2496
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 36,
+          "substitute_appearances": 0,
+          "minutes": 3121,
+          "rated_appearances": 36,
+          "goals": 1,
+          "assists": 3,
+          "rating_tenths": 2496
+        },
+        "appearances": 36,
+        "average_rating": 6.933333333333334
+      }
+    },
+    {
+      "uid": 2000371000,
+      "club_uid": 1665,
+      "team_id": 1353,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 4,
+            "substitute_appearances": 3,
+            "minutes": 368,
+            "rated_appearances": 5,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 337
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 4,
+          "substitute_appearances": 3,
+          "minutes": 368,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 337
+        },
+        "appearances": 7,
+        "average_rating": 6.74
+      }
+    },
+    {
+      "uid": 2000379470,
+      "club_uid": 1666,
+      "team_id": 1354,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 28,
+            "substitute_appearances": 1,
+            "minutes": 2175,
+            "rated_appearances": 28,
+            "goals": 1,
+            "assists": 1,
+            "rating_tenths": 1881
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 28,
+          "substitute_appearances": 1,
+          "minutes": 2175,
+          "rated_appearances": 28,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1881
+        },
+        "appearances": 29,
+        "average_rating": 6.7178571428571425
+      }
+    },
+    {
+      "uid": 2000379470,
+      "club_uid": 1686,
+      "team_id": 1368,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 3,
+            "minutes": 44,
+            "rated_appearances": 2,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 137
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 16,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 64
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 60,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 201
+        },
+        "appearances": 4,
+        "average_rating": 6.7
+      }
+    },
+    {
+      "uid": 2000384488,
+      "club_uid": 1665,
+      "team_id": 1353,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 3,
+            "substitute_appearances": 2,
+            "minutes": 303,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 272
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 3,
+          "substitute_appearances": 2,
+          "minutes": 303,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 272
+        },
+        "appearances": 5,
+        "average_rating": 6.8
+      }
+    },
+    {
+      "uid": 2000389019,
+      "club_uid": 1734,
+      "team_id": 1395,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 10,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 10,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "appearances": 1,
+        "average_rating": null
+      }
+    },
+    {
+      "uid": 2000389019,
+      "club_uid": 1737,
+      "team_id": 1396,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 24,
+            "substitute_appearances": 1,
+            "minutes": 1723,
+            "rated_appearances": 24,
+            "goals": 6,
+            "assists": 7,
+            "rating_tenths": 1673
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 24,
+          "substitute_appearances": 1,
+          "minutes": 1723,
+          "rated_appearances": 24,
+          "goals": 6,
+          "assists": 7,
+          "rating_tenths": 1673
+        },
+        "appearances": 25,
+        "average_rating": 6.970833333333333
+      }
+    },
+    {
+      "uid": 2000407413,
+      "club_uid": 4200562,
+      "team_id": 7223,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6401,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 17,
+            "substitute_appearances": 2,
+            "minutes": 1484,
+            "rated_appearances": 18,
+            "goals": 4,
+            "assists": 0,
+            "rating_tenths": 1192
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 17,
+          "substitute_appearances": 2,
+          "minutes": 1484,
+          "rated_appearances": 18,
+          "goals": 4,
+          "assists": 0,
+          "rating_tenths": 1192
+        },
+        "appearances": 19,
+        "average_rating": 6.622222222222222
+      }
+    },
+    {
+      "uid": 2000410988,
+      "club_uid": 1503309,
+      "team_id": 6957,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6403,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 31,
+            "substitute_appearances": 0,
+            "minutes": 2790,
+            "rated_appearances": 31,
+            "goals": 0,
+            "assists": 5,
+            "rating_tenths": 2075
+          },
+          "cup": {
+            "starts": 3,
+            "substitute_appearances": 0,
+            "minutes": 270,
+            "rated_appearances": 3,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 199
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 34,
+          "substitute_appearances": 0,
+          "minutes": 3060,
+          "rated_appearances": 34,
+          "goals": 0,
+          "assists": 5,
+          "rating_tenths": 2274
+        },
+        "appearances": 34,
+        "average_rating": 6.688235294117647
+      }
+    },
+    {
+      "uid": 2000411806,
+      "club_uid": 1742,
+      "team_id": 1401,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 2,
+            "minutes": 52,
+            "rated_appearances": 2,
+            "goals": 1,
+            "assists": 0,
+            "rating_tenths": 137
+          },
+          "cup": {
+            "starts": 1,
+            "substitute_appearances": 0,
+            "minutes": 56,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 67
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 1,
+          "substitute_appearances": 2,
+          "minutes": 108,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 204
+        },
+        "appearances": 3,
+        "average_rating": 6.8
+      }
+    },
+    {
+      "uid": 2000411806,
+      "club_uid": 1743,
+      "team_id": 1402,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 23,
+            "substitute_appearances": 1,
+            "minutes": 1510,
+            "rated_appearances": 23,
+            "goals": 8,
+            "assists": 2,
+            "rating_tenths": 1571
+          },
+          "cup": {
+            "starts": 2,
+            "substitute_appearances": 0,
+            "minutes": 112,
+            "rated_appearances": 2,
+            "goals": 2,
+            "assists": 0,
+            "rating_tenths": 149
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 25,
+          "substitute_appearances": 1,
+          "minutes": 1622,
+          "rated_appearances": 25,
+          "goals": 10,
+          "assists": 2,
+          "rating_tenths": 1720
+        },
+        "appearances": 26,
+        "average_rating": 6.88
+      }
+    },
+    {
+      "uid": 2000413136,
+      "club_uid": 1503309,
+      "team_id": 6957,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6403,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 1,
+            "substitute_appearances": 15,
+            "minutes": 429,
+            "rated_appearances": 8,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 516
+          },
+          "cup": {
+            "starts": 1,
+            "substitute_appearances": 2,
+            "minutes": 119,
+            "rated_appearances": 2,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 134
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 2,
+          "substitute_appearances": 17,
+          "minutes": 548,
+          "rated_appearances": 10,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 650
+        },
+        "appearances": 19,
+        "average_rating": 6.5
+      }
+    },
+    {
+      "uid": 2000418740,
+      "club_uid": 814090,
+      "team_id": 5634,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 23,
+            "substitute_appearances": 0,
+            "minutes": 1893,
+            "rated_appearances": 22,
+            "goals": 1,
+            "assists": 4,
+            "rating_tenths": 1543
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 23,
+          "substitute_appearances": 0,
+          "minutes": 1893,
+          "rated_appearances": 22,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 1543
+        },
+        "appearances": 23,
+        "average_rating": 7.013636363636364
+      }
+    },
+    {
+      "uid": 2000431526,
+      "club_uid": 1503309,
+      "team_id": 6957,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6403,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 24,
+            "substitute_appearances": 1,
+            "minutes": 2181,
+            "rated_appearances": 25,
+            "goals": 1,
+            "assists": 1,
+            "rating_tenths": 1733
+          },
+          "cup": {
+            "starts": 4,
+            "substitute_appearances": 0,
+            "minutes": 360,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 285
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 28,
+          "substitute_appearances": 1,
+          "minutes": 2541,
+          "rated_appearances": 29,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 2018
+        },
+        "appearances": 29,
+        "average_rating": 6.958620689655173
+      }
+    },
+    {
+      "uid": 2000457929,
+      "club_uid": 1666,
+      "team_id": 1354,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6026,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 6,
+            "substitute_appearances": 13,
+            "minutes": 705,
+            "rated_appearances": 12,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 810
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 6,
+          "substitute_appearances": 13,
+          "minutes": 705,
+          "rated_appearances": 12,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 810
+        },
+        "appearances": 19,
+        "average_rating": 6.75
+      }
+    },
+    {
+      "uid": 2000457929,
+      "club_uid": 1686,
+      "team_id": 1368,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 1,
+            "substitute_appearances": 0,
+            "minutes": 67,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 67
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 67,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        },
+        "appearances": 1,
+        "average_rating": 6.7
+      }
+    },
+    {
+      "uid": 2000472440,
+      "club_uid": 1668,
+      "team_id": 1356,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 3,
+            "substitute_appearances": 11,
+            "minutes": 362,
+            "rated_appearances": 8,
+            "goals": 3,
+            "assists": 0,
+            "rating_tenths": 535
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 3,
+          "substitute_appearances": 11,
+          "minutes": 362,
+          "rated_appearances": 8,
+          "goals": 3,
+          "assists": 0,
+          "rating_tenths": 535
+        },
+        "appearances": 14,
+        "average_rating": 6.6875
+      }
+    },
+    {
+      "uid": 2000474047,
+      "club_uid": 814090,
+      "team_id": 5634,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 16,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 66
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 16,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "appearances": 1,
+        "average_rating": 6.6
+      }
+    },
+    {
+      "uid": 2000474870,
+      "club_uid": 1725,
+      "team_id": 1389,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 29,
+            "rated_appearances": 1,
+            "goals": 1,
+            "assists": 0,
+            "rating_tenths": 72
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 2,
+            "minutes": 56,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 71
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 85,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 143
+        },
+        "appearances": 3,
+        "average_rating": 7.15
+      }
+    },
+    {
+      "uid": 2000474870,
+      "club_uid": 2097,
+      "team_id": 1679,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 26,
+            "substitute_appearances": 1,
+            "minutes": 2079,
+            "rated_appearances": 27,
+            "goals": 7,
+            "assists": 1,
+            "rating_tenths": 1871
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 26,
+          "substitute_appearances": 1,
+          "minutes": 2079,
+          "rated_appearances": 27,
+          "goals": 7,
+          "assists": 1,
+          "rating_tenths": 1871
+        },
+        "appearances": 27,
+        "average_rating": 6.92962962962963
+      }
+    },
+    {
+      "uid": 2000493695,
+      "club_uid": 814090,
+      "team_id": 5634,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 30,
+            "substitute_appearances": 3,
+            "minutes": 2212,
+            "rated_appearances": 31,
+            "goals": 0,
+            "assists": 11,
+            "rating_tenths": 2154
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 30,
+          "substitute_appearances": 3,
+          "minutes": 2212,
+          "rated_appearances": 31,
+          "goals": 0,
+          "assists": 11,
+          "rating_tenths": 2154
+        },
+        "appearances": 33,
+        "average_rating": 6.948387096774193
+      }
+    },
+    {
+      "uid": 2000498429,
+      "club_uid": 1701,
+      "team_id": 1376,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 5,
+            "minutes": 71,
+            "rated_appearances": 2,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 137
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 5,
+          "minutes": 71,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 137
+        },
+        "appearances": 5,
+        "average_rating": 6.85
+      }
+    },
+    {
+      "uid": 2000517088,
+      "club_uid": 814090,
+      "team_id": 5634,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6402,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 17,
+            "substitute_appearances": 0,
+            "minutes": 1440,
+            "rated_appearances": 17,
+            "goals": 1,
+            "assists": 1,
+            "rating_tenths": 1150
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1440,
+          "rated_appearances": 17,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1150
+        },
+        "appearances": 17,
+        "average_rating": 6.764705882352941
+      }
+    },
+    {
+      "uid": 2000518094,
+      "club_uid": 4200562,
+      "team_id": 7223,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6401,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 8,
+            "minutes": 117,
+            "rated_appearances": 4,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 259
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 8,
+          "minutes": 117,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 259
+        },
+        "appearances": 8,
+        "average_rating": 6.475
+      }
+    },
+    {
+      "uid": 2000518321,
+      "club_uid": 4200562,
+      "team_id": 7223,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6401,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 25,
+            "substitute_appearances": 0,
+            "minutes": 2250,
+            "rated_appearances": 25,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 1695
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 25,
+          "substitute_appearances": 0,
+          "minutes": 2250,
+          "rated_appearances": 25,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1695
+        },
+        "appearances": 25,
+        "average_rating": 6.78
+      }
+    },
+    {
+      "uid": 2000529234,
+      "club_uid": 1738,
+      "team_id": 1397,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6404,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 2,
+            "substitute_appearances": 0,
+            "minutes": 180,
+            "rated_appearances": 2,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 135
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 135
+        },
+        "appearances": 2,
+        "average_rating": 6.75
+      }
+    },
+    {
+      "uid": 2000538270,
+      "club_uid": 1668,
+      "team_id": 1356,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 3,
+            "substitute_appearances": 0,
+            "minutes": 270,
+            "rated_appearances": 3,
+            "goals": 2,
+            "assists": 4,
+            "rating_tenths": 237
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 270,
+          "rated_appearances": 3,
+          "goals": 2,
+          "assists": 4,
+          "rating_tenths": 237
+        },
+        "appearances": 3,
+        "average_rating": 7.9
+      }
+    },
+    {
+      "uid": 2000538270,
+      "club_uid": 1708,
+      "team_id": 1380,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 3,
+            "minutes": 65,
+            "rated_appearances": 2,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 134
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 6,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 4,
+            "substitute_appearances": 1,
+            "minutes": 381,
+            "rated_appearances": 5,
+            "goals": 4,
+            "assists": 2,
+            "rating_tenths": 377
+          }
+        },
+        "combined": {
+          "starts": 4,
+          "substitute_appearances": 5,
+          "minutes": 452,
+          "rated_appearances": 7,
+          "goals": 4,
+          "assists": 2,
+          "rating_tenths": 511
+        },
+        "appearances": 9,
+        "average_rating": 7.3
+      }
+    },
+    {
+      "uid": 2000570580,
+      "club_uid": 1710,
+      "team_id": 1382,
+      "calendar_origin": "DECLARED_SELECTION",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 51,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 15,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 66
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 15,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "appearances": 1,
+        "average_rating": 6.6
+      }
+    },
+    {
+      "uid": 2000570580,
+      "club_uid": 1503282,
+      "team_id": 6956,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6027,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 380,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 25,
+            "substitute_appearances": 5,
+            "minutes": 2083,
+            "rated_appearances": 28,
+            "goals": 9,
+            "assists": 1,
+            "rating_tenths": 1899
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 25,
+          "substitute_appearances": 5,
+          "minutes": 2083,
+          "rated_appearances": 28,
+          "goals": 9,
+          "assists": 1,
+          "rating_tenths": 1899
+        },
+        "appearances": 30,
+        "average_rating": 6.7821428571428575
+      }
+    },
+    {
+      "uid": 2000584766,
+      "club_uid": 1503251,
+      "team_id": 6950,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6401,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 17,
+            "substitute_appearances": 6,
+            "minutes": 1425,
+            "rated_appearances": 20,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 1344
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 17,
+          "substitute_appearances": 6,
+          "minutes": 1425,
+          "rated_appearances": 20,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1344
+        },
+        "appearances": 23,
+        "average_rating": 6.72
+      }
+    },
+    {
+      "uid": 2000590575,
+      "club_uid": 1503251,
+      "team_id": 6950,
+      "calendar_origin": "EXACT_ARCHIVED_PROFILE_NO_DB_ID",
+      "calendar": {
+        "mode": "COMPLETE_SEASON_BUCKET_CANDIDATE",
+        "reference": 6401,
+        "seasons": [
+          2027
+        ],
+        "played_inside": 306,
+        "division_verified": false,
+        "period_verified": false,
+        "identity_scope": "EXACT_ARCHIVED_TABLE_PROFILE_ONLY"
+      },
+      "window_candidate": {
+        "by_kind": {
+          "league": {
+            "starts": 3,
+            "substitute_appearances": 5,
+            "minutes": 338,
+            "rated_appearances": 7,
+            "goals": 1,
+            "assists": 0,
+            "rating_tenths": 458
+          },
+          "cup": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "continental": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        "combined": {
+          "starts": 3,
+          "substitute_appearances": 5,
+          "minutes": 338,
+          "rated_appearances": 7,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 458
+        },
+        "appearances": 8,
+        "average_rating": 6.542857142857143
+      }
+    }
+  ],
+  "multi_club_candidate_uids": [
+    2000264235,
+    2000299785,
+    2000325316,
+    2000332665,
+    2000379470,
+    2000389019,
+    2000411806,
+    2000457929,
+    2000474870,
+    2000538270,
+    2000570580
+  ]
+}

@@ -1,0 +1,24 @@
+# Acumulados de movilidad y calendario por perfil (03/12/2026)
+
+Base Windows `1db52ad`, árbol `4597606e8ae855bdab60bda0887a9000a88c30d9`, equivalente al commit local `ca10b18`. Captura Windows confirma las baterías y subida a main sin cambios pendientes. No se repite el ensayo nativo Girona 2028.
+
+## Fuentes y alcance
+
+Se reutilizan los dos snapshots de jugadores y estadísticas de `evidencia/motor_oficial_20261202/divisiones/`, calendario del Girona, selección histórica de 48 clubes, mapeo declarado de niveles y catálogo archivado de fixtures/tablas. El lector original guarda todas las filas de estadísticas disponibles para los IDs seleccionados (incluidos clubes ajenos a la selección); no es necesario volver a leer las partidas para analizar esta muestra. No se presupone que los datos archivados estén completos. Se compara el UID nativo y nombre/fecha de nacimiento de ambos checkpoints; el índice del lector se resuelve independientemente en cada snapshot. Se detectó un cambio de índice del lector entre capturas. No se deduce un traspaso contractual ni una cesión únicamente del cambio de equipo.
+
+`auditar_acumulados_movilidad.py` separa acumulados activos y archivados por UID/club/equipo/año; conserva liga, copa y continental, emplea overall como control y excluye amistosos, selecciones y totales de año natural. Reutiliza `aggregate`, `add`, `subtract`, `summarize` y `plan_calendar`. No suma snapshots ni partidos individuales a los acumulados; exige las dos filas activas coherentes para producir un candidato de ventana y retiene solapamientos, referencias sentinela, categorías duplicadas, identidades y slots no resueltos. Los archivados sin overall siguen siendo candidatos, nunca prueba de cobertura.
+
+## Extensión de calendario solo en el diagnóstico
+
+Fuera de los 48 clubes inicialmente seleccionados, cruza el club/equipo con los perfiles regulares completos del catálogo y los pares referencia-temporada declarados para estos mismos SHA. Si hay varias referencias, no elige. Exige todas las temporadas del plan en la membresía. En los grupos sin ID de base de datos se admite una ruta aislada `EXACT_ARCHIVED_TABLE_PROFILE_ONLY`, exclusivamente con una fase regular única y completa, tabla coincidente, ventana anual sin fronteras ni incidencias y perfil de composición validado. No se inventan IDs. La función genérica `plan_calendar` sigue intacta y rechaza los casos sin ID. No se promueven estos perfiles al alcance universal, selección productiva ni autorización de PA. No se extrapola entre carreras o versiones.
+
+## Reproducción del par Girona
+
+- 456 cambios de equipo entre capturas; 446 tienen alguna fila oficial/overall de primer equipo vinculable, 959 combinaciones UID/club/equipo, 312 clubes. 152 filas con slot no resuelto retenidas. 306 grupos archivados de años candidatos entre ambos snapshots: 292 acumulados candidatos, 12 referencias no resueltas y 2 categorías duplicadas (causa de bloqueo primaria).
+- Selección histórica: 356 grupos con calendario; 16 acumulados positivos, 2 ceros, 338 sin ambos acumulados activos válidos; 603 fuera de selección.
+- Extensión: 47 grupos adicionales con calendario ordinario por perfil y 233 con perfil sin ID, 280 en total. 636/959 grupos tienen calendario candidato. 323 siguen fuera. 585 carecen de ambos acumulados activos válidos. 49 acumulados positivos candidatos de 38 jugadores, incluidos 11 con más de un club candidato. Dos acumulados de cero no demuestran inactividad. Cero etapas anuales completas verificadas; `annual_total=null` para todos, sin propuestas ni escrituras. No se combinan clubes aunque sus contadores sean compatibles.
+- Los perfiles simples adicionales no cubren todos los formatos complejos ni las competiciones externas. La muestra no permite certificar el año entero de los móviles; los registros archivados no indican las fechas completas de afiliación ni la cobertura real de cada período. Próximo: contrastar los 11 casos multiclub con los partidos fechados y evidencia de continuidad, verificar cuándo pueden sustituirse acumulados ausentes por ceros explícitos, nunca por ausencia de fila. Ampliar perfiles complejos y clasificación de competiciones oficiales; priorizar una ruta evaluable de beta y evitar diagnósticos repetidos sin nueva señal.
+
+## Validación
+
+11 pruebas nuevas; 299 pruebas específicas Linux PASS (176 raíz, 67 menú, 56 motor). Replay histórico de PA intacto. Resumen y candidatos en `evidencia/acumulados_movilidad_20261203/resultado.json`, logs incluidos. Ejecutar offline `python -B auditar_acumulados_movilidad.py --output RUTA_NUEVA.json` si se necesita el detalle; el test reproduce los recuentos con los archivos del repositorio. Validar Windows sin FM, sin lectura nueva de .fm, sin instalar, sin escribir. No se ha ejecutado regresión general ni Rust. Los 22 objetivos y los estados 13/8/1 se conservan.
