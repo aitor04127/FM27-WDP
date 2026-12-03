@@ -6,6 +6,7 @@ class Staging(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             p=Path(td)/'stage';payload=w.stage_sources(p)
             self.assertTrue((payload/'menu'/'menu_bridge.py').is_file())
+            self.assertTrue((payload/'menu'/'identidad_carrera.py').is_file())
             self.assertTrue((payload/'menu'/'eventos_guardado.py').is_file())
             self.assertTrue((payload/'menu'/'diagnostico_sesion.py').is_file())
             self.assertTrue((payload/'menu'/'registro_observado.py').is_file())

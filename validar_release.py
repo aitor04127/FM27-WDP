@@ -23,7 +23,7 @@ GROUPS=(('motor','codigo/motor_y_escritores',['discover','-p','test_*.py']),
         ('copy_link','.',['test_confirmar_resultado_anual']),
         ('menu_upgrade','.',['test_actualizar_menu_beta']),
         ('save_observer','.',['test_eventos_guardado']),
-        ('disk_identity','.',['test_identidad_disco','test_diagnosticar_carreras','test_diagnosticar_periodos','test_verificar_reinicio_carrera','test_diagnosticar_contraste_ui','test_diagnosticar_perfil_carrera','test_diagnosticar_ventana_liga','test_diagnosticar_limites_liga','test_diagnosticar_oficiales','test_previsualizar_rendimiento_oficial']))
+        ('disk_identity','.',['test_identidad_disco','test_diagnosticar_carreras','test_diagnosticar_periodos','test_verificar_reinicio_carrera','test_diagnosticar_contraste_ui','test_diagnosticar_perfil_carrera','test_diagnosticar_ventana_liga','test_diagnosticar_limites_liga','test_diagnosticar_oficiales','test_previsualizar_rendimiento_oficial','test_identidad_carrera']))
 BLOCKERS=('native_windows_build_and_live_preflight','native_career_identity_and_lineage',
           'production_writer_and_real_applied_ledger','automatic_selected_division_mapping',
           'rolling_12_month_stats_and_generic_historical_model','menu_and_installation_end_to_end')

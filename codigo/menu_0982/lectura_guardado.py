@@ -63,3 +63,21 @@ def compare(decoded,first,second):
         ref.append([i,u,birth,aliases])
     if n<1 or len(ref)*100<95*n:raise ValueError('Cobertura de identidad menor del 95%')
     return dict(date=d,build=b,population=p,count=n,matched=len(ref),undecoded=unknown,rows=ref,write_authorized=False,native_save_identity_verified=False)
+
+def identity_metadata(path):
+    """Read only the header and opaque game_info word; no player decode."""
+    import warnings
+    from registro import sha_file
+    from fmsave._container import read_index, read_section
+    from fmsave._version import read_save_info
+    before, _ = sha_file(path)
+    with warnings.catch_warnings():
+        warnings.simplefilter('ignore')
+        index = read_index(path)
+        info = read_save_info(index)
+        if info.game != 'FM27' or info.build != SAVE_BUILD or info.game_date is None:
+            raise ValueError('Cabecera o build no compatible')
+        words = opaque_words(read_section(index, 'game_info'), info.build)
+    if sha_file(path)[0] != before:
+        raise ValueError('Archivo cambiado durante metadatos')
+    return dict(sha=before, date=int(info.game_date.strftime('%Y%m%d')), build=info.build, words=words)

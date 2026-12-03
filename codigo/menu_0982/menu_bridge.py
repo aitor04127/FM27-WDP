@@ -16,7 +16,7 @@ from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_
 from continuidad_observada import continuity_cursor_valid
 
 
-def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None,diagnostic_gate=None):
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None,diagnostic_gate=None,career_advisor=None):
     ch=challenge()
     def fail(status,**extra):return closed_state(status,schema=1,**extra)
     if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):
@@ -62,6 +62,16 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
                         if registered is not None:hint['registered_history_candidate']=registered
                     result['event_name_candidate']=hint
             except (OSError,ValueError,TypeError,KeyError,AttributeError):pass
+        if career_advisor is not None and g['status'] in ('REGISTRY_CONFLICT','UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'):
+            try:
+                from identidad_carrera import publishable_advice
+                advice=career_advisor.inspect(reg,folder,g,guarded_read)
+                observed=checked_ch()
+                if same_observer_cursor(ch,observed):
+                    advice.update(pid=observed['pid'],nonce=observed['nonce'],loads=observed['loads'],observed_utc=clock())
+                    if 'observer_cursor' in observed:advice['observer_cursor']=copy.deepcopy(observed['observer_cursor'])
+                    if publishable_advice(advice,g['status'],observed,clock()):result['career_identity_candidate']=advice
+            except (OSError,ValueError,TypeError,KeyError,AttributeError,subprocess.SubprocessError):pass
         return result
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
     base=resolve(reg,a,b,files)
@@ -78,6 +88,9 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
             if same_observer_cursor(ch,observed):continuity.observe(reg,g,b,observed,clock())
             else:continuity.reset()
         except (ValueError,TypeError,KeyError,OSError):continuity.reset()
+    if career_advisor is not None:
+        try:career_advisor.remember(reg,g,b)
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):pass
     state=summarize(reg,base,checked_ch(),clock())
     state=publish_history(reg,state,references,history_path)
     if pending():return state
@@ -144,6 +157,10 @@ class StatePublisher:
         value=copy.deepcopy(s)
         value.pop('last_read_only',None)
         status=value.get('status')
+        advice=value.get('career_identity_candidate')
+        if advice is not None:
+            from identidad_carrera import publishable_advice
+            if not publishable_advice(advice,status,self.challenge,self.clock()):value.pop('career_identity_candidate',None)
         event_hint=value.get('event_name_candidate')
         if event_hint is not None and not publishable_hint(event_hint,self.bound,self.clock(),status,self.challenge):value.pop('event_name_candidate',None)
         hint=value.get('continuity')
@@ -178,6 +195,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     from diagnostico_sesion import DiagnosticRecorder,completed_cursor
     from wdp_read_guard_0978 import Trace
     from wdp_cache_0982 import DiskCache
+    from identidad_carrera import CareerAdvisor
     trace=Trace(folder/'wdp_0978_etapas.log')
     trace('worker_start')
     profile_dir=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_registered'/'profiles' if os.name=='nt' and 'LOCALAPPDATA' in os.environ else None
@@ -213,6 +231,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
             return event[-1] if event and event[4] else None
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
     disk_gate=DiskCache(trace,preferred_name=preferred_name)
+    career_advisor=CareerAdvisor(trace)
     def intermediate(s):
         nonlocal state
         state=s;publisher.intermediate(s)
@@ -259,12 +278,12 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             try:
                                 captured=[]
                                 def collect_gate(g,c):captured.append((copy.deepcopy(g),copy.deepcopy(c)))
-                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl',diagnostic_gate=collect_gate)
+                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl',diagnostic_gate=collect_gate,career_advisor=career_advisor)
                                 # Rebind to the latest heartbeat before publishing any event hint.
-                                if 'event_name_candidate' in state or 'continuity' in state:
+                                if 'event_name_candidate' in state or 'continuity' in state or 'career_identity_candidate' in state:
                                     latest=read_ch()
                                     if not challenge_valid(latest,now()) or session(latest)!=publisher.bound or latest['pid']!=expected_pid:
-                                        state.pop('event_name_candidate',None);state.pop('continuity',None)
+                                        state.pop('event_name_candidate',None);state.pop('continuity',None);state.pop('career_identity_candidate',None)
                                     else:publisher.bind(latest)
                                 published=publish(state);trace('cycle_result',status=state['status'],evaluation=state.get('evaluation_diagnostic'))
                                 if captured:

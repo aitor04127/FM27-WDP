@@ -1,3 +1,9 @@
+# Continuación vigente · identificación automática de carreras (03/12/2026)
+
+El ensayo deportivo real Girona 2028 terminó con COPY_VERIFIED, duplicate_blocked, originals_unchanged y result_live_verified verdaderos donde corresponde; 13 PA (+37), cero CA detectados, producción deshabilitada. NO repetir el escritor. Captura Windows transcrita en evidencia/identidad_carrera_automatica_20261203/ENSAYO_DEPORTIVO_WINDOWS.md; informe original no aportado. Nueva etapa general de identificación: leer [IDENTIFICACION_AUTOMATICA_CARRERAS.md](documentacion/IDENTIFICACION_AUTOMATICA_CARRERAS.md). 34 nuevas pruebas y 1.170 Python de regresión PASS en Linux. Reconocedor y diagnóstico del menú candidato (no instalado) separan checkpoint exacto, variante de nombre y carrera candidata por metadatos. Ejecutar únicamente `identificar_carrera_automatica.py` en Windows con la partida actual pausada y WDP abierto; no guardar, no repetir ensayos, no reinstalar. Los 22 objetivos y estados se conservan; identidad nativa, ascendencia y producción pendientes.
+
+---
+
 # Continuación vigente · persistencia viva comprobada, cierre pendiente (03/12/2026)
 
 El diagnóstico Windows posterior a la recarga confirma 64.327 UID, dos lecturas completas estables, 13/13 PA y cero diferencias de CA/PA/nacimiento respecto a la población esperada. Contadores plan 4, vivo 6. Reserva HELD_PENDING_PERSISTENCE; NO repetir escritor. Usar `python -B recuperar_persistencia_deportiva.py --resume-after-reload SHA_AUDITADO --observed-loads 6` solo si el contador sigue en 6; cargar resultado cuando se solicite y confirmar SI. Se exige nueva carga observada y hasta cinco pares de lecturas estables. 78 pruebas específicas Linux; cierre experimental y Windows pendientes. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.
