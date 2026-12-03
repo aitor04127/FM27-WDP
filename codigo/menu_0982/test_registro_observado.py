@@ -173,3 +173,33 @@ class MultifactorPersistence(unittest.TestCase):
  def test_profile_does_not_join_by_word(self):
   self.capture(self.records[1]);p=project(self.folder/'local',[],self.reg)
   self.assertEqual(p['edges'],0);self.assertIsNone(p['components'][0]['career_candidate'])
+ def test_automatic_capture_opt_in_load_save_and_dedup(self):
+  from registro_observado import AutomaticObservationRecorder,AUTO_FLAG,AUTO_TOKEN
+  cid=self.anchor(self.a);before=(self.folder/'production.db').read_bytes()
+  local=self.folder/'local';log=self.folder/'events.jsonl';r=self.records[0];traces=[]
+  log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+  observer=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',log,lambda:r['challenge'],lambda:r['captured_utc'],lambda stage,**k:traces.append((stage,k)))
+  self.assertFalse(observer.wants(r['gate'],r['challenge']));self.assertFalse(local.exists())
+  local.mkdir();(local/AUTO_FLAG).write_text(AUTO_TOKEN)
+  self.assertTrue(observer.wants(r['gate'],r['challenge']))
+  self.assertEqual(observer.record(self.reg,r['gate'],self.advice(r),r['challenge'],lambda:None)['status'],'OBSERVATION_RECORDED')
+  self.assertFalse(observer.wants(r['gate'],r['challenge']))
+  r=self.records[1];log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+  self.assertEqual(observer.record(self.reg,r['gate'],self.advice(r),r['challenge'],lambda:None)['status'],'OBSERVATION_RECORDED')
+  p=project(local,[],self.reg);self.assertEqual((p['nodes'],p['edges'],len(p['context_references'])),(2,1,2));self.assertEqual(p['components'][0]['career_candidate'],cid)
+  self.assertEqual({x['menu']['capture_origin'] for x in DiagnosticRecorder(local).load()},{'MENU_MULTIFACTOR_READ_ONLY'})
+  self.assertEqual((self.folder/'production.db').read_bytes(),before)
+ def test_automatic_observer_refuses_stale_and_nonisolated(self):
+  from registro_observado import AutomaticObservationRecorder,AUTO_FLAG,AUTO_TOKEN
+  r=self.records[0];log=self.folder/'events.jsonl';log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+  local=self.folder/'local';local.mkdir();(local/AUTO_FLAG).write_text(AUTO_TOKEN)
+  obs=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',log,lambda:dict(r['challenge'],utc=r['captured_utc']+181),lambda:r['captured_utc']+181,lambda *a,**k:None)
+  self.assertFalse(obs.wants(r['gate'],r['challenge']))
+  obs.saves=local;self.assertFalse(obs.enabled());self.assertFalse((local/NAME).exists())
+ def test_automatic_observer_marker_removed_before_capture(self):
+  from registro_observado import AutomaticObservationRecorder,AUTO_FLAG,AUTO_TOKEN
+  r=self.records[0];log=self.folder/'events.jsonl';log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+  local=self.folder/'local';local.mkdir();flag=local/AUTO_FLAG;flag.write_text(AUTO_TOKEN)
+  obs=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',log,lambda:r['challenge'],lambda:r['captured_utc'],lambda *a,**k:None)
+  self.assertTrue(obs.wants(r['gate'],r['challenge']));flag.unlink()
+  self.assertIsNone(obs.record(self.reg,r['gate'],self.advice(r),r['challenge'],lambda:None));self.assertFalse((local/NAME).exists())

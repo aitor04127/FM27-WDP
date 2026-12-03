@@ -77,6 +77,15 @@ class MultifactorTests(unittest.TestCase):
             states=iter([self.ch,dict(self.ch,observer_cursor=dict(self.ch['observer_cursor'],seq=10))])
             self.assertIsNone(event_hint(path,self.g,lambda:next(states),lambda:self.f.t))
             self.assertIsNone(event_hint(path,self.g,lambda:dict(self.ch,utc=self.f.t+181),lambda:self.f.t+181))
+    def test_registered_name_correlation_does_not_change_original_gate(self):
+        with tempfile.TemporaryDirectory() as td:
+            path=Path(td)/'events.jsonl';path.write_text('\n'.join(map(json.dumps,self.f.rows))+'\n')
+            gate=dict(self.g,status='REGISTERED_POPULATION_CANDIDATE',checkpoint=self.f.b,candidates=[self.g['candidates'][0]])
+            before=copy.deepcopy(gate)
+            self.assertIsNotNone(event_hint(path,gate,lambda:self.ch,lambda:self.f.t))
+            self.assertEqual(gate,before)
+            self.assertIsNone(event_hint(path,dict(gate,candidates=self.g['candidates']),lambda:self.ch,lambda:self.f.t))
+            self.assertIsNone(event_hint(path,dict(gate,status='REGISTRY_CONFLICT'),lambda:self.ch,lambda:self.f.t))
     def test_missing_selected_profile_does_not_promote_name(self):
         p=self.profiles();del p[self.f.b]
         r=self.check(combine(self.advice,self.g,self.rows,p,[],self.hint))

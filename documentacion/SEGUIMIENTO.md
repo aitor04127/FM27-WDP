@@ -273,3 +273,10 @@ La auditoría Windows no encontró ZIP/SQLite observado; la captura posterior s�
 - A validada en Windows: `MULTIFACTOR_FILE_CANDIDATE_ONLY`, SHA 302141e5…, seis compatibles, 15.941 jugadores, 48,9 s, contexto sin errores y permisos falsos. Evidencia transcrita en `evidencia/identidad_observada_persistente_20261203/MULTIFACTOR_WINDOWS.md`.
 - `--record-observation` captura únicamente el gate multifactor resuelto, con evento fresco, sesión y cursor estables y perfil SHA/fecha/palabra comprobado. Guarda ZIP y grafo SQLite en AppData separado, incorpora perfiles persistentes y no modifica producción. `--local-observations` audita esa carpeta en copia temporal. Reproduce LOAD→SAVE histórico con perfiles reales archivados, dos nodos y una arista, sin padre nativo. 10 pruebas nuevas, 1.213 Python PASS en los 12 grupos; ver logs.
 - Falta una transición real observada, no inferirla de los informes anteriores. Cargar A solo para captar el origen y, con autorización, Guardar como copia nueva exclusiva. No escribir PA, guardar encima del original, registrar ni desplegar todavía. Estados 13/8/1.
+
+
+## 03/12/2026 · transición observada real y captura automática fuente (base b8e68a7)
+
+- Windows: observaciones 2, nodos 2, aristas 1, referencias contextuales 2, ambas fuentes presentes; origen 6 y destino 7 candidatos poblacionales. Todos los permisos falsos, cero escrituras WDP. Evidencia transcrita, no informe original. No repetir la transición.
+- Auditoría `--persistent-only` desde copia SQLite sin abrir ZIP, corroboración histórica del SHA/perfil y arista SAVE por run/cursor, separada del resultado poblacional. Ningún padre de producción seleccionado. Menú fuente: adaptador automático opt-in al mismo registro aislado, correlación de nombre para checkpoint registrado exacto sin cambiar gate, guardas de sesión y deduplicación. No desplegado, marcador no creado.
+- 138 pruebas específicas PASS (11 nuevas), última regresión general 1.213. Ver `OBSERVACION_AUTOMATICA_IDENTIDAD.md` y evidencia. Próximo: auditoría Windows sin FM, después preparar despliegue reversible autorizado. 22 objetivos y estados 13/8/1 conservados.

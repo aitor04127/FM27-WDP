@@ -100,8 +100,8 @@ def profile_from_observation(record):
     except (KeyError,ValueError,TypeError,AttributeError):return None
 
 
-def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,guard):
-    """Explicit CLI recording, using the existing recorder, not the installed menu.
+def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,guard,*,origin='CLI_MULTIFACTOR_READ_ONLY'):
+    """Shared recording into the isolated observed store, never production.
     Only create the local store for a validated complete candidate observation.
     """
     from diagnostico_sesion import DiagnosticRecorder,make_observation
@@ -110,11 +110,12 @@ def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,gu
     from menu_core import session
     from menu_bridge import exclusive_worker
     base=dict(status='OBSERVATION_NOT_RECORDED',**FLAGS)
+    if origin not in ('CLI_MULTIFACTOR_READ_ONLY','MENU_MULTIFACTOR_READ_ONLY'):raise ValueError('Origen de captura no permitido')
     if advice.get('multifactor',{}).get('status')!='MULTIFACTOR_FILE_CANDIDATE_ONLY':return base
     guard();before=read_ch();rows=read_event_rows(trace);after=read_ch();t=clock();guard()
     if session(start)!=session(before) or not same_observer_cursor(start,before):return base
     status='KNOWN_STATE_READ_ONLY' if gate['status']=='REGISTERED_POPULATION_CANDIDATE' else gate['status']
-    menu=closed_state(status,schema=1,capture_origin='CLI_MULTIFACTOR_READ_ONLY',career_identity_candidate=advice)
+    menu=closed_state(status,schema=1,capture_origin=origin,career_identity_candidate=advice)
     record=make_observation(gate,menu,rows,before,after,t)
     if record is None or profile_from_observation(record) is None:return base
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
@@ -126,6 +127,59 @@ def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,gu
     return dict(status='OBSERVATION_RECORDED' if updated else 'OBSERVATION_ALREADY_RECORDED',
                 file_candidate=advice['multifactor']['file_candidate'],operation=record['hint']['operation'],folder=str(folder),**FLAGS)
 
+
+
+AUTO_FLAG='automatic_observation.enabled'
+AUTO_TOKEN='WDP_OBSERVED_IDENTITY_V1'
+
+
+class AutomaticObservationRecorder:
+    """Opt-in menu adapter; reuse the shared capture/lock/store and never
+    publish its result as authority. An unchanged successful cursor is skipped.
+    No marker, stale event, or non-unique file means no automatic observation.
+    """
+    def __init__(self, folder, plugin, saves, event_trace, read_ch, clock, trace):
+        self.folder=Path(folder);self.plugin=Path(plugin);self.saves=Path(saves)
+        self.event_trace=event_trace;self.read_ch=read_ch;self.clock=clock;self.trace=trace
+        self.last=None
+
+    def enabled(self):
+        try:
+            target=self.folder.resolve()
+            if any(target.is_relative_to(p.resolve()) or p.resolve().is_relative_to(target) for p in (self.plugin,self.saves)):return False
+            flag=self.folder/AUTO_FLAG
+            return flag.is_file() and flag.stat().st_size<=128 and flag.read_text(encoding='ascii').strip()==AUTO_TOKEN
+        except (OSError,ValueError,UnicodeError):return False
+
+    def wants(self,gate,anchor):
+        from identidad_multifactor import event_hint
+        from eventos_guardado import observer_cursor,same_observer_cursor
+        from menu_core import session,challenge_valid
+        try:
+            if not self.enabled():return False
+            key=(session(anchor),observer_cursor(anchor))
+            if key[1] is None or key==self.last:return False
+            current=self.read_ch()
+            if not challenge_valid(current,self.clock()) or session(current)!=key[0] or not same_observer_cursor(anchor,current):return False
+            hint=event_hint(self.event_trace,gate,self.read_ch,self.clock)
+            if not hint or not same_observer_cursor(hint,anchor):return False
+            c=[c for c in gate.get('candidates',[]) if c['sha']==hint['checkpoint_candidate']]
+            return len(c)==1 and c[0]['undecoded']==0 and c[0]['matched']==gate['players']
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):return False
+
+    def record(self,registry,gate,advice,anchor,guard):
+        from eventos_guardado import observer_cursor,same_observer_cursor
+        from menu_core import session
+        if not self.wants(gate,anchor):return None
+        def checked():
+            guard()
+            if not self.enabled():raise ValueError('Observacion automatica desactivada')
+            if not same_observer_cursor(anchor,self.read_ch()):raise ValueError('Cursor cambiado')
+        r=capture_multifactor(self.folder,registry,gate,advice,self.event_trace,self.read_ch,anchor,self.clock,checked,origin='MENU_MULTIFACTOR_READ_ONLY')
+        if r['status'] in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED'):
+            self.last=(session(anchor),observer_cursor(anchor))
+        self.trace('automatic_observation',status=r['status'])
+        return r
 
 def project(folder, records, registry):
     # Import here to avoid a circular import with the diagnostic recorder.

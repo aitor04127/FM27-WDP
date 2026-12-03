@@ -46,6 +46,27 @@ class MenuIdentity(unittest.TestCase):
         self.assertEqual(r['career_identity_candidate']['status'],'NAME_VARIANT_REGISTERED_POPULATION_CANDIDATE')
         self.assertEqual(r['career_identity_candidate']['checkpoint_candidate'],fixture.bh)
         self.assertFalse(r['write_authorized']);self.assertEqual(self.f.reserved(),1) # no new preview
+    def test_optional_observer_reuses_ambiguous_advice(self):
+        self.f.f.b.write_bytes(b'unknown')
+        self.ch['observer_cursor']=dict(run='a'*32,seq=3)
+        seen=[];calls=[]
+        advisor=SimpleNamespace(inspect=lambda reg,folder,g,read:(calls.append(g['status']) or self.advice(g)))
+        recorder=SimpleNamespace(wants=lambda g,ch:True,record=lambda reg,g,a,ch,guard:(guard(),seen.append(a)))
+        r=self.f.go(career_advisor=advisor,observation_recorder=recorder,extractor=lambda *a:self.fail('Unexpected extraction'))
+        self.assertEqual(calls,['UNREGISTERED_POPULATION_CANDIDATE']);self.assertEqual(len(seen),1)
+        self.assertEqual(r['status'],'UNREGISTERED_POPULATION_CANDIDATE');self.assertFalse(r['write_authorized']);self.assertEqual(self.f.reserved(),0)
+    def test_registered_observer_disabled_avoids_extra_read(self):
+        advisor=SimpleNamespace(inspect=lambda *a:self.fail('Unexpected advisory'),remember=lambda *a:None)
+        recorder=SimpleNamespace(wants=lambda g,ch:False,record=lambda *a:self.fail('Unexpected observation'))
+        r=self.f.go(career_advisor=advisor,observation_recorder=recorder)
+        self.assertEqual(r['status'],'KNOWN_STATE_READ_ONLY');self.assertFalse(r['write_authorized'])
+    def test_registered_observer_error_does_not_change_gate(self):
+        self.ch['observer_cursor']=dict(run='a'*32,seq=3);seen=[]
+        advisor=SimpleNamespace(inspect=lambda reg,folder,g,read:self.advice(g),remember=lambda *a:None)
+        def fail(*a):raise OSError('lock')
+        recorder=SimpleNamespace(wants=lambda g,ch:True,record=fail,trace=lambda stage,**k:seen.append(stage))
+        r=self.f.go(career_advisor=advisor,observation_recorder=recorder)
+        self.assertEqual(seen,['automatic_observation_error']);self.assertEqual(r['status'],'KNOWN_STATE_READ_ONLY');self.assertFalse(r['write_authorized'])
     def test_advice_expiry_session_and_cursor(self):
         g=dict(status='REGISTRY_CONFLICT');ch=dict(self.ch,observer_cursor=dict(run='a'*32,seq=1))
         a=self.advice(g,pid=ch['pid'],nonce=ch['nonce'],loads=ch['loads'],observed_utc=100,observer_cursor=ch['observer_cursor'])

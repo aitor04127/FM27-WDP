@@ -13,3 +13,8 @@ La captura solo se admite si el multifactor devuelve `MULTIFACTOR_FILE_CANDIDATE
 3. `python -B auditar_ascendencia_observada.py --local-observations --identity-report ORIGEN.json --identity-report RESULTADO.json --output RUTA_NUEVA.json`. Lee producción y el registro observado en solo lectura y reproyecta en una copia temporal. Buscar 2 nodos, una arista candidata y 2 referencias de contexto en una primera prueba limpia, o el incremento correspondiente si ya existen observaciones. Mantener todos los permisos falsos. Una arista observada no acredita identidad nativa ni el padre real en memoria.
 
 No borrar evidencias, no repetir ensayos de PA. La regresión offline 1.213/1.213 incluye 10 pruebas nuevas, con perfiles archivados y una transición histórica reproducida. Falta prueba real Windows, interpretación de ligas vivas/jugable-visible, persistencia de referencias estrictas de identidad, automatización del recopilador en el menú, despliegue autorizado y registro de producción. Los 22 objetivos se mantienen 13/8/1.
+
+
+## Resultado real y continuación
+
+La transición A real ha devuelto 2 observaciones, 2 nodos, 1 arista y 2 referencias de contexto, sin permisos de producción. No repetir. Siguiente etapa: `OBSERVACION_AUTOMATICA_IDENTIDAD.md`, auditoría usando exclusivamente SQLite y captura automática opt-in en código fuente del menú, aún no desplegada.

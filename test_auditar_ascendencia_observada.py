@@ -49,3 +49,53 @@ class LineageAudit(unittest.TestCase):
     def test_blocked_report(self):self.assertEqual(self.run_audit([self.b],status='BLOCKED_SNAPSHOT_CHANGED')['reports'][0]['status'],'IDENTITY_REPORT_NOT_RESOLVED')
     def test_no_sources(self):
         (self.folder/'WDP_DIAGNOSTICO.zip').unlink();r=self.run_audit([self.b]);self.assertEqual(r['graph']['edges'],0);self.assertEqual(r['reports'][0]['status'],'NO_OBSERVED_EVIDENCE')
+
+class RecordedEvidenceAudit(unittest.TestCase):
+    setUp=LineageAudit.setUp
+    # Use the same archived LOAD/SAVE and context profiles as the persistence
+    # integration tests; do not infer a real FM session from this fixture.
+    def recorded_reports(self):
+        from registro_observado import capture_multifactor
+        from identidad_carrera import result
+        from identidad_multifactor import combine, context_record
+        from lectura_guardado import SAVE_BUILD, FLAGS as DISK_FLAGS
+        profiles=json.loads((ROOT/'evidencia/registro_observado_20261202/perfiles_reales.json').read_text())['profiles']
+        out=[]
+        for i,r in enumerate(self.records[:2]):
+            sha=r['hint']['checkpoint_candidate'];p=next(x for x in profiles if x['sha']==sha)
+            word=p['word_candidate'];date=int(p['date'].replace('-',''))
+            raw=dict(p,date=date,build=SAVE_BUILD,words=dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=word,word_at_46=1,**DISK_FLAGS))
+            advice=result('CAREER_CANDIDATE_ONLY',career_candidate=self.cid,disk_word_candidate=word)
+            advice['multifactor']=combine(advice,r['gate'],[],{sha:context_record(sha,raw,date,word)},[],r['hint'])
+            log=self.folder/'events.jsonl';log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+            receipt=capture_multifactor(self.folder/'local',self.reg,r['gate'],advice,log,lambda:r['challenge'],r['challenge'],lambda:r['captured_utc'],lambda:None)
+            self.assertEqual(receipt['status'],'OBSERVATION_RECORDED')
+            advice.update(observation_recording=receipt,schema=1,scope='read_only_career_advisory',date=date,loads=r['challenge']['loads'],players=r['gate']['players'],candidate_shas=[x['sha'] for x in r['gate']['candidates']])
+            path=self.folder/f'recorded-{i}.json';path.write_text(json.dumps(advice));out.append(path)
+        return out
+    def test_recorded_exact_and_persistent_only(self):
+        paths=self.recorded_reports();local=self.folder/'local';db=local/NAME;before=db.read_bytes()
+        full=audit(self.folder,paths,local)
+        # If the ZIP were read in persistent-only mode, this would raise.
+        (local/'WDP_DIAGNOSTICO.zip').write_bytes(b'not a zip')
+        r=audit(self.folder,paths,local,persistent_only=True)
+        self.assertEqual(r['graph'],full['graph']);self.assertEqual(r['reports'],full['reports'])
+        self.assertFalse(r['sources']['bundle_replayed']);self.assertEqual(r['sources']['observations'],0)
+        load,save=[x['recorded_evidence'] for x in r['reports']]
+        self.assertEqual(load['status'],'RECORDED_LOAD_FILE_CANDIDATE_ONLY');self.assertEqual(load['file_candidate'],self.a)
+        self.assertEqual(save['status'],'RECORDED_SAVE_PARENT_CANDIDATE_ONLY');self.assertEqual(save['observed_parent_candidate'],self.a)
+        self.assertEqual(save['file_candidate'],self.b);self.assertEqual(db.read_bytes(),before)
+        self.assertIsNone(r['reports'][1]['selected_parent']);self.assertFalse(save['write_authorized'])
+    def test_recorded_evidence_retains_population_ambiguity(self):
+        paths=self.recorded_reports();p=paths[1];r=json.loads(p.read_text());r['candidate_shas'].append('d'*64);p.write_text(json.dumps(r))
+        item=audit(self.folder,[p],self.folder/'local',persistent_only=True)['reports'][0]
+        self.assertEqual(item['status'],'AMBIGUOUS_FILE_NO_PARENT_SELECTED');self.assertEqual(item['recorded_evidence']['observed_parent_candidate'],self.a);self.assertIsNone(item['selected_parent'])
+    def test_wrong_profile_event_and_receipt_rejected(self):
+        paths=self.recorded_reports();p=paths[1];raw=json.loads(p.read_text())
+        import copy
+        for mutate in (lambda r:next(x['profile'] for x in r['multifactor']['candidates'] if x['profile'] is not None).update(configuration_hash='0'*64),lambda r:r['multifactor']['event']['observer_cursor'].update(seq=99),lambda r:r['observation_recording'].update(write_authorized=True)):
+            r=copy.deepcopy(raw);mutate(r);p.write_text(json.dumps(r))
+            item=audit(self.folder,[p],self.folder/'local',persistent_only=True)['reports'][0]
+            self.assertEqual(item['recorded_evidence']['status'],'NO_CORROBORATED_RECORDED_FILE')
+    def test_persistent_only_missing_fails(self):
+        with self.assertRaises(ValueError):audit(self.folder,[],persistent_only=True)

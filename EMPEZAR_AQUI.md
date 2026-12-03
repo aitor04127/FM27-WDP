@@ -1,3 +1,9 @@
+# Continuación vigente · transición real y captura automática fuente (03/12/2026, base remota b8e68a7)
+
+A Windows: dos observaciones, dos nodos, una arista candidata, dos perfiles persistentes, cero escrituras WDP. No repetir LOAD/SAVE ni escritor. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md`. Auditoría `--persistent-only --local-observations` sobre informes ya existentes (sin FM) comprueba grafo SQLite sin reproyectar ZIP y presenta evidencia de archivo/padre observado separada de la ambigüedad. Captura automática opt-in integrada en el menú fuente, desactivada, sin instalar. 138 pruebas específicas PASS, 11 nuevas; última regresión general 1.213. Próximo: validar auditoría Windows offline y preparar despliegue reversible autorizado de la captura automática. 22 objetivos y estados 13/8/1 conservados.
+
+---
+
 # Continuación vigente · persistencia multifactor observada (03/12/2026, base remota b31d66b)
 
 A Windows: seis SHA compatibles, nombre y población completa correlacionados con un único candidato 302141e5…, 15.941 jugadores, 48,9 s, permisos falsos. Se reutilizan DiagnosticRecorder y registro_observado para captura explícita CLI en `%LOCALAPPDATA%/WDP/identidad_observada`, perfil vinculado a SHA/evento y grafo SQLite persistente sin modificar instalación/producción. 1.213 pruebas Python en 12 grupos PASS, diez nuevas. Leer `documentacion/IDENTIDAD_OBSERVADA_PERSISTENTE.md`. Siguiente: capturar una carga fresca de A con `--record-observation`; solo con autorización expresa, Guardar como un nuevo archivo de prueba y observar SAVE sin recargar; auditar con `--local-observations`. No repetir escritor ni sobrescribir originales. Los 22 objetivos y 13/8/1 se conservan; identidad y ascendencia nativas no demostradas.

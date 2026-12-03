@@ -111,3 +111,6 @@ Avance 12/14/15/16/18 (03/12/2026): motor multifactor de solo lectura conectado 
 
 
 Avance 12/14/15/18 (03/12/2026): A multifactor validada en Windows, seis candidatos poblacionales → una sugerencia de archivo; 48,9 s. Captura CLI optativa al registro observado existente con perfiles por SHA y SQLite separado; auditoría de copia temporal, diez pruebas nuevas, 1.213 Python PASS. Pendiente transición real, despliegue, identidad/ascendencia nativa, registro de producción. No cambia ninguno de los 22 objetivos ni los estados 13/8/1. Ver `IDENTIDAD_OBSERVADA_PERSISTENTE.md`.
+
+
+Avance 12/14/15/18 (03/12/2026): transición Windows observada A con dos nodos, una arista candidata y dos perfiles persistentes. Auditoría sin replay ZIP y corroboración de evento/perfil; captura automática opt-in integrada en fuente de menú, no desplegada. 138 pruebas específicas (11 nuevas) PASS; 1.213 última regresión general. Pendientes validación SQLite en Windows, despliegue autorizado y prueba de captura residente, identidad/ascendencia nativa y producción. Los 22 objetivos y estados 13/8/1 no cambian. Ver `OBSERVACION_AUTOMATICA_IDENTIDAD.md`.

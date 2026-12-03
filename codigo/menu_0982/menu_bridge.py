@@ -16,7 +16,7 @@ from eventos_guardado import read_candidate_hint,publishable_hint,same_observer_
 from continuidad_observada import continuity_cursor_valid
 
 
-def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None,diagnostic_gate=None,career_advisor=None):
+def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_check,references,publish,history_path,*,pending=lambda:False,clock=now,gate_factory=make_guard,extractor=None,advanced_worker=None,continuity=None,event_trace=None,diagnostic_gate=None,career_advisor=None,observation_recorder=None):
     ch=challenge()
     def fail(status,**extra):return closed_state(status,schema=1,**extra)
     if not challenge_valid(ch,clock()) or not pid_check(ch['pid']):
@@ -38,6 +38,24 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
             observed=checked_ch()
             if same_observer_cursor(ch,observed):diagnostic_gate(g,observed)
         except (ValueError,TypeError,KeyError,OSError):pass
+    def record_identity(advice=None):
+        # The optional observer is separate from preview/registration. Never
+        # publish its receipt as authority or let a storage failure change the gate.
+        if observation_recorder is None or career_advisor is None:return
+        try:
+            def check():
+                observed=checked_ch()
+                if pending() or not same_observer_cursor(ch,observed):raise ValueError('Observacion de sesion cambiada')
+                return observed
+            anchor=check()
+            if not observation_recorder.wants(g,anchor):return
+            if advice is None:advice=career_advisor.inspect(reg,folder,g,guarded_read)
+            check()
+            observation_recorder.record(reg,g,advice,anchor,check)
+        except Exception as e:
+            # A local diagnostic lock or storage error cannot affect gameplay.
+            if hasattr(observation_recorder,'trace'):
+                observation_recorder.trace('automatic_observation_error',error=type(e).__name__,detail=str(e)[:200])
     if g['status']!='REGISTERED_POPULATION_CANDIDATE':
         result=fail(g['status'],**{k:g[k] for k in ('error','uncertain','candidates','distinct_files','excluded') if k in g})
         if continuity is not None:
@@ -70,9 +88,12 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
                 if same_observer_cursor(ch,observed):
                     advice.update(pid=observed['pid'],nonce=observed['nonce'],loads=observed['loads'],observed_utc=clock())
                     if 'observer_cursor' in observed:advice['observer_cursor']=copy.deepcopy(observed['observer_cursor'])
-                    if publishable_advice(advice,g['status'],observed,clock()):result['career_identity_candidate']=advice
+                    if publishable_advice(advice,g['status'],observed,clock()):
+                        result['career_identity_candidate']=advice
+                        record_identity(advice)
             except (OSError,ValueError,TypeError,KeyError,AttributeError,subprocess.SubprocessError):pass
         return result
+    record_identity()
     watcher.scan(reg,folder);a=guarded_read();b=guarded_read();files=watcher.scan(reg,folder)
     base=resolve(reg,a,b,files)
     if base['status']!='KNOWN_STATE_READ_ONLY':
@@ -236,6 +257,10 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
         try:return event_hint(folder/'wdp_eventos_guardado.jsonl',gate,read_ch,now)
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
     career_advisor=CareerAdvisor(trace,multifactor=True,event_reader=career_event_reader)
+    observation_recorder=None
+    if os.name=='nt' and 'LOCALAPPDATA' in os.environ:
+        from registro_observado import AutomaticObservationRecorder,local_observation_folder
+        observation_recorder=AutomaticObservationRecorder(local_observation_folder(),folder,save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,trace)
     def intermediate(s):
         nonlocal state
         state=s;publisher.intermediate(s)
@@ -282,7 +307,7 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
                             try:
                                 captured=[]
                                 def collect_gate(g,c):captured.append((copy.deepcopy(g),copy.deepcopy(c)))
-                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl',diagnostic_gate=collect_gate,career_advisor=career_advisor)
+                                state=integrated_tick(reg,cache,ledger,save_dir,watcher,traced_probe,read_ch,single_game,references,intermediate,folder/'historial_activo.json',pending=req.exists,advanced_worker=traced_advanced,gate_factory=disk_gate,continuity=continuity,event_trace=folder/'wdp_eventos_guardado.jsonl',diagnostic_gate=collect_gate,career_advisor=career_advisor,observation_recorder=observation_recorder)
                                 # Rebind to the latest heartbeat before publishing any event hint.
                                 if 'event_name_candidate' in state or 'continuity' in state or 'career_identity_candidate' in state:
                                     latest=read_ch()

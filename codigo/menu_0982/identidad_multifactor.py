@@ -16,12 +16,20 @@ SUPPORTED = {'CAREER_CANDIDATE_ONLY', 'UNKNOWN_CAREER_CANDIDATE',
 def event_hint(path, gate, challenge, clock):
     """Require a fresh validated observer cursor, not a filename guess."""
     first = challenge()
-    hint = read_candidate_hint(path, gate, first, clock())
+    # The strict registered population is still only diagnostic. Use the same
+    # name correlation as the existing evidence recorder, without altering
+    # the original gate or making it eligible for writing.
+    hint_gate=gate
+    if gate.get('status')=='REGISTERED_POPULATION_CANDIDATE':
+        candidates=gate.get('candidates',[])
+        if len(candidates)!=1 or candidates[0].get('sha')!=gate.get('checkpoint'):return None
+        hint_gate=dict(gate,status='UNREGISTERED_POPULATION_CANDIDATE')
+    hint = read_candidate_hint(path, hint_gate, first, clock())
     last = challenge()
     if (hint and hint.get('event_cursor_correlated') is True
             and all(first.get(k) == last.get(k) for k in ('pid','nonce','loads'))
             and same_observer_cursor(first, last)
-            and publishable_hint(hint, tuple(last.get(k) for k in ('pid','nonce','loads')), clock(), gate['status'], last)):
+            and publishable_hint(hint, tuple(last.get(k) for k in ('pid','nonce','loads')), clock(), hint_gate['status'], last)):
         return hint
     return None
 
