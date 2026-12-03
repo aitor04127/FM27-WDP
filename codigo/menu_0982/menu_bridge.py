@@ -3,7 +3,7 @@ No native write command, no inferred career lineage, no trial-history import.
 """
 import argparse, time, subprocess, json, os, copy, faulthandler
 from pathlib import Path
-from contextlib import closing,contextmanager
+from contextlib import closing,contextmanager,nullcontext
 from menu_core import (now,read,challenge_valid,session,single_game,summarize,preference)
 from automatizacion import atomic_json,closed_state,SaveWatcher,resolve,probe
 from registro import connect
@@ -261,13 +261,16 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
     career_advisor=CareerAdvisor(trace,multifactor=True,event_reader=career_event_reader)
     observation_recorder=None
+    fast_capture=nullcontext()
     if os.name=='nt' and 'LOCALAPPDATA' in os.environ:
         from registro_observado import AutomaticObservationRecorder,local_observation_folder
         observation_recorder=AutomaticObservationRecorder(local_observation_folder(),folder,save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,trace)
+        from captura_save_temprana import FastSaveCapture
+        fast_capture=FastSaveCapture(local_observation_folder(),save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,observation_recorder.enabled,expected_pid)
     def intermediate(s):
         nonlocal state
         state=s;publisher.intermediate(s)
-    with exclusive_worker(folder/'beta_worker.lock'):
+    with exclusive_worker(folder/'beta_worker.lock'),fast_capture:
      try:
         with closing(connect(db)) as reg,closing(cache_open(folder/'beta_propuestas.sqlite3')) as cache,closing(open_ledger(folder/'beta_anual.sqlite3')) as ledger:
             diagnostics=DiagnosticRecorder(folder,reg)

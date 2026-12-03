@@ -1,0 +1,15 @@
+# Captura temprana del SAVE · 03/12/2026
+
+## Evidencia real y reproducción
+
+`evidencia/save_temprano_20261203/windows_prueba_limpia.json` es el informe Windows original (SHA256 `b54a605a7330ccaee4b91f9726cde7703f178b2afe649cb8a3faf8fe700cfea3`). Sesión PID 23260, LOAD seq 2–3, SAVE nombrado correctamente seq 4–6, otro SAVE sin nombre seq 7–9, 15,727 s después. La captura de menú se hizo aproximadamente 60 s después del último SAVE; plazo de 180 s no agotado, 15.941/15.941 jugadores coincidentes, SHA de destino estable, sin nodo, recibo ni arista. El evento LOAD persistió. `NO_MATCHING_PRIOR_OBSERVATION` en el informe corresponde a una sesión anterior. Se desconoce la naturaleza del segundo SAVE: no se fusiona ni se ignora, ni se restaura un cursor anterior como si fuera el actual.
+
+## Cambio implementado
+
+El menú con observación optativa habilitada inicia un capturador independiente de su ciclo pesado. Cada 0,5 s comprueba heartbeat, PID, sesión, cursor, secuencia completa y nombre del último SAVE mediante el parser existente. Lee únicamente el archivo local de nombre inequívoco y comprueba su SHA estable, nuevo cursor y log sin cambios antes de conservar un recibo de **evidencia de bytes en disco**, separado en `%LOCALAPPDATA%/WDP/identidad_observada/save_event_disk_evidence/`. Si aparece otra operación durante la lectura, se abstiene. No registra LOAD ni ejecuta un sondeo de memoria. El recibo no se reescribe al llegar el siguiente SAVE. El auditor retrospectivo puede mostrar recibos que coincidan por SHA y nombre; no los convierte en capturas multifactor completas ni los utiliza en el grafo. Todos los permisos falsos. No se toca TTL, `candidate_hint`, lógica de producción, DLL o escritor. El paquete del menú incluye el nuevo módulo.
+
+Se amplía la caché LRU de decodificación de 2 a un máximo de 16 contenidos y 200.000 filas en conjunto, sin omitir rehash ni comprobaciones de población. El límite de filas no equivale a una cota exacta de RAM. Entradas demasiado grandes no se almacenan. En simulación de 8 contenidos diferentes, segundo ciclo sin decodificaciones adicionales; cambios de SHA vuelven a decodificar. No hay medición real de latencia Windows todavía.
+
+## Validación y siguiente hito
+
+426 pruebas de menú y 82 específicas Linux PASS (hay solapamiento, 15 nuevas). La secuencia de dos SAVE se reproduce con eventos archivados y una segunda operación sintética; el recibo temprano sobrevive, y un cambio durante el hash bloquea la emisión. El informe Windows real se conserva como fixture. No se fabrica un recibo histórico para el ensayo pasado ni se promueve una relación de ascendencia. Falta validar en Windows la captura temprana real y su latencia; conectar después la evidencia temprana con una comprobación independiente de origen, contenido, sesión y población para la ascendencia observada, sin convertir un evento ambiguo en prueba nativa. No repetir guardados del ensayo previo; conservar copias y evidencias. No instalar hasta nueva autorización. 22 objetivos y 13/8/1 intactos.

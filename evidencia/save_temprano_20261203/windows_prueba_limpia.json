@@ -1,0 +1,1021 @@
+{
+  "schema": 1,
+  "scope": "retrospective_save_diagnosis_only",
+  "target_sha": "005c44f96bffcf4ba852025942a2950ab25e863d88d74277ca6b5f7b458c21ac",
+  "target_name": "WDP_PRUEBA_LIMPIA_01.fm",
+  "native_save_identity_verified": false,
+  "native_lineage_verified": false,
+  "registration_authorized": false,
+  "ui_authorized": false,
+  "write_authorized": false,
+  "production_eligible": false,
+  "game_writes": 0,
+  "events": {
+    "run": "92d613e413744a41be7b615aee6dbe29",
+    "pid": 23260,
+    "complete": true,
+    "operations": [
+      {
+        "operation": "LOAD",
+        "request_seq": 2,
+        "completion_seqs": [
+          3
+        ],
+        "completion_utc_ms": 1796299630492,
+        "duration_ms": 4319,
+        "target_name_matches": false,
+        "known_name_count": 1,
+        "structural_name_count": 0
+      },
+      {
+        "operation": "SAVE",
+        "request_seq": 4,
+        "completion_seqs": [
+          5,
+          6
+        ],
+        "completion_utc_ms": 1796299770108,
+        "duration_ms": 1173,
+        "target_name_matches": true,
+        "known_name_count": 0,
+        "structural_name_count": 1
+      },
+      {
+        "operation": "SAVE",
+        "request_seq": 7,
+        "completion_seqs": [
+          8,
+          9
+        ],
+        "completion_utc_ms": 1796299785835,
+        "duration_ms": 1159,
+        "target_name_matches": false,
+        "known_name_count": 0,
+        "structural_name_count": 0
+      }
+    ]
+  },
+  "current_menu": {
+    "status": "AMBIGUOUS_SAVED_POPULATION",
+    "career_status": "CAREER_CANDIDATE_ONLY",
+    "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+    "file_candidate": null,
+    "name_observation": "UNAVAILABLE_OR_STALE",
+    "context_errors": []
+  },
+  "bundles": {
+    "installed": {
+      "count": 12,
+      "records": [
+        {
+          "captured_utc": 1796289639,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "4efd4851abb84836b645177df869b1ed",
+          "pid": 29160,
+          "loads": 1,
+          "cursor": [
+            "4efd4851abb84836b645177df869b1ed",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796289583083,
+            "duration_ms": 4354,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 56,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796289833,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "4efd4851abb84836b645177df869b1ed",
+          "pid": 29160,
+          "loads": 1,
+          "cursor": [
+            "4efd4851abb84836b645177df869b1ed",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796289583083,
+            "duration_ms": 4354,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 250,
+          "within_live_ttl": false,
+          "event_filename_valid_at_capture": false,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796290550,
+          "origin": null,
+          "gate_status": "UNREGISTERED_POPULATION_CANDIDATE",
+          "menu_status": "UNREGISTERED_POPULATION_CANDIDATE",
+          "run": "4efd4851abb84836b645177df869b1ed",
+          "pid": 29160,
+          "loads": 2,
+          "cursor": [
+            "4efd4851abb84836b645177df869b1ed",
+            6
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "completion_utc_ms": 1796290479136,
+            "duration_ms": 5843,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 71,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 64327,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_CONTEXT_ONLY",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796291255,
+          "origin": null,
+          "gate_status": "UNREGISTERED_POPULATION_CANDIDATE",
+          "menu_status": "UNREGISTERED_POPULATION_CANDIDATE",
+          "run": "201679193383459eb11393cc4cce651c",
+          "pid": 19364,
+          "loads": 1,
+          "cursor": [
+            "201679193383459eb11393cc4cce651c",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796291197021,
+            "duration_ms": 5899,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 58,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 64327,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796297845,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796297789438,
+            "duration_ms": 4301,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 56,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796298028,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            6
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 4,
+            "completion_seqs": [
+              5,
+              6
+            ],
+            "completion_utc_ms": 1796297986071,
+            "duration_ms": 1221,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 42,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796298202,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            9
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "completion_utc_ms": 1796298158850,
+            "duration_ms": 1179,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 44,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796298491,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            12
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 10,
+            "completion_seqs": [
+              11,
+              12
+            ],
+            "completion_utc_ms": 1796298447230,
+            "duration_ms": 1155,
+            "target_name_matches": false,
+            "known_name_count": 0,
+            "structural_name_count": 1
+          },
+          "age_seconds": 44,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51",
+          "context_errors": [],
+          "valid_profile_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51"
+        },
+        {
+          "captured_utc": 1796298661,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 2,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            15
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 13,
+            "completion_seqs": [
+              14,
+              15
+            ],
+            "completion_utc_ms": 1796298620033,
+            "duration_ms": 4069,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 41,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796298778,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 2,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            21
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 19,
+            "completion_seqs": [
+              20,
+              21
+            ],
+            "completion_utc_ms": 1796298715140,
+            "duration_ms": 1182,
+            "target_name_matches": false,
+            "known_name_count": 0,
+            "structural_name_count": 0
+          },
+          "age_seconds": 63,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": false,
+          "event_filename_valid_archived": false,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        },
+        {
+          "captured_utc": 1796299695,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "92d613e413744a41be7b615aee6dbe29",
+          "pid": 23260,
+          "loads": 1,
+          "cursor": [
+            "92d613e413744a41be7b615aee6dbe29",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796299630492,
+            "duration_ms": 4319,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 65,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796299845,
+          "origin": null,
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "92d613e413744a41be7b615aee6dbe29",
+          "pid": 23260,
+          "loads": 1,
+          "cursor": [
+            "92d613e413744a41be7b615aee6dbe29",
+            9
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 7,
+            "completion_seqs": [
+              8,
+              9
+            ],
+            "completion_utc_ms": 1796299785835,
+            "duration_ms": 1159,
+            "target_name_matches": false,
+            "known_name_count": 0,
+            "structural_name_count": 0
+          },
+          "age_seconds": 60,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": false,
+          "event_filename_valid_archived": false,
+          "target_in_inventory": true,
+          "target_name_shas": [
+            "005c44f96bffcf4ba852025942a2950ab25e863d88d74277ca6b5f7b458c21ac"
+          ],
+          "target_population": [
+            {
+              "matched": 15941,
+              "undecoded": 0,
+              "disk_identity_candidate": 9694864
+            }
+          ],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": null,
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_AMBIGUOUS_FILE",
+          "multifactor_sha": null,
+          "context_errors": [],
+          "valid_profile_sha": null
+        }
+      ],
+      "unresolved_saves": [
+        {
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "save_seq": 12,
+          "reason": "NO_MATCHING_PRIOR_OBSERVATION"
+        }
+      ]
+    },
+    "local": {
+      "count": 7,
+      "records": [
+        {
+          "captured_utc": 1796288047,
+          "origin": "CLI_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "dee85d9483e14fdeb42efe5ce0051ca9",
+          "pid": 12264,
+          "loads": 12,
+          "cursor": [
+            "dee85d9483e14fdeb42efe5ce0051ca9",
+            39
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 37,
+            "completion_seqs": [
+              38,
+              39
+            ],
+            "completion_utc_ms": 1796287968108,
+            "duration_ms": 4262,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 79,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796288138,
+          "origin": "CLI_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "dee85d9483e14fdeb42efe5ce0051ca9",
+          "pid": 12264,
+          "loads": 12,
+          "cursor": [
+            "dee85d9483e14fdeb42efe5ce0051ca9",
+            42
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 40,
+            "completion_seqs": [
+              41,
+              42
+            ],
+            "completion_utc_ms": 1796288069638,
+            "duration_ms": 1224,
+            "target_name_matches": false,
+            "known_name_count": 0,
+            "structural_name_count": 1
+          },
+          "age_seconds": 69,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "66d2d477f20a2b027d33441272b5888981957b9c4f5580c575716385be6e7c56",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "66d2d477f20a2b027d33441272b5888981957b9c4f5580c575716385be6e7c56",
+          "context_errors": [],
+          "valid_profile_sha": "66d2d477f20a2b027d33441272b5888981957b9c4f5580c575716385be6e7c56"
+        },
+        {
+          "captured_utc": 1796289639,
+          "origin": "MENU_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "4efd4851abb84836b645177df869b1ed",
+          "pid": 29160,
+          "loads": 1,
+          "cursor": [
+            "4efd4851abb84836b645177df869b1ed",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796289583083,
+            "duration_ms": 4354,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 56,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796297845,
+          "origin": "MENU_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796297789438,
+            "duration_ms": 4301,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 56,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796298491,
+          "origin": "MENU_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 1,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            12
+          ],
+          "operation": {
+            "operation": "SAVE",
+            "request_seq": 10,
+            "completion_seqs": [
+              11,
+              12
+            ],
+            "completion_utc_ms": 1796298447230,
+            "duration_ms": 1155,
+            "target_name_matches": false,
+            "known_name_count": 0,
+            "structural_name_count": 1
+          },
+          "age_seconds": 44,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51",
+          "context_errors": [],
+          "valid_profile_sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51"
+        },
+        {
+          "captured_utc": 1796298661,
+          "origin": "MENU_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "pid": 10732,
+          "loads": 2,
+          "cursor": [
+            "25c97f4d1a234f7588f8a1951bb2a504",
+            15
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 13,
+            "completion_seqs": [
+              14,
+              15
+            ],
+            "completion_utc_ms": 1796298620033,
+            "duration_ms": 4069,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 41,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        },
+        {
+          "captured_utc": 1796299694,
+          "origin": "MENU_MULTIFACTOR_READ_ONLY",
+          "gate_status": "AMBIGUOUS_SAVED_POPULATION",
+          "menu_status": "AMBIGUOUS_SAVED_POPULATION",
+          "run": "92d613e413744a41be7b615aee6dbe29",
+          "pid": 23260,
+          "loads": 1,
+          "cursor": [
+            "92d613e413744a41be7b615aee6dbe29",
+            3
+          ],
+          "operation": {
+            "operation": "LOAD",
+            "request_seq": 2,
+            "completion_seqs": [
+              3
+            ],
+            "completion_utc_ms": 1796299630492,
+            "duration_ms": 4319,
+            "target_name_matches": false,
+            "known_name_count": 1,
+            "structural_name_count": 0
+          },
+          "age_seconds": 64,
+          "within_live_ttl": true,
+          "event_filename_valid_at_capture": true,
+          "event_filename_valid_archived": true,
+          "target_in_inventory": false,
+          "target_name_shas": [],
+          "target_population": [],
+          "players": 15941,
+          "uncertain_count": 0,
+          "hint_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "hint_revalidated": true,
+          "multifactor_status": "MULTIFACTOR_FILE_CANDIDATE_ONLY",
+          "multifactor_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+          "context_errors": [],
+          "valid_profile_sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590"
+        }
+      ],
+      "unresolved_saves": [
+        {
+          "run": "25c97f4d1a234f7588f8a1951bb2a504",
+          "save_seq": 12,
+          "reason": "NO_MATCHING_PRIOR_OBSERVATION"
+        }
+      ]
+    }
+  },
+  "persistent": {
+    "nodes": 3,
+    "edges": 1,
+    "target_registered": false,
+    "target_receipts": [],
+    "target_edges": [],
+    "recent_receipts": [
+      {
+        "captured_utc": 1796288047,
+        "game_writes": 0,
+        "loads": 12,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "33e99f81e17246138cee6967142dafc0",
+        "operation": "LOAD",
+        "origin": "CLI_MULTIFACTOR_READ_ONLY",
+        "pid": 12264,
+        "profile_digest": "d8388261b3d38ee20993aa9df573478b1ba3d5a5a75a2a8c66b6cbcf790b551e",
+        "registration_authorized": false,
+        "request_seq": 37,
+        "run": "dee85d9483e14fdeb42efe5ce0051ca9",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 39,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796288138,
+        "game_writes": 0,
+        "loads": 12,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "33e99f81e17246138cee6967142dafc0",
+        "operation": "SAVE",
+        "origin": "CLI_MULTIFACTOR_READ_ONLY",
+        "pid": 12264,
+        "profile_digest": "33c093736b9ab47807f05432970978312ba308dfe576ccd54d0a2556a9d22f16",
+        "registration_authorized": false,
+        "request_seq": 40,
+        "run": "dee85d9483e14fdeb42efe5ce0051ca9",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 42,
+        "sha": "66d2d477f20a2b027d33441272b5888981957b9c4f5580c575716385be6e7c56",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796289639,
+        "game_writes": 0,
+        "loads": 1,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "8b5f9fe47ae84960b955399e272067d4",
+        "operation": "LOAD",
+        "origin": "MENU_MULTIFACTOR_READ_ONLY",
+        "pid": 29160,
+        "profile_digest": "d8388261b3d38ee20993aa9df573478b1ba3d5a5a75a2a8c66b6cbcf790b551e",
+        "registration_authorized": false,
+        "request_seq": 2,
+        "run": "4efd4851abb84836b645177df869b1ed",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 3,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796297845,
+        "game_writes": 0,
+        "loads": 1,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "477aa24179804761b5986360733943b3",
+        "operation": "LOAD",
+        "origin": "MENU_MULTIFACTOR_READ_ONLY",
+        "pid": 10732,
+        "profile_digest": "d8388261b3d38ee20993aa9df573478b1ba3d5a5a75a2a8c66b6cbcf790b551e",
+        "registration_authorized": false,
+        "request_seq": 2,
+        "run": "25c97f4d1a234f7588f8a1951bb2a504",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 3,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796298491,
+        "game_writes": 0,
+        "loads": 1,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "477aa24179804761b5986360733943b3",
+        "operation": "SAVE",
+        "origin": "MENU_MULTIFACTOR_READ_ONLY",
+        "pid": 10732,
+        "profile_digest": "ccb70ed48810ec287912e1feb9392adf59591fb72d9bab402126ba051bc65766",
+        "registration_authorized": false,
+        "request_seq": 10,
+        "run": "25c97f4d1a234f7588f8a1951bb2a504",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 12,
+        "sha": "9d9523ee3c0ecd79d3333c99aa56054a8c6003d401cb85e4ee78325e4a7d7e51",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796298661,
+        "game_writes": 0,
+        "loads": 2,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "8b9dcc8c9e9f4817a4beb2e4d036be15",
+        "operation": "LOAD",
+        "origin": "MENU_MULTIFACTOR_READ_ONLY",
+        "pid": 10732,
+        "profile_digest": "d8388261b3d38ee20993aa9df573478b1ba3d5a5a75a2a8c66b6cbcf790b551e",
+        "registration_authorized": false,
+        "request_seq": 13,
+        "run": "25c97f4d1a234f7588f8a1951bb2a504",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 15,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "write_authorized": false
+      },
+      {
+        "captured_utc": 1796299694,
+        "game_writes": 0,
+        "loads": 1,
+        "native_lineage_verified": false,
+        "native_save_identity_verified": false,
+        "nonce": "0228b07fdc6b40d1a7b5f411767e0cf1",
+        "operation": "LOAD",
+        "origin": "MENU_MULTIFACTOR_READ_ONLY",
+        "pid": 23260,
+        "profile_digest": "d8388261b3d38ee20993aa9df573478b1ba3d5a5a75a2a8c66b6cbcf790b551e",
+        "registration_authorized": false,
+        "request_seq": 2,
+        "run": "92d613e413744a41be7b615aee6dbe29",
+        "schema": 1,
+        "scope": "observed_capture_provenance_only",
+        "seq": 3,
+        "sha": "302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590",
+        "write_authorized": false
+      }
+    ]
+  },
+  "file_unchanged_during_audit": true
+}

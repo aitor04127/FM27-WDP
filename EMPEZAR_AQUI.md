@@ -1,3 +1,9 @@
+# Continuación vigente · captura temprana del SAVE (03/12/2026)
+
+La prueba limpia Windows confirma LOAD 2–3, SAVE nombrado 4–6, segundo SAVE sin nombre 7–9 a +15,727 s, captura posterior sin recibo/arista. No es un error de extensión ni caducidad; 15.941 jugadores coincidentes. Leer `documentacion/CAPTURA_SAVE_TEMPRANA.md`, `SEGUIMIENTO.md`, `HOJA_RUTA_1_0.md`. Captura optativa independiente de bytes del SAVE nombrado mientras el cursor permanece vigente; recibos aislados sin promoción; caché LRU acotada de 16 contenidos/200.000 filas. 426 menú y 82 específicas Linux PASS (solapadas, 15 nuevas). Validar código Windows offline; no repetir guardados, no desplegar sin autorización. Pendiente corroboración en vivo y unión con ascendencia, sin producción. 22 objetivos, 13/8/1 intactos.
+
+---
+
 # Continuación vigente · bloqueo SAVE residente (03/12/2026, base Windows 5d4be86)
 
 469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.

@@ -74,6 +74,9 @@ def main():
                 except (ValueError,TypeError,KeyError,AttributeError) as e:items.append(dict(error=str(e)))
             out['bundles'][label]=dict(count=len(records),records=items,unresolved_saves=summarize(records)['unresolved_saves'])
         except (OSError,ValueError,TypeError,KeyError) as e:out['bundles'][label]=dict(error=str(e))
+    from captura_save_temprana import target_receipts
+    try:out['early_save_disk_evidence']=target_receipts(local,sha,a.save.name)
+    except (OSError,ValueError,TypeError,KeyError) as e:out['early_save_disk_evidence_error']=str(e)
     try:
         graph=audit(a.folder,[],local,persistent_only=True)['graph']
         out['persistent']=dict(nodes=graph['nodes'],edges=graph['edges'],target_registered=sha in graph['node_metadata'],

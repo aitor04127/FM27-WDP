@@ -152,3 +152,6 @@ Corrección de validación 14/15 (03/12/2026): Windows 58/58 raíz, 410/411 men�
 
 
 Avance 14/15: 469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.
+
+
+Avance 14/15: prueba limpia real reproduce dos SAVE, el segundo sin nombre. Se separa captura temprana de bytes por evento del análisis de población y se amplía caché acotada. Evidencia aislada, no equivale a identidad ni arista verificada; 426 menú y 82 específicas Linux PASS (15 nuevas, solapadas). Validación real Windows y unión con ascendencia pendientes. Ver `CAPTURA_SAVE_TEMPRANA.md`. 22 objetivos y estados 13/8/1 intactos.

@@ -363,3 +363,7 @@ Capturas: 58 pruebas raíz PASS y 410 de 411 menú; `WinError 32` en limpieza de
 ## 03/12/2026 · bloqueo de SAVE residente (Windows 5d4be86)
 
 469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.
+
+## Captura temprana del SAVE tras prueba limpia (03/12/2026)
+
+Prueba real `WDP_PRUEBA_LIMPIA_01.fm`: LOAD residente corroborado; SAVE nombrado seguido de SAVE sin nombre a +15,727 s; captura posterior válida en tiempo pero sin candidato de archivo ni registro. Informe Windows archivado intacto. Nuevo capturador optativo independiente del ciclo pesado y recibos de bytes aislados, más caché LRU acotada. 426 menú y 82 específicas Linux PASS (15 nuevas, conjuntos solapados). Pendiente Windows, latencia y unión segura con la ascendencia. No repetir guardados ni desplegar sin autorización; no cambiar permisos. Ver `CAPTURA_SAVE_TEMPRANA.md`.
