@@ -266,7 +266,8 @@ class AutomaticObservationRecorder:
             try:
                 result=self.local_identity(self.plugin,self.folder,r,anchor,checked)
                 self.trace('automatic_local_identity',status=result['status'],sha=r['file_candidate'],
-                           local_observed_uuid=result.get('local_observed_uuid'),calendar=result.get('calendar_candidate'))
+                           local_observed_uuid=result.get('local_observed_uuid'),calendar=result.get('calendar_candidate'),
+                           annual_candidate=result.get('annual_candidate'))
             except Exception as e:
                 self.trace('automatic_local_identity_error',error=type(e).__name__,detail=str(e)[:200])
         return r

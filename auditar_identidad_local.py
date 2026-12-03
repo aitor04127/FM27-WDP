@@ -1,8 +1,10 @@
 """Persist local observed-path UUIDs, never native identity or production registration.
 The input is a snapshot of the existing observed registry, not live game state.
 Only the isolated local UUID database is writable; no automatic merge of UUIDs.
+Annual candidates are pending observations, not reservations or applied history.
 """
 import argparse
+import datetime as dt
 import json
 import sqlite3
 import uuid
@@ -22,6 +24,11 @@ SCHEMA = '''CREATE TABLE local_identity(
 CREATE TABLE local_member(
     sha TEXT PRIMARY KEY NOT NULL, id TEXT NOT NULL REFERENCES local_identity(id));
 PRAGMA user_version=1;'''
+CYCLE_SCHEMA = '''CREATE TABLE local_annual_candidate(
+    id TEXT NOT NULL REFERENCES local_identity(id), cycle_year INTEGER NOT NULL,
+    sha TEXT NOT NULL REFERENCES local_member(sha), observed_date INTEGER NOT NULL,
+    due_date TEXT NOT NULL, PRIMARY KEY(id,cycle_year));'''
+
 
 
 def open_store(path):
@@ -39,8 +46,12 @@ def open_store(path):
             # Do not use executescript: it would commit the lock prematurely.
             for sql in SCHEMA.split(';'):
                 if sql.strip(): db.execute(sql)
-        elif names != {'local_identity','local_member'} or version != 1:
+        elif (names,version) not in (({'local_identity','local_member'},1),
+                                     ({'local_identity','local_member','local_annual_candidate'},2)):
             raise ValueError('Esquema local no reconocido')
+        if version in (0,1):
+            db.execute(CYCLE_SCHEMA)
+            db.execute('PRAGMA user_version=2')
         if db.execute('PRAGMA foreign_key_check').fetchone():
             raise ValueError('Registro local inconsistente')
         db.commit()
@@ -50,7 +61,52 @@ def open_store(path):
         raise
 
 
-def reconcile(db, graph, sha, settings_path):
+def annual_candidate(db, graph, ident, path, observed_date, cal):
+    """One pending observation per local UUID/year; never an applied cycle.
+
+    Compare against current corroborated paths, not a stored assertion of ancestry.
+    Caller owns the transaction. No branch switch, older cycle or changed policy
+    can silently replace a pending candidate. No writer consumes this table.
+    """
+    def result(status, **extra):
+        return dict(scope='local_annual_candidate_only',status=status,
+                    applied_ledger_verified=False,selected_checkpoint=None,
+                    selected_parent=None,**FLAGS,**extra)
+    if cal is None or not cal['date_reached_if_same_observed_path']:
+        return result('LOCAL_ANNUAL_NOT_DUE',next_due_date=cal['next_due_date'] if cal else None)
+    year,due=cal['cycle_year'],cal['due_date'];sha=path[-1]
+    rows=db.execute('SELECT cycle_year,sha,observed_date,due_date FROM local_annual_candidate WHERE id=? ORDER BY cycle_year DESC',(ident,)).fetchall()
+    for y,old,old_date,old_due in rows:
+        if type(y) is not int or dt.date.fromisoformat(old_due).isoformat()!=old_due or as_date(old_date).isoformat()<old_due or old_due[:4]!=str(y) or db.execute('SELECT id FROM local_member WHERE sha=?',(old,)).fetchone()!=(ident,):
+            raise ValueError('Candidato anual local inconsistente')
+        hex_valid(old)
+    if rows:
+        y,old,old_date,old_due=rows[0]
+        info=dict(cycle_year=year,existing_year=y,existing_candidate_sha=old)
+        if year<y:
+            return result('LOCAL_ANNUAL_OLDER_CYCLE_REVIEW',**info)
+        if year==y and due!=old_due:
+            return result('LOCAL_ANNUAL_POLICY_CHANGED_REVIEW',**info)
+        old_advice=describe(graph,old).get('requested_root_path',{})
+        if old_advice.get('status')!='REQUESTED_PATH_LOAD_CORROBORATED_ONLY':
+            return result('LOCAL_ANNUAL_PREVIOUS_PATH_UNCORROBORATED',**info)
+        old_path=old_advice['path']
+        if old_advice['observed_root']!=path[0] or graph['node_metadata'][old][1]!=old_date:
+            return result('LOCAL_ANNUAL_PREVIOUS_PATH_UNCORROBORATED',**info)
+        if sha==old and year==y:
+            return result('LOCAL_ANNUAL_CANDIDATE_REUSED',**info)
+        if old not in path:
+            return result('LOCAL_ANNUAL_OLDER_PATH_REVIEW' if sha in old_path else 'LOCAL_ANNUAL_OTHER_BRANCH_REVIEW',**info)
+        if observed_date<old_date:
+            return result('LOCAL_ANNUAL_OLDER_PATH_REVIEW',**info)
+        if year==y:
+            db.execute('UPDATE local_annual_candidate SET sha=?,observed_date=? WHERE id=? AND cycle_year=?',(sha,observed_date,ident,year))
+            return result('LOCAL_ANNUAL_CANDIDATE_ADVANCED',cycle_year=year,candidate_sha=sha)
+    db.execute('INSERT INTO local_annual_candidate VALUES(?,?,?,?,?)',(ident,year,sha,observed_date,due))
+    return result('LOCAL_ANNUAL_CANDIDATE_CREATED',cycle_year=year,candidate_sha=sha)
+
+
+def reconcile(db, graph, sha, settings_path, guard=lambda:None):
     sha = hex_valid(sha)
     base = dict(sha=sha, scope='persistent_local_observed_path_only',
                 local_observed_uuid=None, selected_parent=None, selected_checkpoint=None,
@@ -101,6 +157,8 @@ def reconcile(db, graph, sha, settings_path):
                 raw = schedule(dates[-1],first,month,day)
                 cal = {k:raw[k] for k in ('game_date','cycle_year','due_date','next_due_date','month','day')}
                 cal['date_reached_if_same_observed_path'] = raw['status']=='DATE_REACHED_READ_ONLY'
+            annual = annual_candidate(db,graph,ident,path,dates[-1],cal)
+            guard()
             db.commit()
         except BaseException:
             db.rollback()
@@ -109,7 +167,7 @@ def reconcile(db, graph, sha, settings_path):
                     local_observed_uuid=ident, observed_root=root, observed_path=path,
                     first_reference_date=first, observed_date=dates[-1], calendar_candidate=cal,
                     calendar_status='CONDITIONAL_LOCAL_CALENDAR_ONLY' if cal else 'OBSERVED_DATE_BEFORE_FIRST_REFERENCE',
-                    component_complete=advice['component_complete'],
+                    annual_candidate=annual, component_complete=advice['component_complete'],
                     uncorroborated_edges=advice['uncorroborated_edges'])
     except (ValueError,TypeError,KeyError,AttributeError,OverflowError,OSError,sqlite3.Error) as e:
         return dict(base,status='LOCAL_IDENTITY_BLOCKED',error=str(e)[:250])
@@ -136,7 +194,7 @@ def observe_resident(folder, local, receipt, anchor, guard):
     guard()
     with closing(open_store(local/NAME)) as db:
         guard()
-        return reconcile(db,graph,sha,folder/'fecha_anual.json')
+        return reconcile(db,graph,sha,folder/'fecha_anual.json',guard)
 
 
 def main():

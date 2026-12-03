@@ -125,6 +125,79 @@ class LocalIdentity(unittest.TestCase):
 
 
 
+class AnnualLocalCandidate(unittest.TestCase):
+    setUp=LocalIdentity.setUp
+    bind=LocalIdentity.bind
+    def test_not_due_never_queues(self):
+        r=self.bind(sample(),A)['annual_candidate']
+        self.assertEqual(r['status'],'LOCAL_ANNUAL_NOT_DUE')
+        self.assertEqual(self.db.execute('SELECT count(*) FROM local_annual_candidate').fetchone()[0],0)
+
+    def test_due_reopen_and_independent_uuid(self):
+        g=sample();g['node_metadata'][C]=[2,20250713]
+        # B is a due descendant; repeated execution must reuse the row.
+        first=self.bind(g,B);self.assertEqual(first['annual_candidate']['status'],'LOCAL_ANNUAL_CANDIDATE_CREATED')
+        with closing(open_store(self.path)) as db:
+            again=reconcile(db,g,B,self.settings)
+        self.assertEqual(again['annual_candidate']['status'],'LOCAL_ANNUAL_CANDIDATE_REUSED')
+        self.assertEqual(self.db.execute('SELECT count(*) FROM local_annual_candidate').fetchone()[0],1)
+        self.assertNotEqual(self.bind(g,C)['local_observed_uuid'],first['local_observed_uuid'])
+        self.assertFalse(again['annual_candidate']['applied_ledger_verified'])
+        self.assertFalse(again['annual_candidate']['write_authorized'])
+
+    def extended(self,parent,date):
+        g=sample();g['components'][0]['files'].append(D);g['components'][0]['parent_candidates'][D]=[parent]
+        g['node_metadata'][D]=[1,date]
+        g['context_references'].append(dict(sha=D,digest=P,first_utc=1,last_utc=1000))
+        g['capture_receipts'] += [entry(parent,'LOAD',3,run='4'*32,pid=40,nonce='d'*32,time=500),entry(D,'SAVE',5,run='4'*32,pid=40,nonce='d'*32,time=600),entry(D,'LOAD',3,run='5'*32,pid=50,nonce='e'*32,time=700)]
+        g['edge_evidence'].append(dict(source=parent,destination=D,run='4'*32,seq=5))
+        return g
+
+    def test_same_year_descendant_advances_one_row(self):
+        g=self.extended(B,20270720);self.bind(g,B)
+        r=self.bind(g,D)['annual_candidate'];self.assertEqual(r['status'],'LOCAL_ANNUAL_CANDIDATE_ADVANCED')
+        self.assertEqual(self.db.execute('SELECT cycle_year,sha FROM local_annual_candidate').fetchall(),[(2027,D)])
+        self.assertEqual(self.bind(g,B)['annual_candidate']['status'],'LOCAL_ANNUAL_OLDER_PATH_REVIEW')
+
+    def test_sibling_does_not_replace_candidate(self):
+        g=self.extended(A,20270720);self.bind(g,B)
+        self.assertEqual(self.bind(g,D)['annual_candidate']['status'],'LOCAL_ANNUAL_OTHER_BRANCH_REVIEW')
+        self.assertEqual(self.db.execute('SELECT sha FROM local_annual_candidate').fetchall(),[(B,)])
+
+    def test_later_year_and_rollback(self):
+        g=self.extended(B,20280720);self.bind(g,B)
+        self.assertEqual(self.bind(g,D)['annual_candidate']['status'],'LOCAL_ANNUAL_CANDIDATE_CREATED')
+        self.assertEqual(self.bind(g,B)['annual_candidate']['status'],'LOCAL_ANNUAL_OLDER_CYCLE_REVIEW')
+        self.assertEqual(self.db.execute('SELECT cycle_year FROM local_annual_candidate ORDER BY cycle_year').fetchall(),[(2027,),(2028,)])
+
+    def test_policy_change_review(self):
+        self.bind(sample(),B);self.settings.write_text('{"schema":1,"month":6,"day":21}')
+        self.assertEqual(self.bind(sample(),B)['annual_candidate']['status'],'LOCAL_ANNUAL_POLICY_CHANGED_REVIEW')
+        self.assertEqual(self.db.execute('SELECT due_date FROM local_annual_candidate').fetchone()[0],'2027-06-20')
+
+    def test_guard_rolls_back_uuid_and_candidate(self):
+        def stop():raise ValueError('session changed')
+        r=reconcile(self.db,sample(),B,self.settings,stop)
+        self.assertEqual(r['status'],'LOCAL_IDENTITY_BLOCKED')
+        for table in ('local_identity','local_member','local_annual_candidate'):
+            self.assertEqual(self.db.execute('SELECT count(*) FROM '+table).fetchone()[0],0)
+
+    def test_migration_preserves_existing_uuid(self):
+        from auditar_identidad_local import SCHEMA
+        import sqlite3
+        old=self.path.parent/'old'/NAME;old.parent.mkdir()
+        ident='be02f952-df12-4d8a-81fd-25d8ab2137fa'
+        with closing(sqlite3.connect(old)) as db,db:
+            db.executescript(SCHEMA)
+            db.execute('INSERT INTO local_identity VALUES(?,?,?)',(ident,A,20260713))
+            db.execute('INSERT INTO local_member VALUES(?,?)',(A,ident))
+        with closing(open_store(old)) as db:
+            self.assertEqual(db.execute('PRAGMA user_version').fetchone()[0],2)
+            r=reconcile(db,sample(),B,self.settings)
+            self.assertEqual(r['local_observed_uuid'],ident)
+            self.assertEqual(r['annual_candidate']['status'],'LOCAL_ANNUAL_CANDIDATE_CREATED')
+
+
 class WindowsPathEvidence(unittest.TestCase):
     def test_exact_paths_archived(self):
         import gzip,hashlib
