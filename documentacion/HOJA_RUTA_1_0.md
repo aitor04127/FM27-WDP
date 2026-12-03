@@ -92,3 +92,6 @@ Regresión de esta actualización: 1.115/1.115 pruebas Python superadas en Linux
 
 
 Evidencia Windows 03/12/2026: 13 PA persistidos en disco (+37, cero CA detectados; 811 jugadores sin decodificar). Recuperación de recarga previa explícita preparada (71 pruebas específicas Python), pendiente de verificar población viva y cierre experimental en Windows. Los 22 objetivos y estados se conservan; identidad nativa y producción no autorizadas.
+
+
+Evidencia Windows 03/12/2026: diagnóstico tras recarga (plan 4, vivo 6) acredita los 64.327 UID, 13 PA persistidos (+37), cero discrepancias de CA/PA/nacimiento esperados y estabilidad entre lecturas. El ciclo experimental sigue retenido, pendiente de recibo y bloqueo definitivo; se prepara recuperación con contador explícito y estabilidad acotada (78 pruebas específicas). No se cierran ni añaden objetivos; identidad universal y producción no demostradas.

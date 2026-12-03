@@ -1,3 +1,9 @@
+# Continuación vigente · persistencia viva comprobada, cierre pendiente (03/12/2026)
+
+El diagnóstico Windows posterior a la recarga confirma 64.327 UID, dos lecturas completas estables, 13/13 PA y cero diferencias de CA/PA/nacimiento respecto a la población esperada. Contadores plan 4, vivo 6. Reserva HELD_PENDING_PERSISTENCE; NO repetir escritor. Usar `python -B recuperar_persistencia_deportiva.py --resume-after-reload SHA_AUDITADO --observed-loads 6` solo si el contador sigue en 6; cargar resultado cuando se solicite y confirmar SI. Se exige nueva carga observada y hasta cinco pares de lecturas estables. 78 pruebas específicas Linux; cierre experimental y Windows pendientes. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.
+
+---
+
 # Continuación vigente · recarga previa a la confirmación (03/12/2026, base GitHub f3e011b)
 
 Windows verificó el resultado en disco: 63.516 jugadores contrastados, 811 sin decodificar, 13 subidas de PA (+37), cero descensos o cambios de CA detectados, dos avisos UnknownBuildWarning. Después se canceló por confirmación incorrecta y el siguiente intento rechazó el contador de cargas. No repetir escritor, guardar ni recargar hasta que se solicite. La recuperación explícita `python -B recuperar_persistencia_deportiva.py --resume-after-reload SHA_AUDITADO` exige exactamente una carga previa adicional respecto al plan, el SHA auditado, reserva y diario intactos, auditoría de disco y población completa estable. Solicita otra recarga del resultado exacto y confirmación `SI`; verifica PID/nonce/contador, población y bloqueo del ciclo. 71 pruebas específicas en Linux; Windows pendiente. Los 22 objetivos mantienen sus estados.

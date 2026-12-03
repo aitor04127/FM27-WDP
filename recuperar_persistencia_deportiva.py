@@ -6,6 +6,7 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+import time
 from contextlib import closing
 from pathlib import Path
 import beta_anual_nativa as b
@@ -54,13 +55,31 @@ def disk_read(path):
         return w.pf.read(out)
 
 
-def run(folder, root, temp, *, audited_result_sha=None):
+def stable_readback(live, key, want, *, attempts=5, delay=2):
+    """After a witnessed load, require a stable complete pair; never accept a mismatch."""
+    for i in range(attempts):
+        first, second = live(key), live(key)
+        a, z = compact(first), compact(second)
+        stable = w.same(first, second)
+        if stable and a == want and z == want:
+            return second
+        print(json.dumps(dict(stage='READBACK_RETRY', attempt=i+1, attempts=attempts,
+                              stable_full=stable, missing=len(want.keys()-z.keys()),
+                              added=len(z.keys()-want.keys()),
+                              different=sum(want[u]!=z[u] for u in want.keys() & z.keys())),
+                         ensure_ascii=False), flush=True)
+        if i+1 < attempts: time.sleep(delay)
+    raise ValueError('Poblacion de la recarga distinta o inestable tras comprobaciones acotadas')
+
+
+def run(folder, root, temp, *, audited_result_sha=None, observed_loads=None):
     # Explicit recovery after the previous operator confirmation was cancelled.
     # A previous disk SHA is required; the disk is nevertheless audited again.
     resumed = audited_result_sha is not None
     if resumed:
         require(isinstance(audited_result_sha,str) and len(audited_result_sha)==64 and
                 all(c in "0123456789abcdef" for c in audited_result_sha), "SHA auditado invalido")
+    require(observed_loads is None or (resumed and type(observed_loads) is int and observed_loads>0), 'Contador explicito requiere SHA auditado')
     require(os.name == 'nt', 'Solo Windows')
     work=root/'ensayo_2028'; ledger_path=root/'registered_copy_cycles.sqlite3'
     require(ledger_path.is_file() and not ledger_path.is_symlink() and work.is_dir(), 'No existe reserva original')
@@ -96,13 +115,15 @@ def run(folder, root, temp, *, audited_result_sha=None):
     with closing(ro()) as db: check_pending(db,plan,pre,rows)
     initial=dict(schema=1,build=plan['build'],game_date=plan['date'],saves_loaded=plan['loads'],players=plan['baseline'])
     want={u:(p['dateOfBirth'],p['currentAbility'],p['potentialAbility']) for u,p in apply_expected(population(initial),plan['changes']).items()}
-    # In the explicit recovery mode only, allow exactly one prior load.
+    # By default allow exactly one prior load in recovery mode; an explicitly
+    # observed counter permits a later recovery, never a skipped witnessed reload.
     # Never infer the loaded filename from the counter; a new witnessed load
     # of the fixed result is required in both modes.
     ch=challenge(); key=w.session(ch)
-    expected_loads=plan['loads']+int(resumed)
+    expected_loads=plan['loads']+int(resumed) if observed_loads is None else observed_loads
+    require(observed_loads is None or observed_loads>plan['loads'], 'Contador observado no posterior al plan')
     require(ch['loads']==expected_loads,
-            'Contador no corresponde a una recarga previa exacta; conservar evidencias' if resumed else
+            'Contador no corresponde al observado; conservar evidencias' if resumed else
             'La sesion ya no esta en la copia retenida; conservar evidencias')
     first=live(key); second=live(key)
     require(w.same(first,second) and compact(second)==want,'Poblacion retenida distinta')
@@ -117,10 +138,10 @@ def run(folder, root, temp, *, audited_result_sha=None):
                 '\nAbre WDP > Temporada. No guardes ni avances. Confirma solo cuando haya terminado la nueva carga.',
                 'SI' if resumed else 'RESULTADO RECARGADO')
         after=w.session(challenge()); require(new_load(key,after),'No consta exactamente una recarga nueva')
-        post1=live(after); post=live(after)
-        require(w.same(post1,post) and compact(post)==want,'Poblacion de la recarga distinta')
+        post=stable_readback(live,after,want)
         files_ok();lineage(reg,plan)
         with closing(ro()) as db: check_pending(db,plan,pre,rows)
+        require(w.session(challenge())==after,'Sesion cambiada antes de cierre')
         with closing(CopyCycleLedger(ledger_path)) as ledger:
             receipt=ledger.verify_copy(plan,rows,cur,result,post,readback_confirmed=True,reader=lambda path,full:a if path==cur else z)
             require(ledger.status(plan,reg)=='BLOCKED_CYCLE_ALREADY_VERIFIED','No se confirma bloqueo anual')
@@ -133,10 +154,11 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=w.pf.PLUGIN)
     p.add_argument('--resume-after-reload',metavar='AUDITED_RESULT_SHA',
                    help='Recuperar tras una recarga previa exacta; SHA de la auditoria de disco anterior')
+    p.add_argument('--observed-loads',type=int,help='Contador exacto obtenido en diagnostico de solo lectura; exige SHA auditado y nueva recarga observada')
     args=p.parse_args()
     try:
         root=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_deportiva_nativa'
-        report=run(args.folder,root,Path(tempfile.gettempdir()),audited_result_sha=args.resume_after_reload)
+        report=run(args.folder,root,Path(tempfile.gettempdir()),audited_result_sha=args.resume_after_reload,observed_loads=args.observed_loads)
         out=Path(tempfile.mkdtemp(prefix='WDP_deportiva_recuperada_'))/'report.json';save_json(out,report)
         print(json.dumps(report,indent=2), '\nInforme:',out,flush=True);return 0
     except (Exception,KeyboardInterrupt) as e:
