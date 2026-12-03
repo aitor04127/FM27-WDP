@@ -1,0 +1,7 @@
+# Windows · auditoría persistente 03/12/2026
+
+Transcripción de captura del operador, no JSON original. La parte visible de `WDP_PERSISTENCIA_20261203_100751.json` muestra `RECORDED_SAVE_PARENT_CANDIDATE_ONLY`, evento SAVE secuencia 42, run `dee85d9483e14fdeb42efe5ce0051ca9`, misma carrera observada `5ed19c37-152a-4b36-bfa2-d16a711c69f5`. Origen LOAD secuencia 39. SHA destino `66d2d477f20a2b027d33441272b5888981957b9c4f5580c575716385be6e7c56`, padre observado candidato `302141e550a8aa565be8b65a48a89183afbeb2d55cd53538129f098780c8a590`. Siete candidatos poblacionales para el destino. Todos los permisos falsos, cero escrituras WDP. El comando anterior solicitó `--persistent-only`; cabecera del informe no visible en esta captura, por lo que no se transcriben sus contadores como nuevos valores confirmados. La prueba previa mostró 2 nodos, 1 arista, 2 perfiles. No repetir el escritor ni la transición. No equivale a identidad/ascendencia nativa demostrada.
+
+## Pruebas del despliegue preparado
+
+32 pruebas Python PASS en Linux con árboles de instalación simulados: 6 nuevas de activación (idempotencia, conservación DB, fuente distinta, bandera de DLL incorrecta, marcador desconocido, solapamiento de rutas y FM abierto; la primera reúne varias comprobaciones) más 26 existentes de preparación/instalación/actualización. Sin compilación C#/Rust ni acceso Windows en esta sesión. No se ha instalado o activado nada. Última regresión completa anterior: 1.213.

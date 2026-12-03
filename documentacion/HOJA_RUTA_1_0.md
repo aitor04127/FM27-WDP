@@ -114,3 +114,5 @@ Avance 12/14/15/18 (03/12/2026): A multifactor validada en Windows, seis candida
 
 
 Avance 12/14/15/18 (03/12/2026): transición Windows observada A con dos nodos, una arista candidata y dos perfiles persistentes. Auditoría sin replay ZIP y corroboración de evento/perfil; captura automática opt-in integrada en fuente de menú, no desplegada. 138 pruebas específicas (11 nuevas) PASS; 1.213 última regresión general. Pendientes validación SQLite en Windows, despliegue autorizado y prueba de captura residente, identidad/ascendencia nativa y producción. Los 22 objetivos y estados 13/8/1 no cambian. Ver `OBSERVACION_AUTOMATICA_IDENTIDAD.md`.
+
+Avance 12/14/15/18/21 (03/12/2026): auditoría Windows recupera padre observado candidato del SAVE de A; se prepara despliegue reversible reutilizando actualizador y nuevo gestor de activación comprobada/desactivación de captura residente. 32 pruebas específicas Linux, 6 nuevas. Pendientes autorización del operador, compilación Windows y captura residente; no identidad ni ascendencia nativa, registro de producción ni escritura automática. 22 objetivos y estados 13/8/1 intactos.

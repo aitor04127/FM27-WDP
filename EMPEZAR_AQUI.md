@@ -1,3 +1,9 @@
+# Continuación vigente · persistencia corroborada y despliegue preparado (03/12/2026)
+
+Windows recupera `RECORDED_SAVE_PARENT_CANDIDATE_ONLY` para el SAVE de A, con padre/destino explícitos. No repetir transición ni escritor. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md`: despliegue autorizado y reversible con FM cerrado, `actualizar_menu_beta.py --observe-save-events` y gestor `gestionar_captura_automatica.py enable` (verificación de fuentes y bandera DLL). Captura residente A pendiente; no usar CLI de captura manual para validarla. 32 pruebas específicas Linux, 6 nuevas. Última regresión general 1.213. No se ha instalado nada. 22 objetivos y estados 13/8/1 intactos.
+
+---
+
 # Continuación vigente · transición real y captura automática fuente (03/12/2026, base remota b8e68a7)
 
 A Windows: dos observaciones, dos nodos, una arista candidata, dos perfiles persistentes, cero escrituras WDP. No repetir LOAD/SAVE ni escritor. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md`. Auditoría `--persistent-only --local-observations` sobre informes ya existentes (sin FM) comprueba grafo SQLite sin reproyectar ZIP y presenta evidencia de archivo/padre observado separada de la ambigüedad. Captura automática opt-in integrada en el menú fuente, desactivada, sin instalar. 138 pruebas específicas PASS, 11 nuevas; última regresión general 1.213. Próximo: validar auditoría Windows offline y preparar despliegue reversible autorizado de la captura automática. 22 objetivos y estados 13/8/1 conservados.

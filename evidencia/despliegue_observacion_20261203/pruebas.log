@@ -1,0 +1,38 @@
+test_enable_disable_idempotent_preserves_db (test_gestionar_captura_automatica.Capture.test_enable_disable_idempotent_preserves_db) ... ok
+test_game_running (test_gestionar_captura_automatica.Capture.test_game_running) ... ok
+test_overlapping_root (test_gestionar_captura_automatica.Capture.test_overlapping_root) ... ok
+test_unknown_marker (test_gestionar_captura_automatica.Capture.test_unknown_marker) ... ok
+test_wrong_event_flag (test_gestionar_captura_automatica.Capture.test_wrong_event_flag) ... ok
+test_wrong_source (test_gestionar_captura_automatica.Capture.test_wrong_source) ... ok
+test_bad_native_manifest (test_actualizar_menu_beta.Upgrade.test_bad_native_manifest) ... ok
+test_concurrent_upgrade_lock (test_actualizar_menu_beta.Upgrade.test_concurrent_upgrade_lock) ... ok
+test_dll_failure_rollback (test_actualizar_menu_beta.Upgrade.test_dll_failure_rollback) ... ok
+test_duplicate (test_actualizar_menu_beta.Upgrade.test_duplicate) ... ok
+test_extra_writer_rejected_even_rehashed (test_actualizar_menu_beta.Upgrade.test_extra_writer_rejected_even_rehashed) ... ok
+test_interrupted_after_rename_recover (test_actualizar_menu_beta.Upgrade.test_interrupted_after_rename_recover) ... RECUPERACION PENDIENTE: NO abras FM. Ejecuta RESTAURAR_ACTUALIZACION_MENU.cmd. Respaldo: /tmp/tmph61u052c/game/BepInEx/WDP-backups/menu-1_0-updates/1e23b5788588461f94eae1d8b9737308 FM running
+ok
+test_old_changed (test_actualizar_menu_beta.Upgrade.test_old_changed) ... ok
+test_old_pycache_preserved_on_restore (test_actualizar_menu_beta.Upgrade.test_old_pycache_preserved_on_restore) ... ok
+test_rename_failure_rollback (test_actualizar_menu_beta.Upgrade.test_rename_failure_rollback) ... ok
+test_restore_refuses_tampered_backup (test_actualizar_menu_beta.Upgrade.test_restore_refuses_tampered_backup) ... ok
+test_restore_refuses_unknown_active_files (test_actualizar_menu_beta.Upgrade.test_restore_refuses_unknown_active_files) ... ok
+test_same_dll_different_payload (test_actualizar_menu_beta.Upgrade.test_same_dll_different_payload) ... ok
+test_sequential_upgrades (test_actualizar_menu_beta.Upgrade.test_sequential_upgrades) ... ok
+test_upgrade_restore (test_actualizar_menu_beta.Upgrade.test_upgrade_restore) ... ok
+test_atomic_switch_failure (test_instalar_menu_beta.Installer.test_atomic_switch_failure) ... ok
+test_corrupt_payload (test_instalar_menu_beta.Installer.test_corrupt_payload) ... ok
+test_existing_payload_blocks (test_instalar_menu_beta.Installer.test_existing_payload_blocks) ... ok
+test_extra_executable (test_instalar_menu_beta.Installer.test_extra_executable) ... ok
+test_fm_opens_before_switch (test_instalar_menu_beta.Installer.test_fm_opens_before_switch) ... ok
+test_install_restore_and_no_duplicate (test_instalar_menu_beta.Installer.test_install_restore_and_no_duplicate) ... ok
+test_link (test_instalar_menu_beta.Installer.test_link) ... ok
+test_modified_source_rehashed (test_instalar_menu_beta.Installer.test_modified_source_rehashed) ... ok
+test_path_traversal (test_instalar_menu_beta.Installer.test_path_traversal) ... ok
+test_restore_refuses_corrupt_backup (test_instalar_menu_beta.Installer.test_restore_refuses_corrupt_backup) ... ok
+test_restore_refuses_unknown_dll (test_instalar_menu_beta.Installer.test_restore_refuses_unknown_dll) ... ok
+test_isolated_payload (test_preparar_menu_beta.Staging.test_isolated_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 4.512s
+
+OK
