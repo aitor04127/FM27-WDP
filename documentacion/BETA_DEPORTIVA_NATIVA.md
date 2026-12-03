@@ -53,3 +53,8 @@ El diagnóstico Windows confirma que el plan histórico auténtico coincide con 
 La solución no acredita identidad nativa universal ni corrige todavía la interfaz para otras carreras. La validación Rust y la persistencia real de las 13 propuestas siguen pendientes.
 
 Regresión de esta corrección: 1.105/1.105 pruebas Python, incluidas las específicas y el diagnóstico anterior que ahora forma parte de `validar_release.py`. Ver `evidencia/correccion_nombres_girona_2028/`.
+
+
+## Filtro de disco con progreso y límites (03/12, f16bd8a)
+
+El contraste histórico ya se observó en Windows. El ensayo anterior quedó procesando el filtro de archivos durante más de 13 minutos de CPU; no se ha identificado la causa interna del coste del decodificador. El ensayo ahora reutiliza `BoundedDisk` del menú con salida `[WDP +...s]`: inventario inicial, cabeceras `n/N`, decodificación por nombre, inventario final, lecturas vivas y resultado. El presupuesto existente limita llamadas de lectura aislada (30 s cabecera, 120 s decodificación, 240 s acumulados desde creación del lector), no la duración absoluta de inventarios/lecturas vivas. `UNRESOLVED_FILES` o cualquier estado distinto del candidato registrado exacto bloquea antes de `PREPARAR COPIA DEPORTIVA`; el informe temporal incluye `disk_gate_trace` y `disk_gate_result`. No ignorar un archivo lento ni omitirlo para aprobar. Si el ensayo anterior no ha superado la lectura, se puede cancelar sin tocar el menú; no repetir si existe reserva o carpeta de ensayo. No se modifica la instalación ni el escritor; validar primero en Windows. Se ha probado la integración con hijos simulados, no tiempos sobre guardados reales.

@@ -1,3 +1,9 @@
+# Continuación vigente · lector deportivo acotado (base GitHub f16bd8a)
+
+El ensayo Windows superó la discrepancia de los dos nombres y quedó en el filtro de guardados de solo lectura; `beta_anual_nativa.py` acumuló 821,81 s de CPU. Se reutiliza el lector aislado del menú con traza y límites por operación, sin reducir cobertura ni autorizar escrituras. 52 pruebas específicas, 1.110 Python totales en Linux. Cancelar el proceso anterior solo si sigue en esa fase, sin aceptar confirmaciones posteriores. Validar en Windows y repetir únicamente el ensayo supervisado si no existe reserva/copia; conservar logs de cualquier archivo no verificado. La velocidad real y persistencia de los 13 PA siguen pendientes. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA. Los 22 objetivos conservan sus estados.
+
+---
+
 # Continuación vigente · nombres cortos verificados en el Girona 2028
 
 El diagnóstico Windows comparó el plan histórico auténtico con las 64.327 filas vivas: 64.325 idénticas, dos diferencias exclusivamente en `name` (UID 2002100857 y 2002120123), cero altas/bajas ni diferencias CA/PA. Huella histórica igual al registro. Nueva vía **solo para el ensayo deportivo supervisado**: contrasta los dos nombres con el plan histórico, exige igualdad de todos los otros campos y repite el filtro completo de archivos; conserva los nombres reales en el contrato de escritura. No se toca el registro ni el menú instalado (puede seguir mostrando REGISTRY_CONFLICT); la identidad nativa universal no está demostrada. Ejecutar `VALIDAR_BETA_DEPORTIVA_NATIVA.cmd`; solo con PASS y autorización expresa, `PROBAR_BETA_DEPORTIVA_NATIVA.cmd`. No borrar registros, reinstalar ni repetir los 184 PA. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA.

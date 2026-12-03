@@ -79,3 +79,6 @@ Diagnóstico poblacional (14/15/20, base dfc1217): PASS Windows comunicado por e
 Corrección acotada de identidad para el ensayo deportivo (14/15/18/20): el contraste real autenticado demuestra que 64.325/64.327 jugadores coinciden exactamente y solo difiere `name` en los UID 2002100857/2002120123. Se valida una proyección temporal con los nombres históricos de esos dos UID, manteniendo igualdad de todos los demás campos y la identificación única de disco; contrato de escritura de la copia usa filas reales. Se mantiene la política estricta general y no se modifica SQLite ni menú instalado. 47 pruebas específicas Python; Windows/Rust y ensayo real pendientes. Los 22 objetivos y sus estados no cambian.
 
 Regresión de esta corrección: 1.105/1.105 pruebas Python, incluidas las específicas y el diagnóstico anterior que ahora forma parte de `validar_release.py`. Ver `evidencia/correccion_nombres_girona_2028/`.
+
+
+Lectura deportiva acotada (14/15/20, base f16bd8a): reutilización del lector aislado existente, progreso y traza por archivo, tiempos de cabecera/decodificación acotados, sin omitir candidatos ni permitir escrituras ante incertidumbre. 52 pruebas específicas; 1.110 Python totales. Rendimiento real, caché persistente, identificación universal y ensayo real pendientes. No se añaden ni cierran objetivos: se conservan los 22 y sus estados.

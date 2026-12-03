@@ -17,6 +17,7 @@ from registro_copia_anual import CopyCycleLedger, lineage
 from transaccion_anual import native_digest, ordered, population, apply_expected
 from registro import identify
 from beta_copia_girona import trial, confirm, save_json
+from wdp_read_guard_0978 import BoundedDisk
 
 TARGET_SHA = '9d87bce611f1bf7d5d9175b484847c5329a6573f620b44b7fa2843f6a1d61bcd'
 NATIVE_COUNT = 64327
@@ -127,6 +128,62 @@ def prepare_sports(schedule, state, first, second):
     return check_sports_plan(compact_plan(schedule,state,second,changes)),report
 
 
+
+def match_sports_disk(reg, saves, read, report, *, disk_factory=BoundedDisk, clock=time.monotonic):
+    """Use the already tested isolated disk reader; retain the complete file gate."""
+    started = clock()
+    events = []
+    report.update(stage='disk_gate', disk_gate_trace=events)
+    totals = {'distinct': 0, 'header': 0, 'decode': 0, 'scan': 0}
+
+    def trace(stage, **fields):
+        elapsed = round(clock() - started, 1)
+        events.append(dict(stage=stage, elapsed_seconds=elapsed, **fields))
+        detail = fields.get('file', '')
+        if stage == 'disk_header_start':
+            totals['header'] += 1
+            detail = f"{totals['header']}/{totals['distinct']} {detail}"
+        elif stage == 'disk_decode_start':
+            totals['decode'] += 1
+            detail = f"{totals['decode']} {detail}"
+        if 'limit' in fields:
+            detail += f" (limite {fields['limit']} s)"
+        if 'error' in fields:
+            detail += ' ' + fields['error']
+        if stage == 'inventory_start':
+            detail = f"pasada {totals['scan']} (SHA256 de todos los .fm)"
+        elif stage == 'inventory_ok':
+            detail = f"{fields['distinct']} contenidos distintos"
+        elif stage == 'gate_result':
+            detail = fields['status']
+        print(f"[WDP +{elapsed:.1f}s] {stage}: {detail}", flush=True)
+
+    def scan(folder):
+        totals['scan'] += 1
+        trace('inventory_start')
+        result = w.inventory(folder)
+        totals['distinct'] = len(result)
+        trace('inventory_ok', distinct=len(result))
+        return result
+
+    def read_live():
+        trace('live_read_start')
+        snapshot = read()
+        trace('live_read_ok', players=len(snapshot['players']))
+        return snapshot
+
+    # Same 240/30/120s budget and operation limits as the installed menu's
+    # reader. The budget limits disk child calls, not inventory or live reads.
+    disk = disk_factory(trace)
+    gate = w.match_registry(reg, saves, read_live, decode_file=disk.decode,
+                            read_header=disk.header, scan=scan)
+    trace('gate_result', status=gate['status'])
+    report['disk_gate_result'] = dict(status=gate['status'],
+        distinct_files=gate.get('distinct_files'), excluded=gate.get('excluded'),
+        uncertain=gate.get('uncertain', []), error=gate.get('error'))
+    return gate
+
+
 def run(folder, root, report):
     w.require(os.name=='nt','Solo Windows')
     cfg=w.pf.read(folder/'menu_config.json'); exe=Path(cfg['probe']).resolve(); saves=Path(cfg['saves']).resolve()
@@ -176,7 +233,7 @@ def run(folder, root, report):
             actual=live()
             w.require(w.same(second,actual),'Poblacion real cambiada durante cotejo')
             return reference_snapshot(actual,reference,names)
-        gate=w.match_registry(reg,saves,projected_read)
+        gate=match_sports_disk(reg,saves,projected_read,report)
         w.require(gate.get('status')=='REGISTERED_POPULATION_CANDIDATE' and
                   (gate.get('career'),gate.get('checkpoint'))==(w.pf.CAREER,w.pf.CURRENT),
                   'Guardado no identificado sin ambiguedad: '+gate.get('status','?'))

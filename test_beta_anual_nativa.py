@@ -182,4 +182,90 @@ class SportsNative(unittest.TestCase):
         self.assertIn('registered_gate(m,&original,&copy,&root)?',source)
         self.assertIn('beta_deportiva_nativa',source)
 
+class SportsDiskGate(unittest.TestCase):
+    """Exercise the real file gate with the real bounded runner and fake disk children."""
+    def setUp(self):
+        import tempfile
+        from registro import create, register, new_career, set_enabled, sha_file, snapshot_state
+        self.tmp = tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        root = Path(self.tmp.name)
+        self.saves = root/'saves'; self.saves.mkdir()
+        self.old = self.saves/'old.fm'; self.old.write_bytes(b'old')
+        self.current = self.saves/'current.fm'; self.current.write_bytes(b'current')
+        self.reg = create(root/'reg.sqlite3'); self.addCleanup(self.reg.close)
+        self.snap = dict(schema=1,build=BUILD,game_date=20280621,saves_loaded=1,players=[dict(
+            uid=1,name='Test',fullName=None,dateOfBirth=dict(year=2000,month=1,day=1),age=28,
+            clubUid=1,nationUid=1,positions=['st'],contractExpires=None,currentAbility=110,potentialAbility=130)])
+        date,build,digest,count = snapshot_state(self.snap)
+        cid = new_career(self.reg,'test'); old = sha_file(self.old)[0]
+        register(self.reg,old,cid,None,20270621,build,'old','explicit_new_root','0'*64,1)
+        register(self.reg,sha_file(self.current)[0],cid,old,date,build,'current','explicit_descendant',digest,count)
+        set_enabled(self.reg,cid,True)
+        self.calls = []; self.report = {}; self.reads = 0
+
+    def read(self):
+        self.reads += 1
+        return copy.deepcopy(self.snap)
+
+    def child(self,args,**kw):
+        from types import SimpleNamespace
+        from registro import sha_file
+        op,path = args[3],Path(args[4]); self.calls.append((op,path.name))
+        self.assertGreater(kw['timeout'],0)
+        self.assertLessEqual(kw['timeout'],30 if op=='header' else 120)
+        result = (20270621 if path==self.old else 20280621) if op=='header' else dict(
+            sha=sha_file(path)[0],date=20280621,build='27.1.1+2511875',
+            rows=[dict(index=1,uid=1,birth=20000101,ca=110,pa=130,name='Test')])
+        Path(args[-1]).write_text(json.dumps(result),encoding='utf-8')
+        return SimpleNamespace(returncode=0)
+
+    def gate(self,runner=None,read=None):
+        import io
+        from contextlib import redirect_stdout
+        from wdp_read_guard_0978 import BoundedDisk
+        with redirect_stdout(io.StringIO()) as output:
+            result = native.match_sports_disk(self.reg,self.saves,read or self.read,self.report,
+                disk_factory=lambda trace: BoundedDisk(trace,runner=runner or self.child))
+        self.output = output.getvalue()
+        self.assertFalse(result['write_authorized'])
+        self.assertEqual(self.report['disk_gate_result']['status'],result['status'])
+        return result
+
+    def test_complete_gate_and_progress(self):
+        result=self.gate()
+        self.assertEqual(result['status'],'REGISTERED_POPULATION_CANDIDATE')
+        self.assertEqual(self.reads,2)
+        self.assertCountEqual(self.calls,[('header','old.fm'),('header','current.fm'),('decode','current.fm')])
+        self.assertEqual(sum(e['stage']=='inventory_ok' for e in self.report['disk_gate_trace']),2)
+        self.assertIn('disk_decode_start',self.output); self.assertIn('current.fm',self.output)
+
+    def test_timeout_remains_uncertain(self):
+        import subprocess
+        def run(args,**kw):
+            if args[3]=='decode': raise subprocess.TimeoutExpired(args,kw['timeout'])
+            return self.child(args,**kw)
+        result=self.gate(run)
+        self.assertEqual(result['status'],'UNRESOLVED_FILES')
+        self.assertIn('current.fm',result['uncertain'][0]['error'])
+        self.assertIn('disk_decode_timeout',self.output)
+
+    def test_second_matching_file_still_blocks(self):
+        (self.saves/'other.fm').write_bytes(b'different')
+        self.assertEqual(self.gate()['status'],'AMBIGUOUS_SAVED_POPULATION')
+        self.assertIn(('decode','other.fm'),self.calls)
+
+    def test_inventory_change_still_blocks(self):
+        def run(args,**kw):
+            result=self.child(args,**kw)
+            if args[3]=='decode':self.old.write_bytes(b'changed')
+            return result
+        self.assertEqual(self.gate(run)['status'],'STATE_OR_FILES_CHANGED')
+
+    def test_live_change_still_blocks(self):
+        def read():
+            result=self.read()
+            if self.reads==2:result['saves_loaded']=2
+            return result
+        self.assertEqual(self.gate(read=read)['status'],'STATE_OR_FILES_CHANGED')
+
 if __name__=='__main__':unittest.main()

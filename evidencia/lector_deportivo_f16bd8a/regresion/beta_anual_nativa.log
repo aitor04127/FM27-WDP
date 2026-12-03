@@ -1,0 +1,8 @@
+.............../tmp/wdp_perf/FM27-WDP-main/diagnosticar_oficiales.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f09c141b1f0>
+  other[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.........
+----------------------------------------------------------------------
+Ran 24 tests in 4.475s
+
+OK
