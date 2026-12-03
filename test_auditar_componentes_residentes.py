@@ -55,6 +55,45 @@ class Components(unittest.TestCase):
             for k in ('native_save_identity_verified','native_lineage_verified','registration_authorized','write_authorized','production_eligible','ui_authorized'):self.assertFalse(x[k])
             self.assertEqual(x['game_writes'],0)
 
+    def test_legacy_sibling_does_not_erase_requested_path(self):
+        g=separate();legacy='e'*64
+        g['components'][0]['files'].append(legacy)
+        g['components'][0]['parent_candidates'][legacy]=[A]
+        g['edge_evidence'].append(dict(source=A,destination=legacy,run='4'*32,seq=6))
+        r=compare_components(g,A,C)
+        self.assertEqual(r['status'],'COMPONENT_EVIDENCE_INCOMPLETE')
+        self.assertEqual(r['path_comparison']['status'],'DISTINCT_CORROBORATED_OBSERVED_ROOT_PATHS_ONLY')
+        self.assertIsNone(r['left']['observed_component_id'])
+        self.assertEqual(r['left']['uncorroborated_edges'],[[A,legacy]])
+        self.assertEqual(compare_components(g,A,B)['path_comparison']['status'],'SAME_CORROBORATED_OBSERVED_ROOT_PATHS_ONLY')
+        self.assertEqual(compare_components(g,A,legacy)['path_comparison']['status'],'REQUESTED_ROOT_PATH_EVIDENCE_INCOMPLETE')
+        self.assertFalse(r['path_comparison']['write_authorized'])
+
+    def test_missing_edge_on_requested_path_never_promoted(self):
+        g=separate();g['edge_evidence'].clear()
+        r=compare_components(g,B,C)
+        self.assertEqual(r['path_comparison']['status'],'REQUESTED_ROOT_PATH_EVIDENCE_INCOMPLETE')
+        self.assertEqual(r['left']['requested_root_path']['uncorroborated_path_edges'],[[A,B]])
+        self.assertIsNone(r['left']['requested_root_path']['observed_root_id'])
+
+    def test_ambiguous_other_branch_blocks_path(self):
+        g=separate();legacy='e'*64
+        g['components'][0]['files'].append(legacy)
+        g['components'][0]['parent_candidates'][legacy]=[A,B]
+        r=compare_components(g,A,C)
+        self.assertEqual(r['left']['status'],'BLOCKED_COMPONENT_CONFLICT')
+        self.assertEqual(r['path_comparison']['status'],'REQUESTED_ROOT_PATH_EVIDENCE_INCOMPLETE')
+
+    def test_path_comparison_requires_two_loads(self):
+        g=separate();g['capture_receipts'].pop(2)
+        r=compare_components(g,B,C)
+        self.assertEqual(r['path_comparison']['status'],'REQUESTED_ROOT_PATH_EVIDENCE_INCOMPLETE')
+        self.assertEqual(r['left']['requested_root_path']['status'],'REQUESTED_PATH_LOAD_MISSING')
+
+    def test_path_conflicting_receipt_remains_blocked(self):
+        g=separate();g['capture_receipts'][-1]['receipt']['pid']=99
+        self.assertEqual(compare_components(g,A,C)['path_comparison']['status'],'REQUESTED_ROOT_PATH_EVIDENCE_INCOMPLETE')
+
     def test_persistent_unanchored_sqlite_read_only(self):
         import sqlite3,tempfile
         from pathlib import Path
