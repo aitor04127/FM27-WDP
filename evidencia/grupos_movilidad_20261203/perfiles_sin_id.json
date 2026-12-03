@@ -1,0 +1,477 @@
+{
+  "status": "DECLARED_GROUP_REFERENCE_AUDIT_ONLY",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "build": "27.1.1+2511875",
+  "references": [
+    {
+      "label": "Belgica - Primera Division",
+      "tier": 1,
+      "group": 1,
+      "reference": {
+        "nation_code": 757,
+        "season": 2027,
+        "clubs": [
+          168,
+          169,
+          184,
+          186,
+          194,
+          199,
+          232,
+          250,
+          256,
+          258,
+          262,
+          263,
+          278,
+          279,
+          287,
+          289,
+          299,
+          8156994
+        ],
+        "first": "2027-08-06",
+        "last": "2028-05-20",
+        "fixtures": 306,
+        "key": "0:2027",
+        "database_id_candidate": null,
+        "membership_digest": "7efb62ec423d9fad2ad4313bbc5baa9ee66f4f60eb00ffe55177c844676cd492",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "0:2027",
+        "exact_matches": [
+          "0:2027"
+        ],
+        "same_membership_matches": [
+          "0:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Primera Federacion grupo 1",
+      "tier": 3,
+      "group": 1,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1665,
+          1666,
+          1667,
+          1698,
+          1727,
+          1737,
+          1743,
+          1746,
+          2092,
+          2093,
+          109004,
+          4212154,
+          4212243,
+          4212279,
+          4212305,
+          67084098,
+          67128764,
+          67243415,
+          67259063,
+          2000380395
+        ],
+        "first": "2027-08-29",
+        "last": "2028-05-21",
+        "fixtures": 380,
+        "key": "6026:2027",
+        "database_id_candidate": null,
+        "membership_digest": "fd50bfc842f567db7e103890056e31bcceb39a228b66d339dd841701588afae7",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6026:2027",
+        "exact_matches": [
+          "6026:2027"
+        ],
+        "same_membership_matches": [
+          "6026:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Primera Federacion grupo 2",
+      "tier": 3,
+      "group": 2,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1660,
+          1668,
+          1715,
+          1739,
+          1770,
+          2097,
+          810088,
+          810129,
+          814588,
+          814615,
+          814933,
+          1503282,
+          4203004,
+          4203034,
+          4212116,
+          4212166,
+          4212293,
+          7452072,
+          67041046,
+          67278481
+        ],
+        "first": "2027-08-29",
+        "last": "2028-05-21",
+        "fixtures": 380,
+        "key": "6027:2027",
+        "database_id_candidate": null,
+        "membership_digest": "754fe8917209c8471a74b087cb93b26cd59312c3ab241247da28b74a0bbe0736",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6027:2027",
+        "exact_matches": [
+          "6027:2027"
+        ],
+        "same_membership_matches": [
+          "6027:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Segunda Federacion grupo 1",
+      "tier": 4,
+      "group": 1,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1720,
+          1740,
+          1745,
+          1752,
+          1767,
+          2094,
+          109006,
+          814438,
+          1503247,
+          4200567,
+          4212244,
+          4212291,
+          4212311,
+          6706315,
+          6706365,
+          7441043,
+          67060755,
+          2000380440
+        ],
+        "first": "2027-09-04",
+        "last": "2028-05-07",
+        "fixtures": 306,
+        "key": "6400:2027",
+        "database_id_candidate": null,
+        "membership_digest": "0addc65f7be8bdd13fa6bb6369daa95029bed59079ec98188ebde33c2ebe7b08",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6400:2027",
+        "exact_matches": [
+          "6400:2027"
+        ],
+        "same_membership_matches": [
+          "6400:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Segunda Federacion grupo 2",
+      "tier": 4,
+      "group": 2,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1750,
+          109022,
+          814086,
+          814905,
+          1503251,
+          4200562,
+          4200570,
+          4212276,
+          4212393,
+          4212415,
+          4212429,
+          6706376,
+          7446366,
+          67083646,
+          67128571,
+          67142514,
+          2000282426,
+          2000383187
+        ],
+        "first": "2027-09-04",
+        "last": "2028-05-07",
+        "fixtures": 306,
+        "key": "6401:2027",
+        "database_id_candidate": null,
+        "membership_digest": "9aaa1100e8e3ce171a3f034efee222987888eb3c06f5370ba119d1472a02e6d5",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6401:2027",
+        "exact_matches": [
+          "6401:2027"
+        ],
+        "same_membership_matches": [
+          "6401:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Segunda Federacion grupo 3",
+      "tier": 4,
+      "group": 3,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1776,
+          2098,
+          102026,
+          814090,
+          814427,
+          4200576,
+          4203016,
+          4212115,
+          7446385,
+          67059943,
+          67148467,
+          67156313,
+          67178493,
+          67224695,
+          67248763,
+          67259055,
+          67291344,
+          2000280922
+        ],
+        "first": "2027-09-04",
+        "last": "2028-05-07",
+        "fixtures": 306,
+        "key": "6402:2027",
+        "database_id_candidate": null,
+        "membership_digest": "3a82ad1c5766154c65e0ba3033e91a4009e2a890cab64d49d081194410f8e546",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6402:2027",
+        "exact_matches": [
+          "6402:2027"
+        ],
+        "same_membership_matches": [
+          "6402:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Segunda Federacion grupo 4",
+      "tier": 4,
+      "group": 4,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1683,
+          1751,
+          1778,
+          2095,
+          814591,
+          1503309,
+          4200577,
+          4203019,
+          4212285,
+          6706373,
+          7443946,
+          67016743,
+          67040821,
+          67179924,
+          67224512,
+          2000034642,
+          2000295345,
+          2000380390
+        ],
+        "first": "2027-09-04",
+        "last": "2028-05-07",
+        "fixtures": 306,
+        "key": "6403:2027",
+        "database_id_candidate": null,
+        "membership_digest": "74023362d189ef5a2ccb40648db5a9d9ad193c30e5148d2efe19480cc6d4520e",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6403:2027",
+        "exact_matches": [
+          "6403:2027"
+        ],
+        "same_membership_matches": [
+          "6403:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    },
+    {
+      "label": "Segunda Federacion grupo 5",
+      "tier": 4,
+      "group": 5,
+      "reference": {
+        "nation_code": 796,
+        "season": 2027,
+        "clubs": [
+          1676,
+          1738,
+          109014,
+          814346,
+          814830,
+          814881,
+          814955,
+          814961,
+          4200482,
+          4200573,
+          4212161,
+          4212228,
+          4212233,
+          4212426,
+          6706359,
+          7441100,
+          2000193846,
+          2000280494
+        ],
+        "first": "2027-09-04",
+        "last": "2028-05-07",
+        "fixtures": 306,
+        "key": "6404:2027",
+        "database_id_candidate": null,
+        "membership_digest": "c5401a79d02537d892ad71008c4052ba9baa518fe164082c182390b0a14a1ec2",
+        "gender_verified": false,
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      },
+      "replay": {
+        "status": "EXACT_GROUP_PROFILE_CANDIDATE_ONLY",
+        "file_group_candidate": "6404:2027",
+        "exact_matches": [
+          "6404:2027"
+        ],
+        "same_membership_matches": [
+          "6404:2027"
+        ],
+        "adjacent_season_review": [],
+        "division_scope_verified": false,
+        "tier_mapping_verified": false,
+        "native_lineage_verified": false,
+        "write_authorized": false,
+        "game_writes": 0
+      }
+    }
+  ],
+  "missing_id_declared": 8,
+  "exact_replays": 8,
+  "eligible_catalog_profiles": 11,
+  "held_catalog_groups": 325,
+  "division_scope_verified": false,
+  "tier_mapping_verified": false,
+  "native_lineage_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

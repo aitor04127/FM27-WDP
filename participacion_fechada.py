@@ -23,12 +23,14 @@ def observed_minutes(fixtures, matches, players, stages, start, end):
     held = Counter()
     coverage = Counter()
     references = set(stages.values())
+    all_days = Counter()
     for m in matches:
         coverage['reader_rows'] += 1
         if m.player_uid not in players or not m.has_stats or not start < m.date < end:
             continue
         uid, name = players[m.player_uid]
         coverage['selected_players_with_stats_in_window'] += 1
+        all_days[uid, m.date] += 1
         if m.competition_id not in references:
             continue
         coverage['selected_competition_rows'] += 1
@@ -43,13 +45,20 @@ def observed_minutes(fixtures, matches, players, stages, start, end):
             rows.append((rivals[0][0], m.minutes))
 
     clubs = defaultdict(Counter)
-    for (uid, day), records in days.items():
-        if len(records) != 1 or records[0] is None:
+    runs = defaultdict(list)
+    for (uid, day), records in sorted(days.items()):
+        if all_days[uid, day] != 1 or len(records) != 1 or records[0] is None:
             held['ambiguous_or_unusable_player_day'] += 1
             continue
         club, minutes = records[0]
         clubs[uid][club] += minutes
-    return dict(observed=[dict(uid=u, clubs=dict(sorted(t.items())),
+        history = runs[uid]
+        if not history or history[-1]['club_uid'] != club:
+            history.append(dict(club_uid=club, first_observed=day.isoformat(), last_observed=day.isoformat(), matches=0, minutes=0))
+        history[-1]['last_observed'] = day.isoformat()
+        history[-1]['matches'] += 1
+        history[-1]['minutes'] += minutes
+    return dict(observed_club_runs=[dict(uid=u, runs=rs, full_stints_verified=False) for u,rs in sorted(runs.items()) if len(rs)>1], observed=[dict(uid=u, clubs=dict(sorted(t.items())),
                                minutes=sum(t.values())) for u,t in sorted(clubs.items())],
                 coverage=dict(coverage), held=dict(held), complete_annual_coverage=False, write_authorized=False)
 

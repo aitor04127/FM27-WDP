@@ -1,0 +1,19 @@
+{
+  "bucket_activity_scope": "ALL_ARCHIVED_ROWS_NOT_ANNUAL_TOTALS",
+  "status": "MOBILITY_EVIDENCE_AUDIT_ONLY",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "movers": 456,
+  "both_team_ids_present": 421,
+  "multi_club_bucket_evidence": 367,
+  "both_endpoint_team_activity_seen": 304,
+  "movers_with_dated_minutes": 11,
+  "movers_with_multiple_dated_clubs": 0,
+  "annual_stints_verified": 0,
+  "write_authorized": false,
+  "game_writes": 0
+}
