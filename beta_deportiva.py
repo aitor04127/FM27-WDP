@@ -58,7 +58,38 @@ def build_report(old,cur,before,after,calendar,selection):
         vinculados=len(rows), evaluados=result['evaluated'], retenidos_motor=result['held'],
         reparto=result['summary']['delta_pa']['distribution'], jugadores=listing,
         write_authorized=False, game_writes=0)
+    if 'first_season_window' in calendar:
+        output['initial_window']=calendar['first_season_window']
     return output
+
+
+def candidate_pa_changes(report, current):
+    """Shared conversion of sports proposals; not a native plan or authorization."""
+    from datetime import date
+    if (report.get('estado')!='PREVISUALIZACION_SUPERVISADA' or
+            report.get('write_authorized') is not False or report.get('game_writes')!=0 or
+            report.get('final')!=current['sha'] or report['ventana'][1]!=current['game_date']):
+        raise ValueError('Informe deportivo incompatible')
+    players={}
+    for p in current['players']:
+        players.setdefault(p['uid'],[]).append(p)
+    changes=[]; seen=set()
+    for row in report['jugadores']:
+        pa, proposed = row['pa_actual'], row['pa_propuesta']
+        if proposed is None or proposed == pa:
+            continue
+        uid,ca=row['uid'],row['ca']
+        if (type(uid) is not int or uid<=0 or uid in seen or
+                any(type(v) is not int for v in (ca,pa,proposed)) or not 1<=ca<=pa<proposed<=200):
+            raise ValueError('Propuesta PA invalida o duplicada')
+        matches=players.get(uid,[])
+        if len(matches)!=1 or (matches[0]['ca'],matches[0]['pa'])!=(ca,pa):
+            raise ValueError('Jugador ambiguo o PA/CA de origen distinto')
+        birth=date.fromisoformat(matches[0]['birth'])
+        changes.append(dict(uid=uid,birth=birth.year*10000+birth.month*100+birth.day,
+                            ca=ca,pa=pa,new_ca=ca,new_pa=proposed))
+        seen.add(uid)
+    return changes
 
 
 def main():

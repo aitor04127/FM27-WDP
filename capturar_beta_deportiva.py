@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent/'codigo/motor_y_escritores'))
 from diagnosticar_periodos import capture as calendar_for
-from diagnosticar_ventana_liga import plan_calendar
+from diagnosticar_ventana_liga import plan_calendar, first_season_window
 from division_fases import regular_stage, regular_clubs, stage_candidates
 
 
@@ -170,7 +170,7 @@ def automatic_selection(calendar, fixtures):
     return selection,scope
 
 
-def from_saves(first, last, refs, build_report, *, automatic=False):
+def from_saves(first, last, refs, build_report, *, automatic=False, initial_window=None):
     import fmsave
     from evidencia.motor_oficial_20261202.leer_divisiones import read, sha
     from participacion_fechada import capture
@@ -184,7 +184,9 @@ def from_saves(first, last, refs, build_report, *, automatic=False):
     if not isinstance(start,date):
         raise ValueError('Falta fecha de inicio.')
     calendar = calendar_for(last,start)
-    if not 365 <= (date.fromisoformat(calendar["end"])-start).days <= 366:
+    if initial_window is not None:
+        calendar['first_season_window']=initial_window
+    if not first_season_window(calendar) and not 365 <= (date.fromisoformat(calendar["end"])-start).days <= 366:
         raise ValueError("Se necesitan dos copias separadas por una temporada anual.")
     if refs and automatic:
         raise ValueError("Elige alcance explicito o automatico.")

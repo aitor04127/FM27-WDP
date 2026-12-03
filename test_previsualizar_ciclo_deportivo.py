@@ -233,8 +233,30 @@ class LocalAnnualSports(unittest.TestCase):
     def test_short_first_cycle_is_explicit(self):
         g=self.graph(start=20260713,end=20270620);self.bind(g)
         r=self.gate(g)
-        self.assertEqual(r['status'],'BLOCKED_ANNUAL_WINDOW')
+        self.assertEqual(r['status'],'LOCAL_ANNUAL_SPORTS_PREVIEW_CANDIDATE')
         self.assertEqual(r['window_days'],342)
+        self.assertEqual(r['initial_window']['reference_date'],'2026-07-13')
+        self.assertEqual(r['initial_window']['due_date'],'2027-06-20')
+        self.assertFalse(r['write_authorized'])
+
+    def test_later_short_window_stays_blocked(self):
+        g=self.graph(start=20270713,end=20280620);self.bind(g)
+        with self.db:
+            self.db.execute('UPDATE local_identity SET first_reference_date=20260713')
+        self.assertEqual(self.gate(g)['status'],'BLOCKED_ANNUAL_WINDOW')
+
+    def test_short_first_window_dispatched_and_contract_required(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph(start=20260713,end=20270620);self.bind(g)
+        r=dict(estado='PREVISUALIZACION_SUPERVISADA',origen=self.a,final=self.b,ventana=['2026-07-13','2027-06-20'],write_authorized=False,game_writes=0)
+        with patch('previsualizar_ciclo_deportivo.from_saves',return_value=r):
+            with self.assertRaisesRegex(ValueError,'primera temporada'):
+                preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+        r['initial_window']=self.gate(g)['initial_window']
+        with patch('previsualizar_ciclo_deportivo.from_saves',return_value=r) as engine:
+            result=preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+            self.assertEqual(engine.call_args.kwargs['initial_window'],r['initial_window'])
+            self.assertEqual(result['status'],'LOCAL_ANNUAL_OFFICIAL_PREVIEW_ONLY')
 
     def test_engine_dispatch_and_revalidation(self):
         from previsualizar_ciclo_deportivo import preview_local_pair
@@ -268,6 +290,10 @@ class LocalAnnualSports(unittest.TestCase):
             r=preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
         self.assertEqual(r['status'],'LOCAL_ANNUAL_OFFICIAL_PREVIEW_ONLY')
         s=r['sports_preview'];self.assertEqual((s['evaluados'],s['reparto']['up'],s['reparto']['down']),(230,13,0))
+        targets=s['pa_targets_candidate'];self.assertEqual(targets['count'],13)
+        self.assertEqual(sum(t['new_pa']-t['pa'] for t in targets['targets']),37)
+        self.assertTrue(all(t['ca']==t['new_ca'] for t in targets['targets']))
+        self.assertFalse(targets['write_authorized'])
         self.assertFalse(r['write_authorized']);self.assertFalse(r['applied_ledger_verified']);self.assertEqual(r['game_writes'],0)
 
     def test_select_known_baseline_and_reject_overwritten_alias(self):

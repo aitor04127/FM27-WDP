@@ -13,8 +13,9 @@ from auditar_calendario_candidato import ro
 from fecha_anual import candidate_calendar, as_date, schedule, load_settings
 from estado_ciclo_copia import inspect_candidate_cycle, inspect_cycle
 from registro import ancestors, hex_valid, sha_file
-from beta_deportiva import build_report
+from beta_deportiva import build_report, candidate_pa_changes
 from capturar_beta_deportiva import from_saves
+from diagnosticar_ventana_liga import FIRST_SEASON
 
 FLAGS = dict(write_authorized=False, permanent_write_authorized=False,
              registration_authorized=False, native_save_identity_verified=False,
@@ -143,8 +144,16 @@ def assess_local_pair(db, graph, settings, first_sha, last_sha):
             return result('BLOCKED_LOCAL_ANNUAL_CANDIDATE_MISMATCH',**ctx)
         due=dt.date.fromisoformat(calendar['due_date'])
         previous=due.replace(year=due.year-1)
-        if not (365 <= (end-start).days <= 366 and previous <= start < due <= end):
-            return result('BLOCKED_ANNUAL_WINDOW',window_days=(end-start).days,**ctx)
+        days=(end-start).days
+        if not (previous <= start < due <= end):
+            return result('BLOCKED_ANNUAL_WINDOW',window_days=days,**ctx)
+        if not 365 <= days <= 366:
+            # Only the very first observed cycle, starting at its actual reference.
+            # Later seasons keep their original annual contract. Short windows only
+            # admit complete season buckets and zero official activity at baseline.
+            if not (0<days<365 and start==reference and previous<=reference<due and end.year==due.year):
+                return result('BLOCKED_ANNUAL_WINDOW',window_days=days,**ctx)
+            ctx.update(initial_window=dict(policy=FIRST_SEASON,reference_date=start.isoformat(),due_date=due.isoformat()),window_days=days)
         return result('LOCAL_ANNUAL_SPORTS_PREVIEW_CANDIDATE',**ctx)
     except (ValueError,TypeError,KeyError,IndexError,OverflowError,OSError,sqlite3.Error) as exc:
         return result('BLOCKED_LOCAL_SPORTS_PAIR',error=str(exc)[:300])
@@ -191,13 +200,22 @@ def choose_local_baseline(db, graph, settings, last, last_sha):
     return next(iter(found.values())),None
 
 
+def build_local_report(old,cur,before,after,calendar,selection):
+    report=build_report(old,cur,before,after,calendar,selection)
+    changes=candidate_pa_changes(report,cur)
+    report['pa_targets_candidate']=dict(scope='offline_pa_targets_only',targets=changes,
+        count=len(changes),write_authorized=False,game_writes=0,production_eligible=False)
+    return report
+
+
 def preview_local_pair(snapshot, first, last, refs=None, automatic=True):
     """snapshot(a,b) re-reads both stores; no mutable transaction during extraction."""
     a,b=sha_file(first)[0],sha_file(last)[0]
     gate=snapshot(a,b)
     if gate['status']!='LOCAL_ANNUAL_SPORTS_PREVIEW_CANDIDATE':
         return gate
-    report=from_saves(first,last,refs,build_report,automatic=automatic)
+    options={'initial_window':gate['initial_window']} if 'initial_window' in gate else {}
+    report=from_saves(first,last,refs,build_local_report,automatic=automatic,**options)
     if sha_file(first)[0]!=a or sha_file(last)[0]!=b:
         raise ValueError('Guardado cambiado durante previsualizacion')
     if snapshot(a,b)!=gate:
@@ -207,6 +225,8 @@ def preview_local_pair(snapshot, first, last, refs=None, automatic=True):
     if report.get('estado')=='PREVISUALIZACION_SUPERVISADA':
         if (report['origen'],report['final'],report['ventana'])!=(a,b,[gate['baseline_date'],gate['checkpoint_date']]):
             raise ValueError('Informe de otro par')
+        if 'initial_window' in gate and report.get('initial_window')!=gate['initial_window']:
+            raise ValueError('Informe sin contrato de primera temporada')
         status='LOCAL_ANNUAL_OFFICIAL_PREVIEW_ONLY'
     else:
         status='WAITING_DIVISION_SCOPE'

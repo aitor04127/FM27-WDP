@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 from diagnosticar_contraste_ui import COUNTERS, rating_tenths, FLAGS
-from diagnosticar_ventana_liga import plan_calendar
+from diagnosticar_ventana_liga import plan_calendar, first_season_window
 
 OFFICIAL=('league','cup','continental')
 FIELDS=COUNTERS+('rating_tenths',)
@@ -88,6 +88,11 @@ def report(old,cur,calendar,clubs):
     for r in old['current']+cur['current']:
         if r['kind'] in OFFICIAL and r['starts']+r['substitute_appearances']>0:
             current_activity[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+    prior_archive_activity=defaultdict(set)
+    if first_season_window(calendar):
+        for r in old['history']:
+            if r['kind'] in OFFICIAL and any(r[k] for k in COUNTERS):
+                prior_archive_activity[r['season_year']].add(r['player_uid'])
     window_cache={}
     for club,ref in clubs:
         if club not in old['clubs'] or club not in cur['clubs']:raise ValueError('CLUB_NOT_READ')
@@ -111,6 +116,7 @@ def report(old,cur,calendar,clubs):
                 if len({r['player_name'] for r in a[key]+b[key]+h[key]})!=1:raise ValueError('NAME_CONFLICT')
                 if (current_activity.get(key[0],set()) | activity.get(key[0],set()))-{key[1:]}:raise ValueError('OTHER_TEAM_ACTIVITY')
                 ap,at=aggregate(a[key],active=True);bp,bt=aggregate(b[key],active=True)
+                if plan.get('first_season_only') and (any(at.values()) or key[0] in prior_archive_activity[year]):raise ValueError('FIRST_SEASON_BASELINE_ACTIVITY')
                 hr=h[key]
                 if any(r['competition_reference']!=ref or r['season_year']!=year for r in hr):raise ValueError('OTHER_ARCHIVE_REFERENCE_OR_YEAR')
                 if plan['mode']=='ROLLOVER_BUCKET_CANDIDATE':

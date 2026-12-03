@@ -74,4 +74,49 @@ class Official(unittest.TestCase):
         x=dict(self.cur,history=Counted(self.cur['history']))
         self.assertEqual(self.run_report(cur=x),self.expected)
         self.assertEqual(x['history'].scans,1)
+class ShortFirstSeason(unittest.TestCase):
+    def inputs(self):
+        # Synthetic 342-day window: full league season, no baseline activity.
+        from diagnosticar_ventana_liga import FIRST_SEASON
+        start,end='2026-07-13','2027-06-20'
+        g=dict(competition=51,season=2026,issues=[],played_on_start=0,played_on_end=0,
+            played_undated=0,played_after_end=0,played_strictly_inside=38,played_before_start=0,
+            all_stage_links_candidate=True,database_id_candidate=111,nation_code=1,
+            first='2026-08-15',last='2027-05-30',played=38,fixtures=38)
+        cal=dict(start=start,end=end,build='test',sha='b',groups=[g],first_season_window=dict(
+            policy=FIRST_SEASON,reference_date=start,due_date=end))
+        old=dict(build='test',sha='a',game_date=start,clubs=[2],current=[row('league',0),row('overall',0)],history=[])
+        cur=dict(build='test',sha='b',game_date=end,clubs=[2],current=[row('league',30),row('cup',5),row('overall',35)],history=[])
+        return old,cur,cal
+
+    def test_full_bucket_in_short_window(self):
+        old,cur,cal=self.inputs();c=report(old,cur,cal,[(2,51)])['clubs'][0]
+        self.assertEqual(c['candidate_count'],1)
+        self.assertEqual(c['rows'][0]['combined']['minutes'],3150)
+        self.assertTrue(c['plan']['first_season_only'])
+        self.assertFalse(c['rows'][0]['write_authorized'])
+
+    def test_nonzero_baseline_is_held(self):
+        old,cur,cal=self.inputs();old['current']=[row('cup',1),row('overall',1)]
+        c=report(old,cur,cal,[(2,51)])['clubs'][0]
+        self.assertEqual(c['held'],{'FIRST_SEASON_BASELINE_ACTIVITY':1})
+
+    def test_prior_archived_activity_is_held(self):
+        old,cur,cal=self.inputs();old['history']=[row('cup',1,season_year=2026,competition_reference=51)]
+        c=report(old,cur,cal,[(2,51)])['clubs'][0]
+        self.assertEqual(c['held'],{'FIRST_SEASON_BASELINE_ACTIVITY':1})
+
+    def test_incomplete_or_boundary_calendar_rejected(self):
+        for changes in (dict(played=37),dict(played_on_start=1),dict(first='2026-07-01')):
+            old,cur,cal=self.inputs();cal['groups'][0].update(changes)
+            with self.assertRaises(ValueError):report(old,cur,cal,[(2,51)])
+
+    def test_no_implicit_short_window(self):
+        old,cur,cal=self.inputs();cal.pop('first_season_window')
+        with self.assertRaisesRegex(ValueError,'Annual window'):report(old,cur,cal,[(2,51)])
+
+    def test_wrong_reference_date_rejected(self):
+        old,cur,cal=self.inputs();cal['first_season_window']['reference_date']='2026-07-14'
+        with self.assertRaisesRegex(ValueError,'INVALID_FIRST_SEASON'):report(old,cur,cal,[(2,51)])
+
 if __name__=='__main__':unittest.main()

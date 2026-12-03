@@ -140,3 +140,17 @@ class AnnualBridge(unittest.TestCase):
                                  'BLOCKED_CYCLE_ALREADY_REHEARSED')
             finally:
                 ledger.close()
+
+class CandidateTargets(unittest.TestCase):
+    def test_shared_conversion_validates_current_player_and_never_changes_ca(self):
+        from beta_deportiva import candidate_pa_changes
+        cur=dict(sha='b',game_date='2027-06-20',players=[dict(uid=1,birth='2001-01-02',ca=100,pa=120)])
+        row=dict(uid=1,ca=100,pa_actual=120,pa_propuesta=123)
+        report=dict(estado='PREVISUALIZACION_SUPERVISADA',write_authorized=False,game_writes=0,
+            final='b',ventana=['2026-07-13','2027-06-20'],jugadores=[row])
+        self.assertEqual(candidate_pa_changes(report,cur),[dict(uid=1,birth=20010102,ca=100,pa=120,new_ca=100,new_pa=123)])
+        for changed in (dict(row,pa_propuesta=119),dict(row,ca=101),dict(row,pa_propuesta=201)):
+            with self.assertRaises(ValueError):candidate_pa_changes(dict(report,jugadores=[changed]),cur)
+        with self.assertRaises(ValueError):candidate_pa_changes(dict(report,jugadores=[row,row]),cur)
+        with self.assertRaises(ValueError):candidate_pa_changes(report,dict(cur,players=cur['players']*2))
+        with self.assertRaises(ValueError):candidate_pa_changes(dict(report,final='other'),cur)

@@ -10,9 +10,27 @@ from pathlib import Path
 from diagnosticar_contraste_ui import checked, calendar_candidate, KEY, FLAGS
 
 
+FIRST_SEASON = 'FIRST_OBSERVED_COMPLETE_SEASON_ONLY'
+
+
+def first_season_window(report):
+    """Explicit, short first-cycle contract; no implied full-year coverage."""
+    start,end=map(dt.date.fromisoformat,(report['start'],report['end']))
+    policy=report.get('first_season_window')
+    if policy is None:
+        return False
+    if not isinstance(policy,dict) or set(policy)!={'policy','reference_date','due_date'} or policy['policy']!=FIRST_SEASON:
+        raise ValueError('INVALID_FIRST_SEASON_WINDOW')
+    ref,due=map(dt.date.fromisoformat,(policy['reference_date'],policy['due_date']))
+    if not (ref==start and due.replace(year=due.year-1)<=start<due<=end and end.year==due.year and 0<(end-start).days<365):
+        raise ValueError('INVALID_FIRST_SEASON_WINDOW')
+    return True
+
+
 def plan_calendar(report, reference):
     start,end=map(dt.date.fromisoformat,(report['start'],report['end']))
-    if not start<end or not 365<=(end-start).days<=366:raise ValueError('Annual window required')
+    short=first_season_window(report)
+    if not start<end or not (short or 365<=(end-start).days<=366):raise ValueError('Annual window required')
     rows=[g for g in report['groups'] if g['competition']==reference]
     if not rows or len({g['season'] for g in rows})!=len(rows):raise ValueError('Missing or duplicate season')
     if any(g['issues'] or g['played_on_start'] or g['played_on_end'] or g['played_undated'] or g['played_after_end'] for g in rows):raise ValueError('Unresolved boundary or fixture issue')
@@ -23,10 +41,10 @@ def plan_calendar(report, reference):
     first,last=active[0],active[-1]
     if len(active)==1 and start<dt.date.fromisoformat(first['first'])<=dt.date.fromisoformat(first['last'])<end and first['played']==first['fixtures']==first['played_strictly_inside']:
         mode='COMPLETE_SEASON_BUCKET_CANDIDATE'
-    elif len(active)==2 and first['played']==first['fixtures'] and first['played_before_start']+first['played_strictly_inside']==first['played'] and last['played_strictly_inside']==last['played'] and first['season']+1==last['season'] and dt.date.fromisoformat(first['first'])<start<dt.date.fromisoformat(first['last'])<dt.date.fromisoformat(last['first'])<end<=dt.date.fromisoformat(last['last']):
+    elif not short and len(active)==2 and first['played']==first['fixtures'] and first['played_before_start']+first['played_strictly_inside']==first['played'] and last['played_strictly_inside']==last['played'] and first['season']+1==last['season'] and dt.date.fromisoformat(first['first'])<start<dt.date.fromisoformat(first['last'])<dt.date.fromisoformat(last['first'])<end<=dt.date.fromisoformat(last['last']):
         mode='ROLLOVER_BUCKET_CANDIDATE'
     else:raise ValueError('Unresolved calendar shape')
-    return dict(mode=mode,reference=reference,seasons=[g['season'] for g in active],played_inside=sum(g['played_strictly_inside'] for g in active),division_verified=False,period_verified=False)
+    return dict(mode=mode,reference=reference,seasons=[g['season'] for g in active],played_inside=sum(g['played_strictly_inside'] for g in active),division_verified=False,period_verified=False,**({'first_season_only':True} if short else {}))
 
 
 def grouped(rows,club):
@@ -64,6 +82,8 @@ def club_report(old,cur,calendar,club,reference):
             held['PLAYER_NAME_CHANGED_OR_AMBIGUOUS']+=1;continue
         try:
             checked(prior);checked(current)
+            if plan.get('first_season_only') and positive(prior):
+                held['FIRST_SEASON_BASELINE_ACTIVITY']+=1;continue
             if any(r['competition_reference']!=reference for r in hr):
                 held['OTHER_ARCHIVE_REFERENCE']+=1;continue
             if plan['mode']=='ROLLOVER_BUCKET_CANDIDATE':
