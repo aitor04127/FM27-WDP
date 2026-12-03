@@ -1,3 +1,15 @@
+# Continuación vigente · reproducción deportiva multiplataforma (03/12/2026, base local ae17b16 + parche genérico preparado)
+
+Windows: 60/61 pruebas deportivas superadas; `test_real_divisions_replay` falló en igualdad exacta del informe. La causa exacta de Windows queda pendiente: diferencia decimal sugerida por captura. Se reproduce offline una diferencia de un ULP en exp con decisiones idénticas. La prueba admite exclusivamente residual finito con tolerancia absoluta 1e-12; todos los demás campos y tipos se comparan exactamente, incluido PA/CA, orden, UID y permisos. Dos nuevas pruebas; 63 raíz + 67 menú PASS Linux. No cambia motor, fixtures, ni partidas. Validar ambos grupos Windows antes de confirmar los dos parches juntos; si falla, el test muestra ruta del primer campo discrepante. Mantener 22 objetivos y 13/8/1.
+
+---
+
+# Continuación vigente · previsualización deportiva genérica (03/12/2026, base remota ae17b16)
+
+Windows reconoce el ciclo experimental Girona 2028 por SHA exacto y bloquea repetición condicional; no repetir escritor ni cargar partida. Nueva CLI offline `previsualizar_ciclo_deportivo.py` conecta dos guardados registrados, calendario, historial experimental y motor oficial sin reservar/escribir; admite referencias explícitas o alcance estructural conservador. 128 pruebas específicas Linux PASS (14 nuevas). Leer `documentacion/CICLO_DEPORTIVO_GENERICO.md`; validar batería Windows offline antes de una pareja anual real diferente que cumpla requisitos. No instalar. Sin identidad/ascendencia nativa ni producción, sin regresión completa nueva. 22 objetivos y 13/8/1 intactos.
+
+---
+
 # Continuación vigente · contraste del calendario con ciclo experimental (03/12/2026, base remota b1e1c24)
 
 Calendario candidato Girona Windows confirmado: 2028, fecha debida 20/06/2028, próxima 20/06/2029, permisos falsos. Nueva auditoría offline `auditar_calendario_candidato.py --copy-ledger` consulta el registro experimental existente junto al recibo parcial y registro de carreras, distingue SHA de resultado exacto, otra rama, reserva pendiente y ciclo futuro. Esperado `EXACT_EXPERIMENTAL_RESULT_VERIFIED` para Girona 2028, nunca aplicado de producción. 101 pruebas específicas Linux PASS (8 nuevas). Leer `documentacion/CALENDARIO_IDENTIDAD_CANDIDATA.md`. Validar con SQLite real sin FM ni volver a cargar, sin reservar ni repetir escritor. Pendiente previsualización genérica, identidad/ascendencia nativa y registro aplicado de producción. 22 objetivos y 13/8/1 intactos.
