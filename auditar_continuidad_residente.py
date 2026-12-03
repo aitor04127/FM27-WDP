@@ -52,7 +52,7 @@ def assess(graph, source, destination=None, since=0):
             if not any(e['source']==source and e['destination']==destination and e['run']==save['run'] and e['seq']==save['seq'] for e in graph['edge_evidence']):continue
             checks['observed_parent']=True
             for reload in receipts:
-                if reload['sha']==destination and reload['operation']=='LOAD' and reload['run']!=save['run'] and reload['nonce']!=save['nonce'] and reload['pid']!=save['pid'] and reload['captured_utc']>save['captured_utc']:
+                if reload['sha']==destination and reload['operation']=='LOAD' and reload['run']!=save['run'] and reload['nonce']!=save['nonce'] and reload['pid']!=save['pid'] and reload['captured_utc']>save['captured_utc'] and reload['profile_digest']==save['profile_digest']:
                     checks['reload_after_restart']=True
                     return dict(base,status='RESIDENT_TRANSITION_AND_RESTART_CORROBORATED_ONLY',career_candidate=career,checks=checks,events=[load,save,reload])
     return dict(base,status='RESIDENT_SAVE_CORROBORATED_ONLY' if checks['observed_parent'] else 'RESIDENT_SAVE_NOT_CORROBORATED',career_candidate=career,checks=checks)

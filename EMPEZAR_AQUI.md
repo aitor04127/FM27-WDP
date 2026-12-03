@@ -1,3 +1,9 @@
+# Continuación vigente · ramas residentes (03/12/2026)
+
+Base Windows `b0cb4bf`: cinco pruebas de evidencia PASS, repositorio limpio. Comparador de SHA exactos por caminos con recibos residentes, distingue ramas hermanas y anclas distintas sin unir componentes por población o palabra. Refuerzo de recarga: mismo digest de perfil SAVE/LOAD. 13 pruebas nuevas, 93 específicas y 426 menú Linux PASS (solapadas). Reconstrucción del informe Windows archivado y SQLite temporal; sin nueva prueba nativa ni autorización. Ver `documentacion/RAMAS_RESIDENTES.md`. Próxima comprobación: consulta del SQLite real sin nuevos guardados. 22 objetivos y 13/8/1 intactos.
+
+---
+
 # Continuación vigente · continuidad residente real tras reinicio (03/12/2026)
 
 Windows: 147 pruebas específicas y 426 del menú PASS (conjuntos solapados). Menú actualizado y observación activada. Ensayo WDP_MODO_A.fm → WDP_CAPTURA_TEMPRANA_01.fm: un recibo temprano, 15.941 jugadores, sin SAVE posterior conflictivo; auditor residente confirma LOAD, SAVE, padre observado y recarga tras reinicio (PID 29648 → 4076, SHA y perfil del destino iguales). Resultado RESIDENT_TRANSITION_AND_RESTART_CORROBORATED_ONLY, registro persistente sin replay del ZIP. Evidencias originales en `evidencia/continuidad_real_windows_20261203/`. No equivale a identidad/ascendencia nativa, no verifica bytes del origen en el instante de carga ni autoriza registro de producción o escritura. Siguiente: validar separación de carreras independientes y ramas con evidencias existentes; resolver identidad permanente generalizable antes de cerrar 14/15. No repetir este ensayo. 22 objetivos y 13/8/1 intactos.
