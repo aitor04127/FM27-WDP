@@ -1,3 +1,9 @@
+# Continuación vigente · candidato Girona validado en Windows (03/12/2026)
+
+CLI real `CAREER_CANDIDATE_ONLY`, UUID Girona correcto, palabra 7180255, cuatro anclas de Girona, 64.327 jugadores, 50,2 s, cero escrituras. Ver [validación Windows](evidencia/identidad_carrera_automatica_20261203/VALIDACION_WINDOWS_GIRONA.md). Siguiente: controles de separación con los guardados A y B ya existentes, solo carga y lectura, informes distintos. No registrar ni guardar, no reinstalar ni repetir escritor. Identidad nativa y ascendencia pendientes. Estados 13/8/1; sin cambio de código en esta documentación.
+
+---
+
 # Continuación vigente · identificación automática de carreras (03/12/2026)
 
 El ensayo deportivo real Girona 2028 terminó con COPY_VERIFIED, duplicate_blocked, originals_unchanged y result_live_verified verdaderos donde corresponde; 13 PA (+37), cero CA detectados, producción deshabilitada. NO repetir el escritor. Captura Windows transcrita en evidencia/identidad_carrera_automatica_20261203/ENSAYO_DEPORTIVO_WINDOWS.md; informe original no aportado. Nueva etapa general de identificación: leer [IDENTIFICACION_AUTOMATICA_CARRERAS.md](documentacion/IDENTIFICACION_AUTOMATICA_CARRERAS.md). 34 nuevas pruebas y 1.170 Python de regresión PASS en Linux. Reconocedor y diagnóstico del menú candidato (no instalado) separan checkpoint exacto, variante de nombre y carrera candidata por metadatos. Ejecutar únicamente `identificar_carrera_automatica.py` en Windows con la partida actual pausada y WDP abierto; no guardar, no repetir ensayos, no reinstalar. Los 22 objetivos y estados se conservan; identidad nativa, ascendencia y producción pendientes.
