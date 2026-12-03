@@ -99,3 +99,17 @@ class RecordedEvidenceAudit(unittest.TestCase):
             self.assertEqual(item['recorded_evidence']['status'],'NO_CORROBORATED_RECORDED_FILE')
     def test_persistent_only_missing_fails(self):
         with self.assertRaises(ValueError):audit(self.folder,[],persistent_only=True)
+
+    def test_receipt_migration_replays_only_in_temporary_db(self):
+        import sqlite3
+        from contextlib import closing
+        self.recorded_reports();local=self.folder/'local';db=local/NAME
+        with closing(sqlite3.connect(db)) as conn,conn:
+            conn.execute('DROP TABLE observed_receipt')
+        before=db.read_bytes()
+        persisted=audit(self.folder,[],local,persistent_only=True)
+        self.assertEqual(persisted['graph']['capture_receipts'],[])
+        replay=audit(self.folder,[],local)
+        self.assertEqual(len(replay['graph']['capture_receipts']),2)
+        self.assertTrue(all(x['receipt']['origin']=='CLI_MULTIFACTOR_READ_ONLY' for x in replay['graph']['capture_receipts']))
+        self.assertEqual(before,db.read_bytes())

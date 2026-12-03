@@ -1,0 +1,64 @@
+test_cli_not_automatic (test_auditar_continuidad_residente.ResidentContinuity.test_cli_not_automatic) ... ok
+test_complete (test_auditar_continuidad_residente.ResidentContinuity.test_complete) ... ok
+test_conflicting_cursor (test_auditar_continuidad_residente.ResidentContinuity.test_conflicting_cursor) ... ok
+test_conflicting_parent (test_auditar_continuidad_residente.ResidentContinuity.test_conflicting_parent) ... ok
+test_edge_must_match_event (test_auditar_continuidad_residente.ResidentContinuity.test_edge_must_match_event) ... ok
+test_missing_profile (test_auditar_continuidad_residente.ResidentContinuity.test_missing_profile) ... ok
+test_restart_same_process_not_enough (test_auditar_continuidad_residente.ResidentContinuity.test_restart_same_process_not_enough) ... ok
+test_source_since (test_auditar_continuidad_residente.ResidentContinuity.test_source_since) ... ok
+test_tamper (test_auditar_continuidad_residente.ResidentContinuity.test_tamper) ... ok
+test_unanchored (test_auditar_continuidad_residente.ResidentContinuity.test_unanchored) ... ok
+test_ambiguous_never_select (test_auditar_ascendencia_observada.LineageAudit.test_ambiguous_never_select) ... ok
+test_blocked_report (test_auditar_ascendencia_observada.LineageAudit.test_blocked_report) ... ok
+test_career_conflict (test_auditar_ascendencia_observada.LineageAudit.test_career_conflict) ... ok
+test_exact_registry_not_invented (test_auditar_ascendencia_observada.LineageAudit.test_exact_registry_not_invented) ... ok
+test_existing_replay_parent_without_source_mutation (test_auditar_ascendencia_observada.LineageAudit.test_existing_replay_parent_without_source_mutation) ... ok
+test_no_sources (test_auditar_ascendencia_observada.LineageAudit.test_no_sources) ... ok
+test_persistent_db_survives_bundle_removal (test_auditar_ascendencia_observada.LineageAudit.test_persistent_db_survives_bundle_removal) ... ok
+test_reject_permission (test_auditar_ascendencia_observada.LineageAudit.test_reject_permission) ... ok
+test_separate_observation_folder (test_auditar_ascendencia_observada.LineageAudit.test_separate_observation_folder) ... ok
+test_unknown_no_word_join (test_auditar_ascendencia_observada.LineageAudit.test_unknown_no_word_join) ... ok
+test_word_conflict (test_auditar_ascendencia_observada.LineageAudit.test_word_conflict) ... ok
+test_persistent_only_missing_fails (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_persistent_only_missing_fails) ... ok
+test_receipt_migration_replays_only_in_temporary_db (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_receipt_migration_replays_only_in_temporary_db) ... ok
+test_recorded_evidence_retains_population_ambiguity (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_recorded_evidence_retains_population_ambiguity) ... ok
+test_recorded_exact_and_persistent_only (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_recorded_exact_and_persistent_only) ... ok
+test_wrong_profile_event_and_receipt_rejected (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_wrong_profile_event_and_receipt_rejected) ... ok
+test_isolated_payload (test_preparar_menu_beta.Staging.test_isolated_payload) ... ok
+test_enable_disable_idempotent_preserves_db (test_gestionar_captura_automatica.Capture.test_enable_disable_idempotent_preserves_db) ... ok
+test_game_running (test_gestionar_captura_automatica.Capture.test_game_running) ... ok
+test_overlapping_root (test_gestionar_captura_automatica.Capture.test_overlapping_root) ... ok
+test_unknown_marker (test_gestionar_captura_automatica.Capture.test_unknown_marker) ... ok
+test_wrong_event_flag (test_gestionar_captura_automatica.Capture.test_wrong_event_flag) ... ok
+test_wrong_source (test_gestionar_captura_automatica.Capture.test_wrong_source) ... ok
+test_bad_native_manifest (test_actualizar_menu_beta.Upgrade.test_bad_native_manifest) ... ok
+test_concurrent_upgrade_lock (test_actualizar_menu_beta.Upgrade.test_concurrent_upgrade_lock) ... ok
+test_dll_failure_rollback (test_actualizar_menu_beta.Upgrade.test_dll_failure_rollback) ... ok
+test_duplicate (test_actualizar_menu_beta.Upgrade.test_duplicate) ... ok
+test_extra_writer_rejected_even_rehashed (test_actualizar_menu_beta.Upgrade.test_extra_writer_rejected_even_rehashed) ... ok
+test_interrupted_after_rename_recover (test_actualizar_menu_beta.Upgrade.test_interrupted_after_rename_recover) ... RECUPERACION PENDIENTE: NO abras FM. Ejecuta RESTAURAR_ACTUALIZACION_MENU.cmd. Respaldo: /tmp/tmpehyx5ciy/game/BepInEx/WDP-backups/menu-1_0-updates/7a1cd64f6b3249edb774627a6f0efd84 FM running
+ok
+test_old_changed (test_actualizar_menu_beta.Upgrade.test_old_changed) ... ok
+test_old_pycache_preserved_on_restore (test_actualizar_menu_beta.Upgrade.test_old_pycache_preserved_on_restore) ... ok
+test_rename_failure_rollback (test_actualizar_menu_beta.Upgrade.test_rename_failure_rollback) ... ok
+test_restore_refuses_tampered_backup (test_actualizar_menu_beta.Upgrade.test_restore_refuses_tampered_backup) ... ok
+test_restore_refuses_unknown_active_files (test_actualizar_menu_beta.Upgrade.test_restore_refuses_unknown_active_files) ... ok
+test_same_dll_different_payload (test_actualizar_menu_beta.Upgrade.test_same_dll_different_payload) ... ok
+test_sequential_upgrades (test_actualizar_menu_beta.Upgrade.test_sequential_upgrades) ... ok
+test_upgrade_restore (test_actualizar_menu_beta.Upgrade.test_upgrade_restore) ... ok
+test_atomic_switch_failure (test_instalar_menu_beta.Installer.test_atomic_switch_failure) ... ok
+test_corrupt_payload (test_instalar_menu_beta.Installer.test_corrupt_payload) ... ok
+test_existing_payload_blocks (test_instalar_menu_beta.Installer.test_existing_payload_blocks) ... ok
+test_extra_executable (test_instalar_menu_beta.Installer.test_extra_executable) ... ok
+test_fm_opens_before_switch (test_instalar_menu_beta.Installer.test_fm_opens_before_switch) ... ok
+test_install_restore_and_no_duplicate (test_instalar_menu_beta.Installer.test_install_restore_and_no_duplicate) ... ok
+test_link (test_instalar_menu_beta.Installer.test_link) ... ok
+test_modified_source_rehashed (test_instalar_menu_beta.Installer.test_modified_source_rehashed) ... ok
+test_path_traversal (test_instalar_menu_beta.Installer.test_path_traversal) ... ok
+test_restore_refuses_corrupt_backup (test_instalar_menu_beta.Installer.test_restore_refuses_corrupt_backup) ... ok
+test_restore_refuses_unknown_dll (test_instalar_menu_beta.Installer.test_restore_refuses_unknown_dll) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 4.327s
+
+OK

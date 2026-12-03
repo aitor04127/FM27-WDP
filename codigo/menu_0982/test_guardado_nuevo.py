@@ -54,11 +54,12 @@ class PairEvidence(unittest.TestCase):
 
  def test_integrated_registered_event_history_real_replay(self):
   import tempfile
+  from contextlib import ExitStack, closing
   from registro import create,new_career,register,BUILD
   from menu_bridge import integrated_tick,StatePublisher
-  with tempfile.TemporaryDirectory() as td:
+  with tempfile.TemporaryDirectory() as td, ExitStack() as stack:
    folder=Path(td);log=folder/'events.jsonl';log.write_text(''.join(json.dumps(r)+'\n' for r in self.prefix))
-   reg=create(folder/'db');self.addCleanup(reg.close)
+   reg=stack.enter_context(closing(create(folder/'db')))
    cid=new_career(reg,'A');self.g.update(date=20260713,population='f'*64)
    register(reg,self.a,cid,None,20260713,BUILD,'A2','explicit_new_root','f'*64,self.g['players'])
    register(reg,self.d,cid,self.a,20260713,BUILD,'New','explicit_descendant','f'*64,self.g['players'])

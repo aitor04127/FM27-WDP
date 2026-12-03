@@ -48,3 +48,8 @@ Validar grupos Python en Windows. Con FM cerrado, actualizar menú de forma reve
 ## Captura parcial residente validada
 
 Windows base 523cd50: una captura `MENU_MULTIFACTOR_READ_ONLY`, SHA resultado Girona, 63.516/64.327, 811 sin decodificar, LOAD PID 19364, cero escrituras. Se da por superada esta prueba sin promover identidad nativa. Ver `evidencia/calendario_candidato_20261203/CAPTURA_PARCIAL_WINDOWS.md`. No repetir carga ni escritor. Se puede consultar el recibo en solo lectura para el calendario condicionado: `CALENDARIO_IDENTIDAD_CANDIDATA.md`.
+
+
+## Procedencia durable y prueba de continuidad agrupada
+
+Los nuevos recibos completos quedan en `observed_receipt` del mismo almacén observado, con digest de perfil y cursor, diferenciando captura CLI/residente. La auditoría `auditar_continuidad_residente.py` permite verificar una transición residente y recarga entre procesos sin replay ZIP. Ver `CONTINUIDAD_RESIDENTE_PERSISTENTE.md`; no cambia la puerta de producción ni convierte la ascendencia candidata en prueba nativa.

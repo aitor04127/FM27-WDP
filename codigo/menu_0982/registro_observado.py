@@ -20,6 +20,7 @@ CREATE TABLE IF NOT EXISTS observed_node(sha TEXT PRIMARY KEY, word INTEGER NOT 
 CREATE TABLE IF NOT EXISTS observed_edge(source TEXT NOT NULL REFERENCES observed_node(sha), destination TEXT NOT NULL REFERENCES observed_node(sha), run TEXT NOT NULL, seq INTEGER NOT NULL, PRIMARY KEY(source,destination,run,seq));
 CREATE TABLE IF NOT EXISTS observed_conflict(sha TEXT PRIMARY KEY REFERENCES observed_node(sha));
 CREATE TABLE IF NOT EXISTS observed_context(sha TEXT NOT NULL REFERENCES observed_node(sha), digest TEXT NOT NULL, profile_json TEXT NOT NULL, first_utc INTEGER NOT NULL, last_utc INTEGER NOT NULL, PRIMARY KEY(sha,digest));
+CREATE TABLE IF NOT EXISTS observed_receipt(digest TEXT PRIMARY KEY, sha TEXT NOT NULL REFERENCES observed_node(sha), receipt_json TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS observed_path(path_key TEXT NOT NULL, sha TEXT NOT NULL REFERENCES observed_node(sha), path TEXT NOT NULL, first_utc INTEGER NOT NULL, last_utc INTEGER NOT NULL, PRIMARY KEY(path_key,sha));
 '''
 
@@ -98,6 +99,24 @@ def profile_from_observation(record):
         raw=encoded(p);t=record['captured_utc']
         return (c['sha'],hashlib.sha256(raw).hexdigest(),raw.decode(),t,t)
     except (KeyError,ValueError,TypeError,AttributeError):return None
+
+
+def full_observation_receipt(record):
+    """Provenance of a revalidated full observation, not native proof.
+    Stored apart from graph edges; partial and legacy unprofiled rows cannot enter.
+    """
+    from diagnostico_sesion import encoded
+    profile=profile_from_observation(record)
+    if profile is None:return None
+    origin=record['menu'].get('capture_origin')
+    if origin not in ('CLI_MULTIFACTOR_READ_ONLY','MENU_MULTIFACTOR_READ_ONLY'):return None
+    h=record['hint'];c=record['challenge']
+    receipt=dict(schema=1,scope='observed_capture_provenance_only',sha=profile[0],profile_digest=profile[1],
+                 origin=origin,operation=h['operation'],run=h['run'],seq=h['completion_seqs'][-1],
+                 request_seq=h['request_seq'],pid=c['pid'],nonce=c['nonce'],loads=c['loads'],
+                 captured_utc=record['captured_utc'],**FLAGS)
+    raw=encoded(receipt)
+    return hashlib.sha256(raw).hexdigest(),profile[0],raw.decode()
 
 
 PARTIAL_NAME='wdp_identidad_parcial.sqlite3'
@@ -248,7 +267,7 @@ class AutomaticObservationRecorder:
 def project(folder, records, registry):
     # Import here to avoid a circular import with the diagnostic recorder.
     from diagnostico_sesion import summarize, candidate, make_observation
-    nodes={}; conflicts=set(); valid=[]; paths=[]; profiles=[]
+    nodes={}; conflicts=set(); valid=[]; paths=[]; profiles=[]; receipts=[]
     for r in records:
         reconstructed=make_observation(r['gate'],r['menu'],r['events'],r['challenge'],r['challenge'],r['captured_utc'])
         if reconstructed is None or reconstructed!=r:continue
@@ -263,7 +282,10 @@ def project(folder, records, registry):
         path=observed_path(r)
         if path is not None:paths.append(path)
         profile=profile_from_observation(r)
-        if profile is not None:profiles.append(profile)
+        if profile is not None:
+            profiles.append(profile)
+            receipt=full_observation_receipt(r)
+            if receipt is not None:receipts.append(receipt)
     edges=summarize(valid)['observed_transitions']
     path=Path(folder)/NAME
     with closing(sqlite3.connect(path,timeout=10)) as db:
@@ -280,6 +302,8 @@ def project(folder, records, registry):
                 db.execute('''INSERT INTO observed_path VALUES(?,?,?,?,?) ON CONFLICT(path_key,sha) DO UPDATE SET first_utc=min(first_utc,excluded.first_utc),last_utc=max(last_utc,excluded.last_utc)''',path)
             for profile in profiles:
                 db.execute('''INSERT INTO observed_context VALUES(?,?,?,?,?) ON CONFLICT(sha,digest) DO UPDATE SET first_utc=min(first_utc,excluded.first_utc),last_utc=max(last_utc,excluded.last_utc)''',profile)
+            for receipt in receipts:
+                db.execute('INSERT OR IGNORE INTO observed_receipt VALUES(?,?,?)',receipt)
             profile_rows=list(db.execute('SELECT sha,digest,first_utc,last_utc FROM observed_context ORDER BY sha,digest'))
             path_rows=list(db.execute('SELECT path_key,sha,path,first_utc,last_utc FROM observed_path'))
             stored={sha:(word,date) for sha,word,date in db.execute('SELECT * FROM observed_node')}

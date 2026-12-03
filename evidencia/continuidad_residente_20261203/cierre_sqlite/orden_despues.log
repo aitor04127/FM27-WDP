@@ -1,0 +1,7 @@
+test_integrated_registered_event_history_real_replay (test_guardado_nuevo.PairEvidence.test_integrated_registered_event_history_real_replay) ... PASS: SQLite cerrada antes de borrar directorio temporal
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.046s
+
+OK

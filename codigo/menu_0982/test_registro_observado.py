@@ -215,3 +215,26 @@ class MultifactorPersistence(unittest.TestCase):
   self.assertTrue(obs.wants(r['gate'],r['challenge']));self.assertEqual(obs.record(self.reg,r['gate'],a,r['challenge'],lambda:None)['status'],'OBSERVATION_NOT_RECORDED');self.assertFalse((local/NAME).exists())
   from registro_observado import PARTIAL_NAME
   self.assertFalse((local/PARTIAL_NAME).exists())
+
+ def test_full_capture_provenance_survives_zip_removal(self):
+  import sqlite3
+  from contextlib import closing
+  for r in self.records:self.capture(r)
+  folder=self.folder/'local';(folder/'WDP_DIAGNOSTICO.zip').unlink()
+  with closing(sqlite3.connect(folder/NAME)) as db:
+   receipts=[json.loads(row[0]) for row in db.execute('SELECT receipt_json FROM observed_receipt')]
+  self.assertEqual({(r['operation'],r['sha']) for r in receipts},{('LOAD',self.a),('SAVE',self.b)})
+  self.assertEqual({r['origin'] for r in receipts},{'CLI_MULTIFACTOR_READ_ONLY'})
+  self.assertTrue(all(not r['write_authorized'] for r in receipts))
+
+ def test_cli_then_resident_same_cursor_preserves_both_origins(self):
+  import sqlite3
+  from contextlib import closing
+  from registro_observado import capture_multifactor
+  r=self.records[0];self.capture(r);local=self.folder/'local'
+  result=capture_multifactor(local,self.reg,r['gate'],self.advice(r),self.folder/'events.jsonl',lambda:r['challenge'],r['challenge'],lambda:r['captured_utc'],lambda:None,origin='MENU_MULTIFACTOR_READ_ONLY')
+  self.assertEqual(result['status'],'OBSERVATION_RECORDED')
+  with closing(sqlite3.connect(local/NAME)) as db:
+   receipts=[json.loads(row[0]) for row in db.execute('SELECT receipt_json FROM observed_receipt')]
+  self.assertEqual({r['origin'] for r in receipts},{'CLI_MULTIFACTOR_READ_ONLY','MENU_MULTIFACTOR_READ_ONLY'})
+  self.assertEqual(len(receipts),2)

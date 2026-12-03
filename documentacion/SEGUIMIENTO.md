@@ -346,3 +346,15 @@ Validación de grupos y movilidad Windows confirmada por captura: 56 pruebas de 
 - Nuevo `auditar_acumulados_movilidad.py`: 456 cambios de equipo, 446 con filas vinculables, 959 grupos UID/club/equipo en 312 clubes; 1 cambio de índice del lector. 292/306 acumulados archivados candidatos; 12 referencias no resueltas, 2 duplicados como causa primaria. 152 filas con slot no resuelto.
 - Cruce con perfiles de tabla del mismo par y mapeo declarado: 280 calendarios candidatos adicionales (47 ordinarios y 233 sin ID, vía aislada sin relajar plan genérico). 49 acumulados positivos frente a 16, 38 jugadores y 11 multiclub; 585 grupos sin acumulados activos completos válidos, 323 fuera de calendario. No existe aún suma anual verificada.
 - 299 pruebas específicas Linux PASS (176 raíz, 67 menú, 56 motor), 11 nuevas; replay PA intacto. Ver `ACUMULADOS_MOVILIDAD_Y_CALENDARIO.md`. Sin instalar, sin escrituras, sin regresión general ni Rust. No se necesita nueva extracción de .fm. Mantener 22 objetivos y 13/8/1.
+
+
+## 03/12/2026 · recibos persistentes de continuidad residente (base Windows 282ffb7)
+
+- Captura Windows confirma `VALIDACION DE ACUMULADOS DE MOVILIDAD SUPERADA`, main sincronizada, 56/56 motor visibles, 11 archivos, commit `282ffb7`. Árbol equivalente `f2bf26ebbc64592a4cee62428b40c02ab4e11e47`, 1.741 huellas originales verificadas.
+- Priorizar 14/15 sin rebajar aceptación. `observed_receipt` conserva procedencia de capturas completas revalidadas, no depende de retención ZIP; distinguir CLI/menú en deduplicación. Sin elevar parciales ni abrir producción.
+- Auditoría nueva usa copia temporal de SQLite, correlaciona LOAD/SAVE residente con padre observado y recarga en otro proceso. 469 pruebas específicas Linux PASS (58 raíz, 411 menú; 13 nuevas), migración solo en copia temporal y replay de perfiles históricos. Ver `CONTINUIDAD_RESIDENTE_PERSISTENTE.md`. Sin nueva regresión general o Rust. Despliegue autorizado y ensayo agrupado Windows pendientes; 22 objetivos y 13/8/1 intactos.
+
+
+## 03/12/2026 · cierre de SQLite temporal en Windows
+
+Capturas: 58 pruebas raíz PASS y 410 de 411 menú; `WinError 32` en limpieza del directorio de `test_integrated_registered_event_history_real_replay`. `self.addCleanup(reg.close)` se ejecutaba después de `TemporaryDirectory.__exit__`. Cambio exclusivamente de test: `ExitStack` y `closing` liberan SQLite antes de borrar, incluso si falla una aserción. Comprobación instrumentada reproducible: antes FAIL y después PASS; 58 raíz + 411 menú PASS Linux. No se repite escritor ni se altera instalación/partidas, código funcional o condiciones de aceptación. Validación Windows y despliegue autorizado pendientes; estados 13/8/1. Ver `evidencia/continuidad_residente_20261203/cierre_sqlite/`.

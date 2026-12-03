@@ -1,0 +1,20 @@
+test_integrated_registered_event_history_real_replay (test_guardado_nuevo.PairEvidence.test_integrated_registered_event_history_real_replay) ... FAIL
+
+======================================================================
+FAIL: test_integrated_registered_event_history_real_replay (test_guardado_nuevo.PairEvidence.test_integrated_registered_event_history_real_replay)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/wdp-partial-verify-final/codigo/menu_0982/test_guardado_nuevo.py", line 59, in test_integrated_registered_event_history_real_replay
+    with tempfile.TemporaryDirectory() as td:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/tempfile.py", line 1141, in __exit__
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "/tmp/wdp-check-sqlite-close-order.py", line 20, in checked_cleanup
+    raise AssertionError('SQLite sigue abierta al borrar directorio temporal')
+AssertionError: SQLite sigue abierta al borrar directorio temporal
+
+----------------------------------------------------------------------
+Ran 1 test in 0.044s
+
+FAILED (failures=1)

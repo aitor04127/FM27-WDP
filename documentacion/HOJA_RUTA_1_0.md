@@ -143,3 +143,9 @@ Avance de contraste real de partidos y acumulados (17): informe Girona Windows a
 
 
 Avance de movilidad y calendario por perfil (16/17): Windows validó contraste real (`1db52ad`). Diagnóstico de 959 grupos UID/club/equipo, 456 cambios de equipo, 280 calendarios candidatos adicionales por perfiles del mismo par (233 sin ID); 49 acumulados positivos, 38 jugadores y 11 multiclub, sin totales anuales completos. 299 pruebas específicas Linux PASS (11 nuevas). Ver `ACUMULADOS_MOVILIDAD_Y_CALENDARIO.md`. No se modifica la selección universal ni se habilita el escritor. Pendientes: continuidad de etapas y cobertura, formatos complejos, categorías oficiales y producción. Los 22 objetivos y 13/8/1 permanecen.
+
+
+Avance 14/15 (03/12/2026, base Windows 282ffb7): acumulados validados. Recibos de procedencia completa persistentes en SQLite observado y auditor de continuidad residente LOAD/SAVE/recarga en otro proceso; CLI no cuenta como captura residente, parcial aislada, sin promoción de producción. 469 pruebas Linux PASS, 13 nuevas. Pendiente ensayo agrupado Windows tras despliegue autorizado; no prueba identidad/ascendencia nativa universal. Ver `CONTINUIDAD_RESIDENTE_PERSISTENTE.md`. Los 22 objetivos y 13/8/1 no cambian.
+
+
+Corrección de validación 14/15 (03/12/2026): Windows 58/58 raíz, 410/411 menú por cierre tardío de SQLite temporal de una prueba; cierre explícito anterior a borrado, sin relajar pruebas. 469/469 específicas Linux tras corrección. Ensayo residente real sigue pendiente; 22 objetivos y 13/8/1 intactos.

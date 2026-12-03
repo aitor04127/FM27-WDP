@@ -1,3 +1,15 @@
+# Continuación vigente · corrección de cierre SQLite Windows (03/12/2026)
+
+Windows: 58/58 raíz, 410/411 menú; `WinError 32` al borrar la BD temporal de `test_integrated_registered_event_history_real_replay`. Parche residente preparado pero no confirmado ni desplegado. Corrección exclusiva de prueba: `ExitStack` + `closing` antes de salir de `TemporaryDirectory`; no se omiten aserciones. Comprobación instrumentada de cierre antes/después y 469/469 pruebas específicas Linux PASS. Aplicar sobre árbol preparado `df14ac63e8e8a0695bdd71e2d152937070180fce`, repetir validación Windows y continuar el mismo ensayo agrupado descrito en `documentacion/CONTINUIDAD_RESIDENTE_PERSISTENTE.md`. Sin cambios de lógica de producción, instalación o partidas. 22 objetivos y 13/8/1 intactos.
+
+---
+
+# Continuación vigente · continuidad residente persistente (03/12/2026, base Windows 282ffb7)
+
+Windows validó acumulados de movilidad; main limpio, sincronizado. Priorizar 14/15. Leer `documentacion/CONTINUIDAD_RESIDENTE_PERSISTENTE.md`, `SEGUIMIENTO.md` y `HOJA_RUTA_1_0.md`. Nuevo recibo persistente de procedencia completa en SQLite observado, deduplicación por origen, auditoría de LOAD–SAVE–reinicio con SHA y perfil exactos, arista y cursores, sin producción. 469 pruebas Linux PASS (13 nuevas). Validar Windows; despliegue reversible solo autorizado y una prueba de Guardar como desechable tras LOAD corroborado; no repetir escritor ni sobrescribir originales. Los 22 objetivos y 13/8/1 se mantienen: identidad/ascendencia nativa no acreditadas.
+
+---
+
 # Continuación vigente · acumulados de movilidad y calendario por perfil (03/12/2026, base Windows 1db52ad)
 
 Windows validó partidos y acumulados; Git limpio y main sincronizada. Leer `documentacion/ACUMULADOS_MOVILIDAD_Y_CALENDARIO.md`, `SEGUIMIENTO.md` y `HOJA_RUTA_1_0.md`. Nuevo diagnóstico por UID/club/equipo/año, con índices del lector separados por checkpoint, y extensión conservadora por perfil de tabla del mismo par de guardados, incluidos grupos sin ID. 456 móviles, 446 con filas, 959 grupos; calendario candidato 356→636, acumulados positivos 16→49 (38 jugadores; 11 multiclub), cero etapas anuales completas acreditadas. 299 pruebas específicas Linux PASS (11 nuevas). No sumar acumulados de distintos clubes sin continuidad verificada ni interpretar ausencias como cero; no repetir escritor ni leer .fm. Validar Windows offline. 22 objetivos y 13/8/1 intactos; siguiente: contrastar continuidad de los 11 casos multiclub y formatos complejos, sin habilitar producción.

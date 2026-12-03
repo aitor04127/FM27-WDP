@@ -130,6 +130,7 @@ def audit(folder, reports, observations_folder=None, *, persistent_only=False):
         graph=project(temp,records,reg)
         with closing(readonly(temp/NAME)) as db:
             graph['node_metadata']={sha:[word,date] for sha,word,date in db.execute('SELECT sha,word,date FROM observed_node')}
+            graph['capture_receipts']=[dict(digest=digest,sha=sha,receipt=json.loads(raw)) for digest,sha,raw in db.execute('SELECT digest,sha,receipt_json FROM observed_receipt ORDER BY digest')]
             graph['edge_evidence']=[dict(source=a,destination=b,run=run,seq=seq) for a,b,run,seq in db.execute('SELECT source,destination,run,seq FROM observed_edge ORDER BY source,destination,run,seq')]
         results=[dict(report=Path(p).name, **assess(json.loads(Path(p).read_text(encoding='utf-8-sig')),graph,reg)) for p in reports]
         return dict(schema=1,status='OBSERVED_LINEAGE_AUDIT_ONLY',sources=dict(persistent_observed_db=source.exists(), diagnostic_bundle=bundle.exists(),observations=len(records),persistent_only=persistent_only,bundle_replayed=bundle.exists() and not persistent_only),graph=graph,reports=results,**FLAGS)
