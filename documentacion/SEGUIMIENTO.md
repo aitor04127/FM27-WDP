@@ -372,3 +372,8 @@ Prueba real `WDP_PRUEBA_LIMPIA_01.fm`: LOAD residente corroborado; SAVE nombrado
 ## Enlace de evidencia SAVE temprana (03/12/2026)
 
 Base Windows `80b593b`: 82/82 específicas y 426/426 menú superadas. Recibo temprano ahora vinculado al hash de la secuencia y heartbeat; auditor combinado de LOAD residente, SAVE temprano, población posterior y recarga independiente. 12 pruebas nuevas, 147 específicas y 426 menú Linux PASS (solapadas). No elige padre, no promueve arista ni autoriza escritura; requiere observaciones archivadas. Pendiente validar captura temprana real tras despliegue autorizado y resolver SAVE posterior ambiguo. Ver `documentacion/ENLACE_SAVE_TEMPRANO.md`. 22 objetivos y 13/8/1 intactos.
+
+
+## Continuidad residente real tras reinicio (03/12/2026, Windows d4f11f3)
+
+Windows: 147 pruebas específicas y 426 del menú PASS (conjuntos solapados). Menú actualizado y observación activada. Ensayo WDP_MODO_A.fm → WDP_CAPTURA_TEMPRANA_01.fm: un recibo temprano, 15.941 jugadores, sin SAVE posterior conflictivo; auditor residente confirma LOAD, SAVE, padre observado y recarga tras reinicio (PID 29648 → 4076, SHA y perfil del destino iguales). Resultado RESIDENT_TRANSITION_AND_RESTART_CORROBORATED_ONLY, registro persistente sin replay del ZIP. Evidencias originales en `evidencia/continuidad_real_windows_20261203/`. No equivale a identidad/ascendencia nativa, no verifica bytes del origen en el instante de carga ni autoriza registro de producción o escritura. Siguiente: validar separación de carreras independientes y ramas con evidencias existentes; resolver identidad permanente generalizable antes de cerrar 14/15. No repetir este ensayo. 22 objetivos y 13/8/1 intactos.
