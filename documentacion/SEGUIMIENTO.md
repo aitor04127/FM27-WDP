@@ -296,3 +296,10 @@ Se incorpora una salida diagnóstica separada `MULTIFACTOR_PARTIAL_FILE_CANDIDAT
 
 
 Avance 12/14/15/18/21 (03/12/2026): Girona Windows c4dca6f valida identificación multifactor parcial (63.516/64.327, 51,4 s, sin permisos). Se incorpora persistencia de recibos LOAD parciales en SQLite aislado, sin grafo ni producción; captura residente fuente pendiente de despliegue autorizado. 116 pruebas menú PASS, 5 nuevas, 83/85 raíz (2 errores dependencia Linux). No repetir escritor. Pendientes captura parcial residente, SAVE completo automático, optimización, identidad/ascendencia nativa y producción. Los 22 objetivos y 13/8/1 se mantienen. Ver `OBSERVACION_AUTOMATICA_IDENTIDAD.md`.
+
+
+## 03/12/2026 · captura parcial residente y calendario anual condicionado (base 523cd50)
+
+- Captura Windows confirma 1 LOAD automático parcial Girona, 63.516/64.327, PID 19364, SHA resultado deportivo, cero escrituras. Evidencia transcrita, no SQLite original. No repetir carga ni escritor.
+- Se añade proyección de calendario condicional desde la raíz de la carrera candidata, separada del planificador, registro aplicado y escritor. Auditoría offline del recibo existente con SQLite ro; no verifica estado vivo. Se optimiza lectura contextual manteniendo SHA antes/después, un índice en lugar de dos.
+- 10 pruebas nuevas, 26 raíz y 94 menú PASS; 36/38 reconocedor por dos errores dependencia Linux. Sin nueva regresión completa ni despliegue. Ver `CALENDARIO_IDENTIDAD_CANDIDATA.md`. Estados 13/8/1 intactos.

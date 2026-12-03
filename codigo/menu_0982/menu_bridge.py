@@ -89,6 +89,9 @@ def integrated_tick(reg,cache,ledger,folder,watcher,read_live,challenge,pid_chec
                     advice.update(pid=observed['pid'],nonce=observed['nonce'],loads=observed['loads'],observed_utc=clock())
                     if 'observer_cursor' in observed:advice['observer_cursor']=copy.deepcopy(observed['observer_cursor'])
                     if publishable_advice(advice,g['status'],observed,clock()):
+                        from fecha_anual import calendar_from_advice
+                        calendar=calendar_from_advice(reg,advice,g['date'],history_path.parent/'fecha_anual.json')
+                        if calendar is not None:advice['candidate_calendar']=calendar
                         result['career_identity_candidate']=advice
                         record_identity(advice)
             except (OSError,ValueError,TypeError,KeyError,AttributeError,subprocess.SubprocessError):pass

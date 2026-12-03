@@ -64,37 +64,48 @@ def compare(decoded,first,second):
     if n<1 or len(ref)*100<95*n:raise ValueError('Cobertura de identidad menor del 95%')
     return dict(date=d,build=b,population=p,count=n,matched=len(ref),undecoded=unknown,rows=ref,write_authorized=False,native_save_identity_verified=False)
 
+def _identity_from_index(index):
+    """Read the header and opaque word using the caller's single index."""
+    from fmsave._container import read_section
+    from fmsave._version import read_save_info
+    info = read_save_info(index)
+    if info.game != 'FM27' or info.build != SAVE_BUILD or info.game_date is None:
+        raise ValueError('Cabecera o build no compatible')
+    return dict(date=int(info.game_date.strftime('%Y%m%d')), build=info.build,
+                words=opaque_words(read_section(index, 'game_info'), info.build))
+
+
 def identity_metadata(path):
     """Read only the header and opaque game_info word; no player decode."""
-    import warnings
-    from registro import sha_file
+    from fmsave._container import read_index
+    before, _ = sha_file(path)
+    with warnings.catch_warnings():
+        warnings.simplefilter('ignore')
+        meta = _identity_from_index(read_index(path))
+    if sha_file(path)[0] != before:
+        raise ValueError('Archivo cambiado durante metadatos')
+    return dict(meta, sha=before)
+
+
+def context_metadata(path):
+    """SHA-bound summary context. Never infer playable/visible from raw values.
+
+    One index, one SHA before and one after both section reads. No additional
+    hash/index from a nested identity_metadata call, no relaxed integrity check.
+    """
     from fmsave._container import read_index, read_section
-    from fmsave._version import read_save_info
+    from alcance_resumen import parse_summary, profiles_from_summary
     before, _ = sha_file(path)
     with warnings.catch_warnings():
         warnings.simplefilter('ignore')
         index = read_index(path)
-        info = read_save_info(index)
-        if info.game != 'FM27' or info.build != SAVE_BUILD or info.game_date is None:
-            raise ValueError('Cabecera o build no compatible')
-        words = opaque_words(read_section(index, 'game_info'), info.build)
-    if sha_file(path)[0] != before:
-        raise ValueError('Archivo cambiado durante metadatos')
-    return dict(sha=before, date=int(info.game_date.strftime('%Y%m%d')), build=info.build, words=words)
-
-
-def context_metadata(path):
-    """SHA-bound summary context. Never infer playable/visible from raw values."""
-    from fmsave._container import read_index, read_section
-    from alcance_resumen import parse_summary, profiles_from_summary
-    meta = identity_metadata(path)
-    index = read_index(path)
+        meta = _identity_from_index(index)
     section = index.sections.get('save_game_summary')
     if section is None or section.decompressed_size > 1_048_576:
         raise ValueError('Resumen ausente o demasiado grande')
     raw = read_section(index, 'save_game_summary')
     settings = parse_summary(raw)
     clubs, date = profiles_from_summary(raw)
-    if int(date.replace('-', '')) != meta['date'] or sha_file(path)[0] != meta['sha']:
+    if int(date.replace('-', '')) != meta['date'] or sha_file(path)[0] != before:
         raise ValueError('Contexto de disco cambiado o fecha distinta')
-    return dict(meta, settings=settings, clubs=clubs)
+    return dict(meta, sha=before, settings=settings, clubs=clubs)

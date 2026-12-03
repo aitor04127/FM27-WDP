@@ -108,6 +108,10 @@ def inspect(folder, *, plans=(), record_observation=False):
         r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk,event_reader,preferred,
                             record=record if record_observation else None)
         guard()
+        from fecha_anual import calendar_from_advice
+        calendar=calendar_from_advice(db,r,latest['game_date'] if latest else None,folder/'fecha_anual.json')
+        if calendar is not None:r['candidate_calendar']=calendar
+        guard()
         r.update(schema=1,scope='read_only_career_advisory',loads=ch['loads'],date=latest['game_date'] if latest else None,elapsed_seconds=round(time.monotonic()-started,1))
         return r
 

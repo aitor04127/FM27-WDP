@@ -121,3 +121,6 @@ Avance 12/14/15/18/21 (03/12/2026): carga A capturada por menú real tras reinic
 
 
 Avance 12/14/15/18/21 (03/12/2026): Girona Windows c4dca6f valida identificación multifactor parcial (63.516/64.327, 51,4 s, sin permisos). Se incorpora persistencia de recibos LOAD parciales en SQLite aislado, sin grafo ni producción; captura residente fuente pendiente de despliegue autorizado. 116 pruebas menú PASS, 5 nuevas, 83/85 raíz (2 errores dependencia Linux). No repetir escritor. Pendientes captura parcial residente, SAVE completo automático, optimización, identidad/ascendencia nativa y producción. Los 22 objetivos y 13/8/1 se mantienen. Ver `OBSERVACION_AUTOMATICA_IDENTIDAD.md`.
+
+
+Avance 14/15/18 (03/12/2026, base 523cd50): captura LOAD parcial residente validada en Girona; se conecta identidad candidata con calendario anual condicionado, sin seleccionar padre, reservar ni habilitar escritura. Auditoría offline del recibo existente y optimización de lectura contextual (un índice, dos SHA). Diez pruebas nuevas; validación Windows y latencia real pendientes. Estados 13/8/1 sin cambio. Ver `CALENDARIO_IDENTIDAD_CANDIDATA.md`.
