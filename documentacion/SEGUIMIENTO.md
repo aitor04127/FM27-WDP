@@ -266,3 +266,10 @@ Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. 
 ## Identificación multifactor adaptativa (03/12/2026, base ba44881)
 
 La auditoría Windows no encontró ZIP/SQLite observado; la captura posterior sí contiene eventos LOAD y hash de WDP_MODO_A.fm, sin prueba nativa de bytes cargados. Se reutilizan observador, puerta completa, reconocedor, parser de resumen y lector aislado; se añade integración de nombre fresco/cursor con perfiles SHA-bound de fecha, configuración y club. No se altera la clasificación base ni se elige padre; sugerencia de archivo solo con nombre único, contexto válido y cobertura 100%. Los otros candidatos se conservan, modalidades UNKNOWN, caché en memoria y límites de lectura. 15 nuevas pruebas, 1.203 Python en regresión PASS; 57 específicas repetidas tras reforzar el caso CLI. Ver `IDENTIFICACION_MULTIFACTOR.md` y evidencia. Windows y despliegue pendientes. No modificar instalación ni guardar/avanzar; prueba focalizada A.
+
+
+## 03/12/2026 · persistencia de identidad multifactor observada (base b31d66b)
+
+- A validada en Windows: `MULTIFACTOR_FILE_CANDIDATE_ONLY`, SHA 302141e5…, seis compatibles, 15.941 jugadores, 48,9 s, contexto sin errores y permisos falsos. Evidencia transcrita en `evidencia/identidad_observada_persistente_20261203/MULTIFACTOR_WINDOWS.md`.
+- `--record-observation` captura únicamente el gate multifactor resuelto, con evento fresco, sesión y cursor estables y perfil SHA/fecha/palabra comprobado. Guarda ZIP y grafo SQLite en AppData separado, incorpora perfiles persistentes y no modifica producción. `--local-observations` audita esa carpeta en copia temporal. Reproduce LOAD→SAVE histórico con perfiles reales archivados, dos nodos y una arista, sin padre nativo. 10 pruebas nuevas, 1.213 Python PASS en los 12 grupos; ver logs.
+- Falta una transición real observada, no inferirla de los informes anteriores. Cargar A solo para captar el origen y, con autorización, Guardar como copia nueva exclusiva. No escribir PA, guardar encima del original, registrar ni desplegar todavía. Estados 13/8/1.

@@ -33,6 +33,13 @@ class LineageAudit(unittest.TestCase):
     def test_persistent_db_survives_bundle_removal(self):
         project(self.folder,self.records,self.reg);p=self.folder/NAME;before=p.read_bytes();(self.folder/'WDP_DIAGNOSTICO.zip').unlink()
         r=self.run_audit([self.b]);self.assertEqual(r['reports'][0]['status'],'OBSERVED_PARENT_CANDIDATE_ONLY');self.assertEqual(p.read_bytes(),before)
+    def test_separate_observation_folder(self):
+        local=self.folder/'local';local.mkdir();project(local,self.records,self.reg)
+        (self.folder/'WDP_DIAGNOSTICO.zip').unlink()
+        before=(local/NAME).read_bytes()
+        r=audit(self.folder,[self.report([self.b])],local)
+        self.assertEqual(r['graph']['edges'],1);self.assertEqual(r['reports'][0]['status'],'OBSERVED_PARENT_CANDIDATE_ONLY')
+        self.assertEqual((local/NAME).read_bytes(),before);self.assertFalse((self.folder/NAME).exists())
     def test_word_conflict(self):self.assertEqual(self.run_audit([self.b],disk_word_candidate=self.word+1)['reports'][0]['status'],'BLOCKED_OBSERVED_CONFLICT')
     def test_career_conflict(self):self.assertEqual(self.run_audit([self.b],career_candidate='different')['reports'][0]['status'],'BLOCKED_OBSERVED_CONFLICT')
     def test_unknown_no_word_join(self):self.assertEqual(self.run_audit(['d'*64])['reports'][0]['status'],'NO_OBSERVED_EVIDENCE')

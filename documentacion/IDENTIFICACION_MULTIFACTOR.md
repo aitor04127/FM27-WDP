@@ -25,3 +25,8 @@ Usar el commit con el parche de esta etapa y `python -B identificar_carrera_auto
 ## Siguiente etapa
 
 Persistir perfiles contrastados y sus referencias en el registro observado ya existente, reutilizar `diagnostico_sesion.py`/`registro_observado.py` para correlacionar carga y guardado, validar continuidad con una transición autorizada de copia (no original). Comprobar por qué faltan ZIP y SQLite de observaciones en la instalación y desplegar el menú actualizado solo con autorización. Falta comparar configuración viva, interpretar modalidades, establecer identidad/ascendencia nativa o un contrato equivalente seguro, y validar tasas de falsos positivos sobre más carreras. No usar puntuación arbitraria ni afirmar fiabilidad porcentual no medida.
+
+
+## Validación Windows y continuación
+
+La carrera A devolvió exactamente la sugerencia prevista: 6→1, 15.941 jugadores, 48,9 s, contexto sin errores y escritura false. La evidencia de la captura se conserva; informe íntegro no recibido. Siguiente fase en `IDENTIDAD_OBSERVADA_PERSISTENTE.md`: captura explícita del diagnóstico al registro observado separado y auditoría de una transición real autorizada, sin desplegar el menú ni usar el escritor.

@@ -67,9 +67,10 @@ def assess(report, graph, registry):
                 candidate_count=len(files),files=files, selected_parent=None, selected_checkpoint=None)
 
 
-def audit(folder, reports):
+def audit(folder, reports, observations_folder=None):
     folder=Path(folder)
-    source=folder/NAME; bundle=folder/'WDP_DIAGNOSTICO.zip'
+    observations=Path(observations_folder) if observations_folder is not None else folder
+    source=observations/NAME; bundle=observations/'WDP_DIAGNOSTICO.zip'
     with tempfile.TemporaryDirectory(prefix='wdp_lineage_audit_') as tmp, closing(readonly(folder/'carreras.sqlite3')) as reg:
         # One consistent read transaction for the registry, no writes even if it is WAL.
         reg.execute('BEGIN');reg.execute('SELECT count(*) FROM checkpoint').fetchone()
@@ -77,7 +78,7 @@ def audit(folder, reports):
         if source.exists():
             with closing(readonly(source)) as src, closing(sqlite3.connect(temp/NAME)) as dst:
                 src.backup(dst)
-        records=DiagnosticRecorder(folder).load() if bundle.exists() else []
+        records=DiagnosticRecorder(observations).load() if bundle.exists() else []
         graph=project(temp,records,reg)
         with closing(readonly(temp/NAME)) as db:
             graph['node_metadata']={sha:[word,date] for sha,word,date in db.execute('SELECT sha,word,date FROM observed_node')}
@@ -88,8 +89,11 @@ def audit(folder, reports):
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=DEFAULT_FOLDER)
     p.add_argument('--identity-report',type=Path,action='append',default=[]);p.add_argument('--output',type=Path,required=True)
-    a=p.parse_args(); r=audit(a.folder,a.identity_report)
+    p.add_argument('--local-observations',action='store_true',help='Auditar la carpeta separada AppData/WDP/identidad_observada')
+    a=p.parse_args()
+    from registro_observado import local_observation_folder
+    r=audit(a.folder,a.identity_report,local_observation_folder() if a.local_observations else None)
     with a.output.open('x',encoding='utf-8') as f:json.dump(r,f,ensure_ascii=False,indent=2)
-    print(json.dumps(dict(status=r['status'],sources=r['sources'],nodes=r['graph']['nodes'],edges=r['graph']['edges'],reports=[dict(report=x['report'],status=x['status'],candidate_count=x.get('candidate_count')) for x in r['reports']],output=str(a.output),**FLAGS),indent=2))
+    print(json.dumps(dict(status=r['status'],sources=r['sources'],nodes=r['graph']['nodes'],edges=r['graph']['edges'],context_references=len(r['graph']['context_references']),reports=[dict(report=x['report'],status=x['status'],candidate_count=x.get('candidate_count')) for x in r['reports']],output=str(a.output),**FLAGS),indent=2))
 
 if __name__=='__main__':main()

@@ -108,3 +108,6 @@ Avance 14/15: control B en Windows separado de carreras registradas; A inconclus
 
 
 Avance 12/14/15/16/18 (03/12/2026): motor multifactor de solo lectura conectado a CLI y menú fuente, nombre observado y cursor, SHA, puerta poblacional, palabra candidata, fecha, club, configuración contextual y anclas. 1.203 Python PASS (15 nuevas), sin selección de padre ni alta/escritura; modalidad viva y persistencia de referencias pendientes. Los 22 objetivos y 13/8/1 se conservan. Ver `IDENTIFICACION_MULTIFACTOR.md`.
+
+
+Avance 12/14/15/18 (03/12/2026): A multifactor validada en Windows, seis candidatos poblacionales → una sugerencia de archivo; 48,9 s. Captura CLI optativa al registro observado existente con perfiles por SHA y SQLite separado; auditoría de copia temporal, diez pruebas nuevas, 1.213 Python PASS. Pendiente transición real, despliegue, identidad/ascendencia nativa, registro de producción. No cambia ninguno de los 22 objetivos ni los estados 13/8/1. Ver `IDENTIDAD_OBSERVADA_PERSISTENTE.md`.

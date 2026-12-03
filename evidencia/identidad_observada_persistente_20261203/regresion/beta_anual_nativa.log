@@ -1,0 +1,191 @@
+.................../tmp/wdp_identity_work/FM27-WDP-main/diagnosticar_oficiales.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f0ca68713f0>
+  other[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+............{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 3
+}
+..{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 3
+}
+{"stage": "READBACK_RETRY", "attempt": 1, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 2, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 3, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 4, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 5, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+...{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+..{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": false,
+  "plan_loads": 1,
+  "observed_loads": 1
+}
+..{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+{"stage": "READBACK_RETRY", "attempt": 1, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 2, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 3, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 4, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 5, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+.{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+...{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 3
+}
+{"stage": "READBACK_RETRY", "attempt": 1, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+.{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 3
+}
+{"stage": "READBACK_RETRY", "attempt": 1, "attempts": 5, "stable_full": false, "missing": 0, "added": 0, "different": 0}
+{"stage": "READBACK_RETRY", "attempt": 2, "attempts": 5, "stable_full": false, "missing": 0, "added": 0, "different": 0}
+{"stage": "READBACK_RETRY", "attempt": 3, "attempts": 5, "stable_full": false, "missing": 0, "added": 0, "different": 0}
+{"stage": "READBACK_RETRY", "attempt": 4, "attempts": 5, "stable_full": false, "missing": 0, "added": 0, "different": 0}
+{"stage": "READBACK_RETRY", "attempt": 5, "attempts": 5, "stable_full": false, "missing": 0, "added": 0, "different": 0}
+..{
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": false,
+  "plan_loads": 1,
+  "observed_loads": 1
+}
+{"stage": "READBACK_RETRY", "attempt": 1, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 2, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 3, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 4, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+{"stage": "READBACK_RETRY", "attempt": 5, "attempts": 5, "stable_full": true, "missing": 0, "added": 0, "different": 1}
+..
+----------------------------------------------------------------------
+Ran 49 tests in 4.758s
+
+OK

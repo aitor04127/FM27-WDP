@@ -118,3 +118,58 @@ class PathRegistry(unittest.TestCase):
   from diagnostico_sesion import summarize
   a,b=self.overwrite_records(word=8212930);self.assertEqual(summarize([a,b])['observed_transitions'],[])
   p=project(self.folder,[a,b],self.reg);self.assertEqual(len(p['components']),2);self.assertEqual(next(iter(p['path_index'].values()))['status'],'PATH_CONFLICT_RECHECK_CONTENT')
+
+class MultifactorPersistence(unittest.TestCase):
+ setUp=ObservedRegistry.setUp
+ anchor=ObservedRegistry.anchor
+ def advice(self,record):
+  from identidad_carrera import result
+  from identidad_multifactor import combine,context_record
+  from lectura_guardado import SAVE_BUILD, FLAGS
+  sha=record['hint']['checkpoint_candidate'];gate=record['gate']
+  p=next(x for x in json.loads((ROOT/'evidencia/registro_observado_20261202/perfiles_reales.json').read_text())['profiles'] if x['sha']==sha)
+  word=p['word_candidate'];date=int(p['date'].replace('-',''))
+  raw=dict(p,date=date,build=SAVE_BUILD,words=dict(status='OPAQUE_WORDS_OBSERVED',word_at_36=word,word_at_46=1,**FLAGS))
+  profiles={sha:context_record(sha,raw,date,word)}
+  advice=result('CAREER_CANDIDATE_ONLY',career_candidate='fixture')
+  advice['multifactor']=combine(advice,gate,[],profiles,[],record['hint'])
+  self.assertEqual(advice['multifactor']['status'],'MULTIFACTOR_FILE_CANDIDATE_ONLY')
+  return advice
+ def capture(self,r,advice=None,read_ch=None):
+  from registro_observado import capture_multifactor
+  log=self.folder/'events.jsonl';log.write_text(''.join(json.dumps(e)+'\n' for e in r['events']))
+  return capture_multifactor(self.folder/'local',self.reg,r['gate'],advice or self.advice(r),log,read_ch or (lambda:r['challenge']),r['challenge'],lambda:r['captured_utc'],lambda:None)
+ def test_cli_capture_and_save_as_with_archived_real_profiles(self):
+  cid=self.anchor(self.a);before=(self.folder/'production.db').read_bytes()
+  self.assertEqual(self.capture(self.records[0])['status'],'OBSERVATION_RECORDED')
+  self.assertEqual(self.capture(self.records[1])['status'],'OBSERVATION_RECORDED')
+  p=project(self.folder/'local',[],self.reg)
+  self.assertEqual((p['nodes'],p['edges'],len(p['context_references'])),(2,1,2))
+  self.assertEqual(p['components'][0]['career_candidate'],cid)
+  self.assertEqual(p['components'][0]['parent_candidates'],{self.b:[self.a]})
+  self.assertEqual(before,(self.folder/'production.db').read_bytes());self.assertFalse(p['write_authorized'])
+ def test_repeat_is_idempotent(self):
+  r=self.records[0];self.capture(r);self.assertEqual(self.capture(r)['status'],'OBSERVATION_ALREADY_RECORDED')
+  self.assertEqual(len(DiagnosticRecorder(self.folder/'local').load()),1)
+ def test_no_capture_for_ambiguous_advice(self):
+  r=self.records[0];a=self.advice(r);a['multifactor']['status']='MULTIFACTOR_AMBIGUOUS_FILE'
+  self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED');self.assertFalse((self.folder/'local').exists())
+ def test_context_hash_tamper_no_capture(self):
+  r=self.records[0];a=self.advice(r);p=next(x['profile'] for x in a['multifactor']['candidates'] if x['profile'] is not None);p['configuration_hash']='f'*64
+  self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED');self.assertFalse((self.folder/'local').exists())
+ def test_permission_rejected(self):
+  r=self.records[0];a=self.advice(r);a['write_authorized']=True
+  self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED')
+ def test_event_cursor_mismatch(self):
+  r=self.records[0];a=self.advice(r);a['multifactor']['event']['request_seq']+=1
+  self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED')
+ def test_cursor_changes_during_capture(self):
+  r=self.records[0];ch=r['challenge'];last=dict(ch,observer_cursor=dict(ch['observer_cursor'],seq=ch['observer_cursor']['seq']+1));states=iter([ch,ch,last])
+  self.assertEqual(self.capture(r,read_ch=lambda:next(states))['status'],'OBSERVATION_NOT_RECORDED')
+ def test_profile_survives_zip_removal(self):
+  self.capture(self.records[0]);folder=self.folder/'local';p=project(folder,[],self.reg)
+  self.assertEqual(len(p['context_references']),1);(folder/'WDP_DIAGNOSTICO.zip').unlink()
+  self.assertEqual(project(folder,[],self.reg),p)
+ def test_profile_does_not_join_by_word(self):
+  self.capture(self.records[1]);p=project(self.folder/'local',[],self.reg)
+  self.assertEqual(p['edges'],0);self.assertIsNone(p['components'][0]['career_candidate'])

@@ -26,7 +26,7 @@ def reference_from_plan(db, path):
     return registered_reference(row,snapshot)
 
 
-def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk, event_reader=None, preferred=None):
+def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk, event_reader=None, preferred=None, record=None):
     """One fresh retry only for a population-hash mismatch, never a new load.
     Re-run the entire file gate; do not reuse a candidate or weaken comparisons.
     """
@@ -50,11 +50,13 @@ def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk, e
             trace('retry_full_gate_population_mismatch')
             continue
         r['attempts']=attempts
+        if record is not None:
+            r['observation_recording']=record(gate,r)
         return r
     raise AssertionError('Retry bound')
 
 
-def inspect(folder, *, plans=()):
+def inspect(folder, *, plans=(), record_observation=False):
     w.require(os.name=='nt','Diagnostico en vivo requiere Windows')
     cfg=w.pf.read(folder/'menu_config.json'); exe=Path(cfg['probe']).resolve(); saves=Path(cfg['saves']).resolve()
     w.require(w.sha_file(exe)[0]==w.pf.READER_SHA,'Lector distinto del autorizado')
@@ -96,7 +98,15 @@ def inspect(folder, *, plans=()):
                 guard()
                 return name if same_observer_cursor(ch,w.pf.read(folder/'menu_sesion.json')) else None
             except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
-        r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk,event_reader,preferred)
+        def record(gate,advice):
+            from registro_observado import capture_multifactor, local_observation_folder
+            target=local_observation_folder()
+            if any(target.resolve().is_relative_to(p.resolve()) for p in (folder,saves)):
+                raise ValueError('Destino de observaciones no aislado')
+            return capture_multifactor(target,db,gate,advice,folder/'wdp_eventos_guardado.jsonl',
+                                       lambda:w.pf.read(folder/'menu_sesion.json'),ch,w.now,guard)
+        r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk,event_reader,preferred,
+                            record=record if record_observation else None)
         guard()
         r.update(schema=1,scope='read_only_career_advisory',loads=ch['loads'],date=latest['game_date'] if latest else None,elapsed_seconds=round(time.monotonic()-started,1))
         return r
@@ -107,9 +117,10 @@ def main():
     p.add_argument('--folder',type=Path,default=w.pf.PLUGIN)
     p.add_argument('--reference-plan',action='append',type=Path,default=[])
     p.add_argument('--output',type=Path)
+    p.add_argument('--record-observation',action='store_true',help='Conservar observacion candidata en AppData separado; nunca en el registro de produccion')
     a=p.parse_args()
     if a.output and a.output.exists():p.error('El informe debe ser un archivo nuevo')
-    try:r=inspect(a.folder,plans=a.reference_plan)
+    try:r=inspect(a.folder,plans=a.reference_plan,record_observation=a.record_observation)
     except (Exception,KeyboardInterrupt) as e:r=result('BLOCKED_DIAGNOSTIC',error=str(e)[:350])
     raw=json.dumps(r,indent=2,ensure_ascii=True)
     if a.output:

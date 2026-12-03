@@ -149,7 +149,10 @@ class DiagnosticRecorder:
         # first coherent observation at each cursor, unless actual gate/menu evidence changes.
         def signature(r):
             menu=r['menu'];h=r.get('hint') or {}
-            return (session(r['challenge']),observer_cursor(r['challenge']),r['gate'],
+            # Preserve a newly corroborated contextual profile at an existing cursor.
+            from registro_observado import profile_from_observation
+            profile=profile_from_observation(r)
+            return (profile[:2] if profile else None,session(r['challenge']),observer_cursor(r['challenge']),r['gate'],
                     menu.get('status'),menu.get('evaluation_diagnostic'),h.get('checkpoint_candidate'),h.get('observed_save_pair'))
         duplicate=bool(records and signature(records[-1])==signature(record))
         if duplicate and self.registry is None:return False

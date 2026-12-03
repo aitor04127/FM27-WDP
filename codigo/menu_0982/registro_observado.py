@@ -5,6 +5,7 @@ observations never register checkpoints, assign parents or authorize writes.
 Only edges derived from coherent observations connect files, not opaque words.
 """
 import sqlite3
+import hashlib,json,os
 import ntpath,posixpath
 from pathlib import PureWindowsPath, PurePosixPath
 from contextlib import closing
@@ -18,6 +19,7 @@ SCHEMA='''
 CREATE TABLE IF NOT EXISTS observed_node(sha TEXT PRIMARY KEY, word INTEGER NOT NULL, date INTEGER NOT NULL);
 CREATE TABLE IF NOT EXISTS observed_edge(source TEXT NOT NULL REFERENCES observed_node(sha), destination TEXT NOT NULL REFERENCES observed_node(sha), run TEXT NOT NULL, seq INTEGER NOT NULL, PRIMARY KEY(source,destination,run,seq));
 CREATE TABLE IF NOT EXISTS observed_conflict(sha TEXT PRIMARY KEY REFERENCES observed_node(sha));
+CREATE TABLE IF NOT EXISTS observed_context(sha TEXT NOT NULL REFERENCES observed_node(sha), digest TEXT NOT NULL, profile_json TEXT NOT NULL, first_utc INTEGER NOT NULL, last_utc INTEGER NOT NULL, PRIMARY KEY(sha,digest));
 CREATE TABLE IF NOT EXISTS observed_path(path_key TEXT NOT NULL, sha TEXT NOT NULL REFERENCES observed_node(sha), path TEXT NOT NULL, first_utc INTEGER NOT NULL, last_utc INTEGER NOT NULL, PRIMARY KEY(path_key,sha));
 '''
 
@@ -67,10 +69,68 @@ def path_summary(rows,nodes,components):
     return out
 
 
+def local_observation_folder():
+    return Path(os.environ['LOCALAPPDATA'])/'WDP'/'identidad_observada'
+
+
+def profile_from_observation(record):
+    """Store contextual evidence only when bound to the reconstructed event/SHA.
+    Profiles never establish an edge, an anchor or an authorization.
+    """
+    from identidad_carrera import FLAGS as ADVICE_FLAGS
+    from identidad_multifactor import profile_key
+    from diagnostico_sesion import candidate,encoded
+    try:
+        h=record['hint'];c=candidate(record);advice=record['menu']['career_identity_candidate']
+        multi=advice['multifactor']
+        if not h or not c or h['event_cursor_correlated'] is not True or not 0<=record['captured_utc']-h['event_utc']<=180:return None
+        if any(type(x.get(k)) is not type(v) or x[k]!=v for x in (advice,multi) for k,v in ADVICE_FLAGS.items()):return None
+        if multi['status']!='MULTIFACTOR_FILE_CANDIDATE_ONLY' or multi['file_candidate']!=c['sha'] or multi['name_observation']!='CORRELATED_EVENT_AND_FULL_POPULATION':return None
+        if multi['selected_parent'] is not None or multi['selected_checkpoint'] is not None:return None
+        if advice.get('status') not in ('CAREER_CANDIDATE_ONLY','UNKNOWN_CAREER_CANDIDATE','EXACT_REGISTERED_POPULATION_CANDIDATE','NAME_VARIANT_REGISTERED_POPULATION_CANDIDATE'):return None
+        if any(multi['event'].get(k)!=h[k] for k in ('operation','run','request_seq','loads','pid','nonce','event_utc','observer_cursor')):return None
+        selected=[x for x in multi['candidates'] if x['sha']==c['sha']]
+        if len(selected)!=1 or c['undecoded']!=0 or c['matched']!=record['gate']['players']:return None
+        p=selected[0]['profile']
+        if (p['sha'],p['date'],p['disk_word_candidate'],p['source'])!=(c['sha'],record['gate']['date'],c['disk_identity_candidate'],'disk_summary_not_live'):return None
+        settings,_=profile_key(p)
+        if p['configuration_hash']!=hashlib.sha256(json.dumps(settings,ensure_ascii=False,separators=(',',':')).encode()).hexdigest():return None
+        raw=encoded(p);t=record['captured_utc']
+        return (c['sha'],hashlib.sha256(raw).hexdigest(),raw.decode(),t,t)
+    except (KeyError,ValueError,TypeError,AttributeError):return None
+
+
+def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,guard):
+    """Explicit CLI recording, using the existing recorder, not the installed menu.
+    Only create the local store for a validated complete candidate observation.
+    """
+    from diagnostico_sesion import DiagnosticRecorder,make_observation
+    from automatizacion import closed_state
+    from eventos_guardado import read_event_rows,same_observer_cursor
+    from menu_core import session
+    from menu_bridge import exclusive_worker
+    base=dict(status='OBSERVATION_NOT_RECORDED',**FLAGS)
+    if advice.get('multifactor',{}).get('status')!='MULTIFACTOR_FILE_CANDIDATE_ONLY':return base
+    guard();before=read_ch();rows=read_event_rows(trace);after=read_ch();t=clock();guard()
+    if session(start)!=session(before) or not same_observer_cursor(start,before):return base
+    status='KNOWN_STATE_READ_ONLY' if gate['status']=='REGISTERED_POPULATION_CANDIDATE' else gate['status']
+    menu=closed_state(status,schema=1,capture_origin='CLI_MULTIFACTOR_READ_ONLY',career_identity_candidate=advice)
+    record=make_observation(gate,menu,rows,before,after,t)
+    if record is None or profile_from_observation(record) is None:return base
+    folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
+    with exclusive_worker(folder/'observation.lock'):
+        guard()
+        last=read_ch()
+        if session(after)!=session(last) or not same_observer_cursor(after,last) or not 0<=clock()-record['hint']['event_utc']<=180:return base
+        updated=DiagnosticRecorder(folder,registry).append(record)
+    return dict(status='OBSERVATION_RECORDED' if updated else 'OBSERVATION_ALREADY_RECORDED',
+                file_candidate=advice['multifactor']['file_candidate'],operation=record['hint']['operation'],folder=str(folder),**FLAGS)
+
+
 def project(folder, records, registry):
     # Import here to avoid a circular import with the diagnostic recorder.
     from diagnostico_sesion import summarize, candidate, make_observation
-    nodes={}; conflicts=set(); valid=[]; paths=[]
+    nodes={}; conflicts=set(); valid=[]; paths=[]; profiles=[]
     for r in records:
         reconstructed=make_observation(r['gate'],r['menu'],r['events'],r['challenge'],r['challenge'],r['captured_utc'])
         if reconstructed is None or reconstructed!=r:continue
@@ -84,6 +144,8 @@ def project(folder, records, registry):
         valid.append(r)
         path=observed_path(r)
         if path is not None:paths.append(path)
+        profile=profile_from_observation(r)
+        if profile is not None:profiles.append(profile)
     edges=summarize(valid)['observed_transitions']
     path=Path(folder)/NAME
     with closing(sqlite3.connect(path,timeout=10)) as db:
@@ -98,12 +160,16 @@ def project(folder, records, registry):
                 db.execute('INSERT OR IGNORE INTO observed_edge VALUES(?,?,?,?)',(e['source_sha'],e['destination_sha'],e['run'],e['save_seq']))
             for path in paths:
                 db.execute('''INSERT INTO observed_path VALUES(?,?,?,?,?) ON CONFLICT(path_key,sha) DO UPDATE SET first_utc=min(first_utc,excluded.first_utc),last_utc=max(last_utc,excluded.last_utc)''',path)
+            for profile in profiles:
+                db.execute('''INSERT INTO observed_context VALUES(?,?,?,?,?) ON CONFLICT(sha,digest) DO UPDATE SET first_utc=min(first_utc,excluded.first_utc),last_utc=max(last_utc,excluded.last_utc)''',profile)
+            profile_rows=list(db.execute('SELECT sha,digest,first_utc,last_utc FROM observed_context ORDER BY sha,digest'))
             path_rows=list(db.execute('SELECT path_key,sha,path,first_utc,last_utc FROM observed_path'))
             stored={sha:(word,date) for sha,word,date in db.execute('SELECT * FROM observed_node')}
             links=list(db.execute('SELECT DISTINCT source,destination FROM observed_edge ORDER BY source,destination'))
             conflicts={x[0] for x in db.execute('SELECT sha FROM observed_conflict')}
         result=resolve(stored,links,conflicts,registry)
         result['path_index']=path_summary(path_rows,stored,result['components'])
+        result['context_references']=[dict(sha=sha,digest=digest,first_utc=first,last_utc=last) for sha,digest,first,last in profile_rows]
         return result
 
 

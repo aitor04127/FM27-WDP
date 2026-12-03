@@ -1,3 +1,9 @@
+# Continuación vigente · persistencia multifactor observada (03/12/2026, base remota b31d66b)
+
+A Windows: seis SHA compatibles, nombre y población completa correlacionados con un único candidato 302141e5…, 15.941 jugadores, 48,9 s, permisos falsos. Se reutilizan DiagnosticRecorder y registro_observado para captura explícita CLI en `%LOCALAPPDATA%/WDP/identidad_observada`, perfil vinculado a SHA/evento y grafo SQLite persistente sin modificar instalación/producción. 1.213 pruebas Python en 12 grupos PASS, diez nuevas. Leer `documentacion/IDENTIDAD_OBSERVADA_PERSISTENTE.md`. Siguiente: capturar una carga fresca de A con `--record-observation`; solo con autorización expresa, Guardar como un nuevo archivo de prueba y observar SAVE sin recargar; auditar con `--local-observations`. No repetir escritor ni sobrescribir originales. Los 22 objetivos y 13/8/1 se conservan; identidad y ascendencia nativas no demostradas.
+
+---
+
 # Continuación vigente · identificación multifactor (03/12/2026, base remota ba44881)
 
 Auditoría Windows sin fuentes persistentes observadas (0 nodos/aristas); la traza instalada sí contiene eventos LOAD y hash candidato de WDP_MODO_A.fm. Se integra el nombre observado fresco, SHA, población/registro, palabra opaca y perfiles de disco (fecha, club y configuración de ligas). 1.203 pruebas Python de regresión PASS, 15 nuevas. Leer `documentacion/IDENTIFICACION_MULTIFACTOR.md`; probar únicamente A con una carga fresca en Windows, `identificar_carrera_automatica.py --output RUTA_NUEVA.json`. No repetir escritor ni instalar el menú todavía. No se autoriza registro ni escritura ni se inventa padre. Modalidades jugable/visible, configuración viva, persistencia de referencias y ascendencia pendientes. Los 22 objetivos y estados 13/8/1 se conservan.
