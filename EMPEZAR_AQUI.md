@@ -1,3 +1,9 @@
+# Continuación vigente · persistencia deportiva retenida (03/12/2026)
+
+La escritura real de 13 PA y su lectura en memoria se observaron en Windows; el ensayo se detuvo con WinError 123 al recibir una ruta arrastrada. NO repetir el escritor ni borrar reserva. Mantener FM en la copia retenida y usar `python -B recuperar_persistencia_deportiva.py` únicamente si el resultado ya existe. Audita disco, solicita recarga y verifica el ciclo experimental. Leer el último apartado de BETA_DEPORTIVA_NATIVA y SEGUIMIENTO. 63 pruebas específicas en Linux; Windows y persistencia real pendientes.
+
+---
+
 # Continuación vigente · copia deportiva en games (03/12/2026)
 
 Windows superó 52 Python, 19 Rust y el filtro de disco; al mover la copia a games se detuvo antes de escribir. Nueva variante deportiva crea dos archivos exclusivos en games, conserva evidencia y reserva en AppData. Leer el último apartado de BETA_DEPORTIVA_NATIVA y SEGUIMIENTO. Validar la compilación, archivar el aborto únicamente mediante `--archive-aborted-copy` con el informe auténtico y sin reserva; luego cargar el Girona original y ejecutar el ensayo con confirmaciones explícitas. No mover, sobrescribir ni borrar ningún .fm, no reinstalar el menú. 57 pruebas específicas Python superadas en Linux; nueva compilación Windows y persistencia pendientes. Los 22 objetivos conservan sus estados.

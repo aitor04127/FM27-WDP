@@ -86,3 +86,6 @@ Lectura deportiva acotada (14/15/20, base f16bd8a): reutilización del lector ai
 Adaptación de rutas deportivas (18/19/20): Windows completó el filtro de guardados y creó la copia, pero el operador tuvo que moverla para cargarla; bloqueo previo a escritura por ruta ausente. Copia y resultado exclusivos ahora directamente en games, pruebas/diario/reserva permanecen en AppData. Recuperación explícita y limitada del aborto sin escritura. 57 pruebas específicas Python; nueva validación Rust Windows y persistencia pendientes. Se conservan los 22 objetivos y sus estados.
 
 Regresión de esta actualización: 1.115/1.115 pruebas Python superadas en Linux; Rust no ejecutado. Ver `evidencia/copia_deportiva_en_games/`.
+
+
+**Evidencia 03/12/2026:** escritura real de las 13 propuestas y verificación viva observadas; `HELD_PENDING_PERSISTENCE` por sintaxis de ruta. Recuperación específica sin repetir escritor, pendiente de auditoría en Windows. Sin cambio de los 22 estados.

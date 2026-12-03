@@ -56,6 +56,16 @@ def confirm(text,token):
     require(input(text+'\nEscribe '+token+': ').strip()==token,'Cancelado por operador')
 
 
+def parse_result_input(text):
+    """Accept a literal path or VS Code PowerShell drag-and-drop syntax; never execute it."""
+    text=text.strip()
+    if text.startswith("& "):
+        text=text[2:].strip()
+    if len(text)>=2 and text[0]==text[-1] and text[0] in ("\"", "'"):
+        text=text[1:-1]
+    return Path(text)
+
+
 def fresh_result(path,work,protected):
     p=path.resolve(strict=True)
     require(p.parent==work.resolve() and p.suffix.lower()=='.fm' and p.is_file(),'Selecciona el resultado .fm en la carpeta de ensayo')
@@ -175,7 +185,7 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         else:
             require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
             print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
-        result=fresh_result(Path(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ').strip().strip('"')),result_folder,protected)
+        result=fresh_result(parse_result_input(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ')),result_folder,protected)
         if sports:require(result==result_hint and not result_hint.is_symlink(),'Resultado deportivo distinto del nombre autorizado')
         files_ok();result_sha=sha_file(result)[0];require(result_sha!=current_sha,'Resultado identico al original')
         report.update(stage='disk',result_path=str(result),result_sha=result_sha)
