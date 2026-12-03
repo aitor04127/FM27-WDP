@@ -26,6 +26,34 @@ def reference_from_plan(db, path):
     return registered_reference(row,snapshot)
 
 
+def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk):
+    """One fresh retry only for a population-hash mismatch, never a new load.
+    Re-run the entire file gate; do not reuse a candidate or weaken comparisons.
+    """
+    attempts=[]; original_rows=check_rows(db); original_inventory=None
+    advisor=CareerAdvisor(trace,references=refs,scan=scan)
+    for number in (1,2):
+        guard()
+        rows=check_rows(db)
+        if rows!=original_rows:
+            return result('BLOCKED_RETRY_REGISTRY_CHANGED',attempts=attempts)
+        gate=w.match_registry(db,saves,live,decode_file=disk.decode,read_header=disk.header,scan=scan)
+        if latest() is None or gate['status'] not in ('REGISTERED_POPULATION_CANDIDATE','REGISTRY_CONFLICT','UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'):
+            return result('BLOCKED_FILE_GATE',file_gate=gate['status'],uncertain=gate.get('uncertain',[]),error=gate.get('error'),differences=gate.get('differences'),attempts=attempts)
+        if number==1:original_inventory=gate['inventory']
+        elif gate['inventory']!=original_inventory:
+            return result('BLOCKED_RETRY_FILES_CHANGED',attempts=attempts)
+        r=advisor.inspect(db,saves,gate,live,first=latest(),rows=rows,disk=disk)
+        guard()
+        attempts.append(dict(attempt=number,status=r['status'],snapshot_mismatch=r.get('snapshot_mismatch')))
+        if number==1 and r['status']=='BLOCKED_SNAPSHOT_CHANGED' and set(r.get('snapshot_mismatch',{}))=={'population'}:
+            trace('retry_full_gate_population_mismatch')
+            continue
+        r['attempts']=attempts
+        return r
+    raise AssertionError('Retry bound')
+
+
 def inspect(folder, *, plans=()):
     w.require(os.name=='nt','Diagnostico en vivo requiere Windows')
     cfg=w.pf.read(folder/'menu_config.json'); exe=Path(cfg['probe']).resolve(); saves=Path(cfg['saves']).resolve()
@@ -48,16 +76,11 @@ def inspect(folder, *, plans=()):
     with closing(sqlite3.connect((folder/'carreras.sqlite3').resolve().as_uri()+'?mode=ro',uri=True)) as db:
         db.row_factory=sqlite3.Row
         db.execute('PRAGMA query_only=ON')
-        rows=check_rows(db)
         refs=[reference_from_plan(db,p) for p in plans]
         disk=BoundedDisk(trace)
-        gate=w.match_registry(db,saves,live,decode_file=disk.decode,read_header=disk.header,scan=scan)
-        if latest is None or gate['status'] not in ('REGISTERED_POPULATION_CANDIDATE','REGISTRY_CONFLICT','UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'):
-            return result('BLOCKED_FILE_GATE',file_gate=gate['status'],uncertain=gate.get('uncertain',[]),error=gate.get('error'))
-        advisor=CareerAdvisor(trace,references=refs,scan=scan)
-        r=advisor.inspect(db,saves,gate,live,first=latest,rows=rows,disk=disk)
+        r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk)
         guard()
-        r.update(schema=1,scope='read_only_career_advisory',loads=ch['loads'],date=latest['game_date'],elapsed_seconds=round(time.monotonic()-started,1))
+        r.update(schema=1,scope='read_only_career_advisory',loads=ch['loads'],date=latest['game_date'] if latest else None,elapsed_seconds=round(time.monotonic()-started,1))
         return r
 
 

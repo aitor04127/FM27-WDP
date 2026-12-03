@@ -1,0 +1,9 @@
+test_advice_expiry_session_and_cursor (test_identidad_carrera_menu.MenuIdentity.test_advice_expiry_session_and_cursor) ... ok
+test_candidate_published_but_no_planning_or_reservation (test_identidad_carrera_menu.MenuIdentity.test_candidate_published_but_no_planning_or_reservation) ... ok
+test_failure_does_not_change_gate (test_identidad_carrera_menu.MenuIdentity.test_failure_does_not_change_gate) ... ok
+test_reference_learned_then_name_only_recognized (test_identidad_carrera_menu.MenuIdentity.test_reference_learned_then_name_only_recognized) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.080s
+
+OK

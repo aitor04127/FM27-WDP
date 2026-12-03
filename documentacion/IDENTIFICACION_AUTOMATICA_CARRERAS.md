@@ -42,3 +42,8 @@ Pendiente: validar lectura real de los metadatos y resolución en Windows, persi
 ## Primera validación real Windows (03/12/2026)
 
 El resultado deportivo del Girona devuelve `CAREER_CANDIDATE_ONLY`, UUID esperado, palabra 7180255, cuatro anclas de Girona de cinco disponibles, 64.327 jugadores, cobertura de 63.516 y 811 sin decodificar, tiempo 50,2 s. Sin errores de metadatos ni conflictos de carrera; todos los permisos falsos. Transcripción de captura en `evidencia/identidad_carrera_automatica_20261203/VALIDACION_WINDOWS_GIRONA.md`. Queda validar la separación real con guardados A y B existentes y contrastar la ascendencia con eventos históricos; no repetir ensayos de escritura. Sin cambio ejecutable ni nueva regresión para esta documentación.
+
+
+## Controles A/B y estabilidad
+
+B devuelve UNKNOWN_CAREER_CANDIDATE con cobertura completa de 15.938 jugadores. A devuelve BLOCKED_SNAPSHOT_CHANGED: causa exacta no demostrada. El CLI incluye `snapshot_mismatch` y `attempts`, y reintenta una sola vez la puerta íntegra ante discrepancia exclusiva de huella poblacional, manteniendo guard de sesión y comparando registro/inventario entre intentos. Los bloqueos de la puerta conservan `differences`. Un candidato desconocido publica ahora la palabra opaca sin asignar carrera. Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. 43 pruebas específicas/empaquetado/menú PASS; 8 nuevas; no se ha repetido la regresión general ni instalado el menú. Repetir solo A.

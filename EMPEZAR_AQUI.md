@@ -1,3 +1,9 @@
+# Continuación vigente · controles de separación A/B (03/12/2026)
+
+B desconocida correctamente (15.938/15.938), A bloqueada por discrepancia de captura aún sin causa demostrada. Girona candidato ya validado. Nuevo diagnóstico de campos discordantes y un único reintento íntegro del CLI si solo difiere la huella poblacional. 43 pruebas específicas/empaquetado/menú PASS en Linux; 8 nuevas; última regresión completa 1.170 antes del ajuste. Ver [evidencia A/B](evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md). Repetir únicamente A en lectura, sin guardar, sin escribir ni reinstalar. Los 22 objetivos y estados 13/8/1 se conservan.
+
+---
+
 # Continuación vigente · candidato Girona validado en Windows (03/12/2026)
 
 CLI real `CAREER_CANDIDATE_ONLY`, UUID Girona correcto, palabra 7180255, cuatro anclas de Girona, 64.327 jugadores, 50,2 s, cero escrituras. Ver [validación Windows](evidencia/identidad_carrera_automatica_20261203/VALIDACION_WINDOWS_GIRONA.md). Siguiente: controles de separación con los guardados A y B ya existentes, solo carga y lectura, informes distintos. No registrar ni guardar, no reinstalar ni repetir escritor. Identidad nativa y ascendencia pendientes. Estados 13/8/1; sin cambio de código en esta documentación.

@@ -87,7 +87,7 @@ class IdentityTests(unittest.TestCase):
         for word in (None,0,True,2**32):
             self.assertEqual(self.classify(gate(self.s,'c'*64,word,status='UNREGISTERED_POPULATION_CANDIDATE'))['status'],'AMBIGUOUS_OR_UNSUPPORTED_DISK_WORD')
     def test_unknown_word(self):
-        self.assertEqual(self.classify(gate(self.s,'c'*64,789,status='UNREGISTERED_POPULATION_CANDIDATE'))['status'],'UNKNOWN_CAREER_CANDIDATE')
+        r=self.classify(gate(self.s,'c'*64,789,status='UNREGISTERED_POPULATION_CANDIDATE'));self.assertEqual(r['status'],'UNKNOWN_CAREER_CANDIDATE');self.assertEqual(r['disk_word_candidate'],789);self.assertNotIn('career_candidate',r)
     def test_removed_anchor_reported(self):
         del self.meta[self.a['sha']];r=self.classify(gate(self.s,'c'*64,status='UNREGISTERED_POPULATION_CANDIDATE'));self.assertEqual(r['status'],'UNKNOWN_CAREER_CANDIDATE');self.assertIn(self.a['sha'],r['registered_anchors_missing'])
     def test_invalid_anchor_blocks_word(self):
@@ -102,7 +102,11 @@ class IdentityTests(unittest.TestCase):
     def test_unsafe_flags(self):
         g=gate(self.s);g['write_authorized']=True;self.assertEqual(self.classify(g)['status'],'BLOCKED_GATE_FLAGS')
     def test_session_change(self):
-        g=gate(self.s);self.s['saves_loaded']=2;self.assertEqual(self.classify(g)['status'],'BLOCKED_SNAPSHOT_CHANGED')
+        g=gate(self.s);self.s['saves_loaded']=2;r=self.classify(g);self.assertEqual(r['status'],'BLOCKED_SNAPSHOT_CHANGED');self.assertEqual(r['snapshot_mismatch'],{'loads':{'expected':1,'observed':2}})
+    def test_population_mismatch_detail(self):
+        g=gate(self.s);g['population']='0'*64
+        r=self.classify(g);self.assertEqual(r['status'],'BLOCKED_SNAPSHOT_CHANGED');self.assertEqual(r['snapshot_mismatch'],{'population':{'expected':'0'*64,'observed':snapshot_state(self.s)[2]}})
+        self.assertNotIn('career_candidate',r)
     def test_bad_reference_binding(self):
         ref=registered_reference(self.a,self.s);ref['career']='C';self.assertEqual(self.classify(gate(self.s,status='REGISTRY_CONFLICT'),refs=[ref])['status'],'BLOCKED_REFERENCE_BINDING')
     def test_conflicting_registered_candidate_word(self):
@@ -182,6 +186,33 @@ class LiveWrapper(unittest.TestCase):
             with patch.object(cli,'os',SimpleNamespace(name='nt')),patch.object(cli.w.pf,'READER_SHA',sha_file(exe)[0]),patch.object(cli.w,'challenge_valid',return_value=True),patch.object(cli.w,'single_game',return_value=True),patch.object(cli.w,'probe',side_effect=lambda *a:copy.deepcopy(cur)),patch.object(cli,'BoundedDisk',return_value=disk):
                 r=cli.inspect(folder)
             self.assertEqual(r['status'],'CAREER_CANDIDATE_ONLY');self.assertEqual(r['career_candidate'],cid);self.assertFalse(r['write_authorized']);self.assertEqual(before,{p:sha_file(p)[0] for p in before})
+
+
+class AdvisoryRetry(unittest.TestCase):
+    def run_case(self, advice, gates=None, registry=None, guard=None):
+        g=gate(snapshot());g['inventory']={'a'*64:['original.fm']}
+        disk=SimpleNamespace(decode=lambda p:None,header=lambda p:None)
+        with patch.object(cli,'check_rows',side_effect=registry or ([],[],[])),patch.object(cli.w,'match_registry',side_effect=gates or (g,g)) as match,patch.object(cli,'CareerAdvisor') as advisor:
+            advisor.return_value.inspect.side_effect=advice
+            r=cli.advise_with_retry(None,None,lambda:snapshot(),lambda:snapshot(),guard or (lambda:None),lambda *a,**k:None,lambda p:{},[],disk)
+            return r,match.call_count,advisor.return_value.inspect.call_count
+    def mismatch(self,field='population'):
+        return cli.result('BLOCKED_SNAPSHOT_CHANGED',snapshot_mismatch={field:dict(expected='old',observed='new')})
+    def test_full_retry_success(self):
+        r,m,a=self.run_case([self.mismatch(),cli.result('UNKNOWN_CAREER_CANDIDATE')]);self.assertEqual((r['status'],m,a),('UNKNOWN_CAREER_CANDIDATE',2,2));self.assertEqual(len(r['attempts']),2);self.assertFalse(r['write_authorized'])
+    def test_repeated_mismatch_stops(self):
+        r,m,a=self.run_case([self.mismatch(),self.mismatch()]);self.assertEqual((r['status'],m,a),('BLOCKED_SNAPSHOT_CHANGED',2,2))
+    def test_changed_load_not_retried(self):
+        r,m,a=self.run_case([self.mismatch('loads')]);self.assertEqual((r['status'],m,a),('BLOCKED_SNAPSHOT_CHANGED',1,1))
+    def test_other_block_not_retried(self):
+        r,m,a=self.run_case([cli.result('BLOCKED_ADVISORY_CHANGED')]);self.assertEqual((r['status'],m,a),('BLOCKED_ADVISORY_CHANGED',1,1))
+    def test_registry_change_blocks_retry(self):
+        r,m,a=self.run_case([self.mismatch()],registry=[[],[],[{'sha':'a'*64}]]);self.assertEqual((r['status'],m,a),('BLOCKED_RETRY_REGISTRY_CHANGED',1,1))
+    def test_file_change_blocks_retry(self):
+        g=gate(snapshot());g['inventory']={'a'*64:['original.fm']};new=copy.deepcopy(g);new['inventory']['a'*64]=['renamed.fm']
+        r,m,a=self.run_case([self.mismatch()],gates=[g,new]);self.assertEqual((r['status'],m,a),('BLOCKED_RETRY_FILES_CHANGED',2,1))
+    def test_file_gate_details_preserved(self):
+        r,m,a=self.run_case([],gates=[dict(status='STATE_OR_FILES_CHANGED',differences={'player_fields':{'name':2}})]);self.assertEqual((r['status'],m,a),('BLOCKED_FILE_GATE',1,0));self.assertEqual(r['differences'],{'player_fields':{'name':2}})
 
 
 if __name__=='__main__':unittest.main()

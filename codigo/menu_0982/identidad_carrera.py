@@ -77,8 +77,11 @@ def classify(gate, snapshot, checkpoints, metadata, references=()):
     if any(gate.get(k) is not False for k in ('write_authorized','native_save_identity_verified','registration_authorized','native_lineage_verified')):
         return result('BLOCKED_GATE_FLAGS')
     d,b,p,n = snapshot_state(snapshot)
-    if (d,p,n,snapshot['saves_loaded']) != (gate.get('date'),gate.get('population'),gate.get('players'),gate.get('loads')):
-        return result('BLOCKED_SNAPSHOT_CHANGED')
+    observed=dict(date=d,population=p,players=n,loads=snapshot['saves_loaded'])
+    expected={k:gate.get(k) for k in observed}
+    if observed!=expected:
+        return result('BLOCKED_SNAPSHOT_CHANGED',file_gate=gate['status'],
+                      snapshot_mismatch={k:dict(expected=expected[k],observed=v) for k,v in observed.items() if expected[k]!=v})
     candidates = gate.get('candidates', [])
     if not candidates or len({x['sha'] for x in candidates}) != len(candidates):
         return result('BLOCKED_CANDIDATES')
@@ -133,7 +136,7 @@ def classify(gate, snapshot, checkpoints, metadata, references=()):
     word=next(iter(words)); anchors=groups.get(word,{})
     if unusable: return result('BLOCKED_UNUSABLE_REGISTERED_ANCHOR', **details)
     if len(anchors)>1: return result('AMBIGUOUS_CAREER_CANDIDATE', **details)
-    if not anchors: return result('UNKNOWN_CAREER_CANDIDATE', **details)
+    if not anchors: return result('UNKNOWN_CAREER_CANDIDATE', disk_word_candidate=word, **details)
     career=next(iter(anchors))
     if career in conflicts or (strict_careers | disk_careers | reference_careers)-{career}:
         return result('AMBIGUOUS_CAREER_CANDIDATE', **details)

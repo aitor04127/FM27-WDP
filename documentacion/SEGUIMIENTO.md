@@ -250,3 +250,8 @@ Se añade `--observed-loads N` exclusivamente con `--resume-after-reload SHA_AUD
 ## 03/12/2026 · candidato Girona validado en Windows
 
 CLI real sobre el resultado deportivo: CAREER_CANDIDATE_ONLY, palabra 7180255, UUID Girona, cuatro anclas de esa carrera, 64.327 jugadores, 63.516 contrastados, 811 sin decodificar, 50,2 s. Sin errores de metadatos ni conflictos de palabra; cero escrituras, todos los permisos falsos. Evidencia transcrita en `evidencia/identidad_carrera_automatica_20261203/VALIDACION_WINDOWS_GIRONA.md`. Siguiente: controles de separación A/B sobre archivos existentes; no crear partidas, no registrar y no repetir escritor. Sin cambios ejecutables ni nueva regresión; estados 13/8/1.
+
+
+## Controles de separación A/B y diagnóstico de estabilidad (03/12/2026)
+
+Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. B desconocida correctamente, A inconclusa; nueva salida de discrepancias y único reintento íntegro del CLI ante diferencia exclusiva de huella, nunca ante cambio de sesión, inventario o registro. 43 pruebas específicas/empaquetado/menú PASS en Linux, 8 nuevas; sin regresión completa nueva. Sin escrituras. Repetir solo A en Windows.
