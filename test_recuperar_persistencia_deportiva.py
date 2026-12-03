@@ -19,7 +19,7 @@ class Recover(unittest.TestCase):
         for raw in (path, '"'+path+'"', "& '"+path+"'", '& "'+path+'"'):
             self.assertEqual(parse_result_input(raw),Path(path))
 
-    def scenario(self, *, bad_disk=False, bad_reload=False, missing_result=False, bad_report=False):
+    def scenario(self, *, bad_disk=False, bad_reload=False, missing_result=False, bad_report=False, prior_loads=0, resume=False, wrong_sha=False, no_new_load=False, bad_initial=False):
         p,pre,j=data();
         with tempfile.TemporaryDirectory() as td, ExitStack() as stack:
             root=Path(td);work=root/'ensayo_2028';work.mkdir();folder=root/'plugin';folder.mkdir();saves=root/'games';saves.mkdir()
@@ -39,24 +39,28 @@ class Recover(unittest.TestCase):
             if bad_report:report['game_writes']=0
             r.save_json(out/'report.json',report)
             if missing_result:result.unlink()
-            key=dict(pid=1,nonce='a'*32,loads=p['loads'])
+            key=dict(pid=1,nonce='a'*32,loads=p['loads']+prior_loads)
             def read(path):
                 if path.name=='menu_sesion.json':return key.copy()
                 return json.loads(path.read_text())
             def probe(*args):
                 s=dict(schema=1,build=p['build'],game_date=p['date'],saves_loaded=key['loads'],players=copy.deepcopy(p['baseline']))
                 for x in s['players']:x['potentialAbility']=151
-                if bad_reload and key['loads']>p['loads']:s['players'][0]['potentialAbility']=150
+                if bad_initial or (bad_reload and key['loads']>p['loads']+prior_loads):s['players'][0]['potentialAbility']=150
                 return s
             def decode(path):return dict(sha=sha(path),build=SAVE_BUILD,game_date='2031-06-25',warnings={},players=[dict(uid=i,birth='2000-01-01',ca=100,pa=150 if path==cur or bad_disk else 151,reader=i) for i in range(1,4)])
-            def reload(*args):key.update(nonce='b'*32,loads=p['loads']+1)
+            def reload(*args):
+                if not no_new_load:key.update(nonce='b'*32,loads=key['loads']+1)
             for obj,name,val in ((r,'os',SimpleNamespace(name='nt')),(r.b,'check_sports_plan',lambda p:p),(r.w.pf,'BASE',sha(base)),(r.w.pf,'CURRENT',sha(cur)),(r.w.pf,'READER_SHA',sha(exe)),(r.w.pf,'read',read),(r.w,'challenge_valid',lambda *a:True),(r.w,'single_game',lambda *a:True),(r.w,'probe',probe),(r.w,'same',lambda a,b:a==b),(r,'disk_read',decode),(r,'confirm',reload)):
                 stack.enter_context(patch.object(obj,name,val))
-            if bad_disk or bad_reload or missing_result or bad_report:
-                with self.assertRaises((ValueError,OSError)):r.run(folder,root,root)
+            kwargs=dict(audited_result_sha=('0'*64 if wrong_sha else sha(result)) if resume else None)
+            if bad_disk or bad_reload or missing_result or bad_report or wrong_sha or no_new_load or bad_initial or prior_loads!=int(resume):
+                with self.assertRaises((ValueError,OSError)):r.run(folder,root,root,**kwargs)
                 state='HELD_PENDING_PERSISTENCE'
             else:
-                proof=r.run(folder,root,root);self.assertEqual(proof['status'],'SPORTS_COPY_PERSISTENCE_VERIFIED');self.assertTrue(proof['duplicate_blocked']);self.assertEqual(proof['game_writes'],0);state='COPY_VERIFIED'
+                proof=r.run(folder,root,root,**kwargs);self.assertEqual(proof['status'],'SPORTS_COPY_PERSISTENCE_VERIFIED');self.assertTrue(proof['duplicate_blocked']);self.assertEqual(proof['game_writes'],0);state='COPY_VERIFIED'
+                self.assertEqual(proof['prior_reload_recovery'],resume)
+                self.assertEqual(proof['observed_loads_after'],p['loads']+prior_loads+1)
             with r.closing(sqlite3.connect(ledger_path)) as c:self.assertEqual(c.execute('SELECT state FROM registered_copy_cycles').fetchone()[0],state)
             self.assertEqual(cur.read_bytes(),b'original');self.assertEqual(dest.read_bytes(),b'original')
     def test_resume_existing_reservation(self):self.scenario()
@@ -64,3 +68,12 @@ class Recover(unittest.TestCase):
     def test_wrong_reload_stays_pending(self):self.scenario(bad_reload=True)
     def test_missing_result_stays_pending(self):self.scenario(missing_result=True)
     def test_wrong_report_stays_pending(self):self.scenario(bad_report=True)
+
+    def test_resume_after_one_prior_reload(self):self.scenario(prior_loads=1,resume=True)
+    def test_prior_reload_without_explicit_mode_blocks(self):self.scenario(prior_loads=1)
+    def test_resume_after_two_prior_loads_blocks(self):self.scenario(prior_loads=2,resume=True)
+    def test_resume_requires_prior_load(self):self.scenario(resume=True)
+    def test_resume_wrong_disk_sha_blocks(self):self.scenario(prior_loads=1,resume=True,wrong_sha=True)
+    def test_resume_requires_new_load(self):self.scenario(prior_loads=1,resume=True,no_new_load=True)
+    def test_resume_rejects_bad_initial_population(self):self.scenario(prior_loads=1,resume=True,bad_initial=True)
+    def test_resume_rejects_bad_reloaded_population(self):self.scenario(prior_loads=1,resume=True,bad_reload=True)

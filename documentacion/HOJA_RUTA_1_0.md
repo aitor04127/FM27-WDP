@@ -89,3 +89,6 @@ Regresión de esta actualización: 1.115/1.115 pruebas Python superadas en Linux
 
 
 **Evidencia 03/12/2026:** escritura real de las 13 propuestas y verificación viva observadas; `HELD_PENDING_PERSISTENCE` por sintaxis de ruta. Recuperación específica sin repetir escritor, pendiente de auditoría en Windows. Sin cambio de los 22 estados.
+
+
+Evidencia Windows 03/12/2026: 13 PA persistidos en disco (+37, cero CA detectados; 811 jugadores sin decodificar). Recuperación de recarga previa explícita preparada (71 pruebas específicas Python), pendiente de verificar población viva y cierre experimental en Windows. Los 22 objetivos y estados se conservan; identidad nativa y producción no autorizadas.

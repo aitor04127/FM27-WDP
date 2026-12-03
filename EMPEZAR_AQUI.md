@@ -1,3 +1,9 @@
+# Continuación vigente · recarga previa a la confirmación (03/12/2026, base GitHub f3e011b)
+
+Windows verificó el resultado en disco: 63.516 jugadores contrastados, 811 sin decodificar, 13 subidas de PA (+37), cero descensos o cambios de CA detectados, dos avisos UnknownBuildWarning. Después se canceló por confirmación incorrecta y el siguiente intento rechazó el contador de cargas. No repetir escritor, guardar ni recargar hasta que se solicite. La recuperación explícita `python -B recuperar_persistencia_deportiva.py --resume-after-reload SHA_AUDITADO` exige exactamente una carga previa adicional respecto al plan, el SHA auditado, reserva y diario intactos, auditoría de disco y población completa estable. Solicita otra recarga del resultado exacto y confirmación `SI`; verifica PID/nonce/contador, población y bloqueo del ciclo. 71 pruebas específicas en Linux; Windows pendiente. Los 22 objetivos mantienen sus estados.
+
+---
+
 # Continuación vigente · persistencia deportiva retenida (03/12/2026)
 
 La escritura real de 13 PA y su lectura en memoria se observaron en Windows; el ensayo se detuvo con WinError 123 al recibir una ruta arrastrada. NO repetir el escritor ni borrar reserva. Mantener FM en la copia retenida y usar `python -B recuperar_persistencia_deportiva.py` únicamente si el resultado ya existe. Audita disco, solicita recarga y verifica el ciclo experimental. Leer el último apartado de BETA_DEPORTIVA_NATIVA y SEGUIMIENTO. 63 pruebas específicas en Linux; Windows y persistencia real pendientes.

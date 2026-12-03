@@ -54,7 +54,13 @@ def disk_read(path):
         return w.pf.read(out)
 
 
-def run(folder, root, temp):
+def run(folder, root, temp, *, audited_result_sha=None):
+    # Explicit recovery after the previous operator confirmation was cancelled.
+    # A previous disk SHA is required; the disk is nevertheless audited again.
+    resumed = audited_result_sha is not None
+    if resumed:
+        require(isinstance(audited_result_sha,str) and len(audited_result_sha)==64 and
+                all(c in "0123456789abcdef" for c in audited_result_sha), "SHA auditado invalido")
     require(os.name == 'nt', 'Solo Windows')
     work=root/'ensayo_2028'; ledger_path=root/'registered_copy_cycles.sqlite3'
     require(ledger_path.is_file() and not ledger_path.is_symlink() and work.is_dir(), 'No existe reserva original')
@@ -73,6 +79,8 @@ def run(folder, root, temp):
     require(result==hint and not dest.samefile(cur) and not dest.samefile(base), 'Alias o ruta no autorizada')
     h=w.sha_file(result)[0]
     require(h!=w.pf.CURRENT, 'Resultado identico al original')
+    if resumed:
+        require(h==audited_result_sha,'Resultado distinto del previamente auditado')
     def files_ok():
         require(w.sha_file(base)[0]==w.pf.BASE and w.sha_file(cur)[0]==w.pf.CURRENT and w.sha_file(dest)[0]==w.pf.CURRENT and w.sha_file(result)[0]==h and w.sha_file(exe)[0]==w.pf.READER_SHA, 'Archivos cambiados')
     def challenge():
@@ -88,9 +96,14 @@ def run(folder, root, temp):
     with closing(ro()) as db: check_pending(db,plan,pre,rows)
     initial=dict(schema=1,build=plan['build'],game_date=plan['date'],saves_loaded=plan['loads'],players=plan['baseline'])
     want={u:(p['dateOfBirth'],p['currentAbility'],p['potentialAbility']) for u,p in apply_expected(population(initial),plan['changes']).items()}
-    # Preserve the existing requirement of exactly one additional load from the held state.
+    # In the explicit recovery mode only, allow exactly one prior load.
+    # Never infer the loaded filename from the counter; a new witnessed load
+    # of the fixed result is required in both modes.
     ch=challenge(); key=w.session(ch)
-    require(ch['loads']==plan['loads'],'La sesion ya no esta en la copia retenida; conservar evidencias')
+    expected_loads=plan['loads']+int(resumed)
+    require(ch['loads']==expected_loads,
+            'Contador no corresponde a una recarga previa exacta; conservar evidencias' if resumed else
+            'La sesion ya no esta en la copia retenida; conservar evidencias')
     first=live(key); second=live(key)
     require(w.same(first,second) and compact(second)==want,'Poblacion retenida distinta')
     with closing(sqlite3.connect((folder/'carreras.sqlite3').resolve().as_uri()+'?mode=ro',uri=True)) as reg:
@@ -98,8 +111,11 @@ def run(folder, root, temp):
         a,z=disk_read(cur),disk_read(result)
         audit=disk_audit(plan,a,z); files_ok()
         require(compact(live(key))==want,'Poblacion retenida cambiada')
-        print(json.dumps(dict(status='DISK_VERIFIED_ONLY',disk=audit,result_sha=h),indent=2),flush=True)
-        confirm('Carga mediante Cargar partida (NO Guardar como) exactamente:\n'+str(result)+'\nAbre WDP > Temporada. No guardes ni avances.', 'RESULTADO RECARGADO')
+        print(json.dumps(dict(status='DISK_VERIFIED_ONLY',disk=audit,result_sha=h,
+                              prior_reload_recovery=resumed,plan_loads=plan['loads'],observed_loads=key[2]),indent=2),flush=True)
+        confirm('Carga mediante Cargar partida (NO Guardar como) exactamente:\n'+str(result)+
+                '\nAbre WDP > Temporada. No guardes ni avances. Confirma solo cuando haya terminado la nueva carga.',
+                'SI' if resumed else 'RESULTADO RECARGADO')
         after=w.session(challenge()); require(new_load(key,after),'No consta exactamente una recarga nueva')
         post1=live(after); post=live(after)
         require(w.same(post1,post) and compact(post)==want,'Poblacion de la recarga distinta')
@@ -109,14 +125,18 @@ def run(folder, root, temp):
             receipt=ledger.verify_copy(plan,rows,cur,result,post,readback_confirmed=True,reader=lambda path,full:a if path==cur else z)
             require(ledger.status(plan,reg)=='BLOCKED_CYCLE_ALREADY_VERIFIED','No se confirma bloqueo anual')
         files_ok();require(compact(live(after))==want,'Sesion posterior distinta; revisar recibo')
-    return dict(status='SPORTS_COPY_PERSISTENCE_VERIFIED',stage='complete',source_report=str(reports[0]),plan_sha=plan['plan_sha'],result_path=str(result),result_sha=h,disk=audit,verified_copy=receipt,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,game_writes=0,write_authorized=False,production_eligible=False)
+    return dict(status='SPORTS_COPY_PERSISTENCE_VERIFIED',stage='complete',source_report=str(reports[0]),prior_reload_recovery=resumed,plan_loads=plan['loads'],
+                observed_loads_before=key[2],observed_loads_after=after[2],plan_sha=plan['plan_sha'],result_path=str(result),result_sha=h,disk=audit,verified_copy=receipt,duplicate_blocked=True,originals_unchanged=True,copy_unchanged=True,result_live_verified=True,game_writes=0,write_authorized=False,production_eligible=False)
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=w.pf.PLUGIN);args=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=w.pf.PLUGIN)
+    p.add_argument('--resume-after-reload',metavar='AUDITED_RESULT_SHA',
+                   help='Recuperar tras una recarga previa exacta; SHA de la auditoria de disco anterior')
+    args=p.parse_args()
     try:
         root=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_deportiva_nativa'
-        report=run(args.folder,root,Path(tempfile.gettempdir()))
+        report=run(args.folder,root,Path(tempfile.gettempdir()),audited_result_sha=args.resume_after_reload)
         out=Path(tempfile.mkdtemp(prefix='WDP_deportiva_recuperada_'))/'report.json';save_json(out,report)
         print(json.dumps(report,indent=2), '\nInforme:',out,flush=True);return 0
     except (Exception,KeyboardInterrupt) as e:

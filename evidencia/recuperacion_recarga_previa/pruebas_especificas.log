@@ -1,0 +1,225 @@
+test_girona_rehearsal_reserves_once_and_rejects_stale_checkpoint (test_beta_deportiva.AnnualBridge.test_girona_rehearsal_reserves_once_and_rejects_stale_checkpoint) ... ok
+test_existing_report_survives_retry (test_beta_deportiva.ConsoleBeta.test_existing_report_survives_retry) ... ok
+test_partial_inputs_are_rejected (test_beta_deportiva.ConsoleBeta.test_partial_inputs_are_rejected) ... ok
+test_conflicts_and_reserves (test_beta_deportiva.DatedEvidence.test_conflicts_and_reserves) ... ok
+test_missing_and_boundary_records (test_beta_deportiva.DatedEvidence.test_missing_and_boundary_records) ... ok
+test_move_counts_minimum_once_per_day (test_beta_deportiva.DatedEvidence.test_move_counts_minimum_once_per_day) ... ok
+test_real_archived_preview_explains_every_bound_player (test_beta_deportiva.DatedEvidence.test_real_archived_preview_explains_every_bound_player) ... ok
+test_repeated_or_unknown_ref_fails (test_beta_deportiva.DeclaredScope.test_repeated_or_unknown_ref_fails) ... ok
+test_rollover_uses_only_clubs_present_in_both_seasons (test_beta_deportiva.DeclaredScope.test_rollover_uses_only_clubs_present_in_both_seasons) ... ok
+test_archive_blocks_changed_moved_copy (test_beta_anual_nativa.AbortedCopy.test_archive_blocks_changed_moved_copy) ... ok
+test_archive_blocks_ledger_or_extra_evidence (test_beta_anual_nativa.AbortedCopy.test_archive_blocks_ledger_or_extra_evidence) ... ok
+test_archive_blocks_writer_or_unknown_state (test_beta_anual_nativa.AbortedCopy.test_archive_blocks_writer_or_unknown_state) ... ok
+test_archive_only_prewrite_evidence (test_beta_anual_nativa.AbortedCopy.test_archive_only_prewrite_evidence) ... ok
+test_complete_gate_and_progress (test_beta_anual_nativa.SportsDiskGate.test_complete_gate_and_progress) ... ok
+test_inventory_change_still_blocks (test_beta_anual_nativa.SportsDiskGate.test_inventory_change_still_blocks) ... ok
+test_live_change_still_blocks (test_beta_anual_nativa.SportsDiskGate.test_live_change_still_blocks) ... ok
+test_second_matching_file_still_blocks (test_beta_anual_nativa.SportsDiskGate.test_second_matching_file_still_blocks) ... ok
+test_timeout_remains_uncertain (test_beta_anual_nativa.SportsDiskGate.test_timeout_remains_uncertain) ... ok
+test_calculated_report_still_checked (test_beta_anual_nativa.SportsNative.test_calculated_report_still_checked) ... ok
+test_copy_rebase_uses_actual_names_and_exact_targets (test_beta_anual_nativa.SportsNative.test_copy_rebase_uses_actual_names_and_exact_targets) ... ok
+test_exact_native_contract_and_rust_fixture (test_beta_anual_nativa.SportsNative.test_exact_native_contract_and_rust_fixture) ... ok
+test_feature_does_not_replace_old_gate (test_beta_anual_nativa.SportsNative.test_feature_does_not_replace_old_gate) ... ok
+test_historical_anchor_uses_actual_previous_journal (test_beta_anual_nativa.SportsNative.test_historical_anchor_uses_actual_previous_journal) ... ok
+test_historical_projection_does_not_mutate_and_rejects_stale_pa (test_beta_anual_nativa.SportsNative.test_historical_projection_does_not_mutate_and_rejects_stale_pa) ... ok
+test_name_projection_keeps_live_rows_and_proves_all_other_fields (test_beta_anual_nativa.SportsNative.test_name_projection_keeps_live_rows_and_proves_all_other_fields) ... ok
+test_population_count_gate (test_beta_anual_nativa.SportsNative.test_population_count_gate) ... ok
+test_projection_blocks_other_field_uid_or_wrong_reference_name (test_beta_anual_nativa.SportsNative.test_projection_blocks_other_field_uid_or_wrong_reference_name) ... ok
+test_registry_state_requires_unique_exact_enabled_career (test_beta_anual_nativa.SportsNative.test_registry_state_requires_unique_exact_enabled_career) ... ok
+test_rejects_recomputed_but_different_valid_targets (test_beta_anual_nativa.SportsNative.test_rejects_recomputed_but_different_valid_targets) ... /tmp/wdp_recover/FM27-WDP-main/diagnosticar_oficiales.py:86: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fbe8fe4a3e0>
+  other[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_two_snapshots_must_match (test_beta_anual_nativa.SportsNative.test_two_snapshots_must_match) ... ok
+test_wrong_checkpoint (test_beta_anual_nativa.SportsNative.test_wrong_checkpoint) ... ok
+test_wrong_date_and_cycle_rejected_before_statistics (test_beta_anual_nativa.SportsNative.test_wrong_date_and_cycle_rejected_before_statistics) ... ok
+test_arbitrary_valid_plan_blocked (test_beta_copia_girona.BetaCopy.test_arbitrary_valid_plan_blocked) ... ok
+test_cancel_before_reserving_or_writing (test_beta_copia_girona.BetaCopy.test_cancel_before_reserving_or_writing) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_exclusive_json_does_not_replace (test_beta_copia_girona.BetaCopy.test_exclusive_json_does_not_replace) ... ok
+test_failed_native_run_keeps_pending (test_beta_copia_girona.BetaCopy.test_failed_native_run_keeps_pending) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_native_write_entry_is_feature_gated (test_beta_copia_girona.BetaCopy.test_native_write_entry_is_feature_gated) ... ok
+test_rebase_preserves_exact_payload_except_loads (test_beta_copia_girona.BetaCopy.test_rebase_preserves_exact_payload_except_loads) ... ok
+test_rebase_rejects_same_load (test_beta_copia_girona.BetaCopy.test_rebase_rejects_same_load) ... ok
+test_rebase_rejects_tampered_plan (test_beta_copia_girona.BetaCopy.test_rebase_rejects_tampered_plan) ... ok
+test_reference_from_real_receipt (test_beta_copia_girona.BetaCopy.test_reference_from_real_receipt) ... ok
+test_registered_cancel (test_beta_copia_girona.BetaCopy.test_registered_cancel) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_registered_failed_write (test_beta_copia_girona.BetaCopy.test_registered_failed_write) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_registered_full_flow (test_beta_copia_girona.BetaCopy.test_registered_full_flow) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+
+PA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:
+/tmp/tmpqq96_8yz/trial
+Nombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.
+ok
+test_result_can_have_different_name_but_must_be_new_in_trial_folder (test_beta_copia_girona.BetaCopy.test_result_can_have_different_name_but_must_be_new_in_trial_folder) ... ok
+test_result_hardlink_rejected (test_beta_copia_girona.BetaCopy.test_result_hardlink_rejected) ... ok
+test_simulated_full_flow (test_beta_copia_girona.BetaCopy.test_simulated_full_flow) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+
+PA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:
+/tmp/tmpxr9diie6/trial
+Nombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.
+ok
+test_sports_cancel (test_beta_copia_girona.BetaCopy.test_sports_cancel) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_sports_copy_with_observed_name_aliases (test_beta_copia_girona.BetaCopy.test_sports_copy_with_observed_name_aliases) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+
+PA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo EXACTAMENTE en:
+/tmp/tmpivfyjwbh/WDP_SPORTS_GIRONA_2028_RESULT.fm
+NO sobrescribas ningun archivo.
+ok
+test_sports_failed_write (test_beta_copia_girona.BetaCopy.test_sports_failed_write) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+ok
+test_sports_full_flow (test_beta_copia_girona.BetaCopy.test_sports_full_flow) ... 
+DESACTIVA EL AUTOGUARDADO si esta activado. No avances de fecha ni guardes el original.
+
+SOLO COPIA DESECHABLE. Se proponen 3 cambios de PA y cero de CA. El original NO se debe guardar.
+
+PA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo EXACTAMENTE en:
+/tmp/tmp0k_jc2bl/WDP_SPORTS_GIRONA_2028_RESULT.fm
+NO sobrescribas ningun archivo.
+ok
+test_sports_paths_preserve_existing_files (test_beta_copia_girona.BetaCopy.test_sports_paths_preserve_existing_files) ... ok
+test_bounded_examples_and_ability_difference (test_diagnosticar_poblacion_historica.HistoricalPopulation.test_bounded_examples_and_ability_difference) ... ok
+test_exact (test_diagnosticar_poblacion_historica.HistoricalPopulation.test_exact) ... ok
+test_field_difference_and_missing_value (test_diagnosticar_poblacion_historica.HistoricalPopulation.test_field_difference_and_missing_value) ... ok
+test_no_reference_blocks (test_diagnosticar_poblacion_historica.HistoricalPopulation.test_no_reference_blocks) ... ok
+test_wrong_plan_hash_blocks_before_validation (test_diagnosticar_poblacion_historica.HistoricalPopulation.test_wrong_plan_hash_blocks_before_validation) ... ok
+test_dragged_path_is_literal (test_recuperar_persistencia_deportiva.Recover.test_dragged_path_is_literal) ... ok
+test_missing_result_stays_pending (test_recuperar_persistencia_deportiva.Recover.test_missing_result_stays_pending) ... ok
+test_prior_reload_without_explicit_mode_blocks (test_recuperar_persistencia_deportiva.Recover.test_prior_reload_without_explicit_mode_blocks) ... ok
+test_resume_after_one_prior_reload (test_recuperar_persistencia_deportiva.Recover.test_resume_after_one_prior_reload) ... {
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+ok
+test_resume_after_two_prior_loads_blocks (test_recuperar_persistencia_deportiva.Recover.test_resume_after_two_prior_loads_blocks) ... ok
+test_resume_existing_reservation (test_recuperar_persistencia_deportiva.Recover.test_resume_existing_reservation) ... {
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": false,
+  "plan_loads": 1,
+  "observed_loads": 1
+}
+ok
+test_resume_rejects_bad_initial_population (test_recuperar_persistencia_deportiva.Recover.test_resume_rejects_bad_initial_population) ... ok
+test_resume_rejects_bad_reloaded_population (test_recuperar_persistencia_deportiva.Recover.test_resume_rejects_bad_reloaded_population) ... {
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+ok
+test_resume_requires_new_load (test_recuperar_persistencia_deportiva.Recover.test_resume_requires_new_load) ... {
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": true,
+  "plan_loads": 1,
+  "observed_loads": 2
+}
+ok
+test_resume_requires_prior_load (test_recuperar_persistencia_deportiva.Recover.test_resume_requires_prior_load) ... ok
+test_resume_wrong_disk_sha_blocks (test_recuperar_persistencia_deportiva.Recover.test_resume_wrong_disk_sha_blocks) ... ok
+test_wrong_disk_stays_pending (test_recuperar_persistencia_deportiva.Recover.test_wrong_disk_stays_pending) ... ok
+test_wrong_reload_stays_pending (test_recuperar_persistencia_deportiva.Recover.test_wrong_reload_stays_pending) ... {
+  "status": "DISK_VERIFIED_ONLY",
+  "disk": {
+    "matched": 3,
+    "native_players": 3,
+    "native_not_decoded": 0,
+    "changed": 3,
+    "ca_changes": 0,
+    "up": 3,
+    "down": 0,
+    "net_pa": 3,
+    "warnings": {}
+  },
+  "result_sha": "f6a214f7a5fcda0c2cee9660b7fc29f5649e3c68aad48e20e950137c98913a68",
+  "prior_reload_recovery": false,
+  "plan_loads": 1,
+  "observed_loads": 1
+}
+ok
+test_wrong_report_stays_pending (test_recuperar_persistencia_deportiva.Recover.test_wrong_report_stays_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 71 tests in 7.947s
+
+OK
