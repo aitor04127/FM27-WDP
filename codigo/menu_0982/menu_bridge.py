@@ -264,7 +264,8 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
     fast_capture=nullcontext()
     if os.name=='nt' and 'LOCALAPPDATA' in os.environ:
         from registro_observado import AutomaticObservationRecorder,local_observation_folder
-        observation_recorder=AutomaticObservationRecorder(local_observation_folder(),folder,save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,trace)
+        from auditar_identidad_local import observe_resident
+        observation_recorder=AutomaticObservationRecorder(local_observation_folder(),folder,save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,trace,local_identity=observe_resident)
         from captura_save_temprana import FastSaveCapture
         fast_capture=FastSaveCapture(local_observation_folder(),save_dir,folder/'wdp_eventos_guardado.jsonl',read_ch,now,observation_recorder.enabled,expected_pid)
     def intermediate(s):

@@ -11,7 +11,8 @@ import tempfile
 from contextlib import closing
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / 'codigo/menu_0982'))
+_source_menu=Path(__file__).resolve().parent / 'codigo/menu_0982'
+if _source_menu.is_dir():sys.path.insert(0,str(_source_menu))
 from diagnostico_sesion import DiagnosticRecorder, encoded
 from registro_observado import NAME, project
 from registro import hex_valid, date_valid

@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parent
 MENU=ROOT/'codigo/menu_0982';ENGINE=ROOT/'codigo/motor_y_escritores';CS=ROOT/'codigo/menu_1_0'
 DEFAULT=Path(r'C:\Program Files (x86)\Steam\steamapps\common\Football Manager 27')
 MENU_FILES='alcance_resumen alcance_seleccionado automatizacion captura_save_temprana cierre_competiciones contrastar_previa continuidad_observada coordinador_temporada diagnostico_sesion extraer_calendario extraer_temporada estado_ciclo_copia eventos_guardado fecha_anual history_export identidad_carrera identidad_multifactor identificar_guardado lectura_guardado menu_bridge menu_core motor_comparativo motor_equilibrio motor_inteligencia planificador preflight_nativo_auto puente_preflight_anual puente_temporada registro registro_0980 registro_anual registro_observado registro_previa verificar_partida wdp_cache_0982 wdp_menu_adapter wdp_read_guard_0978 wdp_safety_0982'.split()
+RESIDENT_ROOT_FILES='auditar_ascendencia_observada auditar_continuidad_residente auditar_componentes_residentes auditar_identidad_local'.split()
 ENGINE_FILES='alcance_anual alcance_configurable auditar_avanzado calibrar cobertura_mundial comparar contexto_club contrastar_historial contrato_nativo_anual equilibrio_anual evaluar_jugables extraer_temporada integrado_0969 inteligencia_desarrollo inteligencia_historica inteligencia_medica ligas_jugables motor_avanzado motor_comparativo motor_equilibrio motor_inteligencia movilidad_cantera perfil_alcance_anual recuperar_jugables registro_0980 transaccion_anual'.split()
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -15,6 +16,7 @@ def stage_sources(out):
         dst=payload/sub;dst.mkdir(parents=True)
         for n in names:shutil.copy2(src/(n+'.py'),dst/(n+'.py'))
         shutil.copy2(src/'MOTOR_SHA256.txt',dst/'MOTOR_SHA256.txt')
+    for n in RESIDENT_ROOT_FILES:shutil.copy2(ROOT/(n+'.py'),payload/'menu'/(n+'.py'))
     evidence=payload/'menu'/'evidencia_0982';evidence.mkdir()
     for n in ('escritura.json','recarga.json'):shutil.copy2(MENU/'evidencia_0982'/n,evidence/n)
     return payload

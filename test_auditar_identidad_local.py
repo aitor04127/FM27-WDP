@@ -112,6 +112,12 @@ class LocalIdentity(unittest.TestCase):
         self.assertEqual([r['status'] for r in results[0]],['LOCAL_OBSERVED_UUID_CREATED','LOCAL_OBSERVED_UUID_REUSED','LOCAL_OBSERVED_UUID_CREATED'])
         self.assertEqual([r['status'] for r in results[1]],['LOCAL_OBSERVED_UUID_REUSED']*3)
         self.assertEqual([r['local_observed_uuid'] for r in results[0]],[r['local_observed_uuid'] for r in results[1]])
+        from auditar_identidad_local import observe_resident
+        for i,row in zip((0,2,3),results[1]):
+            receipt=g['capture_receipts'][i]['receipt']
+            anchor=dict(pid=receipt['pid'],nonce=receipt['nonce'],loads=receipt['loads'],observer_cursor=dict(run=receipt['run'],seq=receipt['seq']))
+            actual=observe_resident(folder,obs,dict(status='OBSERVATION_RECORDED',file_candidate=receipt['sha'],operation=receipt['operation']),anchor,lambda:None)
+            self.assertEqual(actual['local_observed_uuid'],row['local_observed_uuid'])
         self.assertEqual(before,[p.read_bytes() for p in paths])
 
     def test_wrong_store_rejected(self):
@@ -160,5 +166,71 @@ class WindowsPathEvidence(unittest.TestCase):
                 self.assertEqual(rows[3]['status'],'LOCAL_PATH_NOT_CORROBORATED')
             with closing(open_store(path)) as db:
                 self.assertEqual(reconcile(db,g,b,settings)['local_observed_uuid'],rows[0]['local_observed_uuid'])
+
+class ResidentIntegration(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
+        self.folder=Path(self.tmp.name);self.local=self.folder/'local'
+        self.g=sample()
+
+    def observe(self, row, guard=lambda:None):
+        from unittest.mock import patch
+        from auditar_identidad_local import observe_resident
+        r=row['receipt'];anchor=dict(pid=r['pid'],nonce=r['nonce'],loads=r['loads'],observer_cursor=dict(run=r['run'],seq=r['seq']))
+        with patch('auditar_identidad_local.audit',return_value={'graph':self.g}) as audit:
+            result=observe_resident(self.folder,self.local,dict(status='OBSERVATION_RECORDED',file_candidate=r['sha'],operation=r['operation']),anchor,guard)
+            audit.assert_called_once_with(self.folder,[],self.local,persistent_only=True)
+        return result
+
+    def test_automatic_load_reuses_existing_identity_and_calendar(self):
+        a=self.observe(self.g['capture_receipts'][0]);b=self.observe(self.g['capture_receipts'][2]);c=self.observe(self.g['capture_receipts'][3])
+        self.assertEqual(a['local_observed_uuid'],b['local_observed_uuid'])
+        self.assertNotEqual(a['local_observed_uuid'],c['local_observed_uuid'])
+        self.assertEqual(b['calendar_candidate']['cycle_year'],2027)
+        self.assertFalse(b['write_authorized']);self.assertFalse(b['production_eligible'])
+        self.assertEqual(self.observe(self.g['capture_receipts'][0])['local_observed_uuid'],a['local_observed_uuid'])
+
+    def test_save_waits_for_reload(self):
+        self.g['capture_receipts'].pop(2)
+        result=self.observe(self.g['capture_receipts'][1])
+        self.assertEqual(result['status'],'LOCAL_PATH_NOT_CORROBORATED')
+        self.g=sample()
+        self.assertEqual(self.observe(self.g['capture_receipts'][2])['status'],'LOCAL_OBSERVED_UUID_CREATED')
+
+    def test_current_cursor_required(self):
+        stale=entry(A,'LOAD',9)
+        self.assertEqual(self.observe(stale)['status'],'RESIDENT_LOCAL_RECEIPT_NOT_CORROBORATED')
+        self.assertFalse((self.local/NAME).exists())
+
+    def test_cli_receipt_is_not_resident(self):
+        self.g['capture_receipts'][0]=entry(A,'LOAD',3,origin='CLI_MULTIFACTOR_READ_ONLY')
+        self.assertEqual(self.observe(self.g['capture_receipts'][0])['status'],'RESIDENT_LOCAL_RECEIPT_NOT_CORROBORATED')
+        self.assertFalse((self.local/NAME).exists())
+
+    def test_changed_session_after_snapshot_blocks(self):
+        from unittest.mock import Mock
+        guard=Mock(side_effect=[None,ValueError('session changed')])
+        with self.assertRaises(ValueError):self.observe(self.g['capture_receipts'][0],guard)
+        self.assertFalse((self.local/NAME).exists())
+
+
+class RealUUIDEvidence(unittest.TestCase):
+    def test_windows_original_reports(self):
+        import gzip,hashlib
+        root=Path(__file__).parent/'evidencia/identidad_local_windows_20261203'
+        manifest=json.loads((root/'sha256.json').read_text())
+        data=[]
+        for name,expected in manifest.items():
+            raw=gzip.decompress((root/(name+'.gz')).read_bytes());self.assertEqual(hashlib.sha256(raw).hexdigest(),expected)
+            data.append(json.loads(raw))
+        first,second=[x['results'] for x in data]
+        self.assertEqual([x['status'] for x in first],['LOCAL_OBSERVED_UUID_CREATED','LOCAL_OBSERVED_UUID_REUSED','LOCAL_OBSERVED_UUID_CREATED'])
+        self.assertEqual([x['status'] for x in second],['LOCAL_OBSERVED_UUID_REUSED']*3)
+        ids=[x['local_observed_uuid'] for x in second];self.assertEqual(ids[0],ids[1]);self.assertNotEqual(ids[0],ids[2])
+        self.assertEqual(ids,[x['local_observed_uuid'] for x in first])
+        for x in first+second:
+            self.assertEqual(x['calendar_candidate']['due_date'],'2027-06-20')
+            self.assertFalse(x['calendar_candidate']['date_reached_if_same_observed_path'])
+            self.assertFalse(x['production_eligible']);self.assertFalse(x['write_authorized']);self.assertEqual(x['game_writes'],0)
 
 if __name__=='__main__':unittest.main()

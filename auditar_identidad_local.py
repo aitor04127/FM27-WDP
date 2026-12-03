@@ -115,6 +115,30 @@ def reconcile(db, graph, sha, settings_path):
         return dict(base,status='LOCAL_IDENTITY_BLOCKED',error=str(e)[:250])
 
 
+def observe_resident(folder, local, receipt, anchor, guard):
+    """Use only the just-recorded automatic event, never an old matching SHA.
+    Called after the observation lock is released; the only mutable store is NAME.
+    A SAVE without a corroborated LOAD of its destination remains pending.
+    """
+    from eventos_guardado import observer_cursor
+    from auditar_continuidad_residente import validated_receipts
+    folder,local=Path(folder),Path(local)
+    if receipt.get('status') not in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED'):
+        return dict(status='RESIDENT_LOCAL_CAPTURE_NOT_FULL')
+    sha=hex_valid(receipt['file_candidate']);cursor=observer_cursor(anchor)
+    guard()
+    graph=audit(folder,[],local,persistent_only=True)['graph']
+    rows,invalid,conflict=validated_receipts(graph)
+    if invalid or conflict or cursor is None or not any(
+            (r['run'],r['seq'])==cursor and r['sha']==sha and r['operation']==receipt['operation']
+            and (r['pid'],r['nonce'],r['loads'])==(anchor['pid'],anchor['nonce'],anchor['loads']) for r in rows):
+        return dict(status='RESIDENT_LOCAL_RECEIPT_NOT_CORROBORATED')
+    guard()
+    with closing(open_store(local/NAME)) as db:
+        guard()
+        return reconcile(db,graph,sha,folder/'fecha_anual.json')
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--folder',type=Path,default=DEFAULT_FOLDER)

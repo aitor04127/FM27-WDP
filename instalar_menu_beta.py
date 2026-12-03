@@ -34,6 +34,7 @@ def plain(p):
 
 def expected_files():
     paths={f'{PAYLOAD}/{sub}/{n}.py':src/(n+'.py') for src,sub,names in ((stage.MENU,'menu',stage.MENU_FILES),(stage.ENGINE,'engine',stage.ENGINE_FILES)) for n in names}
+    paths.update({f'{PAYLOAD}/menu/{n}.py':stage.ROOT/(n+'.py') for n in stage.RESIDENT_ROOT_FILES})
     for src,sub in ((stage.MENU,'menu'),(stage.ENGINE,'engine')):
         paths[f'{PAYLOAD}/{sub}/MOTOR_SHA256.txt']=src/'MOTOR_SHA256.txt'
     for n in ('escritura.json','recarga.json'):

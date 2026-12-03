@@ -219,10 +219,10 @@ class AutomaticObservationRecorder:
     No marker, stale event, or non-unique file means no automatic observation.
     Partial LOADs are stored separately and never enter the graph.
     """
-    def __init__(self, folder, plugin, saves, event_trace, read_ch, clock, trace):
+    def __init__(self, folder, plugin, saves, event_trace, read_ch, clock, trace, *, local_identity=None):
         self.folder=Path(folder);self.plugin=Path(plugin);self.saves=Path(saves)
         self.event_trace=event_trace;self.read_ch=read_ch;self.clock=clock;self.trace=trace
-        self.last=None
+        self.last=None;self.local_identity=local_identity
 
     def enabled(self):
         try:
@@ -262,6 +262,13 @@ class AutomaticObservationRecorder:
         if r['status'] in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED','PARTIAL_OBSERVATION_RECORDED','PARTIAL_OBSERVATION_ALREADY_RECORDED'):
             self.last=(session(anchor),observer_cursor(anchor))
         self.trace('automatic_observation',status=r['status'])
+        if self.local_identity is not None and r['status'] in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED'):
+            try:
+                result=self.local_identity(self.plugin,self.folder,r,anchor,checked)
+                self.trace('automatic_local_identity',status=result['status'],sha=r['file_candidate'],
+                           local_observed_uuid=result.get('local_observed_uuid'),calendar=result.get('calendar_candidate'))
+            except Exception as e:
+                self.trace('automatic_local_identity_error',error=type(e).__name__,detail=str(e)[:200])
         return r
 
 def project(folder, records, registry):
