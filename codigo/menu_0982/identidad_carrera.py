@@ -245,7 +245,7 @@ def publishable_advice(advice, status, challenge, now):
     multi=advice.get('multifactor')
     if multi is not None:
         if not isinstance(multi,dict) or any(type(multi.get(k)) is not type(v) or multi[k]!=v for k,v in FLAGS.items()):return False
-        if multi.get('file_candidate') is not None:
+        if multi.get('file_candidate') is not None or multi.get('partial_file_candidate') is not None:
             event=multi.get('event')
             if not isinstance(event,dict) or not same_observer_cursor(event,challenge):return False
             if any(event.get(k)!=challenge.get(k) for k in ('pid','nonce','loads')):return False

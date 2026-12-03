@@ -54,6 +54,47 @@ class MultifactorTests(unittest.TestCase):
     def test_partial_population_not_selected(self):
         self.g['candidates'][0]['undecoded']=1;self.g['candidates'][0]['matched']-=1
         self.assertIsNone(self.check(combine(self.advice,self.g,self.rows,self.profiles(),[],self.hint))['file_candidate'])
+    def partial_gate(self):
+        g=copy.deepcopy(self.g)
+        n=g['players'];g['candidates'][0].update(matched=n-201,undecoded=201)
+        return g
+    def partial_hint(self,g,ch=None,now=None,rows=None):
+        with tempfile.TemporaryDirectory() as td:
+            path=Path(td)/'events.jsonl';path.write_text('\n'.join(map(json.dumps,self.f.rows if rows is None else rows))+'\n')
+            return event_hint(path,g,lambda:self.ch if ch is None else ch,lambda:self.f.t if now is None else now)
+    def test_partial_load_is_separate_and_never_promoted_to_full(self):
+        g=self.partial_gate();h=self.partial_hint(g)
+        self.assertIsNone(candidate_hint(self.f.rows,g,self.ch,self.f.t))
+        self.assertEqual(h['status'],'EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY');self.assertNotIn('checkpoint_candidate',h)
+        r=self.check(combine(self.advice,g,self.rows,self.profiles(),[],h))
+        self.assertEqual(r['status'],'MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY');self.assertIsNone(r['file_candidate'])
+        self.assertEqual(r['partial_file_candidate'],self.f.b);self.assertEqual(r['partial_coverage']['undecoded'],201)
+    def test_partial_name_collision_never_selected(self):
+        g=self.partial_gate();g['inventory'][self.other].append(r'D:\other\WDP_MODO_B.fm')
+        self.assertIsNone(self.partial_hint(g))
+    def test_partial_coverage_and_flags_fail_closed(self):
+        for change in (dict(uncertain=[{}]),dict(write_authorized=True),dict(loads=3)):
+            with self.subTest(change=change):self.assertIsNone(self.partial_hint(dict(self.partial_gate(),**change)))
+        for m,u in ((100,15838),(15937,201),(True,15937),(-1,15939)):
+            g=self.partial_gate();g['candidates'][0].update(matched=m,undecoded=u)
+            with self.subTest(m=m,u=u):self.assertIsNone(self.partial_hint(g))
+    def test_partial_requires_current_correlated_event(self):
+        g=self.partial_gate()
+        self.assertIsNone(self.partial_hint(g,ch=self.f.ch))
+        self.assertIsNone(self.partial_hint(g,ch=dict(self.ch,utc=self.f.t+181),now=self.f.t+181))
+        self.assertIsNone(self.partial_hint(g,ch=dict(self.ch,observer_cursor=dict(self.ch['observer_cursor'],seq=8))))
+    def test_partial_requires_context_and_unambiguous_base_career(self):
+        g=self.partial_gate();h=self.partial_hint(g)
+        self.assertIsNone(self.check(combine(self.advice,g,self.rows,{},[],h))['partial_file_candidate'])
+        self.assertIsNone(self.check(combine(result('AMBIGUOUS_CAREER_CANDIDATE'),g,self.rows,self.profiles(),[],h))['partial_file_candidate'])
+        p=self.profiles();p[self.f.b]['date']+=1
+        self.assertIsNone(self.check(combine(self.advice,g,self.rows,p,[],h))['partial_file_candidate'])
+    def test_partial_hint_cannot_outlive_event(self):
+        g=self.partial_gate();multi=combine(self.advice,g,self.rows,self.profiles(),[],self.partial_hint(g))
+        advice=dict(self.advice,file_gate=g['status'],multifactor=multi,observed_utc=self.f.t,**{k:self.ch[k] for k in ('pid','nonce','loads','observer_cursor')})
+        self.assertTrue(publishable_advice(advice,g['status'],self.ch,self.f.t))
+        t=self.f.t+181
+        self.assertFalse(publishable_advice(dict(advice,observed_utc=t),g['status'],dict(self.ch,utc=t),t))
     def test_missing_context_not_equivalent(self):
         r=self.check(combine(self.advice,self.g,self.rows,{},[{'error':'unavailable'}]))
         self.assertIsNone(r['candidates'][0]['profile']);self.assertEqual(r['candidates'][0]['anchor_comparisons'],[])

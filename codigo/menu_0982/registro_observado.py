@@ -162,7 +162,7 @@ class AutomaticObservationRecorder:
             current=self.read_ch()
             if not challenge_valid(current,self.clock()) or session(current)!=key[0] or not same_observer_cursor(anchor,current):return False
             hint=event_hint(self.event_trace,gate,self.read_ch,self.clock)
-            if not hint or not same_observer_cursor(hint,anchor):return False
+            if not hint or hint.get('status')!='EVENT_NAME_POPULATION_CANDIDATE_ONLY' or not same_observer_cursor(hint,anchor):return False
             c=[c for c in gate.get('candidates',[]) if c['sha']==hint['checkpoint_candidate']]
             return len(c)==1 and c[0]['undecoded']==0 and c[0]['matched']==gate['players']
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return False

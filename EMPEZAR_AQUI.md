@@ -1,3 +1,9 @@
+# Continuación vigente · captura residente A validada (03/12/2026, base remota 5aa64fa)
+
+`MENU_MULTIFACTOR_READ_ONLY`, PID 29160, loads=1, LOAD, una captura automática real tras reiniciar FM; grafo SQLite conservado. No repetir A ni escritor. Nuevo diagnóstico de cobertura parcial para LOAD con evento y contexto corroborados, `partial_file_candidate` separado y `file_candidate=null`, nunca registra aristas ni autoriza escritura. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md` y `evidencia/identidad_parcial_20261203/`. 111 pruebas menú PASS (7 nuevas), CLI/empaquetado 58 sin error de 60; dos errores por `backports.zstd` ausente en Python 3.13. Validar Windows 3.14 y probar CLI de solo lectura sobre `WDP_SPORTS_GIRONA_2028_RESULT.fm` tras nueva carga, sin guardar, sin `--record-observation`, sin desplegar. 22 objetivos y estados 13/8/1 intactos.
+
+---
+
 # Continuación vigente · persistencia corroborada y despliegue preparado (03/12/2026)
 
 Windows recupera `RECORDED_SAVE_PARENT_CANDIDATE_ONLY` para el SAVE de A, con padre/destino explícitos. No repetir transición ni escritor. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md`: despliegue autorizado y reversible con FM cerrado, `actualizar_menu_beta.py --observe-save-events` y gestor `gestionar_captura_automatica.py enable` (verificación de fuentes y bandera DLL). Captura residente A pendiente; no usar CLI de captura manual para validarla. 32 pruebas específicas Linux, 6 nuevas. Última regresión general 1.213. No se ha instalado nada. 22 objetivos y estados 13/8/1 intactos.

@@ -27,3 +27,11 @@ Para validar sin repetir el SAVE anterior: abrir FM, cargar `WDP_MODO_A.fm` (no 
 Para desactivar: cerrar FM, `python -B gestionar_captura_automatica.py disable`, confirmar `DESACTIVAR OBSERVACION`; conserva SQLite y ZIP. Para restaurar menú: desactivar primero, luego `python -B actualizar_menu_beta.py --restore`, confirmar `RESTAURAR ACTUALIZACION`. El marcador de eventos del actualizador está ligado a la DLL; si la DLL restaurada es distinta, su marcador no será válido (no forzar). Mantener recibos y evidencias.
 
 32 pruebas específicas en Linux (6 nuevas), sin compilación/deploy Windows ni nueva regresión completa. Estados oficiales 13/8/1 intactos.
+
+## Captura residente validada y candidato de cobertura parcial (03/12/2026)
+
+La captura del operador confirma `MENU_MULTIFACTOR_READ_ONLY`, PID 29160, loads=1, LOAD de A, una captura automática; se conserva el grafo de dos nodos y una arista desde SQLite. Ver `evidencia/identidad_parcial_20261203/CAPTURA_RESIDENTE_WINDOWS.md`. No repetir A ni el escritor.
+
+Se incorpora una salida diagnóstica separada `MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY` para un LOAD fresco y correlacionado con nombre único, SHA, contexto de disco validado y puerta poblacional existente (al menos 95% de población contrastada, faltantes exclusivamente indecodificables, sin incertidumbres). Se preserva `file_candidate=null`, sin selección de checkpoint/padre, registro de observaciones o escritura. Se publica `partial_file_candidate` y cobertura explícita; el evento pierde vigencia al cambiar cursor/sesión o caducar. No se admite SAVE parcial ni se altera la captura completa. No convierte los 811 indecodificables del Girona en coincidencias.
+
+111 pruebas del menú PASS (7 nuevas); 60 CLI/empaquetado/activación, 58 sin error y 2 errores de dependencia `backports.zstd` en Linux 3.13. Sin nueva regresión general ni compilación nativa; validar grupos en Windows 3.14. Probar solo CLI de lectura sobre el resultado Girona ya existente con LOAD fresco, sin `--record-observation`, sin guardar o desplegar. La cobertura parcial aún no permite introducir relaciones en SQLite ni producción. Los 22 objetivos y estados 13/8/1 permanecen.

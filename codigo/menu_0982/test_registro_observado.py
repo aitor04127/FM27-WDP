@@ -203,3 +203,13 @@ class MultifactorPersistence(unittest.TestCase):
   obs=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',log,lambda:r['challenge'],lambda:r['captured_utc'],lambda *a,**k:None)
   self.assertTrue(obs.wants(r['gate'],r['challenge']));flag.unlink()
   self.assertIsNone(obs.record(self.reg,r['gate'],self.advice(r),r['challenge'],lambda:None));self.assertFalse((local/NAME).exists())
+
+ def test_partial_diagnostic_cannot_enter_observed_graph(self):
+  from registro_observado import AutomaticObservationRecorder,AUTO_FLAG,AUTO_TOKEN
+  r=copy.deepcopy(self.records[0]);a=self.advice(r);m=a['multifactor'];sha=m['file_candidate'];m.update(status='MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY',file_candidate=None,partial_file_candidate=sha)
+  for c in r['gate']['candidates']:
+   if c['sha']==sha:c['matched']-=1;c['undecoded']=1
+  self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED')
+  local=self.folder/'local';local.mkdir();(local/AUTO_FLAG).write_text(AUTO_TOKEN)
+  obs=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',self.folder/'events.jsonl',lambda:r['challenge'],lambda:r['captured_utc'],lambda *a,**k:None)
+  self.assertFalse(obs.wants(r['gate'],r['challenge']));self.assertIsNone(obs.record(self.reg,r['gate'],a,r['challenge'],lambda:None));self.assertFalse((local/NAME).exists())

@@ -7,7 +7,7 @@ from pathlib import Path
 from identidad_carrera import FLAGS
 from lectura_guardado import SAVE_BUILD, candidate_word
 from eventos_guardado import (publishable_hint, read_candidate_hint, same_observer_cursor,
-                              observed_filename, read_event_rows)
+                              observed_filename, read_event_rows, name_hash)
 
 SUPPORTED = {'CAREER_CANDIDATE_ONLY', 'UNKNOWN_CAREER_CANDIDATE',
              'EXACT_REGISTERED_POPULATION_CANDIDATE', 'NAME_VARIANT_REGISTERED_POPULATION_CANDIDATE'}
@@ -25,14 +25,60 @@ def event_hint(path, gate, challenge, clock):
         if len(candidates)!=1 or candidates[0].get('sha')!=gate.get('checkpoint'):return None
         hint_gate=dict(gate,status='UNREGISTERED_POPULATION_CANDIDATE')
     hint = read_candidate_hint(path, hint_gate, first, clock())
+    if hint is None:
+        hint = partial_event_hint(path, gate, first, clock())
     last = challenge()
     if (hint and hint.get('event_cursor_correlated') is True
             and all(first.get(k) == last.get(k) for k in ('pid','nonce','loads'))
             and same_observer_cursor(first, last)
-            and publishable_hint(hint, tuple(last.get(k) for k in ('pid','nonce','loads')), clock(), hint_gate['status'], last)):
+            and (publishable_hint(hint, tuple(last.get(k) for k in ('pid','nonce','loads')), clock(), hint_gate['status'], last)
+                 or publishable_partial_hint(hint, last, clock()))):
         return hint
     return None
 
+
+
+def partial_event_hint(path, gate, ch, now):
+    """Independent, weaker LOAD advisory. No checkpoint_candidate or graph edge.
+    Reuse the validated basename event and the existing population gate's 95%
+    minimum; never reinterpret an unmatched decoded player as undecoded.
+    """
+    try:
+        if gate.get('status') not in ('REGISTERED_POPULATION_CANDIDATE','REGISTRY_CONFLICT',
+                                     'UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION') or gate.get('uncertain')!=[] or gate.get('loads')!=ch.get('loads'):
+            return None
+        if any(gate.get(k) is not False for k in ('write_authorized','registration_authorized','native_save_identity_verified','native_lineage_verified')):return None
+        e=observed_filename(read_event_rows(path),ch,now)
+        if not e:return None
+        g,_,last,when,correlated,cursor,structural,wanted=e
+        if not correlated or structural or last['operation']!='LOAD':return None
+        from registro import hex_valid
+        inventory=gate['inventory']
+        if not isinstance(inventory,dict) or any(not isinstance(aliases,list) for aliases in inventory.values()):return None
+        paths=[(hex_valid(sha),p) for sha,aliases in inventory.items() for p in aliases if name_hash(p)==wanted]
+        if len(paths)!=1:return None
+        sha,p=paths[0]
+        selected=[c for c in gate['candidates'] if c['sha']==sha and p in c['aliases']]
+        if len(selected)!=1:return None
+        c=selected[0]; n=gate['players']; m=c['matched']; u=c['undecoded']
+        if any(type(x) is not int for x in (n,m,u)) or not (n>0 and u>0 and m>=0 and m+u==n and 100*m>=95*n):return None
+        return dict(status='EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY',partial_file_candidate=sha,
+                    matched=m,undecoded=u,players=n,operation='LOAD',run=g[0]['run'],
+                    request_seq=last['request_seq'],loads=ch['loads'],pid=ch['pid'],nonce=ch['nonce'],
+                    event_utc=when,observed_utc=now,observer_cursor=dict(run=cursor[0],seq=cursor[1]),
+                    event_cursor_correlated=True,**FLAGS)
+    except (OSError,ValueError,TypeError,KeyError,AttributeError,UnicodeError):return None
+
+
+def publishable_partial_hint(hint,ch,now):
+    from menu_core import challenge_valid
+    return (hint.get('status')=='EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY'
+            and hint.get('operation')=='LOAD' and hint.get('event_cursor_correlated') is True
+            and challenge_valid(ch,now) and same_observer_cursor(hint,ch)
+            and all(hint.get(k)==ch.get(k) for k in ('pid','nonce','loads'))
+            and all(type(hint.get(k)) is type(v) and hint[k]==v for k,v in FLAGS.items())
+            and type(hint.get('event_utc')) is int and type(hint.get('observed_utc')) is int
+            and 0<=now-hint['event_utc']<=180 and hint['event_utc']<=hint['observed_utc']<=now)
 
 
 def preferred_name(path, challenge, clock):
@@ -92,7 +138,7 @@ def combine(advice, gate, rows, profiles, errors, hint=None):
     Changes across dates are diagnostic, not exclusions of a career.
     """
     base=dict(schema=1, **FLAGS, selected_parent=None, selected_checkpoint=None,
-              file_candidate=None, context_errors=errors, name_observation='UNAVAILABLE_OR_STALE')
+              file_candidate=None, partial_file_candidate=None, context_errors=errors, name_observation='UNAVAILABLE_OR_STALE')
     if advice.get('status') not in SUPPORTED or any(type(advice.get(k)) is not type(v) or advice[k]!=v for k,v in FLAGS.items()):
         return dict(base,status='BASE_IDENTITY_UNRESOLVED')
     candidates=gate['candidates']; bysha={r['sha']:r for r in rows}; evidence=[]
@@ -118,5 +164,17 @@ def combine(advice, gate, rows, profiles, errors, hint=None):
             base.update(file_candidate=selected,name_observation='CORRELATED_EVENT_AND_FULL_POPULATION',
                         event={k:hint[k] for k in ('operation','run','request_seq','loads','pid','nonce','event_utc','observed_utc','observer_cursor')})
             return dict(base,status='MULTIFACTOR_FILE_CANDIDATE_ONLY')
+        if hint.get('status')=='EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY':
+            sha=hint.get('partial_file_candidate')
+            eligible=[c for c in candidates if c['sha']==sha]
+            if len(eligible)==1 and sha in profiles and hint.get('operation')=='LOAD' and hint.get('event_cursor_correlated') is True and all(type(hint.get(k)) is type(v) and hint[k]==v for k,v in FLAGS.items()):
+                c=eligible[0];n=gate['players'];m=c['matched'];u=c['undecoded'];p=profiles[sha]
+                if (all(type(x) is int for x in (n,m,u)) and n>0 and u>0 and m>=0 and m+u==n and 100*m>=95*n
+                        and (m,u,n)==(hint.get('matched'),hint.get('undecoded'),hint.get('players'))
+                        and (p['sha'],p['date'],p['disk_word_candidate'],p['source'])==(sha,gate['date'],c.get('disk_identity_candidate'),'disk_summary_not_live')):
+                    base.update(partial_file_candidate=sha,name_observation='CORRELATED_EVENT_AND_PARTIAL_POPULATION',
+                                partial_coverage=dict(matched=m,undecoded=u,players=n),
+                                event={k:hint[k] for k in ('operation','run','request_seq','loads','pid','nonce','event_utc','observed_utc','observer_cursor')})
+                    return dict(base,status='MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY')
         base['name_observation']='NOT_CORROBORATED_BY_FULL_CONTEXT'
     return dict(base,status='MULTIFACTOR_CONTEXT_ONLY' if len(candidates)==1 else 'MULTIFACTOR_AMBIGUOUS_FILE')
