@@ -168,3 +168,140 @@ class ScopeCoverage(unittest.TestCase):
         cal=self.small_calendar();cal['selected_male_settings']=[{'nation_code':796,'division_label':'Example','raw_values':[2,0]}]
         r=scope_coverage(cal,[900],{})
         self.assertEqual(r['status'],'STRUCTURAL_SCOPE_PARTIAL');self.assertEqual(r['countries'][0]['missing_minimum'],2)
+
+
+class LocalAnnualSports(unittest.TestCase):
+    """Temporary observed graph/UUID store; never live saves or production."""
+    def setUp(self):
+        from auditar_identidad_local import NAME,open_store
+        self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
+        self.p=Path(self.tmp.name);self.settings=self.p/'fecha_anual.json'
+        self.db_path=self.p/NAME;self.db=open_store(self.db_path);self.addCleanup(self.db.close)
+        self.first=self.p/'a.fm';self.last=self.p/'b.fm'
+        self.first.write_bytes(b'local-test-start');self.last.write_bytes(b'local-test-end')
+        self.a,self.b=[hashlib.sha256(p.read_bytes()).hexdigest() for p in (self.first,self.last)]
+
+    def graph(self,a=None,b=None,start=20270621,end=20280621):
+        from test_auditar_continuidad_residente import entry,P
+        a,b=a or self.a,b or self.b
+        return dict(components=[dict(files=[a,b],issues=[],career_candidate=None,parent_candidates={b:[a]})],
+            context_references=[dict(sha=s,digest=P,first_utc=1,last_utc=1000) for s in (a,b)],
+            capture_receipts=[entry(a,'LOAD',3),entry(b,'SAVE',5,time=200),entry(b,'LOAD',3,run='2'*32,pid=20,nonce='b'*32,time=300)],
+            edge_evidence=[dict(source=a,destination=b,run='1'*32,seq=5)],
+            node_metadata={a:[1,start],b:[1,end]})
+
+    def bind(self,g,a=None,b=None):
+        from auditar_identidad_local import reconcile
+        return [reconcile(self.db,g,s,self.settings) for s in (a or self.a,b or self.b)]
+
+    def gate(self,g,a=None,b=None):
+        from previsualizar_ciclo_deportivo import assess_local_pair
+        with closing(ro(self.db_path)) as db:
+            return assess_local_pair(db,g,self.settings,a or self.a,b or self.b)
+
+    def test_not_due_never_dispatches(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph(start=20260713,end=20260713);self.bind(g)
+        with patch('previsualizar_ciclo_deportivo.from_saves') as engine:
+            r=preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+            engine.assert_not_called()
+        self.assertEqual(r['status'],'WAITING_ANNUAL_DATE')
+        self.assertEqual(r['next_due_date'],'2027-06-20')
+
+    def test_due_reuses_existing_local_queue_read_only(self):
+        g=self.graph();self.bind(g)
+        before=self.db_path.read_bytes();r=self.gate(g)
+        self.assertEqual(r['status'],'LOCAL_ANNUAL_SPORTS_PREVIEW_CANDIDATE')
+        self.assertEqual(r['cycle_year'],2028)
+        self.assertFalse(r['applied_ledger_verified']);self.assertFalse(r['write_authorized'])
+        self.assertFalse(r['production_eligible']);self.assertIsNone(r['selected_checkpoint'])
+        self.assertEqual(before,self.db_path.read_bytes())
+
+    def test_candidate_missing_or_different_blocks(self):
+        g=self.graph();self.bind(g)
+        with self.db:self.db.execute('UPDATE local_annual_candidate SET sha=?',(self.a,))
+        self.assertEqual(self.gate(g)['status'],'BLOCKED_LOCAL_ANNUAL_CANDIDATE_MISMATCH')
+        with self.db:self.db.execute('DELETE FROM local_annual_candidate')
+        self.assertEqual(self.gate(g)['status'],'WAITING_LOCAL_ANNUAL_CANDIDATE')
+
+    def test_no_path_or_reverse_pair(self):
+        g=self.graph();self.bind(g)
+        self.assertEqual(self.gate(g,self.b,self.a)['status'],'BLOCKED_LOCAL_BASELINE_NOT_ANCESTOR')
+        g['edge_evidence'].clear()
+        self.assertEqual(self.gate(g)['status'],'BLOCKED_LOCAL_PATH')
+
+    def test_short_first_cycle_is_explicit(self):
+        g=self.graph(start=20260713,end=20270620);self.bind(g)
+        r=self.gate(g)
+        self.assertEqual(r['status'],'BLOCKED_ANNUAL_WINDOW')
+        self.assertEqual(r['window_days'],342)
+
+    def test_engine_dispatch_and_revalidation(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph();self.bind(g)
+        result=dict(estado='PREVISUALIZACION_SUPERVISADA',origen=self.a,final=self.b,ventana=['2027-06-21','2028-06-21'],write_authorized=False,game_writes=0)
+        with patch('previsualizar_ciclo_deportivo.from_saves',return_value=result) as engine:
+            r=preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+            self.assertEqual(r['status'],'LOCAL_ANNUAL_OFFICIAL_PREVIEW_ONLY');engine.assert_called_once()
+            self.assertTrue(engine.call_args.kwargs['automatic'])
+        with patch('previsualizar_ciclo_deportivo.from_saves',side_effect=lambda *a,**k:(self.last.write_bytes(b'changed'),result)[1]):
+            with self.assertRaisesRegex(ValueError,'cambiado'):preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+
+    def test_queue_changed_during_engine(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph();self.bind(g)
+        def change(*a,**k):
+            with self.db:self.db.execute('DELETE FROM local_annual_candidate')
+            return dict(write_authorized=False,game_writes=0)
+        with patch('previsualizar_ciclo_deportivo.from_saves',side_effect=change):
+            with self.assertRaisesRegex(ValueError,'Registro local cambiado'):preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+
+    def test_real_archived_motor_through_local_queue(self):
+        # The observations are a synthetic fixture; the sports input is the exact
+        # archived Girona captures. This is not a new game or native lineage proof.
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        old,cur,before,after,selection=(load(SAMPLE/(n+'.json')) for n in ('old_players','current_players','old_stats','current_stats','selection'))
+        a,b=old['sha'],cur['sha'];g=self.graph(a,b);self.bind(g,a,b)
+        def replay(first,last,refs,builder,*,automatic):
+            return builder(old,cur,before,after,load(CALENDAR),selection)
+        with patch('previsualizar_ciclo_deportivo.sha_file',side_effect=lambda p:(a if p==self.first else b,None)),patch('previsualizar_ciclo_deportivo.from_saves',side_effect=replay):
+            r=preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+        self.assertEqual(r['status'],'LOCAL_ANNUAL_OFFICIAL_PREVIEW_ONLY')
+        s=r['sports_preview'];self.assertEqual((s['evaluados'],s['reparto']['up'],s['reparto']['down']),(230,13,0))
+        self.assertFalse(r['write_authorized']);self.assertFalse(r['applied_ledger_verified']);self.assertEqual(r['game_writes'],0)
+
+    def test_select_known_baseline_and_reject_overwritten_alias(self):
+        from previsualizar_ciclo_deportivo import choose_local_baseline
+        g=self.graph();self.bind(g)
+        g['path_index']={'path':{'versions':[dict(sha=self.a,path=str(self.first))]}}
+        with closing(ro(self.db_path)) as db:
+            selected,error=choose_local_baseline(db,g,self.settings,self.last,self.b)
+            self.assertEqual(selected,self.first);self.assertIsNone(error)
+            self.first.write_bytes(b'other content')
+            selected,error=choose_local_baseline(db,g,self.settings,self.last,self.b)
+            self.assertIsNone(selected);self.assertEqual(error['status'],'WAITING_LOCAL_BASELINE_FILE')
+
+    def test_local_engine_refuses_wrong_report(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph();self.bind(g)
+        r=dict(estado='PREVISUALIZACION_SUPERVISADA',origen=self.b,final=self.a,ventana=['2027-06-21','2028-06-21'],write_authorized=False,game_writes=0)
+        with patch('previsualizar_ciclo_deportivo.from_saves',return_value=r):
+            with self.assertRaisesRegex(ValueError,'otro par'):preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
+
+    def test_disjoint_uuid_or_path_does_not_dispatch(self):
+        from test_auditar_continuidad_residente import entry,P
+        g=self.graph();self.bind(g)
+        c='e'*64
+        g['components'].append(dict(files=[c],issues=[],career_candidate=None,parent_candidates={}))
+        g['node_metadata'][c]=[2,20280621]
+        g['context_references'].append(dict(sha=c,digest=P,first_utc=1,last_utc=1000))
+        g['capture_receipts'].append(entry(c,'LOAD',3,run='3'*32,pid=30,nonce='c'*32,time=400))
+        from auditar_identidad_local import reconcile
+        reconcile(self.db,g,c,self.settings)
+        self.assertEqual(self.gate(g,self.a,c)['status'],'BLOCKED_LOCAL_BASELINE_NOT_ANCESTOR')
+
+    def test_local_engine_rejects_write_flags(self):
+        from previsualizar_ciclo_deportivo import preview_local_pair
+        g=self.graph();self.bind(g)
+        with patch('previsualizar_ciclo_deportivo.from_saves',return_value=dict(write_authorized=True,game_writes=0)):
+            with self.assertRaisesRegex(ValueError,'inseguro'):preview_local_pair(lambda a,b:self.gate(g,a,b),self.first,self.last)
