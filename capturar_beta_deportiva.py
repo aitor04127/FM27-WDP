@@ -6,6 +6,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent/'codigo/motor_y_escritores'))
 from diagnosticar_periodos import capture as calendar_for
 from diagnosticar_ventana_liga import plan_calendar
+from division_fases import regular_stage, regular_clubs, stage_candidates
 
 
 def choose_clubs(calendar, fixtures, refs):
@@ -13,13 +14,28 @@ def choose_clubs(calendar, fixtures, refs):
         raise ValueError('Indica referencias de división distintas.')
     plans = {ref:plan_calendar(calendar,ref)['seasons'] for ref in refs}
     groups = defaultdict(set)
+    staged = defaultdict(list)
+    cores = {}
+    for g in calendar['groups']:
+        if g['season'] not in plans.get(g['competition'], ()) or g['stage_count'] <= 1:
+            continue
+        core = regular_stage(g)
+        if core is None:
+            raise ValueError('AMBIGUOUS_REGULAR_STAGE')
+        cores[g['competition'],g['season']] = (g,core)
     for f in fixtures:
         if f.season_start_year not in plans.get(f.competition_id, ()):
             continue
         if (f.home_team_slot != 0 or f.away_team_slot != 0 or
                 not f.home_club_uid or not f.away_club_uid):
             raise ValueError('Club o equipo principal ambiguo.')
-        groups[f.competition_id,f.season_start_year].update((f.home_club_uid,f.away_club_uid))
+        key = (f.competition_id,f.season_start_year)
+        if key in cores:
+            staged[key].append(f)
+        else:
+            groups[key].update((f.home_club_uid,f.away_club_uid))
+    for key,(group,core) in cores.items():
+        groups[key] = regular_clubs(group,staged[key],core)
     selection = []
     for ref, seasons in plans.items():
         club_sets = [groups[ref,y] for y in seasons]
@@ -88,7 +104,8 @@ def scope_coverage(calendar, references, held):
                 else 'STRUCTURAL_SCOPE_NOT_VERIFIED',countries=rows,
                 configured_countries=len(rows),countries_with_candidates=sum(bool(r['references']) for r in rows),
                 missing_country_candidates=[r['nation_code'] for r in rows if not r['references']],
-                split_formats_held=split,division_scope_verified=False,write_authorized=False)
+                split_formats_held=split,regular_stage_candidates_held=stage_candidates(calendar,held),
+                division_scope_verified=False,write_authorized=False)
 
 
 def automatic_selection(calendar, fixtures):

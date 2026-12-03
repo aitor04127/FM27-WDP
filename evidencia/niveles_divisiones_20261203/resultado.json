@@ -1,0 +1,337 @@
+{
+  "status": "EXACT_PAIR_DECLARED_TIER_AUDIT_ONLY",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "countries": [
+    {
+      "nation_code": 755,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [],
+          "all_declared_groups_contrasted": false
+        }
+      ]
+    },
+    {
+      "nation_code": 757,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 0,
+              "group": 1,
+              "label": "Belgica - Primera Division",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 761,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [],
+          "all_declared_groups_contrasted": false
+        }
+      ]
+    },
+    {
+      "nation_code": 765,
+      "minimum_levels_candidate": 2,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 7,
+              "group": 1,
+              "label": "Premier League",
+              "database_id_candidate": 11,
+              "regular_teams": 20,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        },
+        {
+          "tier": 2,
+          "groups": [
+            {
+              "reference": 8,
+              "group": 1,
+              "label": "Championship",
+              "database_id_candidate": 12,
+              "regular_teams": 24,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 769,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 11,
+              "group": 1,
+              "label": "Ligue 1",
+              "database_id_candidate": 16,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 771,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 16,
+              "group": 1,
+              "label": "Bundesliga",
+              "database_id_candidate": 22,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 776,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 22,
+              "group": 1,
+              "label": "Serie A",
+              "database_id_candidate": 32,
+              "regular_teams": 20,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 784,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 20,
+              "group": 1,
+              "label": "Eredivisie",
+              "database_id_candidate": 29,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 788,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 45,
+              "group": 1,
+              "label": "Liga Portugal",
+              "database_id_candidate": 60,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 796,
+      "minimum_levels_candidate": 4,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [
+            {
+              "reference": 51,
+              "group": 1,
+              "label": "LaLiga",
+              "database_id_candidate": 67,
+              "regular_teams": 20,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        },
+        {
+          "tier": 2,
+          "groups": [
+            {
+              "reference": 52,
+              "group": 1,
+              "label": "LaLiga 2",
+              "database_id_candidate": 68,
+              "regular_teams": 22,
+              "reusable_database_id_candidate": true
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        },
+        {
+          "tier": 3,
+          "groups": [
+            {
+              "reference": 6026,
+              "group": 1,
+              "label": "Primera Federacion grupo 1",
+              "database_id_candidate": null,
+              "regular_teams": 20,
+              "reusable_database_id_candidate": false
+            },
+            {
+              "reference": 6027,
+              "group": 2,
+              "label": "Primera Federacion grupo 2",
+              "database_id_candidate": null,
+              "regular_teams": 20,
+              "reusable_database_id_candidate": false
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        },
+        {
+          "tier": 4,
+          "groups": [
+            {
+              "reference": 6400,
+              "group": 1,
+              "label": "Segunda Federacion grupo 1",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            },
+            {
+              "reference": 6401,
+              "group": 2,
+              "label": "Segunda Federacion grupo 2",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            },
+            {
+              "reference": 6402,
+              "group": 3,
+              "label": "Segunda Federacion grupo 3",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            },
+            {
+              "reference": 6403,
+              "group": 4,
+              "label": "Segunda Federacion grupo 4",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            },
+            {
+              "reference": 6404,
+              "group": 5,
+              "label": "Segunda Federacion grupo 5",
+              "database_id_candidate": null,
+              "regular_teams": 18,
+              "reusable_database_id_candidate": false
+            }
+          ],
+          "all_declared_groups_contrasted": true
+        }
+      ]
+    },
+    {
+      "nation_code": 799,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [],
+          "all_declared_groups_contrasted": false
+        }
+      ]
+    },
+    {
+      "nation_code": 1649,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [],
+          "all_declared_groups_contrasted": false
+        }
+      ]
+    },
+    {
+      "nation_code": 1651,
+      "minimum_levels_candidate": 1,
+      "levels": [
+        {
+          "tier": 1,
+          "groups": [],
+          "all_declared_groups_contrasted": false
+        }
+      ]
+    }
+  ],
+  "held": [],
+  "declared_references": 17,
+  "matched_references": 17,
+  "represented_levels": 12,
+  "represented_countries": 8,
+  "missing_database_ids": [
+    0,
+    6026,
+    6027,
+    6400,
+    6401,
+    6402,
+    6403,
+    6404
+  ],
+  "tier_mapping_verified": false,
+  "division_scope_verified": false,
+  "write_authorized": false,
+  "game_writes": 0
+}

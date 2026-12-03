@@ -1,0 +1,21 @@
+test_depth_unavailable (test_perfil_alcance_anual.DepthCoverage.test_depth_unavailable) ... ok
+test_groups_do_not_claim_tiers (test_perfil_alcance_anual.DepthCoverage.test_groups_do_not_claim_tiers) ... ok
+test_partial_depth_create (test_perfil_alcance_anual.DepthCoverage.test_partial_depth_create) ... ok
+test_partial_depth_reuse (test_perfil_alcance_anual.DepthCoverage.test_partial_depth_reuse) ... ok
+test_scope_reports_missing_levels (test_perfil_alcance_anual.DepthCoverage.test_scope_reports_missing_levels) ... ok
+test_ambiguous_year (test_perfil_alcance_anual.Profiles.test_ambiguous_year) ... ok
+test_changed_settings (test_perfil_alcance_anual.Profiles.test_changed_settings) ... ok
+test_female (test_perfil_alcance_anual.Profiles.test_female) ... ok
+test_missing_country_create (test_perfil_alcance_anual.Profiles.test_missing_country_create) ... ok
+test_missing_country_reuse (test_perfil_alcance_anual.Profiles.test_missing_country_reuse) ... ok
+test_missing_db (test_perfil_alcance_anual.Profiles.test_missing_db) ... ok
+test_new_ids (test_perfil_alcance_anual.Profiles.test_new_ids) ... ok
+test_no_authorization (test_perfil_alcance_anual.Profiles.test_no_authorization) ... ok
+test_other_career (test_perfil_alcance_anual.Profiles.test_other_career) ... ok
+test_other_db (test_perfil_alcance_anual.Profiles.test_other_db) ... ok
+test_two_db_ids_same_local_comp (test_perfil_alcance_anual.Profiles.test_two_db_ids_same_local_comp) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.018s
+
+OK

@@ -1,0 +1,320 @@
+{
+  "status": "STRUCTURAL_SCOPE_PARTIAL",
+  "countries": [
+    {
+      "nation_code": 755,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Bundesliga",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 757,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Profvoetbal 1A",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 761,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "HNL",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 765,
+      "minimum_levels_candidate": 2,
+      "distinct_competitions": 1,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "EFL Championship",
+      "references": [
+        7
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 769,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Ligue 1",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 771,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Bundesliga",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 776,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 1,
+      "missing_minimum": 0,
+      "tier_mapping_verified": false,
+      "division_label": "Serie A",
+      "references": [
+        22
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 784,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Eredivisie",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 788,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Liga Portugal",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 796,
+      "minimum_levels_candidate": 4,
+      "distinct_competitions": 1,
+      "missing_minimum": 3,
+      "tier_mapping_verified": false,
+      "division_label": "Segunda Federación",
+      "references": [
+        51
+      ],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 799,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Süper Lig",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1649,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 0,
+      "missing_minimum": 1,
+      "tier_mapping_verified": false,
+      "division_label": "Liga Profesional",
+      "references": [],
+      "playable_mode": "UNKNOWN"
+    },
+    {
+      "nation_code": 1651,
+      "minimum_levels_candidate": 1,
+      "distinct_competitions": 1,
+      "missing_minimum": 0,
+      "tier_mapping_verified": false,
+      "division_label": "Brasileirão",
+      "references": [
+        124
+      ],
+      "playable_mode": "UNKNOWN"
+    }
+  ],
+  "configured_countries": 13,
+  "countries_with_candidates": 4,
+  "missing_country_candidates": [
+    755,
+    757,
+    761,
+    769,
+    771,
+    784,
+    788,
+    799,
+    1649
+  ],
+  "split_formats_held": [
+    {
+      "reference": 293,
+      "season": 2027,
+      "nation_code": 755,
+      "main_fixtures": 132,
+      "split_fixtures": 60,
+      "other_fixtures": 3
+    }
+  ],
+  "regular_stage_candidates_held": [
+    {
+      "reference": 8,
+      "season": 2027,
+      "nation_code": 765,
+      "database_id_candidate": 12,
+      "regular_stage": 217,
+      "regular_teams": 24,
+      "regular_fixtures": 552,
+      "other_fixtures": 7,
+      "other_team_count": 0,
+      "later_stages_only": true,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 11,
+      "season": 2027,
+      "nation_code": 769,
+      "database_id_candidate": 16,
+      "regular_stage": 288,
+      "regular_teams": 18,
+      "regular_fixtures": 306,
+      "other_fixtures": 2,
+      "other_team_count": 1,
+      "later_stages_only": true,
+      "exact_regular_tables": 0,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 16,
+      "season": 2027,
+      "nation_code": 771,
+      "database_id_candidate": 22,
+      "regular_stage": 299,
+      "regular_teams": 18,
+      "regular_fixtures": 306,
+      "other_fixtures": 2,
+      "other_team_count": 1,
+      "later_stages_only": true,
+      "exact_regular_tables": 0,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 20,
+      "season": 2027,
+      "nation_code": 784,
+      "database_id_candidate": 29,
+      "regular_stage": 393,
+      "regular_teams": 18,
+      "regular_fixtures": 306,
+      "other_fixtures": 15,
+      "other_team_count": 6,
+      "later_stages_only": false,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 45,
+      "season": 2027,
+      "nation_code": 788,
+      "database_id_candidate": 60,
+      "regular_stage": 432,
+      "regular_teams": 18,
+      "regular_fixtures": 306,
+      "other_fixtures": 2,
+      "other_team_count": 1,
+      "later_stages_only": true,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 52,
+      "season": 2027,
+      "nation_code": 796,
+      "database_id_candidate": 68,
+      "regular_stage": 501,
+      "regular_teams": 22,
+      "regular_fixtures": 462,
+      "other_fixtures": 6,
+      "other_team_count": 0,
+      "later_stages_only": true,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 125,
+      "season": 2028,
+      "nation_code": 1651,
+      "database_id_candidate": 102424,
+      "regular_stage": 3399,
+      "regular_teams": 4,
+      "regular_fixtures": 12,
+      "other_fixtures": 50,
+      "other_team_count": 8,
+      "later_stages_only": false,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 293,
+      "season": 2027,
+      "nation_code": 755,
+      "database_id_candidate": 136543,
+      "regular_stage": 187,
+      "regular_teams": 12,
+      "regular_fixtures": 132,
+      "other_fixtures": 63,
+      "other_team_count": 0,
+      "later_stages_only": true,
+      "exact_regular_tables": 0,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 448,
+      "season": 2028,
+      "nation_code": 1651,
+      "database_id_candidate": 302205,
+      "regular_stage": 3428,
+      "regular_teams": 4,
+      "regular_fixtures": 12,
+      "other_fixtures": 52,
+      "other_team_count": 8,
+      "later_stages_only": false,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    },
+    {
+      "reference": 491,
+      "season": 2028,
+      "nation_code": 1651,
+      "database_id_candidate": 313212,
+      "regular_stage": 594,
+      "regular_teams": 7,
+      "regular_fixtures": 42,
+      "other_fixtures": 6,
+      "other_team_count": 0,
+      "later_stages_only": true,
+      "exact_regular_tables": 1,
+      "division_verified": false,
+      "write_authorized": false
+    }
+  ],
+  "division_scope_verified": false,
+  "write_authorized": false
+}

@@ -1,0 +1,144 @@
+{
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "build": "27.1.1+2511875",
+  "source": "Interpretacion explicita de las etiquetas declaradas en evaluacion_jugable_20261201_115150_532879.json para este par exclusivamente",
+  "divisions": [
+    {
+      "reference": 0,
+      "nation_code": 757,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Belgica - Primera Division"
+    },
+    {
+      "reference": 7,
+      "nation_code": 765,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Premier League"
+    },
+    {
+      "reference": 8,
+      "nation_code": 765,
+      "tier": 2,
+      "group": 1,
+      "season": 2027,
+      "label": "Championship"
+    },
+    {
+      "reference": 11,
+      "nation_code": 769,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Ligue 1"
+    },
+    {
+      "reference": 16,
+      "nation_code": 771,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Bundesliga"
+    },
+    {
+      "reference": 20,
+      "nation_code": 784,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Eredivisie"
+    },
+    {
+      "reference": 22,
+      "nation_code": 776,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Serie A"
+    },
+    {
+      "reference": 45,
+      "nation_code": 788,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "Liga Portugal"
+    },
+    {
+      "reference": 51,
+      "nation_code": 796,
+      "tier": 1,
+      "group": 1,
+      "season": 2027,
+      "label": "LaLiga"
+    },
+    {
+      "reference": 52,
+      "nation_code": 796,
+      "tier": 2,
+      "group": 1,
+      "season": 2027,
+      "label": "LaLiga 2"
+    },
+    {
+      "reference": 6026,
+      "nation_code": 796,
+      "tier": 3,
+      "group": 1,
+      "season": 2027,
+      "label": "Primera Federacion grupo 1"
+    },
+    {
+      "reference": 6027,
+      "nation_code": 796,
+      "tier": 3,
+      "group": 2,
+      "season": 2027,
+      "label": "Primera Federacion grupo 2"
+    },
+    {
+      "reference": 6400,
+      "nation_code": 796,
+      "tier": 4,
+      "group": 1,
+      "season": 2027,
+      "label": "Segunda Federacion grupo 1"
+    },
+    {
+      "reference": 6401,
+      "nation_code": 796,
+      "tier": 4,
+      "group": 2,
+      "season": 2027,
+      "label": "Segunda Federacion grupo 2"
+    },
+    {
+      "reference": 6402,
+      "nation_code": 796,
+      "tier": 4,
+      "group": 3,
+      "season": 2027,
+      "label": "Segunda Federacion grupo 3"
+    },
+    {
+      "reference": 6403,
+      "nation_code": 796,
+      "tier": 4,
+      "group": 4,
+      "season": 2027,
+      "label": "Segunda Federacion grupo 4"
+    },
+    {
+      "reference": 6404,
+      "nation_code": 796,
+      "tier": 4,
+      "group": 5,
+      "season": 2027,
+      "label": "Segunda Federacion grupo 5"
+    }
+  ]
+}
