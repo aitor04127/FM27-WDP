@@ -212,4 +212,6 @@ class MultifactorPersistence(unittest.TestCase):
   self.assertEqual(self.capture(r,a)['status'],'OBSERVATION_NOT_RECORDED')
   local=self.folder/'local';local.mkdir();(local/AUTO_FLAG).write_text(AUTO_TOKEN)
   obs=AutomaticObservationRecorder(local,self.folder/'plugin',self.folder/'saves',self.folder/'events.jsonl',lambda:r['challenge'],lambda:r['captured_utc'],lambda *a,**k:None)
-  self.assertFalse(obs.wants(r['gate'],r['challenge']));self.assertIsNone(obs.record(self.reg,r['gate'],a,r['challenge'],lambda:None));self.assertFalse((local/NAME).exists())
+  self.assertTrue(obs.wants(r['gate'],r['challenge']));self.assertEqual(obs.record(self.reg,r['gate'],a,r['challenge'],lambda:None)['status'],'OBSERVATION_NOT_RECORDED');self.assertFalse((local/NAME).exists())
+  from registro_observado import PARTIAL_NAME
+  self.assertFalse((local/PARTIAL_NAME).exists())

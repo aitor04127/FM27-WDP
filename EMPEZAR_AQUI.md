@@ -1,3 +1,9 @@
+# Continuación vigente · persistencia aislada de identidad parcial (03/12/2026, base remota c4dca6f)
+
+Girona Windows validado: candidato parcial SHA b3a26a86…, 63.516/64.327, 811 indecodificables, 51,4 s, sin errores de contexto. No repetir clasificación ni escritor. Se conserva evidencia LOAD parcial en SQLite separado `wdp_identidad_parcial.sqlite3` con evento/perfil/cobertura revalidados y permisos falsos, sin nodos/aristas ni producción. Menú fuente opt-in actualizado; 116 pruebas menú PASS (5 nuevas), 83/85 raíz (2 errores de dependencia Linux). Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md` y `evidencia/persistencia_identidad_parcial_20261203/`. Validar en Windows y desplegar solo con autorización; probar una captura residente del resultado Girona existente, sin guardar. 22 objetivos y estados 13/8/1 intactos.
+
+---
+
 # Continuación vigente · captura residente A validada (03/12/2026, base remota 5aa64fa)
 
 `MENU_MULTIFACTOR_READ_ONLY`, PID 29160, loads=1, LOAD, una captura automática real tras reiniciar FM; grafo SQLite conservado. No repetir A ni escritor. Nuevo diagnóstico de cobertura parcial para LOAD con evento y contexto corroborados, `partial_file_candidate` separado y `file_candidate=null`, nunca registra aristas ni autoriza escritura. Leer `documentacion/OBSERVACION_AUTOMATICA_IDENTIDAD.md` y `evidencia/identidad_parcial_20261203/`. 111 pruebas menú PASS (7 nuevas), CLI/empaquetado 58 sin error de 60; dos errores por `backports.zstd` ausente en Python 3.13. Validar Windows 3.14 y probar CLI de solo lectura sobre `WDP_SPORTS_GIRONA_2028_RESULT.fm` tras nueva carga, sin guardar, sin `--record-observation`, sin desplegar. 22 objetivos y estados 13/8/1 intactos.

@@ -100,9 +100,68 @@ def profile_from_observation(record):
     except (KeyError,ValueError,TypeError,AttributeError):return None
 
 
+PARTIAL_NAME='wdp_identidad_parcial.sqlite3'
+
+
+def capture_partial(folder,gate,advice,trace,read_ch,start,clock,guard,origin):
+    """Store a fresh partial LOAD receipt, never in the lineage graph.
+    No replay into production, no SAVE edges, no promotion of missing players.
+    """
+    from identidad_carrera import FLAGS as AF
+    from identidad_multifactor import event_hint, profile_key, SUPPORTED
+    from eventos_guardado import same_observer_cursor
+    from menu_core import session, challenge_valid
+    from diagnostico_sesion import encoded
+    from menu_bridge import exclusive_worker
+    base=dict(status='OBSERVATION_NOT_RECORDED',**FLAGS)
+    if origin not in ('CLI_MULTIFACTOR_READ_ONLY','MENU_MULTIFACTOR_READ_ONLY'):return base
+    def validate():
+        guard(); ch=read_ch();t=clock()
+        if not challenge_valid(ch,t) or session(start)!=session(ch) or not same_observer_cursor(start,ch):return None
+        h=event_hint(trace,gate,read_ch,clock)
+        if not h or h['status']!='EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY' or not same_observer_cursor(h,ch):return None
+        m=advice['multifactor'];sha=hex_valid(h['partial_file_candidate'])
+        if advice.get('status') not in SUPPORTED or any(type(x.get(k)) is not type(v) or x[k]!=v for x in (advice,m) for k,v in AF.items()):return None
+        if m['status']!='MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY' or m['name_observation']!='CORRELATED_EVENT_AND_PARTIAL_POPULATION' or m['file_candidate'] is not None or m['selected_parent'] is not None or m['selected_checkpoint'] is not None or m['partial_file_candidate']!=sha:return None
+        if m.get('career_candidate')!=advice.get('career_candidate'):return None
+        keys=('operation','run','request_seq','loads','pid','nonce','event_utc','observer_cursor')
+        if any(m['event'].get(k)!=h[k] for k in keys):return None
+        cov={k:h[k] for k in ('matched','undecoded','players')}
+        if m['partial_coverage']!=cov:return None
+        cs=[c for c in gate['candidates'] if c['sha']==sha];ms=[c for c in m['candidates'] if c['sha']==sha]
+        if len(cs)!=1 or len(ms)!=1:return None
+        c=cs[0]; mc=ms[0]; p=mc['profile'];date=date_valid(gate['date']);word=c['disk_identity_candidate']
+        if (mc['matched'],mc['undecoded'],mc['date'],mc['disk_word_candidate'])!=(h['matched'],h['undecoded'],date,word):return None
+        if type(word) is not int or not 0<word<2**32:return None
+        if (p['sha'],p['date'],p['disk_word_candidate'],p['source'])!=(sha,date,word,'disk_summary_not_live'):return None
+        settings,_=profile_key(p)
+        if p['configuration_hash']!=hashlib.sha256(json.dumps(settings,ensure_ascii=False,separators=(',',':')).encode()).hexdigest():return None
+        receipt=dict(schema=1,scope='partial_load_advisory_only',sha=sha,date=date,word=word,career_candidate=advice.get('career_candidate'),coverage=cov,
+                     profile=p,event={k:h[k] for k in keys},origin=origin,**AF)
+        guard();last=read_ch()
+        if session(ch)!=session(last) or not same_observer_cursor(ch,last) or not challenge_valid(last,clock()) or not 0<=clock()-h['event_utc']<=180:return None
+        return receipt
+    try:receipt=validate()
+    except (OSError,ValueError,TypeError,KeyError,AttributeError):return base
+    if receipt is None:return base
+    folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
+    with exclusive_worker(folder/'observation.lock'):
+        try:again=validate()
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):return base
+        if again!=receipt:return base
+        raw=encoded(receipt);digest=hashlib.sha256(raw).hexdigest()
+        # Distinct from NAME: no graph reader can accidentally promote this record.
+        with closing(sqlite3.connect(folder/PARTIAL_NAME)) as db,db:
+            db.execute('CREATE TABLE IF NOT EXISTS partial_load(digest TEXT PRIMARY KEY, sha TEXT NOT NULL, receipt_json TEXT NOT NULL)')
+            cur=db.execute('INSERT OR IGNORE INTO partial_load VALUES(?,?,?)',(digest,receipt['sha'],raw.decode()))
+            updated=cur.rowcount==1
+    return dict(base,status='PARTIAL_OBSERVATION_RECORDED' if updated else 'PARTIAL_OBSERVATION_ALREADY_RECORDED',
+                partial_file_candidate=receipt['sha'],operation='LOAD',partial_coverage=receipt['coverage'],receipt_digest=digest,folder=str(folder))
+
+
 def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,guard,*,origin='CLI_MULTIFACTOR_READ_ONLY'):
     """Shared recording into the isolated observed store, never production.
-    Only create the local store for a validated complete candidate observation.
+    Complete observations use the graph; partial LOADs use a separate receipt store.
     """
     from diagnostico_sesion import DiagnosticRecorder,make_observation
     from automatizacion import closed_state
@@ -111,6 +170,8 @@ def capture_multifactor(folder,registry,gate,advice,trace,read_ch,start,clock,gu
     from menu_bridge import exclusive_worker
     base=dict(status='OBSERVATION_NOT_RECORDED',**FLAGS)
     if origin not in ('CLI_MULTIFACTOR_READ_ONLY','MENU_MULTIFACTOR_READ_ONLY'):raise ValueError('Origen de captura no permitido')
+    if advice.get('multifactor',{}).get('status')=='MULTIFACTOR_PARTIAL_FILE_CANDIDATE_ONLY':
+        return capture_partial(folder,gate,advice,trace,read_ch,start,clock,guard,origin)
     if advice.get('multifactor',{}).get('status')!='MULTIFACTOR_FILE_CANDIDATE_ONLY':return base
     guard();before=read_ch();rows=read_event_rows(trace);after=read_ch();t=clock();guard()
     if session(start)!=session(before) or not same_observer_cursor(start,before):return base
@@ -137,6 +198,7 @@ class AutomaticObservationRecorder:
     """Opt-in menu adapter; reuse the shared capture/lock/store and never
     publish its result as authority. An unchanged successful cursor is skipped.
     No marker, stale event, or non-unique file means no automatic observation.
+    Partial LOADs are stored separately and never enter the graph.
     """
     def __init__(self, folder, plugin, saves, event_trace, read_ch, clock, trace):
         self.folder=Path(folder);self.plugin=Path(plugin);self.saves=Path(saves)
@@ -162,7 +224,9 @@ class AutomaticObservationRecorder:
             current=self.read_ch()
             if not challenge_valid(current,self.clock()) or session(current)!=key[0] or not same_observer_cursor(anchor,current):return False
             hint=event_hint(self.event_trace,gate,self.read_ch,self.clock)
-            if not hint or hint.get('status')!='EVENT_NAME_POPULATION_CANDIDATE_ONLY' or not same_observer_cursor(hint,anchor):return False
+            if not hint or not same_observer_cursor(hint,anchor):return False
+            if hint.get('status')=='EVENT_NAME_PARTIAL_POPULATION_CANDIDATE_ONLY':return True
+            if hint.get('status')!='EVENT_NAME_POPULATION_CANDIDATE_ONLY':return False
             c=[c for c in gate.get('candidates',[]) if c['sha']==hint['checkpoint_candidate']]
             return len(c)==1 and c[0]['undecoded']==0 and c[0]['matched']==gate['players']
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return False
@@ -176,7 +240,7 @@ class AutomaticObservationRecorder:
             if not self.enabled():raise ValueError('Observacion automatica desactivada')
             if not same_observer_cursor(anchor,self.read_ch()):raise ValueError('Cursor cambiado')
         r=capture_multifactor(self.folder,registry,gate,advice,self.event_trace,self.read_ch,anchor,self.clock,checked,origin='MENU_MULTIFACTOR_READ_ONLY')
-        if r['status'] in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED'):
+        if r['status'] in ('OBSERVATION_RECORDED','OBSERVATION_ALREADY_RECORDED','PARTIAL_OBSERVATION_RECORDED','PARTIAL_OBSERVATION_ALREADY_RECORDED'):
             self.last=(session(anchor),observer_cursor(anchor))
         self.trace('automatic_observation',status=r['status'])
         return r

@@ -95,6 +95,70 @@ class MultifactorTests(unittest.TestCase):
         self.assertTrue(publishable_advice(advice,g['status'],self.ch,self.f.t))
         t=self.f.t+181
         self.assertFalse(publishable_advice(dict(advice,observed_utc=t),g['status'],dict(self.ch,utc=t),t))
+    def partial_capture_fixture(self,td):
+        from registro_observado import capture_multifactor
+        folder=Path(td)/'local';trace=Path(td)/'events.jsonl';trace.write_text('\n'.join(map(json.dumps,self.f.rows))+'\n')
+        g=self.partial_gate();h=self.partial_hint(g)
+        advice=dict(self.advice,multifactor=combine(self.advice,g,self.rows,self.profiles(),[],h))
+        def capture(a=advice,ch=self.ch,now=self.f.t):
+            return capture_multifactor(folder,None,g,a,trace,lambda:ch,self.ch,lambda:now,lambda:None)
+        return folder,trace,g,advice,capture
+    def test_partial_receipt_persistent_and_idempotent(self):
+        import sqlite3
+        from contextlib import closing
+        from registro_observado import NAME,PARTIAL_NAME
+        with tempfile.TemporaryDirectory() as td:
+            folder,trace,g,a,capture=self.partial_capture_fixture(td)
+            r=capture();self.assertEqual(r['status'],'PARTIAL_OBSERVATION_RECORDED')
+            self.assertEqual(capture()['status'],'PARTIAL_OBSERVATION_ALREADY_RECORDED')
+            self.assertFalse((folder/NAME).exists());self.assertFalse((folder/'WDP_DIAGNOSTICO.zip').exists())
+            with closing(sqlite3.connect(folder/PARTIAL_NAME)) as db:
+                rows=db.execute('SELECT digest,sha,receipt_json FROM partial_load').fetchall()
+            self.assertEqual(len(rows),1);digest,sha,raw=rows[0];receipt=json.loads(raw)
+            self.assertEqual((digest,sha),(r['receipt_digest'],self.f.b));self.assertEqual(receipt['coverage']['undecoded'],201)
+            self.assertEqual(receipt['origin'],'CLI_MULTIFACTOR_READ_ONLY')
+            for k,v in FLAGS.items():self.assertIs(receipt[k],v)
+    def test_partial_receipt_rejects_modified_context_or_event(self):
+        with tempfile.TemporaryDirectory() as td:
+            folder,trace,g,a,capture=self.partial_capture_fixture(td)
+            for change in ('flag','sha','event','profile','coverage','parent','career'):
+                b=copy.deepcopy(a);m=b['multifactor']
+                if change=='flag':m['write_authorized']=True
+                elif change=='sha':m['partial_file_candidate']=self.other
+                elif change=='event':m['event']['request_seq']+=1
+                elif change=='profile':m['candidates'][0]['profile']['configuration_hash']='f'*64
+                elif change=='coverage':m['partial_coverage']['undecoded']+=1
+                elif change=='parent':m['selected_parent']=self.other
+                else:m['career_candidate']='wrong'
+                with self.subTest(change=change):self.assertEqual(capture(b)['status'],'OBSERVATION_NOT_RECORDED')
+            self.assertFalse(folder.exists())
+    def test_partial_receipt_preserves_existing_graph_and_bundle(self):
+        from registro_observado import NAME,PARTIAL_NAME
+        with tempfile.TemporaryDirectory() as td:
+            folder,trace,g,a,capture=self.partial_capture_fixture(td)
+            folder.mkdir();(folder/NAME).write_bytes(b'existing graph');(folder/'WDP_DIAGNOSTICO.zip').write_bytes(b'existing bundle')
+            self.assertEqual(capture()['status'],'PARTIAL_OBSERVATION_RECORDED')
+            self.assertEqual((folder/NAME).read_bytes(),b'existing graph')
+            self.assertEqual((folder/'WDP_DIAGNOSTICO.zip').read_bytes(),b'existing bundle')
+            self.assertTrue((folder/PARTIAL_NAME).exists())
+
+    def test_partial_receipt_refuses_stale_or_changed_cursor(self):
+        with tempfile.TemporaryDirectory() as td:
+            folder,trace,g,a,capture=self.partial_capture_fixture(td)
+            t=self.f.t+181
+            self.assertEqual(capture(ch=dict(self.ch,utc=t),now=t)['status'],'OBSERVATION_NOT_RECORDED')
+            self.assertEqual(capture(ch=dict(self.ch,observer_cursor=dict(self.ch['observer_cursor'],seq=100)))['status'],'OBSERVATION_NOT_RECORDED')
+            self.assertFalse(folder.exists())
+    def test_partial_automatic_load_uses_separate_store(self):
+        from registro_observado import AutomaticObservationRecorder,AUTO_FLAG,AUTO_TOKEN,NAME,PARTIAL_NAME
+        with tempfile.TemporaryDirectory() as td:
+            folder,trace,g,a,capture=self.partial_capture_fixture(td)
+            observer=AutomaticObservationRecorder(folder,Path(td)/'plugin',Path(td)/'saves',trace,lambda:self.ch,lambda:self.f.t,lambda *a,**k:None)
+            self.assertFalse(observer.wants(g,self.ch));folder.mkdir();(folder/AUTO_FLAG).write_text(AUTO_TOKEN)
+            self.assertTrue(observer.wants(g,self.ch))
+            self.assertEqual(observer.record(None,g,a,self.ch,lambda:None)['status'],'PARTIAL_OBSERVATION_RECORDED')
+            self.assertFalse(observer.wants(g,self.ch));self.assertTrue((folder/PARTIAL_NAME).exists());self.assertFalse((folder/NAME).exists())
+
     def test_missing_context_not_equivalent(self):
         r=self.check(combine(self.advice,self.g,self.rows,{},[{'error':'unavailable'}]))
         self.assertIsNone(r['candidates'][0]['profile']);self.assertEqual(r['candidates'][0]['anchor_comparisons'],[])
