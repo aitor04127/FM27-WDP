@@ -1,3 +1,9 @@
+# Continuación vigente · copia deportiva en games (03/12/2026)
+
+Windows superó 52 Python, 19 Rust y el filtro de disco; al mover la copia a games se detuvo antes de escribir. Nueva variante deportiva crea dos archivos exclusivos en games, conserva evidencia y reserva en AppData. Leer el último apartado de BETA_DEPORTIVA_NATIVA y SEGUIMIENTO. Validar la compilación, archivar el aborto únicamente mediante `--archive-aborted-copy` con el informe auténtico y sin reserva; luego cargar el Girona original y ejecutar el ensayo con confirmaciones explícitas. No mover, sobrescribir ni borrar ningún .fm, no reinstalar el menú. 57 pruebas específicas Python superadas en Linux; nueva compilación Windows y persistencia pendientes. Los 22 objetivos conservan sus estados.
+
+---
+
 # Continuación vigente · lector deportivo acotado (base GitHub f16bd8a)
 
 El ensayo Windows superó la discrepancia de los dos nombres y quedó en el filtro de guardados de solo lectura; `beta_anual_nativa.py` acumuló 821,81 s de CPU. Se reutiliza el lector aislado del menú con traza y límites por operación, sin reducir cobertura ni autorizar escrituras. 52 pruebas específicas, 1.110 Python totales en Linux. Cancelar el proceso anterior solo si sigue en esa fase, sin aceptar confirmaciones posteriores. Validar en Windows y repetir únicamente el ensayo supervisado si no existe reserva/copia; conservar logs de cualquier archivo no verificado. La velocidad real y persistencia de los 13 PA siguen pendientes. Ver SEGUIMIENTO y BETA_DEPORTIVA_NATIVA. Los 22 objetivos conservan sus estados.
@@ -180,3 +186,5 @@ Avance actual: motor de rendimiento oficial, `documentacion/MOTOR_RENDIMIENTO_OF
 
 ### Última continuación vigente: continuidad deportiva oficial
 Usar HEAD y `documentacion/CONTINUIDAD_OFICIAL_1_0.md`. 1.072 pruebas Python. El usuario acuerda sumar estadísticas oficiales de todos los clubes dentro de la ventana anual y reducir PA por falta real de continuidad; conservar CA. Agregador y previsualización aislados, umbrales provisionales, sin atribución real de etapas ni disponibilidad aún. Priorizar extracción real y conexión de estadísticas/automatización; no instalar ni habilitar escrituras. Mantener los 22 objetivos originales y 14/15/18 pospuestos.
+
+Regresión de esta actualización: 1.115/1.115 pruebas Python superadas en Linux; Rust no ejecutado. Ver `evidencia/copia_deportiva_en_games/`.

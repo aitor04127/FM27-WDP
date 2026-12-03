@@ -16,7 +16,7 @@ from registro_diario_nativo import checked_plan
 from registro_copia_anual import CopyCycleLedger, lineage
 from transaccion_anual import native_digest, ordered, population, apply_expected
 from registro import identify
-from beta_copia_girona import trial, confirm, save_json
+from beta_copia_girona import trial, confirm, save_json, sports_paths
 from wdp_read_guard_0978 import BoundedDisk
 
 TARGET_SHA = '9d87bce611f1bf7d5d9175b484847c5329a6573f620b44b7fa2843f6a1d61bcd'
@@ -199,7 +199,7 @@ def run(folder, root, report):
         w.require(w.sha_file(base)[0]==w.pf.BASE and w.sha_file(cur)[0]==w.pf.CURRENT and
                   w.sha_file(exe)[0]==w.pf.READER_SHA and w.sha_file(native)[0]==native_sha,
                   'Guardados de referencia o ejecutables distintos')
-    files_ok()
+    files_ok();sports_paths(cur)
     print('Carga el Girona original 2028, mantenlo en pausa y abre WDP > Temporada. No guardes ni avances.',flush=True)
     # The installed menu stays strict. This one supervised trial establishes
     # its own fresh, historical-proof-backed state without changing the menu DB.
@@ -255,6 +255,7 @@ def run(folder, root, report):
                 'PREPARAR COPIA DEPORTIVA')
         guard();files_guard();w.require(w.same(second,live()),'Poblacion cambiada')
         # Exclusive creation blocks a second process and any later attempt.
+        sports_paths(cur)
         work.mkdir(parents=True,exist_ok=False)
         save_json(work/'sports_preview.json',sports)
         save_json(work/'source_plan.json',plan)
@@ -266,10 +267,52 @@ def run(folder, root, report):
         return trial(report,plan,second,ch,exe,native,base,cur,guard,work,registered=policy)
 
 
+def archive_aborted_copy(root, saves, report_path):
+    """One narrow recovery for the observed missing copy, never a writer retry."""
+    work=root/'ensayo_2028'
+    old_copy=work/'WDP_BETA_COPY.fm'
+    report=w.pf.read(report_path)
+    w.require(report.get('tool')=='WDP native sports copy trial' and
+              report.get('status')=='BLOCKED_BEFORE_WRITE' and report.get('stage')=='copy_prepare' and
+              report.get('writer_started') is False and type(report.get('game_writes')) is int and report['game_writes']==0 and
+              report.get('write_authorized') is False and 'WinError 2' in report.get('error','') and
+              report.get('copy')==str(old_copy) and not os.path.lexists(old_copy),
+              'Informe no acredita el aborto por copia ausente antes de escritura')
+    w.require(work.is_dir() and not work.is_symlink() and work.resolve()==work.absolute() and
+              not list(root.glob('registered_copy_cycles.sqlite3*')),
+              'Hay reserva o espacio no verificable: no recuperar')
+    allowed={'sports_preview.json','source_plan.json','historical_names.json'}
+    entries=list(work.iterdir())
+    w.require({p.name for p in entries}==allowed and all(p.is_file() and not p.is_symlink() for p in entries),
+              'Evidencias adicionales o ausentes: conservar y no repetir')
+    plan=check_sports_plan(w.pf.read(work/'source_plan.json'))
+    w.require(report.get('career')==plan['career'] and report.get('checkpoint')==plan['checkpoint'] and
+              report.get('targets')==len(plan['changes']), 'Informe ajeno al plan abortado')
+    cur=saves/'GIRONA_TEST_2028v086.fm';base=saves/'GIRONA_TEST_MUNDIAL_v086.fm';moved=saves/'WDP_BETA_COPY.fm'
+    w.require(w.sha_file(cur)[0]==w.pf.CURRENT and w.sha_file(base)[0]==w.pf.BASE and
+              w.sha_file(moved)[0]==w.pf.CURRENT and not moved.samefile(cur),
+              'Guardados no coinciden con referencias; no recuperar')
+    sports_paths(cur)
+    # Fixed archive also prevents silently recycling the recovery path.
+    archive=root/'ensayo_2028_abortado_ruta'
+    w.require(not os.path.lexists(archive),'Ya existe archivo del aborto; no repetir recuperacion')
+    save_json(work/'aborted_report.json',report)
+    work.rename(archive)
+    return archive
+
+
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=w.pf.PLUGIN);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=w.pf.PLUGIN);p.add_argument('--archive-aborted-copy',type=Path);a=p.parse_args()
     if os.name!='nt': print('Solo Windows.');return 1
     root=Path(os.environ['LOCALAPPDATA'])/'WDP'/'beta_deportiva_nativa'
+    if a.archive_aborted_copy is not None:
+        try:
+            cfg=w.pf.read(a.folder/'menu_config.json')
+            confirm('Archivar solo evidencias del aborto sin escritura? No se modifican partidas.', 'ARCHIVAR ABORTO SIN ESCRITURA')
+            archive=archive_aborted_copy(root,Path(cfg['saves']).resolve(),a.archive_aborted_copy)
+            print('ABORTO ARCHIVADO:',archive,flush=True);return 0
+        except (Exception,KeyboardInterrupt) as e:
+            print('RECUPERACION BLOQUEADA:',e,flush=True);return 1
     report=dict(schema=1,tool='WDP native sports copy trial',status='BLOCKED_BEFORE_WRITE',stage='start',writer_started=False,**FLAGS)
     try: rc=run(a.folder,root,report)
     except (Exception,KeyboardInterrupt) as e: report['error']=str(e)[:3000];rc=1

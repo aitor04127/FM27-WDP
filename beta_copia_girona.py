@@ -18,6 +18,8 @@ REFERENCE='0501a2c00e955cc98a3a61f553989e809c041f4a30314673d434b13eefc8495e'
 SUCCESS='BETA_COPY_PERSISTENCE_VERIFIED'
 TRIAL_POPULATION=64327
 TRIAL_TARGETS=184
+SPORTS_COPY_NAME='WDP_SPORTS_GIRONA_2028_COPY.fm'
+SPORTS_RESULT_NAME='WDP_SPORTS_GIRONA_2028_RESULT.fm'
 
 
 def require(ok,msg):
@@ -62,6 +64,14 @@ def fresh_result(path,work,protected):
     return p
 
 
+def sports_paths(cur):
+    folder=cur.resolve(strict=True).parent
+    dest=folder/SPORTS_COPY_NAME;result=folder/SPORTS_RESULT_NAME
+    require(not os.path.lexists(dest) and not os.path.lexists(result),
+            'Ya existe copia o resultado deportivo en games: conservar y no repetir')
+    return dest,result
+
+
 def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None):
     from menu_core import challenge_valid,session,single_game,now
     from automatizacion import probe
@@ -90,12 +100,14 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         target_count=len(plan['changes'])
     rebase_plan(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
     original_session=session(ch);native_sha=sha_file(native)[0]
-    dest=work/'WDP_BETA_COPY.fm';result_hint=work/'WDP_BETA_RESULT.fm'
+    sports=registered is not None and registered.get('sports_trial') is True
+    dest,result_hint=sports_paths(cur) if sports else (work/'WDP_BETA_COPY.fm',work/'WDP_BETA_RESULT.fm')
+    result_folder=dest.parent
     protected=(base,cur,dest)
     def files_ok(copy_exists=True):
         require(sha_file(base)[0]==base_sha and sha_file(cur)[0]==current_sha and sha_file(exe)[0]==pf.READER_SHA and sha_file(native)[0]==native_sha,'Original o ejecutable distinto')
         if registered is not None:registered['files_guard']()
-        if copy_exists:require(sha_file(dest)[0]==current_sha and not dest.samefile(cur),'Copia inicial distinta')
+        if copy_exists:require(dest.resolve(strict=True)==dest.absolute() and sha_file(dest)[0]==current_sha and not any(dest.samefile(x) for x in (base,cur)),'Copia inicial distinta')
     def challenge():
         c=pf.read(plugin/'menu_sesion.json')
         require(challenge_valid(c,now()) and single_game(c['pid']),'Sesion no disponible: vuelve a FM y abre WDP')
@@ -133,7 +145,7 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
     require(population(live(current))==before,'Poblacion cambiada tras preflight')
     print(f'\nSOLO COPIA DESECHABLE. Se proponen {target_count} cambios de PA y cero de CA. El original NO se debe guardar.',flush=True)
     confirm('Confirma que esta cargada exactamente '+str(dest)+' y que autorizas modificar exclusivamente esa copia.', token)
-    files_ok();require(population(live(current))==before and not result_hint.exists(),'Estado distinto antes de escribir')
+    files_ok();require(population(live(current))==before and not os.path.lexists(result_hint),'Estado distinto antes de escribir')
     with ExitStack() as stack:
         if registered is None:
             ledger=stack.enter_context(closing(NativeStagingLedger(work/'native_annual_staging.sqlite3')))
@@ -157,9 +169,14 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         require(report.get('ledger',{}).get('status')=='HELD_PENDING_PERSISTENCE','Diario no confirma retencion; no guardar')
         expected=apply_expected(before,plan['changes']);require(population(live(current))==expected,'Poblacion posterior distinta; no guardar')
         files_ok();report.update(stage='held',status='HELD_PENDING_PERSISTENCE',game_writes=target_count)
-        require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
-        print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
-        result=fresh_result(Path(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ').strip().strip('"')),work,protected)
+        if sports:
+            require(not os.path.lexists(result_hint),'El resultado deportivo ya existe; no sobrescribir')
+            print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo EXACTAMENTE en:\n'+str(result_hint)+'\nNO sobrescribas ningun archivo.',flush=True)
+        else:
+            require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
+            print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
+        result=fresh_result(Path(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ').strip().strip('"')),result_folder,protected)
+        if sports:require(result==result_hint and not result_hint.is_symlink(),'Resultado deportivo distinto del nombre autorizado')
         files_ok();result_sha=sha_file(result)[0];require(result_sha!=current_sha,'Resultado identico al original')
         report.update(stage='disk',result_path=str(result),result_sha=result_sha)
         if registered is None:

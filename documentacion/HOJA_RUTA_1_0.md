@@ -82,3 +82,7 @@ Regresión de esta corrección: 1.105/1.105 pruebas Python, incluidas las espec�
 
 
 Lectura deportiva acotada (14/15/20, base f16bd8a): reutilización del lector aislado existente, progreso y traza por archivo, tiempos de cabecera/decodificación acotados, sin omitir candidatos ni permitir escrituras ante incertidumbre. 52 pruebas específicas; 1.110 Python totales. Rendimiento real, caché persistente, identificación universal y ensayo real pendientes. No se añaden ni cierran objetivos: se conservan los 22 y sus estados.
+
+Adaptación de rutas deportivas (18/19/20): Windows completó el filtro de guardados y creó la copia, pero el operador tuvo que moverla para cargarla; bloqueo previo a escritura por ruta ausente. Copia y resultado exclusivos ahora directamente en games, pruebas/diario/reserva permanecen en AppData. Recuperación explícita y limitada del aborto sin escritura. 57 pruebas específicas Python; nueva validación Rust Windows y persistencia pendientes. Se conservan los 22 objetivos y sus estados.
+
+Regresión de esta actualización: 1.115/1.115 pruebas Python superadas en Linux; Rust no ejecutado. Ver `evidencia/copia_deportiva_en_games/`.

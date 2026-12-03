@@ -268,4 +268,41 @@ class SportsDiskGate(unittest.TestCase):
             return result
         self.assertEqual(self.gate(read=read)['status'],'STATE_OR_FILES_CHANGED')
 
+class AbortedCopy(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)
+        folder=Path(self.tmp.name).resolve();self.root=folder/'wdp';self.work=self.root/'ensayo_2028';self.work.mkdir(parents=True)
+        self.saves=folder/'games';self.saves.mkdir()
+        for name,value in [('GIRONA_TEST_2028v086.fm',b'a'),('GIRONA_TEST_MUNDIAL_v086.fm',b'b'),('WDP_BETA_COPY.fm',b'a')]:
+            (self.saves/name).write_bytes(value)
+        self.plan=dict(career='career',checkpoint='sha',changes=[1]*13)
+        for name,value in [('source_plan.json',self.plan),('sports_preview.json',{}),('historical_names.json',{})]:
+            (self.work/name).write_text(json.dumps(value))
+        self.report=dict(tool='WDP native sports copy trial',status='BLOCKED_BEFORE_WRITE',stage='copy_prepare',writer_started=False,game_writes=0,write_authorized=False,error='[WinError 2] missing',copy=str(self.work/'WDP_BETA_COPY.fm'),career='career',checkpoint='sha',targets=13)
+        self.path=folder/'report.json'
+    def archive(self):
+        import hashlib
+        self.path.write_text(json.dumps(self.report))
+        with patch.object(native,'check_sports_plan',lambda p:p), patch.object(native.w.pf,'CURRENT',hashlib.sha256(b'a').hexdigest()), patch.object(native.w.pf,'BASE',hashlib.sha256(b'b').hexdigest()):
+            return native.archive_aborted_copy(self.root,self.saves,self.path)
+    def test_archive_only_prewrite_evidence(self):
+        archive=self.archive()
+        self.assertFalse(self.work.exists());self.assertTrue((archive/'aborted_report.json').is_file())
+        self.assertEqual((self.saves/'WDP_BETA_COPY.fm').read_bytes(),b'a')
+        self.assertEqual((self.saves/'GIRONA_TEST_2028v086.fm').read_bytes(),b'a')
+    def test_archive_blocks_writer_or_unknown_state(self):
+        self.report['writer_started']=True
+        with self.assertRaises(ValueError):self.archive()
+        self.assertTrue(self.work.exists())
+    def test_archive_blocks_ledger_or_extra_evidence(self):
+        for p in (self.root/'registered_copy_cycles.sqlite3-wal',self.work/'reservation.json'):
+            p.touch()
+            with self.assertRaises(ValueError):self.archive()
+            self.assertTrue(self.work.exists());p.unlink()
+    def test_archive_blocks_changed_moved_copy(self):
+        (self.saves/'WDP_BETA_COPY.fm').write_bytes(b'changed')
+        with self.assertRaises(ValueError):self.archive()
+        self.assertTrue(self.work.exists())
+
 if __name__=='__main__':unittest.main()

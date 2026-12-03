@@ -65,6 +65,14 @@ fn registered_gate(m:&Plan,original:&std::path::Path,copy:&std::path::Path,root:
     ensure!(original.extension().and_then(|x|x.to_str()).is_some_and(|x|x.eq_ignore_ascii_case("fm")) && copy.file_name().and_then(|x|x.to_str())==Some("WDP_BETA_COPY.fm"),"invalid registered copy paths");
     Ok(())
 }
+#[cfg(feature="sports-copy-trial")]
+fn sports_paths(original:&std::path::Path,copy:&std::path::Path,work:&std::path::Path,root:&std::path::Path)->Result<()> {
+    ensure!(original!=copy && original.parent()==copy.parent() && !original.starts_with(root) &&
+        original.file_name().and_then(|n|n.to_str())==Some("GIRONA_TEST_2028v086.fm") &&
+        copy.file_name().and_then(|n|n.to_str())==Some("WDP_SPORTS_GIRONA_2028_COPY.fm") &&
+        work==root.join("ensayo_2028").as_path(),"invalid sports copy or workspace paths");
+    Ok(())
+}
 pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Result<()> {
     ensure!(cfg!(windows),"Windows disposable trial only");
     let sports=cli.trial_confirm.as_deref()==Some("SOLO_COPIA_DEPORTIVA_GIRONA");
@@ -88,7 +96,7 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
     let pid=cli.pid.context("explicit PID required")?;
     let original=cli.trial_original.as_ref().context("original path required")?.canonicalize()?;
     let copy=cli.trial_copy.as_ref().context("copy path required")?.canonicalize()?;
-    if !cli.registered_copy {
+    if !cli.registered_copy && !sports {
         ensure!(original!=copy && original.file_name().and_then(|n|n.to_str())==Some("GIRONA_TEST_2028v086.fm") && copy.file_name().and_then(|n|n.to_str())==Some("WDP_BETA_COPY.fm"),"invalid trial paths");
     }
     #[cfg(feature="registered-copy-trial")]
@@ -97,18 +105,18 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
         let root=PathBuf::from(local).join("WDP").join("beta_registered").canonicalize()?;
         registered_gate(m,&original,&copy,&root)?;
     }
-    let folder=copy.parent().context("copy folder required")?;
+    let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
+    let folder=if sports {journal_parent.as_path()} else {copy.parent().context("copy folder required")?};
     if sports {
         let local=std::env::var_os("LOCALAPPDATA").context("LOCALAPPDATA required")?;
         let root=PathBuf::from(local).join("WDP").join("beta_deportiva_nativa").canonicalize()?;
-        ensure!(folder==root.join("ensayo_2028").as_path() && !original.starts_with(&root),"invalid sports copy workspace");
         #[cfg(feature="sports-copy-trial")]
         {
+            sports_paths(&original,&copy,folder,&root)?;
             let proof:Value=serde_json::from_reader(File::open(folder.join("historical_names.json"))?)?;
             sports_reference(before,&proof)?;
         }
     }
-    let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
     let reservation=cli.trial_reservation.as_ref().context("staging reservation required")?.canonicalize()?;
     ensure!(folder==journal_parent.as_path() && reservation.parent()==Some(folder) && (cli.registered_copy || sports || folder.file_name().and_then(|n|n.to_str())==Some("beta_copia_girona_2028")) && cli.journal.file_name().and_then(|n|n.to_str())==Some("native.jsonl") && reservation.file_name().and_then(|n|n.to_str())==Some("reservation.json"),"invalid trial directory or journal");
     let receipt:Value=serde_json::from_reader(File::open(reservation)?)?;
@@ -144,6 +152,16 @@ mod registered_tests {
 #[cfg(all(test,feature="sports-copy-trial"))]
 mod sports_tests {
     use super::*;
+    #[test] fn sports_copy_in_games_and_evidence_in_appdata() {
+        let original=PathBuf::from("games/GIRONA_TEST_2028v086.fm");
+        let copy=PathBuf::from("games/WDP_SPORTS_GIRONA_2028_COPY.fm");
+        let root=PathBuf::from("appdata/beta_deportiva_nativa");let work=root.join("ensayo_2028");
+        assert!(sports_paths(&original,&copy,&work,&root).is_ok());
+        assert!(sports_paths(&original,&original,&work,&root).is_err());
+        assert!(sports_paths(&original,&PathBuf::from("games/WDP_BETA_COPY.fm"),&work,&root).is_err());
+        assert!(sports_paths(&original,&work.join("WDP_SPORTS_GIRONA_2028_COPY.fm"),&work,&root).is_err());
+        assert!(sports_paths(&original,&copy,&root,&root).is_err());
+    }
     fn fixture()->(Value,Plan) {
         let mut raw:Value=serde_json::from_str(include_str!("../fixtures/python_plan.json")).unwrap();
         raw["career"]=json!("fa9aeba8-7eac-5abc-adb3-7f614495edc7");

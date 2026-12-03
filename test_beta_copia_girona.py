@@ -56,6 +56,18 @@ class BetaCopy(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             p=Path(td);a=p/'original.fm';a.write_bytes(b'a');b=p/'alias.fm';b.hardlink_to(a)
             with self.assertRaises(ValueError):beta.fresh_result(b,p,(a,))
+    def test_sports_paths_preserve_existing_files(self):
+        with tempfile.TemporaryDirectory() as td:
+            games=Path(td);cur=games/'original.fm';cur.write_bytes(b'a')
+            old=games/'WDP_BETA_COPY.fm';old.write_bytes(b'b')
+            dest,result=beta.sports_paths(cur)
+            self.assertEqual(dest,games/beta.SPORTS_COPY_NAME)
+            self.assertEqual(result,games/beta.SPORTS_RESULT_NAME)
+            for path in (dest,result):
+                path.write_bytes(b'c')
+                with self.assertRaises(ValueError):beta.sports_paths(cur)
+                path.unlink()
+            self.assertEqual(old.read_bytes(),b'b')
     def test_exclusive_json_does_not_replace(self):
         with tempfile.TemporaryDirectory() as td:
             p=Path(td)/'report.json';beta.save_json(p,{'x':1})
@@ -100,7 +112,7 @@ class BetaCopy(unittest.TestCase):
                     for p in current['players']:
                         if p['uid'] in (1,2):p['name']='Copy display '+str(p['uid'])
             def fake_input(text):
-                r=work/'result.fm';r.write_bytes(b'changed');return str(r)
+                r=(cur.parent/beta.SPORTS_RESULT_NAME) if sports else work/'result.fm';r.write_bytes(b'changed');return str(r)
             def read(f):
                 if f.name=='menu_sesion.json':return dict(ch)
                 return json.loads(f.read_text())
@@ -153,7 +165,7 @@ class BetaCopy(unittest.TestCase):
                         with beta.closing(CopyCycleLedger(policy['ledger_path'])) as reopened:
                             self.assertEqual(reopened.status(plan,policy['registry']),'BLOCKED_CYCLE_ALREADY_VERIFIED')
                 self.assertFalse(report['production_eligible']);self.assertEqual(len(calls),2)
-            self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual((work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
+            self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual(((cur.parent/beta.SPORTS_COPY_NAME) if sports else work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
     def test_simulated_full_flow(self):self.exercise()
     def test_cancel_before_reserving_or_writing(self):self.exercise(cancel=True)
     def test_failed_native_run_keeps_pending(self):self.exercise(fail_writer=True)
