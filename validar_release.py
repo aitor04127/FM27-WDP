@@ -23,7 +23,8 @@ GROUPS=(('motor','codigo/motor_y_escritores',['discover','-p','test_*.py']),
         ('copy_link','.',['test_confirmar_resultado_anual']),
         ('menu_upgrade','.',['test_actualizar_menu_beta']),
         ('save_observer','.',['test_eventos_guardado']),
-        ('disk_identity','.',['test_identidad_disco','test_diagnosticar_carreras','test_diagnosticar_periodos','test_verificar_reinicio_carrera','test_diagnosticar_contraste_ui','test_diagnosticar_perfil_carrera','test_diagnosticar_ventana_liga','test_diagnosticar_limites_liga','test_diagnosticar_oficiales','test_previsualizar_rendimiento_oficial','test_identidad_carrera','test_auditar_ascendencia_observada','test_auditar_continuidad_residente','test_auditar_calendario_candidato']))
+        ('disk_identity','.',['test_identidad_disco','test_diagnosticar_carreras','test_diagnosticar_periodos','test_verificar_reinicio_carrera','test_diagnosticar_contraste_ui','test_diagnosticar_perfil_carrera','test_diagnosticar_ventana_liga','test_diagnosticar_limites_liga','test_diagnosticar_oficiales','test_previsualizar_rendimiento_oficial','test_identidad_carrera','test_auditar_ascendencia_observada','test_auditar_continuidad_residente','test_auditar_calendario_candidato']),
+        ('resident_local_identity','.', ['test_auditar_identidad_local','test_auditar_componentes_residentes','test_auditar_ramas_residentes','test_auditar_enlace_save_temprano','test_evidencia_continuidad_real_windows']))
 BLOCKERS=('native_windows_build_and_live_preflight','native_career_identity_and_lineage',
           'production_writer_and_real_applied_ledger','automatic_selected_division_mapping',
           'rolling_12_month_stats_and_generic_historical_model','menu_and_installation_end_to_end')

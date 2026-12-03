@@ -1,3 +1,9 @@
+# Continuación vigente · UUID local observado (03/12/2026)
+
+Windows confirma DISTINCT_CORROBORATED_OBSERVED_ROOT_PATHS_ONLY para A/B y SAME_CORROBORATED_OBSERVED_ROOT_PATHS_ONLY para A/descendiente; ambos mantienen COMPONENT_EVIDENCE_INCOMPLETE por la arista antigua sin corroborar. Los dos informes y COMPONENTES_CONTINUIDAD se archivan. Nueva CLI `auditar_identidad_local.py --persist-local` asigna UUID estable a caminos corroborados en SQLite independiente, bloquea fusiones y conflictos, conserva la primera referencia al descubrir un ancestro anterior y calcula calendario condicional sin reservar ciclos. 137 pruebas específicas Linux PASS (11 nuevas, incluye dos ejecuciones CLI con bases originales temporales intactas). Se incluye en validación release. No hay integración automática residente ni identidad nativa certificada; producción bloqueada, sin cambios de instalación ni partidas. Validar dos ejecuciones Windows offline. Ver `documentacion/IDENTIDAD_LOCAL_OBSERVADA.md`. 22 objetivos y 13/8/1 intactos.
+
+---
+
 # Continuación vigente · ramas residentes (03/12/2026)
 
 Base Windows `b0cb4bf`: cinco pruebas de evidencia PASS, repositorio limpio. Comparador de SHA exactos por caminos con recibos residentes, distingue ramas hermanas y anclas distintas sin unir componentes por población o palabra. Refuerzo de recarga: mismo digest de perfil SAVE/LOAD. 13 pruebas nuevas, 93 específicas y 426 menú Linux PASS (solapadas). Reconstrucción del informe Windows archivado y SQLite temporal; sin nueva prueba nativa ni autorización. Ver `documentacion/RAMAS_RESIDENTES.md`. Próxima comprobación: consulta del SQLite real sin nuevos guardados. 22 objetivos y 13/8/1 intactos.
