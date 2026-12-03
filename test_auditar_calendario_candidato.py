@@ -65,6 +65,52 @@ class CandidateCalendar(unittest.TestCase):
         result=audit(self.reg,self.conn,self.settings);self.assertEqual(len(result['receipts']),5);self.assertTrue(all(x['status']=='BLOCKED_RECEIPT' for x in result['receipts']))
 
 
+    def copy_row(self, state='COPY_VERIFIED', result=C, career=None, checkpoint=B):
+        path=self.folder/'registered_copy_cycles.sqlite3';career=career or self.cid
+        with closing(sqlite3.connect(path)) as db,db:
+            db.execute('CREATE TABLE IF NOT EXISTS registered_copy_cycles(career,cycle_year,state,plan_sha,checkpoint,result_sha,receipt)')
+            receipt=dict(schema=1,status='COPY_VERIFIED',career=career,cycle_year=2028,plan_sha='f'*64,checkpoint=checkpoint,result_sha=result,
+                applied=False,production_eligible=False,write_authorized=False,native_save_identity_verified=False,loaded_filename_operator_confirmed=True,game_writes_by_ledger=0,
+                disk=dict(matched=63516,native_players=64327,native_not_decoded=811,changed=13,ca_changes=0,up=13,down=0,net_pa=37))
+            db.execute('INSERT INTO registered_copy_cycles VALUES(?,?,?,?,?,?,?)',(career,2028,state,'f'*64,checkpoint,result if state=='COPY_VERIFIED' else None,json.dumps(receipt) if state=='COPY_VERIFIED' else None))
+        return path
+    def history(self,path,calendar=None):
+        from estado_ciclo_copia import inspect_candidate_cycle
+        return inspect_candidate_cycle(path,self.reg,calendar or self.get())
+    def test_exact_experimental_result_read_only(self):
+        path=self.copy_row();self.insert();before=(self.db.read_bytes(),self.obs.read_bytes(),path.read_bytes())
+        with closing(ro(self.db)) as reg,closing(ro(self.obs)) as obs:r=audit(reg,obs,self.settings,path)['receipts'][0]['experimental_cycle']
+        self.assertEqual(r['status'],'EXACT_EXPERIMENTAL_RESULT_VERIFIED');self.assertTrue(r['experimental_repeat_blocked_if_same_career']);self.assertEqual(r['matching_result_sha'],C)
+        for k in ('applied_ledger_verified','write_authorized','production_eligible','native_lineage_verified','live_state_verified'):self.assertIs(r[k],False)
+        self.assertEqual(before,(self.db.read_bytes(),self.obs.read_bytes(),path.read_bytes()))
+    def test_other_file_not_exact(self):
+        r=self.history(self.copy_row(result='d'*64));self.assertEqual(r['status'],'EXPERIMENTAL_CYCLE_EXISTS_OTHER_FILE');self.assertNotIn('matching_result_sha',r)
+    def test_future_cycle_no_permission(self):
+        r=self.history(self.copy_row(),self.get(20290621,sha='d'*64));self.assertEqual(r['status'],'FUTURE_CYCLE_REQUIRES_VERIFIED_LINEAGE');self.assertFalse(r['write_authorized'])
+    def test_pending(self):
+        self.assertEqual(self.history(self.copy_row(state='HELD_PENDING_PERSISTENCE'))['status'],'CANDIDATE_EXPERIMENTAL_UNRESOLVED')
+    def test_absent_foreign_and_not_due(self):
+        path=self.folder/'registered_copy_cycles.sqlite3';self.assertEqual(self.history(path)['status'],'EXPERIMENTAL_LEDGER_NOT_FOUND');self.assertFalse(path.exists())
+        self.assertEqual(self.history(self.copy_row(career='other'))['status'],'NO_EXPERIMENTAL_HISTORY_FOR_CANDIDATE')
+        self.assertEqual(self.history(path,self.get(20270621))['status'],'CANDIDATE_CYCLE_NOT_DUE')
+    def test_invalid_receipt_or_checkpoint(self):
+        path=self.copy_row(checkpoint='d'*64);self.assertEqual(self.history(path)['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+        with closing(sqlite3.connect(path)) as db,db:db.execute('DELETE FROM registered_copy_cycles')
+        self.copy_row()
+        with closing(sqlite3.connect(path)) as db,db:db.execute("UPDATE registered_copy_cycles SET receipt='{}'")
+        self.assertEqual(self.history(path)['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+    def test_invalid_calendar_flags_and_date(self):
+        path=self.copy_row();cal=self.get();cal['write_authorized']=True
+        self.assertEqual(self.history(path,cal)['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+        self.assertEqual(self.history(path,self.get(20280622))['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+    def test_bad_disk_and_duplicate(self):
+        path=self.copy_row()
+        with closing(sqlite3.connect(path)) as db,db:
+            r=json.loads(db.execute('SELECT receipt FROM registered_copy_cycles').fetchone()[0]);r['disk']['ca_changes']=1;db.execute('UPDATE registered_copy_cycles SET receipt=?',(json.dumps(r),))
+        self.assertEqual(self.history(path)['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+        self.copy_row();self.assertEqual(self.history(path)['status'],'BLOCKED_CANDIDATE_COPY_HISTORY')
+
+
 class ContextIO(unittest.TestCase):
     def run_context(self, change=False, wrong_date=False):
         import datetime as dt

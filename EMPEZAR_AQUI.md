@@ -1,3 +1,9 @@
+# Continuación vigente · contraste del calendario con ciclo experimental (03/12/2026, base remota b1e1c24)
+
+Calendario candidato Girona Windows confirmado: 2028, fecha debida 20/06/2028, próxima 20/06/2029, permisos falsos. Nueva auditoría offline `auditar_calendario_candidato.py --copy-ledger` consulta el registro experimental existente junto al recibo parcial y registro de carreras, distingue SHA de resultado exacto, otra rama, reserva pendiente y ciclo futuro. Esperado `EXACT_EXPERIMENTAL_RESULT_VERIFIED` para Girona 2028, nunca aplicado de producción. 101 pruebas específicas Linux PASS (8 nuevas). Leer `documentacion/CALENDARIO_IDENTIDAD_CANDIDATA.md`. Validar con SQLite real sin FM ni volver a cargar, sin reservar ni repetir escritor. Pendiente previsualización genérica, identidad/ascendencia nativa y registro aplicado de producción. 22 objetivos y 13/8/1 intactos.
+
+---
+
 # Continuación vigente · calendario anual condicionado (03/12/2026, base remota 523cd50)
 
 Captura parcial residente Girona Windows confirmada: `MENU_MULTIFACTOR_READ_ONLY`, LOAD PID 19364, loads=1, 63.516/64.327, 811 indecodificables, 1 recibo, cero escrituras. No repetir carga ni escritor. Leer `documentacion/CALENDARIO_IDENTIDAD_CANDIDATA.md`. Se reutiliza calendario anual con raíz registrada solo como hipótesis de carrera, no como permiso ni reserva; CLI/menú fuente publican proyección separada, no desplegada. Auditoría offline del recibo parcial existente abre ambas bases en solo lectura. Contexto de disco reduce de 2 a 1 índices y de 3 a 2 SHA por perfil sin quitar comprobaciones. 26/26 raíz, 94/94 menú, 36/38 reconocedor (2 errores dependencia Linux), diez nuevas. Validar Windows sin reinstalar ni guardar. 22 objetivos y estados 13/8/1 conservados.

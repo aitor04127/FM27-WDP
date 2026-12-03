@@ -14,10 +14,11 @@ from diagnostico_sesion import encoded
 from identidad_carrera import FLAGS
 from identidad_multifactor import profile_key
 from fecha_anual import candidate_calendar
+from estado_ciclo_copia import inspect_candidate_cycle
 from registro import hex_valid, date_valid
 
 
-def audit(reg, observations, settings):
+def audit(reg, observations, settings, copy_ledger=None):
     results=[]
     for digest,sha,raw in observations.execute('SELECT digest,sha,receipt_json FROM partial_load ORDER BY digest'):
         try:
@@ -38,7 +39,8 @@ def audit(reg, observations, settings):
             if p['configuration_hash']!=hashlib.sha256(json.dumps(ss,ensure_ascii=False,separators=(',',':')).encode()).hexdigest():
                 raise ValueError('Huella de configuracion incorrecta')
             calendar=candidate_calendar(reg,r.get('career_candidate'),sha,date,settings)
-            results.append(dict(receipt_digest=digest,source=r['origin'],coverage=cov,calendar=calendar))
+            results.append(dict(receipt_digest=digest,source=r['origin'],coverage=cov,calendar=calendar,
+                                experimental_cycle=inspect_candidate_cycle(copy_ledger,reg,calendar)))
         except (ValueError,TypeError,KeyError,AttributeError,OverflowError) as e:
             results.append(dict(receipt_digest=digest,status='BLOCKED_RECEIPT',error=str(e)[:250]))
     return dict(status='HISTORICAL_CANDIDATE_CALENDAR_AUDIT_ONLY',live_state_verified=False,receipts=results,**FLAGS)
@@ -50,10 +52,10 @@ def ro(path):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--registry',type=Path,required=True);p.add_argument('--observations',type=Path,required=True);p.add_argument('--settings',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+    p.add_argument('--registry',type=Path,required=True);p.add_argument('--observations',type=Path,required=True);p.add_argument('--settings',type=Path,required=True);p.add_argument('--output',type=Path,required=True);p.add_argument('--copy-ledger',type=Path);a=p.parse_args()
     if a.output.exists():p.error('El informe debe ser nuevo')
     with closing(ro(a.registry)) as reg,closing(ro(a.observations)) as obs:
-        r=audit(reg,obs,a.settings)
+        r=audit(reg,obs,a.settings,a.copy_ledger)
     with a.output.open('x',encoding='utf-8') as f:json.dump(r,f,indent=2,ensure_ascii=True)
     print(json.dumps(r,indent=2,ensure_ascii=True))
     return 0

@@ -303,3 +303,9 @@ Avance 12/14/15/18/21 (03/12/2026): Girona Windows c4dca6f valida identificació
 - Captura Windows confirma 1 LOAD automático parcial Girona, 63.516/64.327, PID 19364, SHA resultado deportivo, cero escrituras. Evidencia transcrita, no SQLite original. No repetir carga ni escritor.
 - Se añade proyección de calendario condicional desde la raíz de la carrera candidata, separada del planificador, registro aplicado y escritor. Auditoría offline del recibo existente con SQLite ro; no verifica estado vivo. Se optimiza lectura contextual manteniendo SHA antes/después, un índice en lugar de dos.
 - 10 pruebas nuevas, 26 raíz y 94 menú PASS; 36/38 reconocedor por dos errores dependencia Linux. Sin nueva regresión completa ni despliegue. Ver `CALENDARIO_IDENTIDAD_CANDIDATA.md`. Estados 13/8/1 intactos.
+
+## 03/12/2026 · calendario Windows validado y consulta de ciclo experimental (base b1e1c24)
+
+- Captura Windows confirma ciclo candidato Girona 2028, 20/06/2028 y próxima fecha 20/06/2029, cero escrituras.
+- Auditoría offline cruza recibo parcial y registro experimental existente: SHA exacto frente a otras ramas, reserva sin resolver, ciclo futuro sin linaje probado. Reutiliza el lector de ciclos; no toca el escritor, bases de datos ni menú instalado. No equivale a historial aplicado de producción.
+- 8 pruebas nuevas, 34 CLI y 67 menú/pipeline PASS en Linux. Pendiente comprobar resultado real SQLite Windows sin carga ni escritura. Sin nueva regresión general. Ver `CALENDARIO_IDENTIDAD_CANDIDATA.md`. 13/8/1 conservados.

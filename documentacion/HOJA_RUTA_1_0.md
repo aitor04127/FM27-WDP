@@ -124,3 +124,5 @@ Avance 12/14/15/18/21 (03/12/2026): Girona Windows c4dca6f valida identificació
 
 
 Avance 14/15/18 (03/12/2026, base 523cd50): captura LOAD parcial residente validada en Girona; se conecta identidad candidata con calendario anual condicionado, sin seleccionar padre, reservar ni habilitar escritura. Auditoría offline del recibo existente y optimización de lectura contextual (un índice, dos SHA). Diez pruebas nuevas; validación Windows y latencia real pendientes. Estados 13/8/1 sin cambio. Ver `CALENDARIO_IDENTIDAD_CANDIDATA.md`.
+
+Avance (6/18/19/20): calendario candidato Girona validado Windows `b1e1c24`; auditoría offline del ciclo experimental cruza SHA exacto y recibo `COPY_VERIFIED`, distingue ramas y reservas pendientes, sin importar aplicaciones a producción. 101 pruebas específicas PASS (8 nuevas). Pendiente comprobación del registro experimental real y previsualización anual genérica sin escrituras. No repetir Girona 2028. 22 objetivos, 13 hechos/8 parciales/1 pendiente sin cambio.

@@ -1,0 +1,39 @@
+test_absent_foreign_and_not_due (test_auditar_calendario_candidato.CandidateCalendar.test_absent_foreign_and_not_due) ... ok
+test_advice_requires_corroborated_file_and_flags (test_auditar_calendario_candidato.CandidateCalendar.test_advice_requires_corroborated_file_and_flags) ... ok
+test_bad_disk_and_duplicate (test_auditar_calendario_candidato.CandidateCalendar.test_bad_disk_and_duplicate) ... ok
+test_bad_receipts_block (test_auditar_calendario_candidato.CandidateCalendar.test_bad_receipts_block) ... ok
+test_conflicting_registered_sha (test_auditar_calendario_candidato.CandidateCalendar.test_conflicting_registered_sha) ... ok
+test_due_calendar_conditional_not_gate (test_auditar_calendario_candidato.CandidateCalendar.test_due_calendar_conditional_not_gate) ... ok
+test_exact_experimental_result_read_only (test_auditar_calendario_candidato.CandidateCalendar.test_exact_experimental_result_read_only) ... ok
+test_first_cycle_and_config (test_auditar_calendario_candidato.CandidateCalendar.test_first_cycle_and_config) ... ok
+test_future_cycle_no_permission (test_auditar_calendario_candidato.CandidateCalendar.test_future_cycle_no_permission) ... ok
+test_invalid_calendar_flags_and_date (test_auditar_calendario_candidato.CandidateCalendar.test_invalid_calendar_flags_and_date) ... ok
+test_invalid_date_and_unknown (test_auditar_calendario_candidato.CandidateCalendar.test_invalid_date_and_unknown) ... ok
+test_invalid_receipt_or_checkpoint (test_auditar_calendario_candidato.CandidateCalendar.test_invalid_receipt_or_checkpoint) ... ok
+test_other_file_not_exact (test_auditar_calendario_candidato.CandidateCalendar.test_other_file_not_exact) ... ok
+test_pending (test_auditar_calendario_candidato.CandidateCalendar.test_pending) ... ok
+test_receipt_reused_read_only (test_auditar_calendario_candidato.CandidateCalendar.test_receipt_reused_read_only) ... ok
+test_context_changed_date_rejected (test_auditar_calendario_candidato.ContextIO.test_context_changed_date_rejected) ... ok
+test_context_changed_file_rejected (test_auditar_calendario_candidato.ContextIO.test_context_changed_file_rejected) ... ok
+test_context_two_hashes_one_index (test_auditar_calendario_candidato.ContextIO.test_context_two_hashes_one_index) ... ok
+test_ambiguous_never_select (test_auditar_ascendencia_observada.LineageAudit.test_ambiguous_never_select) ... ok
+test_blocked_report (test_auditar_ascendencia_observada.LineageAudit.test_blocked_report) ... ok
+test_career_conflict (test_auditar_ascendencia_observada.LineageAudit.test_career_conflict) ... ok
+test_exact_registry_not_invented (test_auditar_ascendencia_observada.LineageAudit.test_exact_registry_not_invented) ... ok
+test_existing_replay_parent_without_source_mutation (test_auditar_ascendencia_observada.LineageAudit.test_existing_replay_parent_without_source_mutation) ... ok
+test_no_sources (test_auditar_ascendencia_observada.LineageAudit.test_no_sources) ... ok
+test_persistent_db_survives_bundle_removal (test_auditar_ascendencia_observada.LineageAudit.test_persistent_db_survives_bundle_removal) ... ok
+test_reject_permission (test_auditar_ascendencia_observada.LineageAudit.test_reject_permission) ... ok
+test_separate_observation_folder (test_auditar_ascendencia_observada.LineageAudit.test_separate_observation_folder) ... ok
+test_unknown_no_word_join (test_auditar_ascendencia_observada.LineageAudit.test_unknown_no_word_join) ... ok
+test_word_conflict (test_auditar_ascendencia_observada.LineageAudit.test_word_conflict) ... ok
+test_persistent_only_missing_fails (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_persistent_only_missing_fails) ... ok
+test_recorded_evidence_retains_population_ambiguity (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_recorded_evidence_retains_population_ambiguity) ... ok
+test_recorded_exact_and_persistent_only (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_recorded_exact_and_persistent_only) ... ok
+test_wrong_profile_event_and_receipt_rejected (test_auditar_ascendencia_observada.RecordedEvidenceAudit.test_wrong_profile_event_and_receipt_rejected) ... ok
+test_isolated_payload (test_preparar_menu_beta.Staging.test_isolated_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.774s
+
+OK
