@@ -13,17 +13,8 @@ from registro_observado import local_observation_folder, FLAGS as RECEIPT_FLAGS
 from identidad_carrera import FLAGS
 
 
-def assess(graph, source, destination=None, since=0):
-    source=hex_valid(source)
-    destination=hex_valid(destination) if destination is not None else None
-    if source==destination:raise ValueError('Origen y destino deben ser distintos')
-    if type(since) is not int or since<0:raise ValueError('Fecha inicial invalida')
-    base=dict(schema=1,scope='resident_continuity_advisory_only',source=source,destination=destination,**FLAGS)
-    components={sha:c for c in graph['components'] for sha in c['files']}
-    component=components.get(source)
-    if not component or component['issues'] or not component['career_candidate']:
-        return dict(base,status='SOURCE_NOT_ANCHORED_OR_CONFLICT',checks={})
-    career=component['career_candidate']
+def validated_receipts(graph, since=0):
+    """Validate provenance without depending on a production anchor."""
     receipts=[];cursors={};invalid=0
     for item in graph['capture_receipts']:
         try:
@@ -37,7 +28,22 @@ def assess(graph, source, destination=None, since=0):
             key=(r['run'],r['seq']);cursors.setdefault(key,set()).add((sha,r['operation'],r['pid'],r['nonce'],r['loads'],r['request_seq'],digest))
             if r['origin']=='MENU_MULTIFACTOR_READ_ONLY' and r['captured_utc']>=since:receipts.append(r)
         except (ValueError,TypeError,KeyError,AttributeError):invalid+=1
-    if invalid or any(len(v)!=1 for v in cursors.values()):return dict(base,status='BLOCKED_RECEIPT_CONFLICT',checks={},invalid_receipts=invalid)
+    return receipts, invalid, any(len(v)!=1 for v in cursors.values())
+
+
+def assess(graph, source, destination=None, since=0):
+    source=hex_valid(source)
+    destination=hex_valid(destination) if destination is not None else None
+    if source==destination:raise ValueError('Origen y destino deben ser distintos')
+    if type(since) is not int or since<0:raise ValueError('Fecha inicial invalida')
+    base=dict(schema=1,scope='resident_continuity_advisory_only',source=source,destination=destination,**FLAGS)
+    components={sha:c for c in graph['components'] for sha in c['files']}
+    component=components.get(source)
+    if not component or component['issues'] or not component['career_candidate']:
+        return dict(base,status='SOURCE_NOT_ANCHORED_OR_CONFLICT',checks={})
+    career=component['career_candidate']
+    receipts,invalid,conflict=validated_receipts(graph,since)
+    if invalid or conflict:return dict(base,status='BLOCKED_RECEIPT_CONFLICT',checks={},invalid_receipts=invalid)
     loads=[r for r in receipts if r['sha']==source and r['operation']=='LOAD']
     checks=dict(source_automatic_load=bool(loads),destination_automatic_save=False,observed_parent=False,reload_after_restart=False)
     if destination is None:return dict(base,status='SOURCE_AUTOMATIC_LOAD_CORROBORATED' if loads else 'SOURCE_AUTOMATIC_LOAD_MISSING',career_candidate=career,checks=checks)
