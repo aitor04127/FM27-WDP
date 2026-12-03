@@ -51,4 +51,27 @@ class Official(unittest.TestCase):
     def test_overlap_hold(self):
         x=copy.deepcopy(self.cur);r=next(r for r in x['history'] if r['player_name']=='Luka Sučić' and r['kind']=='league');x['history'].append(dict(r,club_uid=814087,team_id=next(z['team_id'] for z in x['current'] if z['player_name']=='Luka Sučić'),season_year=2027,competition_reference=51))
         c=self.run_report(cur=x)['clubs'][0];self.assertFalse(any(r['player_name']=='Luka Sučić' for r in c['rows']))
+    def test_activity_in_different_historical_year_only_blocks_relevant_window(self):
+        x=copy.deepcopy(self.cur)
+        for name in ('Hugo Souza','Luka Sučić'):
+            r=next(r for r in x['current'] if r['player_name']==name and r['kind']=='league')
+            x['history'].append(dict(r,club_uid=999,team_id=999,season_year=2028,competition_reference=124))
+        c=self.run_report(cur=x)['clubs']
+        self.assertTrue(any(r['player_name']=='Luka Sučić' for r in c[0]['rows']))
+        self.assertEqual(c[2]['held']['OTHER_TEAM_ACTIVITY'],1)
+        self.assertFalse(any(r['player_name']=='Hugo Souza' for r in c[2]['rows']))
+    def test_active_reserve_activity_still_blocks(self):
+        x=copy.deepcopy(self.cur);r=next(r for r in x['current'] if r['player_name']=='Hugo Souza' and r['kind']=='league')
+        x['current'].append(dict(r,team_slot=1,team_id=999))
+        c=self.run_report(cur=x)['clubs'][2]
+        self.assertEqual(c['held']['OTHER_TEAM_ACTIVITY'],1)
+    def test_history_iterated_once_for_multiple_clubs(self):
+        class Counted(list):
+            scans=0
+            def __iter__(self):
+                self.scans+=1
+                return super().__iter__()
+        x=dict(self.cur,history=Counted(self.cur['history']))
+        self.assertEqual(self.run_report(cur=x),self.expected)
+        self.assertEqual(x['history'].scans,1)
 if __name__=='__main__':unittest.main()

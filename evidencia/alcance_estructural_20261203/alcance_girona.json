@@ -1,0 +1,272 @@
+{
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "coverage": {
+    "configured_countries": 13,
+    "countries": [
+      {
+        "distinct_competitions": 0,
+        "division_label": "Bundesliga",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 755,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Profvoetbal 1A",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 757,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "HNL",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 761,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 1,
+        "division_label": "EFL Championship",
+        "minimum_levels_candidate": 2,
+        "missing_minimum": 1,
+        "nation_code": 765,
+        "playable_mode": "UNKNOWN",
+        "references": [
+          7
+        ],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Ligue 1",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 769,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Bundesliga",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 771,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 1,
+        "division_label": "Serie A",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 0,
+        "nation_code": 776,
+        "playable_mode": "UNKNOWN",
+        "references": [
+          22
+        ],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Eredivisie",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 784,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Liga Portugal",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 788,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 1,
+        "division_label": "Segunda Federación",
+        "minimum_levels_candidate": 4,
+        "missing_minimum": 3,
+        "nation_code": 796,
+        "playable_mode": "UNKNOWN",
+        "references": [
+          51
+        ],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Süper Lig",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 799,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 0,
+        "division_label": "Liga Profesional",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 1,
+        "nation_code": 1649,
+        "playable_mode": "UNKNOWN",
+        "references": [],
+        "tier_mapping_verified": false
+      },
+      {
+        "distinct_competitions": 1,
+        "division_label": "Brasileirão",
+        "minimum_levels_candidate": 1,
+        "missing_minimum": 0,
+        "nation_code": 1651,
+        "playable_mode": "UNKNOWN",
+        "references": [
+          124
+        ],
+        "tier_mapping_verified": false
+      }
+    ],
+    "countries_with_candidates": 4,
+    "division_scope_verified": false,
+    "missing_country_candidates": [
+      755,
+      757,
+      761,
+      769,
+      771,
+      784,
+      788,
+      799,
+      1649
+    ],
+    "split_formats_held": [
+      {
+        "main_fixtures": 132,
+        "nation_code": 755,
+        "other_fixtures": 3,
+        "reference": 293,
+        "season": 2027,
+        "split_fixtures": 60
+      }
+    ],
+    "status": "STRUCTURAL_SCOPE_PARTIAL",
+    "write_authorized": false
+  },
+  "fixture_memberships_revalidated": false,
+  "game_writes": 0,
+  "held": {
+    "0": "Ambiguous competition candidate",
+    "8": "NON_SIMPLE_ROUND_ROBIN",
+    "11": "NON_SIMPLE_ROUND_ROBIN",
+    "16": "NON_SIMPLE_ROUND_ROBIN",
+    "20": "NON_SIMPLE_ROUND_ROBIN",
+    "45": "NON_SIMPLE_ROUND_ROBIN",
+    "52": "NON_SIMPLE_ROUND_ROBIN",
+    "58": "NON_SIMPLE_ROUND_ROBIN",
+    "59": "NON_SIMPLE_ROUND_ROBIN",
+    "120": "NON_SIMPLE_ROUND_ROBIN",
+    "125": "NON_SIMPLE_ROUND_ROBIN",
+    "126": "NON_SIMPLE_ROUND_ROBIN",
+    "127": "NON_SIMPLE_ROUND_ROBIN",
+    "132": "NON_SIMPLE_ROUND_ROBIN",
+    "133": "NON_SIMPLE_ROUND_ROBIN",
+    "153": "NON_SIMPLE_ROUND_ROBIN",
+    "158": "NON_SIMPLE_ROUND_ROBIN",
+    "161": "NON_SIMPLE_ROUND_ROBIN",
+    "193": "NON_SIMPLE_ROUND_ROBIN",
+    "196": "NON_SIMPLE_ROUND_ROBIN",
+    "223": "NON_SIMPLE_ROUND_ROBIN",
+    "224": "NO_UNIQUE_LATEST_TABLE",
+    "247": "NON_SIMPLE_ROUND_ROBIN",
+    "293": "NON_SIMPLE_ROUND_ROBIN",
+    "297": "NON_SIMPLE_ROUND_ROBIN",
+    "361": "NON_SIMPLE_ROUND_ROBIN",
+    "448": "NON_SIMPLE_ROUND_ROBIN",
+    "450": "NON_SIMPLE_ROUND_ROBIN",
+    "452": "NON_SIMPLE_ROUND_ROBIN",
+    "454": "NON_SIMPLE_ROUND_ROBIN",
+    "456": "NON_SIMPLE_ROUND_ROBIN",
+    "458": "NON_SIMPLE_ROUND_ROBIN",
+    "460": "NON_SIMPLE_ROUND_ROBIN",
+    "462": "NON_SIMPLE_ROUND_ROBIN",
+    "466": "Unresolved calendar shape",
+    "471": "NON_SIMPLE_ROUND_ROBIN",
+    "473": "NON_SIMPLE_ROUND_ROBIN",
+    "475": "NON_SIMPLE_ROUND_ROBIN",
+    "477": "NON_SIMPLE_ROUND_ROBIN",
+    "479": "NON_SIMPLE_ROUND_ROBIN",
+    "481": "NON_SIMPLE_ROUND_ROBIN",
+    "483": "NON_SIMPLE_ROUND_ROBIN",
+    "485": "NON_SIMPLE_ROUND_ROBIN",
+    "487": "NON_SIMPLE_ROUND_ROBIN",
+    "489": "NON_SIMPLE_ROUND_ROBIN",
+    "491": "NON_SIMPLE_ROUND_ROBIN",
+    "493": "NON_SIMPLE_ROUND_ROBIN",
+    "495": "NON_SIMPLE_ROUND_ROBIN",
+    "497": "NON_SIMPLE_ROUND_ROBIN",
+    "499": "NON_SIMPLE_ROUND_ROBIN",
+    "642": "NON_SIMPLE_ROUND_ROBIN",
+    "643": "NON_SIMPLE_ROUND_ROBIN",
+    "646": "Missing linked calendar evidence",
+    "648": "NON_SIMPLE_ROUND_ROBIN",
+    "649": "NON_SIMPLE_ROUND_ROBIN",
+    "650": "NON_SIMPLE_ROUND_ROBIN",
+    "652": "NON_SIMPLE_ROUND_ROBIN",
+    "657": "NON_SIMPLE_ROUND_ROBIN",
+    "658": "NON_SIMPLE_ROUND_ROBIN",
+    "659": "NON_SIMPLE_ROUND_ROBIN",
+    "661": "NON_SIMPLE_ROUND_ROBIN",
+    "662": "NON_SIMPLE_ROUND_ROBIN",
+    "663": "NON_SIMPLE_ROUND_ROBIN",
+    "1515": "NON_SIMPLE_ROUND_ROBIN",
+    "1516": "NON_SIMPLE_ROUND_ROBIN",
+    "2226": "NON_SIMPLE_ROUND_ROBIN",
+    "2266": "NON_SIMPLE_ROUND_ROBIN",
+    "4125": "NON_SIMPLE_ROUND_ROBIN",
+    "4635": "NON_SIMPLE_ROUND_ROBIN",
+    "5384": "NON_SIMPLE_ROUND_ROBIN",
+    "6025": "NON_SIMPLE_ROUND_ROBIN",
+    "6026": "Ambiguous competition candidate",
+    "6027": "Ambiguous competition candidate",
+    "6399": "NON_SIMPLE_ROUND_ROBIN",
+    "6400": "Ambiguous competition candidate",
+    "6401": "Ambiguous competition candidate",
+    "6402": "Ambiguous competition candidate",
+    "6403": "Ambiguous competition candidate",
+    "6404": "Ambiguous competition candidate",
+    "7213": "NON_SIMPLE_ROUND_ROBIN",
+    "7946": "NON_SIMPLE_ROUND_ROBIN"
+  },
+  "held_count": 81,
+  "held_reasons": {
+    "Ambiguous competition candidate": 8,
+    "Missing linked calendar evidence": 1,
+    "NON_SIMPLE_ROUND_ROBIN": 70,
+    "NO_UNIQUE_LATEST_TABLE": 1,
+    "Unresolved calendar shape": 1
+  },
+  "references": [
+    7,
+    22,
+    51,
+    124
+  ],
+  "status": "ARCHIVED_CALENDAR_STRUCTURAL_SHORTLIST_ONLY",
+  "write_authorized": false
+}

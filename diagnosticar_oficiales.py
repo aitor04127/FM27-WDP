@@ -74,21 +74,42 @@ def report(old,cur,calendar,clubs):
         raise ValueError('CHECKPOINT_MISMATCH')
     if len({c for c,_ in clubs})!=len(clubs):raise ValueError('DUPLICATE_CLUB')
     out=[]
+    # Index once per distinct season window, not the entire population per club.
+    by_club_active = []
+    for snapshot in (old,cur):
+        index=defaultdict(list)
+        for r in snapshot['current']:
+            if r['kind'] in (*OFFICIAL,'overall') and r['team_slot']==0:
+                index[r['club_uid']].append(r)
+        by_club_active.append(index)
+    history_year=defaultdict(list)
+    for r in cur['history']:history_year[r['season_year']].append(r)
+    current_activity=defaultdict(set)
+    for r in old['current']+cur['current']:
+        if r['kind'] in OFFICIAL and r['starts']+r['substitute_appearances']>0:
+            current_activity[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+    window_cache={}
     for club,ref in clubs:
         if club not in old['clubs'] or club not in cur['clubs']:raise ValueError('CLUB_NOT_READ')
         plan=plan_calendar(calendar,ref);years=plan['seasons'];year=years[0]
-        a=group(old['current'],club);b=group(cur['current'],club);h=group([r for r in cur['history'] if r['season_year'] in years],club)
+        key_years=tuple(years)
+        if key_years not in window_cache:
+            historical=defaultdict(list);activity=defaultdict(set)
+            for y in years:
+                for r in history_year[y]:
+                    if r['kind'] in (*OFFICIAL,'overall') and r['team_slot']==0:
+                        historical[r['club_uid']].append(r)
+                    if r['kind'] in OFFICIAL and r['starts']+r['substitute_appearances']>0:
+                        activity[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
+            window_cache[key_years]=(historical,activity)
+        historical,activity=window_cache[key_years]
+        a=group(by_club_active[0][club],club);b=group(by_club_active[1][club],club);h=group(historical[club],club)
         rows=[];held=Counter();keys=set(a)|set(b)|set(h)
-        # Index other-team activity once. No merging transfers/loans yet.
-        other=defaultdict(set)
-        for r in old['current']+cur['current']+[r for r in cur['history'] if r['season_year'] in years]:
-            if r['kind'] in OFFICIAL and r['starts']+r['substitute_appearances']>0:
-                other[r['player_uid']].add((r['club_uid'],r['team_id'],r['team_slot']))
         for key in sorted(keys):
             try:
                 if not a[key] or not b[key]:raise ValueError('MISSING_ACTIVE_CHECKPOINT')
                 if len({r['player_name'] for r in a[key]+b[key]+h[key]})!=1:raise ValueError('NAME_CONFLICT')
-                if other[key[0]]-{key[1:]}:raise ValueError('OTHER_TEAM_ACTIVITY')
+                if (current_activity.get(key[0],set()) | activity.get(key[0],set()))-{key[1:]}:raise ValueError('OTHER_TEAM_ACTIVITY')
                 ap,at=aggregate(a[key],active=True);bp,bt=aggregate(b[key],active=True)
                 hr=h[key]
                 if any(r['competition_reference']!=ref or r['season_year']!=year for r in hr):raise ValueError('OTHER_ARCHIVE_REFERENCE_OR_YEAR')

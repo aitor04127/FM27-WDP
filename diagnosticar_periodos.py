@@ -132,6 +132,9 @@ def capture(path, start):
                 home=f.home_team_id,away=f.away_team_id,date=f.date.isoformat() if f.date else None,played=f.played) for f in s.fixtures()]
             tables=[dict(comp=t.competition_id,teams=[r.team_id for r in t.rows]) for t in s.league_tables()]
             result=analyze(settings,teams,fixtures,tables,comps,start,end)
+            raw_depth = {r['nation_code']:r['raw_values'] for r in settings if r['sex']=='MALE'}
+            for row in result['selected_male_settings']:
+                row['raw_values']=raw_depth[row['nation_code']]
     if sha_file(path)[0]!=before: raise ValueError('Guardado modificado durante lectura')
     result.update(file=path.name,sha=before,build=SAVE_BUILD,warnings=dict(Counter(w.category.__name__ for w in caught)))
     return result

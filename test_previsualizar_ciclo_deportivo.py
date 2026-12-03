@@ -104,10 +104,67 @@ class Scope(unittest.TestCase):
         self.assertEqual(automatic_references(cal)[0],[123456]);g['exact_table_memberships']=2
         self.assertEqual(automatic_references(cal)[0],[])
     def test_overlap_withdraws_both_and_incomplete_withdraws(self):
-        cal=copy.deepcopy(load(CALENDAR));g=next(g for g in cal['groups'] if g['competition']==51 and g['season']==2027);g['competition']=900;g['teams']=4
+        cal=copy.deepcopy(load(CALENDAR));g=next(g for g in cal['groups'] if g['competition']==51 and g['season']==2027);g['competition']=900;g['teams']=4;g['fixtures']=g['played']=g['played_strictly_inside']=12
         h=copy.deepcopy(g);h['competition']=901;cal['groups']=[g,h]
         def fixtures(ref):
             return [SimpleNamespace(competition_id=ref,season_start_year=2027,home_team_id=x,away_team_id=y,home_club_uid=x+100,away_club_uid=y+100,home_team_slot=0,away_team_slot=0) for x in range(1,5) for y in range(1,5) if x!=y]
         a,b=fixtures(900),fixtures(901)
         selection,scope=automatic_selection(cal,iter(a+b));self.assertEqual(selection,[]);self.assertEqual(set(scope['held'].values()),{'CLUB_IN_MULTIPLE_CANDIDATE_DIVISIONS'})
         selection,scope=automatic_selection(cal,a+b[:1]);self.assertEqual(scope['references'],[900]);self.assertEqual(scope['held'][901],'FIXTURE_CLUB_COUNT_OR_IDENTITY_MISMATCH')
+
+class ScopeCoverage(unittest.TestCase):
+    def small_calendar(self, refs=(900,)):
+        cal=copy.deepcopy(load(CALENDAR))
+        g=next(g for g in cal['groups'] if g['competition']==51 and g['season']==2027)
+        g.update(teams=4,fixtures=12,played=12,played_strictly_inside=12)
+        cal['groups']=[dict(g,competition=ref,database_id_candidate=ref+1000) for ref in refs]
+        return cal
+
+    def fixtures(self,ref,offset=0):
+        return [SimpleNamespace(competition_id=ref,season_start_year=2027,home_team_id=x+offset,away_team_id=y+offset,home_club_uid=x+100+offset,away_club_uid=y+100+offset,home_team_slot=0,away_team_slot=0) for x in range(1,5) for y in range(1,5) if x!=y]
+
+    def test_missing_fixture_despite_all_clubs(self):
+        selection,scope=automatic_selection(self.small_calendar(),self.fixtures(900)[:-1])
+        self.assertEqual(selection,[])
+        self.assertEqual(scope['held'][900],'FIXTURE_ROUND_ROBIN_INCOMPLETE_OR_DUPLICATED')
+
+    def test_duplicate_pair_preserves_count_but_is_held(self):
+        fs=self.fixtures(900)
+        selection,scope=automatic_selection(self.small_calendar(),fs[:-1]+fs[:1])
+        self.assertEqual(selection,[])
+        self.assertEqual(scope['held'][900],'FIXTURE_ROUND_ROBIN_INCOMPLETE_OR_DUPLICATED')
+
+    def test_duplicate_database_id_different_clubs(self):
+        cal=self.small_calendar((900,901));cal['groups'][1]['database_id_candidate']=1900
+        selection,scope=automatic_selection(cal,self.fixtures(900)+self.fixtures(901,1000))
+        self.assertEqual(selection,[])
+        self.assertEqual(set(scope['held'].values()),{'AMBIGUOUS_DATABASE_COMPETITION_REFERENCE'})
+
+    def test_partial_scope_from_real_saved_metadata(self):
+        from capturar_beta_deportiva import scope_coverage
+        cal=load(CALENDAR)
+        raw=load(CALENDAR.parents[1]/'configuracion_ligas_girona.json')[cal['sha']]
+        settings={r['nation_code']:r for r in raw if r['sex']=='MALE'}
+        for row in cal['selected_male_settings']:
+            row['raw_values']=settings[row['nation_code']]['raw_values']
+        refs,held=automatic_references(cal)
+        result=scope_coverage(cal,refs,held)
+        self.assertEqual(result['status'],'STRUCTURAL_SCOPE_PARTIAL')
+        self.assertEqual((result['configured_countries'],result['countries_with_candidates']),(13,4))
+        self.assertEqual(sum(r['minimum_levels_candidate'] for r in result['countries']),17)
+        self.assertEqual(sum(r['missing_minimum'] for r in result['countries']),13)
+        self.assertEqual(result['split_formats_held'],[dict(reference=293,season=2027,nation_code=755,main_fixtures=132,split_fixtures=60,other_fixtures=3)])
+        self.assertFalse(result['division_scope_verified']);self.assertFalse(result['write_authorized'])
+
+    def test_unknown_depth_never_verified(self):
+        from capturar_beta_deportiva import scope_coverage
+        cal=self.small_calendar();cal['selected_male_settings']=[{'nation_code':796,'division_label':'Example'}]
+        r=scope_coverage(cal,[900],{})
+        self.assertEqual(r['status'],'STRUCTURAL_SCOPE_NOT_VERIFIED');self.assertIsNone(r['countries'][0]['missing_minimum'])
+        self.assertFalse(r['division_scope_verified'])
+
+    def test_incomplete_depth_even_when_all_countries_present(self):
+        from capturar_beta_deportiva import scope_coverage
+        cal=self.small_calendar();cal['selected_male_settings']=[{'nation_code':796,'division_label':'Example','raw_values':[2,0]}]
+        r=scope_coverage(cal,[900],{})
+        self.assertEqual(r['status'],'STRUCTURAL_SCOPE_PARTIAL');self.assertEqual(r['countries'][0]['missing_minimum'],2)
