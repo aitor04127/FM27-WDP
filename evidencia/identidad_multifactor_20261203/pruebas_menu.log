@@ -1,0 +1,24 @@
+test_base_conflict_not_overridden (test_identidad_multifactor.MultifactorTests.test_base_conflict_not_overridden) ... ok
+test_bounded_context_and_cache (test_identidad_multifactor.MultifactorTests.test_bounded_context_and_cache) ... ok
+test_changed_leagues_and_club_are_context_not_veto (test_identidad_multifactor.MultifactorTests.test_changed_leagues_and_club_are_context_not_veto) ... ok
+test_context_hash_date_and_word_bound (test_identidad_multifactor.MultifactorTests.test_context_hash_date_and_word_bound) ... ok
+test_event_requires_cursor_stability (test_identidad_multifactor.MultifactorTests.test_event_requires_cursor_stability) ... ok
+test_historical_profiles_are_context_not_live_proof (test_identidad_multifactor.MultifactorTests.test_historical_profiles_are_context_not_live_proof) ... ok
+test_isolated_context_reader (test_identidad_multifactor.MultifactorTests.test_isolated_context_reader) ... ok
+test_missing_context_not_equivalent (test_identidad_multifactor.MultifactorTests.test_missing_context_not_equivalent) ... ok
+test_missing_selected_profile_does_not_promote_name (test_identidad_multifactor.MultifactorTests.test_missing_selected_profile_does_not_promote_name) ... ok
+test_nested_hint_cannot_outlive_event (test_identidad_multifactor.MultifactorTests.test_nested_hint_cannot_outlive_event) ... ok
+test_no_name_preserves_ambiguity_even_equal_profiles (test_identidad_multifactor.MultifactorTests.test_no_name_preserves_ambiguity_even_equal_profiles) ... ok
+test_partial_population_not_selected (test_identidad_multifactor.MultifactorTests.test_partial_population_not_selected) ... ok
+test_preferred_order_uses_only_correlated_name (test_identidad_multifactor.MultifactorTests.test_preferred_order_uses_only_correlated_name) ... ok
+test_real_name_trace_selects_file_advisory_only (test_identidad_multifactor.MultifactorTests.test_real_name_trace_selects_file_advisory_only) ... ok
+test_unknown_mode_is_not_playable (test_identidad_multifactor.MultifactorTests.test_unknown_mode_is_not_playable) ... ok
+test_advice_expiry_session_and_cursor (test_identidad_carrera_menu.MenuIdentity.test_advice_expiry_session_and_cursor) ... ok
+test_candidate_published_but_no_planning_or_reservation (test_identidad_carrera_menu.MenuIdentity.test_candidate_published_but_no_planning_or_reservation) ... ok
+test_failure_does_not_change_gate (test_identidad_carrera_menu.MenuIdentity.test_failure_does_not_change_gate) ... ok
+test_reference_learned_then_name_only_recognized (test_identidad_carrera_menu.MenuIdentity.test_reference_learned_then_name_only_recognized) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.102s
+
+OK

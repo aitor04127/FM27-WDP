@@ -261,3 +261,8 @@ Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. 
 
 - A: CAREER_CANDIDATE_ONLY, palabra 9694864, seis SHA compatibles, 15.941/15.941, 42,8 s, primer intento; sin permisos ni escrituras. Evidencia transcrita en CONTROL_A_FINAL_WINDOWS.md. A/B/Girona no se repiten.
 - Nueva auditoría offline reutiliza registro observado persistente y ZIP, proyecta en una copia temporal y contrasta SHA por SHA con informes de identidad. Sin seleccionar padre/checkpoint ni modificar producción. 10 nuevas, 49 CLI/empaquetado y 50 menú/continuidad PASS; sin regresión completa nueva. Ver AUDITORIA_ASCENDENCIA_OBSERVADA.md. Pendiente ejecutar auditoría de las evidencias del operador; sin despliegue.
+
+
+## Identificación multifactor adaptativa (03/12/2026, base ba44881)
+
+La auditoría Windows no encontró ZIP/SQLite observado; la captura posterior sí contiene eventos LOAD y hash de WDP_MODO_A.fm, sin prueba nativa de bytes cargados. Se reutilizan observador, puerta completa, reconocedor, parser de resumen y lector aislado; se añade integración de nombre fresco/cursor con perfiles SHA-bound de fecha, configuración y club. No se altera la clasificación base ni se elige padre; sugerencia de archivo solo con nombre único, contexto válido y cobertura 100%. Los otros candidatos se conservan, modalidades UNKNOWN, caché en memoria y límites de lectura. 15 nuevas pruebas, 1.203 Python en regresión PASS; 57 específicas repetidas tras reforzar el caso CLI. Ver `IDENTIFICACION_MULTIFACTOR.md` y evidencia. Windows y despliegue pendientes. No modificar instalación ni guardar/avanzar; prueba focalizada A.

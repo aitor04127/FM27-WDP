@@ -52,3 +52,8 @@ B devuelve UNKNOWN_CAREER_CANDIDATE con cobertura completa de 15.938 jugadores. 
 ## Control A final y continuidad
 
 A devuelve CAREER_CANDIDATE_ONLY, palabra 9694864, seis SHA compatibles y cobertura completa, sin discrepancia en el primer intento (42,8 s). La causa anterior de inestabilidad sigue sin probarse. No repetir A/B/Girona. La siguiente herramienta `auditar_ascendencia_observada.py` cruza informes archivados con el registro observado existente; no elige padre cuando hay ambigüedad. Ver AUDITORIA_ASCENDENCIA_OBSERVADA.md.
+
+
+## Integración multifactor
+
+Ver `IDENTIFICACION_MULTIFACTOR.md`: se añade contexto de disco y correlación de nombre observado sin sustituir el clasificador ni la puerta completa. La auditoría Windows no encontró fuentes persistentes, aunque se observaron eventos de carga; pendiente desplegar e integrar el registro observado.

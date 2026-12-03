@@ -181,11 +181,15 @@ class LiveWrapper(unittest.TestCase):
             (folder/'menu_sesion.json').write_text(json.dumps(dict(pid=12,loads=1,nonce='n')))
             def head(p):return 20270621 if p==a else 20280621
             def decode(p):return dict(sha=sha_file(p)[0],date=20280621,build=SAVE_BUILD,rows=[dict(index=1,uid=1,birth=20000101,ca=110,pa=130,name='Corto')],words=metadata(row(nh,cid,cur),123)['words'])
-            disk=SimpleNamespace(header=head,decode=decode,identity=lambda p:metadata(row(ah,cid,old),123))
+            def context(p):
+                is_old=p==a;sha=ah if is_old else nh
+                return dict(metadata(row(sha,cid,old if is_old else cur),123),settings=[dict(nation_code=755,sex='MALE',division_label='Bundesliga',raw_values=[0,0],playable_mode='UNKNOWN')],clubs=[dict(uid=1,name='Club')])
+            disk=SimpleNamespace(header=head,decode=decode,identity=lambda p:metadata(row(ah,cid,old),123),context=context)
             before={p:sha_file(p)[0] for p in (dbpath,a,new)}
             with patch.object(cli,'os',SimpleNamespace(name='nt')),patch.object(cli.w.pf,'READER_SHA',sha_file(exe)[0]),patch.object(cli.w,'challenge_valid',return_value=True),patch.object(cli.w,'single_game',return_value=True),patch.object(cli.w,'probe',side_effect=lambda *a:copy.deepcopy(cur)),patch.object(cli,'BoundedDisk',return_value=disk):
                 r=cli.inspect(folder)
             self.assertEqual(r['status'],'CAREER_CANDIDATE_ONLY');self.assertEqual(r['career_candidate'],cid);self.assertFalse(r['write_authorized']);self.assertEqual(before,{p:sha_file(p)[0] for p in before})
+            self.assertEqual(r['multifactor']['status'],'MULTIFACTOR_CONTEXT_ONLY');self.assertEqual(r['multifactor']['candidates'][0]['profile']['sha'],nh);self.assertIsNone(r['multifactor']['file_candidate']);self.assertFalse(r['multifactor']['live_league_configuration_verified']);self.assertTrue(r['multifactor']['candidates'][0]['anchor_comparisons'][0]['same_configuration'])
 
 
 class AdvisoryRetry(unittest.TestCase):

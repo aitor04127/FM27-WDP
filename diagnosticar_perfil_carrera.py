@@ -5,40 +5,7 @@ import json
 from pathlib import Path
 from diagnosticar_carreras import capture
 from diagnosticar_identidad_disco import FLAGS, sha_file, SAVE_BUILD
-from alcance_resumen import parse_summary
-
-
-def profiles_from_summary(raw):
-    from fmsave._layouts import SaveSummaryLayout, find_layout
-    from fmsave._version import read_length_prefixed_string, read_u32
-    from fmsave._scan import decode_date
-    parse_summary(raw)  # Reject unknown summary structure/build before parsing profiles.
-    layout = find_layout(SaveSummaryLayout, 'save_game_summary', 31, SAVE_BUILD).layout
-    _, pos = read_length_prefixed_string(raw, layout.structured_strings_offset, layout.max_setup_string_bytes)
-    _, pos = read_length_prefixed_string(raw, pos, layout.max_version_bytes)
-    count = read_u32(raw, pos)
-    pos += 4
-    for _ in range(count):
-        _, pos = read_length_prefixed_string(raw, pos, layout.max_summary_name_bytes)
-    if pos + layout.manager_header_bytes > len(raw):
-        raise ValueError('Truncated manager header')
-    count = raw[pos + layout.manager_count_offset]
-    if not 1 <= count <= 64:
-        raise ValueError('Unsupported manager count')
-    pos += layout.manager_header_bytes
-    clubs = []
-    for _ in range(count):
-        _, pos = read_length_prefixed_string(raw, pos, layout.max_summary_name_bytes)
-        club, pos = read_length_prefixed_string(raw, pos, layout.max_summary_name_bytes)
-        if pos + layout.club_uid_bytes > len(raw):
-            raise ValueError('Truncated club reference')
-        uid = int.from_bytes(raw[pos:pos+layout.club_uid_bytes], 'little')
-        pos += layout.club_uid_bytes
-        clubs.append(dict(name=club, uid=uid))
-    clock = decode_date(raw, pos)
-    if clock is None:
-        raise ValueError('Unrecognized summary clock')
-    return clubs, clock.isoformat()
+from alcance_resumen import profiles_from_summary
 
 
 def profile(path, population_by_sha):

@@ -105,3 +105,6 @@ Avance 14/15: control B en Windows separado de carreras registradas; A inconclus
 
 
 **Avance 14/15/18 (03/12/2026):** A reconocida como candidata distinta de Girona; seis SHA compatibles impiden identificar padre por población. Se añade auditoría de ascendencia observada con el registro persistente y los informes existentes, solo lectura y sin selección/autorización. 99 pruebas específicas PASS. Falta contraste real del grafo y prueba de identidad/ascendencia nativa; estados 13/8/1 intactos. Ver `AUDITORIA_ASCENDENCIA_OBSERVADA.md`.
+
+
+Avance 12/14/15/16/18 (03/12/2026): motor multifactor de solo lectura conectado a CLI y menú fuente, nombre observado y cursor, SHA, puerta poblacional, palabra candidata, fecha, club, configuración contextual y anclas. 1.203 Python PASS (15 nuevas), sin selección de padre ni alta/escritura; modalidad viva y persistencia de referencias pendientes. Los 22 objetivos y 13/8/1 se conservan. Ver `IDENTIFICACION_MULTIFACTOR.md`.

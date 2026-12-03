@@ -231,7 +231,11 @@ def run(folder,db,save_dir,exe,expected_pid,engine_root=None):
             return event[-1] if event and event[4] else None
         except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
     disk_gate=DiskCache(trace,preferred_name=preferred_name)
-    career_advisor=CareerAdvisor(trace)
+    from identidad_multifactor import event_hint
+    def career_event_reader(gate):
+        try:return event_hint(folder/'wdp_eventos_guardado.jsonl',gate,read_ch,now)
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
+    career_advisor=CareerAdvisor(trace,multifactor=True,event_reader=career_event_reader)
     def intermediate(s):
         nonlocal state
         state=s;publisher.intermediate(s)

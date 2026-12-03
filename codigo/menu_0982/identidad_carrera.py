@@ -153,12 +153,13 @@ class CareerAdvisor:
     revalidate the session and registry before returning a suggestion.
     References learned from the strict gate are volatile, not a registry migration.
     """
-    def __init__(self, trace, *, references=(), disk_factory=None, scan=None):
+    def __init__(self, trace, *, references=(), disk_factory=None, scan=None, multifactor=False, event_reader=None):
         from collections import OrderedDict
         from identificar_guardado import inventory
         from wdp_read_guard_0978 import BoundedDisk
         self.trace=trace; self.disk_factory=disk_factory or BoundedDisk; self.scan=scan or inventory
-        self.metadata=OrderedDict(); self.references={r['checkpoint']:r for r in references}
+        self.multifactor=multifactor; self.event_reader=event_reader
+        self.context_cache=OrderedDict(); self.metadata=OrderedDict(); self.references={r['checkpoint']:r for r in references}
 
     @staticmethod
     def rows(reg):
@@ -209,6 +210,10 @@ class CareerAdvisor:
                 metadata[sha]=m
             except (OSError,ValueError,TypeError,KeyError,AttributeError) as e:
                 errors.append(dict(sha=sha,error=str(e)[:250]));metadata[sha]={}
+        profiles={};context_errors=[]
+        if self.multifactor:
+            from identidad_multifactor import collect_profiles
+            profiles,context_errors=collect_profiles(gate,rows,disk,cache=self.context_cache)
         final_inventory={h:[str(p) for p in paths] for h,paths in self.scan(folder).items()}
         last=read()
         if not same(first,last) or final_inventory!=inv or self.rows(reg)!=rows:
@@ -222,6 +227,10 @@ class CareerAdvisor:
                 del self.references[sha]
         r=classify(gate,last,rows,metadata,tuple(self.references.values()))
         r['metadata_errors']=errors
+        if self.multifactor:
+            from identidad_multifactor import combine
+            hint=self.event_reader(gate) if self.event_reader is not None else None
+            r['multifactor']=combine(r,gate,rows,profiles,context_errors,hint)
         return r
 
 
@@ -233,5 +242,13 @@ def publishable_advice(advice, status, challenge, now):
     if advice.get('file_gate')!=status or status not in ('REGISTRY_CONFLICT','UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'):return False
     if any(type(advice.get(k)) is not type(v) or advice[k]!=v for k,v in FLAGS.items()):return False
     if any(advice.get(k)!=challenge.get(k) for k in ('pid','nonce','loads')):return False
+    multi=advice.get('multifactor')
+    if multi is not None:
+        if not isinstance(multi,dict) or any(type(multi.get(k)) is not type(v) or multi[k]!=v for k,v in FLAGS.items()):return False
+        if multi.get('file_candidate') is not None:
+            event=multi.get('event')
+            if not isinstance(event,dict) or not same_observer_cursor(event,challenge):return False
+            if any(event.get(k)!=challenge.get(k) for k in ('pid','nonce','loads')):return False
+            if type(event.get('event_utc')) is not int or type(event.get('observed_utc')) is not int or not 0<=now-event['event_utc']<=180 or not event['event_utc']<=event['observed_utc']<=now:return False
     stamp=advice.get('observed_utc')
     return type(stamp) is int and 0<=now-stamp<=180 and same_observer_cursor(advice,challenge)

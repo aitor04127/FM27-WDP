@@ -1,0 +1,9 @@
+# Evidencia previa y validación offline
+
+Base remota comunicada en captura: `ba44881` (auditoría de ascendencia); árbol local reconstruido en `5cbf8e7`. Auditoría Windows: persistent_observed_db=false, diagnostic_bundle=false, observations=0, nodes=0, edges=0. Girona y B sin observaciones, A seis SHA compatibles sin padre seleccionado. No se interpreta la ausencia de archivos como ausencia de eventos.
+
+La captura posterior contiene LOAD_REQUEST seq=31 (PID 12264), completado seq=32/33, evidencia `fm_candidate_name_hash` con SHA `53438e50c751ec9d27bb91a9c79213ea5ebe41b8fa2d12506921f2d717344918`, que coincide con SHA256 UTF-8 de `wdp_modo_a.fm`. No prueba qué bytes se cargaron ni que todo el flujo/cursor se pueda validar en vivo. El menú devuelve AMBIGUOUS_SAVED_POPULATION con 15.941 jugadores y 21 contenidos distintos.
+
+Validación Linux Python 3.13: 15 pruebas nuevas multifactor; 19 específicas del menú (incluye las 15 nuevas), 57 de CLI/reconocedor/empaquetado/auditoría/perfil. Regresión completa: 1.203 pruebas PASS, antes del refuerzo de aserciones del caso CLI existente; se repitieron las 57 pruebas de ese grupo tras el refuerzo, PASS. Se usó el shim local de importación de backports.zstd que rechaza descompresión real; no forma parte del parche. Se reproduce la traza histórica de nombre de B con desafío sintético y se leen 13 perfiles reales archivados; no se han abierto nuevos .fm reales ni se ha ejecutado FM. Cargo y C# no ejecutados (sin cambios en esos lenguajes).
+
+El nuevo motor no selecciona padre, no inscribe carreras, no altera la puerta original, no autoriza escrituras. Los resúmenes de disco no acreditan la configuración viva y la modalidad jugable/visible sigue UNKNOWN. No se ha desplegado el menú candidato ni se ha modificado la instalación del operador. El rendimiento real y la persistencia de referencias están pendientes.

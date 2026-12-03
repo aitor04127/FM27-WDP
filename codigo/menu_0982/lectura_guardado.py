@@ -81,3 +81,20 @@ def identity_metadata(path):
     if sha_file(path)[0] != before:
         raise ValueError('Archivo cambiado durante metadatos')
     return dict(sha=before, date=int(info.game_date.strftime('%Y%m%d')), build=info.build, words=words)
+
+
+def context_metadata(path):
+    """SHA-bound summary context. Never infer playable/visible from raw values."""
+    from fmsave._container import read_index, read_section
+    from alcance_resumen import parse_summary, profiles_from_summary
+    meta = identity_metadata(path)
+    index = read_index(path)
+    section = index.sections.get('save_game_summary')
+    if section is None or section.decompressed_size > 1_048_576:
+        raise ValueError('Resumen ausente o demasiado grande')
+    raw = read_section(index, 'save_game_summary')
+    settings = parse_summary(raw)
+    clubs, date = profiles_from_summary(raw)
+    if int(date.replace('-', '')) != meta['date'] or sha_file(path)[0] != meta['sha']:
+        raise ValueError('Contexto de disco cambiado o fecha distinta')
+    return dict(meta, settings=settings, clubs=clubs)

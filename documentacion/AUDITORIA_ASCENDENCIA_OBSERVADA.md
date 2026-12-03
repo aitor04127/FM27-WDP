@@ -15,3 +15,8 @@ Cada SHA recibe, por separado, su checkpoint registrado (si existe), componente 
 ## Siguiente paso
 
 Ejecutar la auditoría con los tres JSON Windows ya generados, sin volver a cargar ninguna carrera. Adjuntar el JSON de auditoría o, si no hay evidencias locales, conservar ese diagnóstico; solo después decidir si hace falta desplegar el observador actualizado y obtener una transición controlada de guardado. No instalar nada en este paso. Los objetivos 14/15/18 permanecen parciales, 13/8/1 sin cambios. La persistencia deportiva del Girona ya se demostró y no se repite.
+
+
+## Resultado Windows
+
+Commit remoto ba44881; no se encontraron las dos fuentes persistentes, 0 observaciones/nodos/aristas; A conserva seis candidatos, Girona y B sin evidencia. La captura posterior del log muestra eventos LOAD, por lo que la ausencia de ZIP/SQLite no prueba que falte el observador. Se prioriza la integración multifactor (`IDENTIFICACION_MULTIFACTOR.md`) antes de solicitar una nueva transición de guardado.

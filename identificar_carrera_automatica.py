@@ -26,18 +26,18 @@ def reference_from_plan(db, path):
     return registered_reference(row,snapshot)
 
 
-def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk):
+def advise_with_retry(db, saves, live, latest, guard, trace, scan, refs, disk, event_reader=None, preferred=None):
     """One fresh retry only for a population-hash mismatch, never a new load.
     Re-run the entire file gate; do not reuse a candidate or weaken comparisons.
     """
     attempts=[]; original_rows=check_rows(db); original_inventory=None
-    advisor=CareerAdvisor(trace,references=refs,scan=scan)
+    advisor=CareerAdvisor(trace,references=refs,scan=scan,multifactor=event_reader is not None,event_reader=event_reader)
     for number in (1,2):
         guard()
         rows=check_rows(db)
         if rows!=original_rows:
             return result('BLOCKED_RETRY_REGISTRY_CHANGED',attempts=attempts)
-        gate=w.match_registry(db,saves,live,decode_file=disk.decode,read_header=disk.header,scan=scan)
+        gate=w.match_registry(db,saves,live,decode_file=disk.decode,read_header=disk.header,scan=scan,preferred_name=preferred() if preferred else None)
         if latest() is None or gate['status'] not in ('REGISTERED_POPULATION_CANDIDATE','REGISTRY_CONFLICT','UNREGISTERED_POPULATION_CANDIDATE','AMBIGUOUS_SAVED_POPULATION'):
             return result('BLOCKED_FILE_GATE',file_gate=gate['status'],uncertain=gate.get('uncertain',[]),error=gate.get('error'),differences=gate.get('differences'),attempts=attempts)
         if number==1:original_inventory=gate['inventory']
@@ -78,7 +78,25 @@ def inspect(folder, *, plans=()):
         db.execute('PRAGMA query_only=ON')
         refs=[reference_from_plan(db,p) for p in plans]
         disk=BoundedDisk(trace)
-        r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk)
+        from identidad_multifactor import event_hint, preferred_name
+        from eventos_guardado import same_observer_cursor
+        def event_reader(gate):
+            try:
+                current=w.pf.read(folder/'menu_sesion.json')
+                if not same_observer_cursor(ch,current):return None
+                hint=event_hint(folder/'wdp_eventos_guardado.jsonl',gate,lambda:w.pf.read(folder/'menu_sesion.json'),w.now)
+                guard()
+                return hint if same_observer_cursor(ch,w.pf.read(folder/'menu_sesion.json')) else None
+            except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
+        def preferred():
+            try:
+                current=w.pf.read(folder/'menu_sesion.json')
+                if not same_observer_cursor(ch,current):return None
+                name=preferred_name(folder/'wdp_eventos_guardado.jsonl',lambda:w.pf.read(folder/'menu_sesion.json'),w.now)
+                guard()
+                return name if same_observer_cursor(ch,w.pf.read(folder/'menu_sesion.json')) else None
+            except (OSError,ValueError,TypeError,KeyError,AttributeError):return None
+        r=advise_with_retry(db,saves,live,lambda:latest,guard,trace,scan,refs,disk,event_reader,preferred)
         guard()
         r.update(schema=1,scope='read_only_career_advisory',loads=ch['loads'],date=latest['game_date'] if latest else None,elapsed_seconds=round(time.monotonic()-started,1))
         return r

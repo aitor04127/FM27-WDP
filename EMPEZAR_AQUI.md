@@ -1,3 +1,9 @@
+# Continuación vigente · identificación multifactor (03/12/2026, base remota ba44881)
+
+Auditoría Windows sin fuentes persistentes observadas (0 nodos/aristas); la traza instalada sí contiene eventos LOAD y hash candidato de WDP_MODO_A.fm. Se integra el nombre observado fresco, SHA, población/registro, palabra opaca y perfiles de disco (fecha, club y configuración de ligas). 1.203 pruebas Python de regresión PASS, 15 nuevas. Leer `documentacion/IDENTIFICACION_MULTIFACTOR.md`; probar únicamente A con una carga fresca en Windows, `identificar_carrera_automatica.py --output RUTA_NUEVA.json`. No repetir escritor ni instalar el menú todavía. No se autoriza registro ni escritura ni se inventa padre. Modalidades jugable/visible, configuración viva, persistencia de referencias y ascendencia pendientes. Los 22 objetivos y estados 13/8/1 se conservan.
+
+---
+
 # Continuación vigente · auditoría de ascendencia observada (03/12/2026, base remota d6b4673)
 
 Control A Windows correcto: carrera candidata 9694864, seis SHA compatibles, 15.941 jugadores, un intento, 42,8 s; B desconocida, Girona candidato 7180255. No repetir A/B/Girona ni el escritor deportivo. Leer `documentacion/AUDITORIA_ASCENDENCIA_OBSERVADA.md` y ejecutar `auditar_ascendencia_observada.py` con los informes históricos existentes; usa SQLite instalado en solo lectura y reproyección temporal del observador, no autoriza escrituras. 10 pruebas nuevas, 99 específicas de esta sesión PASS. Pendiente informe real Windows y decidir siguiente prueba de ascendencia. 22 objetivos y estados 13/8/1 intactos.
