@@ -1,0 +1,13 @@
+# Enlace del SAVE temprano con evidencia de continuidad · 03/12/2026
+
+Base Windows `80b593b`: captura del usuario confirma 82/82 específicas y 426/426 menú, main sincronizada y limpia. Árbol local equivalente `fd6e933cf260fbf30852f7c32dd5eb26662dad99`. No se había desplegado la captura temprana en el juego.
+
+## Integración
+
+- El recibo temprano conserva también el heartbeat exacto y el SHA256 de la secuencia de eventos hasta el SAVE; los recibos anteriores sin estos campos no se promueven. No se inventan recibos para ensayos pasados.
+- `auditar_enlace_save_temprano.py` combina el recibo de bytes, el LOAD residente persistente y su observación completa archivada, la secuencia exacta de eventos y una observación posterior de población completa. Comprueba nombre y SHA, sesión, cursor, cronología, presencia del origen en su ruta, palabra opaca y fecha compatibles, y ausencia de conflictos en el grafo. Rechaza cargas intermedias, poblaciones parciales, recibos inconsistentes, alteración del archivo y casos ambiguos. Usa el auditor residente original además, sin alterar sus criterios.
+- `EARLY_SAVE_LINK_CANDIDATE_ONLY` significa evidencia combinada de un posible enlace, no una arista verificada. Si un LOAD residente del mismo SHA en otro proceso también consta en SQLite y coincide en metadatos: `EARLY_SAVE_AND_RELOAD_CANDIDATE_ONLY`. Un SAVE posterior sin nombre sigue sin resolverse, aunque se corrobore la recarga. No se elige padre ni checkpoint, no se escribe en SQLite observado ni de producción; el auditor utiliza la copia temporal habitual. La salida JSON conserva las dos evaluaciones. El nuevo camino requiere ZIP de observación de origen y posterior; no funciona solo con recibos si se pierde el ZIP. No equivale a una identidad nativa, no es un sistema automático de promoción de aristas.
+
+## Pruebas y próxima intervención
+
+12 nuevas pruebas (reproducción con eventos y perfiles reales archivados, SAVE posterior sintético y bytes de prueba; recarga sintética). 147 específicas y 426 menú Linux PASS, conjuntos parcialmente solapados. No se ejecutó regresión global ni Rust. No se ha medido latencia real Windows, ni escrito en FM, instalado componentes o alterado partidas. Los 22 objetivos y 13/8/1 permanecen. La única siguiente prueba real, si se autoriza el despliegue, deberá comprobar que el recibo temprano realmente se genera al guardar una copia con nombre único; a continuación auditar la copia y, solo si hay evidencia suficiente, comprobar recarga tras reiniciar. No repetir guardados si falla; conservar informes y archivos. Los objetivos 14/15 no se cierran por una simulación ni por un candidato.

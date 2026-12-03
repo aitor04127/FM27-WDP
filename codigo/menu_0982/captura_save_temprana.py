@@ -5,6 +5,7 @@ registers a career or authorizes writes. A later SAVE cannot erase a receipt
 captured before it. If the cursor changes during hashing, do not issue a receipt.
 """
 import json
+import hashlib
 from pathlib import Path
 from threading import Event, Thread
 from automatizacion import atomic_json
@@ -12,6 +13,7 @@ from eventos_guardado import observed_filename, read_event_rows, latest_run, nam
 from menu_core import challenge_valid, session
 from registro import sha_file, hex_valid
 from identidad_carrera import FLAGS
+from diagnostico_sesion import encoded
 
 DIRECTORY = 'save_event_disk_evidence'
 SCOPE = 'early_named_save_disk_evidence_only'
@@ -63,7 +65,9 @@ def capture_once(folder, saves, trace, read_ch, clock, enabled, expected_pid, *,
                    observer_cursor=dict(run=cursor[0], seq=cursor[1]),
                    completion_utc_ms=op['completion_utc_ms'], captured_utc=captured,
                    name_hash=wanted, sha=digest, size=stat.st_size,
-                   structural_name=bool(structural), **FLAGS)
+                   structural_name=bool(structural),
+                   event_prefix_sha=hashlib.sha256(encoded(g)).hexdigest(),
+                   challenge=after, **FLAGS)
     # The folder is diagnostic-only; the existing graph never consumes these files.
     if not enabled() or path.exists(): return None
     atomic_json(path, receipt)

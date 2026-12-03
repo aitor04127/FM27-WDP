@@ -155,3 +155,8 @@ Avance 14/15: 469 pruebas Windows superadas. LOAD A automático corroborado; pri
 
 
 Avance 14/15: prueba limpia real reproduce dos SAVE, el segundo sin nombre. Se separa captura temprana de bytes por evento del análisis de población y se amplía caché acotada. Evidencia aislada, no equivale a identidad ni arista verificada; 426 menú y 82 específicas Linux PASS (15 nuevas, solapadas). Validación real Windows y unión con ascendencia pendientes. Ver `CAPTURA_SAVE_TEMPRANA.md`. 22 objetivos y estados 13/8/1 intactos.
+
+
+## Enlace de evidencia SAVE temprana (03/12/2026)
+
+Base Windows `80b593b`: 82/82 específicas y 426/426 menú superadas. Recibo temprano ahora vinculado al hash de la secuencia y heartbeat; auditor combinado de LOAD residente, SAVE temprano, población posterior y recarga independiente. 12 pruebas nuevas, 147 específicas y 426 menú Linux PASS (solapadas). No elige padre, no promueve arista ni autoriza escritura; requiere observaciones archivadas. Pendiente validar captura temprana real tras despliegue autorizado y resolver SAVE posterior ambiguo. Ver `documentacion/ENLACE_SAVE_TEMPRANO.md`. 22 objetivos y 13/8/1 intactos.

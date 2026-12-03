@@ -1,3 +1,9 @@
+# Continuación vigente · enlace del SAVE temprano (03/12/2026)
+
+Base Windows `80b593b`: 82/82 específicas y 426/426 menú superadas. Recibo temprano ahora vinculado al hash de la secuencia y heartbeat; auditor combinado de LOAD residente, SAVE temprano, población posterior y recarga independiente. 12 pruebas nuevas, 147 específicas y 426 menú Linux PASS (solapadas). No elige padre, no promueve arista ni autoriza escritura; requiere observaciones archivadas. Pendiente validar captura temprana real tras despliegue autorizado y resolver SAVE posterior ambiguo. Ver `documentacion/ENLACE_SAVE_TEMPRANO.md`. 22 objetivos y 13/8/1 intactos.
+
+---
+
 # Continuación vigente · captura temprana del SAVE (03/12/2026)
 
 La prueba limpia Windows confirma LOAD 2–3, SAVE nombrado 4–6, segundo SAVE sin nombre 7–9 a +15,727 s, captura posterior sin recibo/arista. No es un error de extensión ni caducidad; 15.941 jugadores coincidentes. Leer `documentacion/CAPTURA_SAVE_TEMPRANA.md`, `SEGUIMIENTO.md`, `HOJA_RUTA_1_0.md`. Captura optativa independiente de bytes del SAVE nombrado mientras el cursor permanece vigente; recibos aislados sin promoción; caché LRU acotada de 16 contenidos/200.000 filas. 426 menú y 82 específicas Linux PASS (solapadas, 15 nuevas). Validar código Windows offline; no repetir guardados, no desplegar sin autorización. Pendiente corroboración en vivo y unión con ascendencia, sin producción. 22 objetivos, 13/8/1 intactos.

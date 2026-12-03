@@ -367,3 +367,8 @@ Capturas: 58 pruebas raíz PASS y 410 de 411 menú; `WinError 32` en limpieza de
 ## Captura temprana del SAVE tras prueba limpia (03/12/2026)
 
 Prueba real `WDP_PRUEBA_LIMPIA_01.fm`: LOAD residente corroborado; SAVE nombrado seguido de SAVE sin nombre a +15,727 s; captura posterior válida en tiempo pero sin candidato de archivo ni registro. Informe Windows archivado intacto. Nuevo capturador optativo independiente del ciclo pesado y recibos de bytes aislados, más caché LRU acotada. 426 menú y 82 específicas Linux PASS (15 nuevas, conjuntos solapados). Pendiente Windows, latencia y unión segura con la ascendencia. No repetir guardados ni desplegar sin autorización; no cambiar permisos. Ver `CAPTURA_SAVE_TEMPRANA.md`.
+
+
+## Enlace de evidencia SAVE temprana (03/12/2026)
+
+Base Windows `80b593b`: 82/82 específicas y 426/426 menú superadas. Recibo temprano ahora vinculado al hash de la secuencia y heartbeat; auditor combinado de LOAD residente, SAVE temprano, población posterior y recarga independiente. 12 pruebas nuevas, 147 específicas y 426 menú Linux PASS (solapadas). No elige padre, no promueve arista ni autoriza escritura; requiere observaciones archivadas. Pendiente validar captura temprana real tras despliegue autorizado y resolver SAVE posterior ambiguo. Ver `documentacion/ENLACE_SAVE_TEMPRANO.md`. 22 objetivos y 13/8/1 intactos.
