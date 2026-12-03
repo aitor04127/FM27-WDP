@@ -102,3 +102,6 @@ Avance Windows (14/15): CLI real devuelve la carrera candidata Girona para el re
 
 
 Avance 14/15: control B en Windows separado de carreras registradas; A inconcluso por discrepancia de captura. Diagnóstico explícito de campos y reintento acotado sin relajar puerta. 43 pruebas específicas/empaquetado/menú, 8 nuevas. Última regresión completa 1.170. Estados 13/8/1 intactos; identidad permanente, ascendencia y producción pendientes.
+
+
+**Avance 14/15/18 (03/12/2026):** A reconocida como candidata distinta de Girona; seis SHA compatibles impiden identificar padre por población. Se añade auditoría de ascendencia observada con el registro persistente y los informes existentes, solo lectura y sin selección/autorización. 99 pruebas específicas PASS. Falta contraste real del grafo y prueba de identidad/ascendencia nativa; estados 13/8/1 intactos. Ver `AUDITORIA_ASCENDENCIA_OBSERVADA.md`.

@@ -1,0 +1,55 @@
+test_anchor_added_later (test_registro_observado.ObservedRegistry.test_anchor_added_later) ... ok
+test_branching (test_registro_observado.ObservedRegistry.test_branching) ... ok
+test_bundle_integration (test_registro_observado.ObservedRegistry.test_bundle_integration) ... ok
+test_cycles_and_word_conflicts (test_registro_observado.ObservedRegistry.test_cycles_and_word_conflicts) ... ok
+test_duplicate_updates_new_anchor (test_registro_observado.ObservedRegistry.test_duplicate_updates_new_anchor) ... ok
+test_forged_record (test_registro_observado.ObservedRegistry.test_forged_record) ... ok
+test_metadata_conflict (test_registro_observado.ObservedRegistry.test_metadata_conflict) ... ok
+test_multiple_parents (test_registro_observado.ObservedRegistry.test_multiple_parents) ... ok
+test_persistence_beyond_zip_retention (test_registro_observado.ObservedRegistry.test_persistence_beyond_zip_retention) ... ok
+test_real_replay_and_anchor (test_registro_observado.ObservedRegistry.test_real_replay_and_anchor) ... ok
+test_registry_parent_conflict (test_registro_observado.ObservedRegistry.test_registry_parent_conflict) ... ok
+test_same_word_not_merge (test_registro_observado.ObservedRegistry.test_same_word_not_merge) ... ok
+test_two_registered_careers_conflict (test_registro_observado.ObservedRegistry.test_two_registered_careers_conflict) ... ok
+test_no_absolute_path_claim_on_old_replay (test_registro_observado.PathRegistry.test_no_absolute_path_claim_on_old_replay) ... ok
+test_normal_save_same_path_observed_edge (test_registro_observado.PathRegistry.test_normal_save_same_path_observed_edge) ... ok
+test_overwritten_by_other_career (test_registro_observado.PathRegistry.test_overwritten_by_other_career) ... ok
+test_overwritten_path_versions (test_registro_observado.PathRegistry.test_overwritten_path_versions) ... ok
+test_path_index_persists (test_registro_observado.PathRegistry.test_path_index_persists) ... ok
+test_same_content_different_paths_remain_aliases (test_registro_observado.PathRegistry.test_same_content_different_paths_remain_aliases) ... ok
+test_same_path_different_word_never_links (test_registro_observado.PathRegistry.test_same_path_different_word_never_links) ... ok
+test_windows_path_normalization (test_registro_observado.PathRegistry.test_windows_path_normalization) ... ok
+test_advice_expiry_session_and_cursor (test_identidad_carrera_menu.MenuIdentity.test_advice_expiry_session_and_cursor) ... ok
+test_candidate_published_but_no_planning_or_reservation (test_identidad_carrera_menu.MenuIdentity.test_candidate_published_but_no_planning_or_reservation) ... ok
+test_failure_does_not_change_gate (test_identidad_carrera_menu.MenuIdentity.test_failure_does_not_change_gate) ... ok
+test_reference_learned_then_name_only_recognized (test_identidad_carrera_menu.MenuIdentity.test_reference_learned_then_name_only_recognized) ... ok
+test_correlated_hint_revoked (test_continuidad_observada.Observer.test_correlated_hint_revoked) ... ok
+test_cursor_unchanged (test_continuidad_observada.Observer.test_cursor_unchanged) ... ok
+test_deepcopy_anchor (test_continuidad_observada.Observer.test_deepcopy_anchor) ... ok
+test_descendant_exists (test_continuidad_observada.Observer.test_descendant_exists) ... ok
+test_disk_word_conflicts (test_continuidad_observada.Observer.test_disk_word_conflicts) ... ok
+test_disk_word_matches_only_advisory (test_continuidad_observada.Observer.test_disk_word_matches_only_advisory) ... ok
+test_disk_word_missing (test_continuidad_observada.Observer.test_disk_word_missing) ... ok
+test_hint_session_file_expiry (test_continuidad_observada.Observer.test_hint_session_file_expiry) ... ok
+test_incomplete_anchor (test_continuidad_observada.Observer.test_incomplete_anchor) ... ok
+test_integrated_unknown_never_runs_engine (test_continuidad_observada.Observer.test_integrated_unknown_never_runs_engine) ... ok
+test_legacy_cannot_promote (test_continuidad_observada.Observer.test_legacy_cannot_promote) ... ok
+test_missing_trace (test_continuidad_observada.Observer.test_missing_trace) ... ok
+test_multiple_candidates (test_continuidad_observada.Observer.test_multiple_candidates) ... ok
+test_multiple_operations (test_continuidad_observada.Observer.test_multiple_operations) ... ok
+test_new_protocol_null_cursor (test_continuidad_observada.Observer.test_new_protocol_null_cursor) ... ok
+test_observer_run_changed (test_continuidad_observada.Observer.test_observer_run_changed) ... ok
+test_pa_changed (test_continuidad_observada.Observer.test_pa_changed) ... ok
+test_population_changed (test_continuidad_observada.Observer.test_population_changed) ... ok
+test_publish_invalid_session (test_continuidad_observada.Observer.test_publish_invalid_session) ... ok
+test_real_save_prefix (test_continuidad_observada.Observer.test_real_save_prefix) ... ok
+test_reload (test_continuidad_observada.Observer.test_reload) ... ok
+test_stale (test_continuidad_observada.Observer.test_stale) ... ok
+test_suggest_no_registration (test_continuidad_observada.Observer.test_suggest_no_registration) ... ok
+test_uncertain (test_continuidad_observada.Observer.test_uncertain) ... ok
+test_wrong_name (test_continuidad_observada.Observer.test_wrong_name) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.046s
+
+OK

@@ -255,3 +255,9 @@ CLI real sobre el resultado deportivo: CAREER_CANDIDATE_ONLY, palabra 7180255, U
 ## Controles de separación A/B y diagnóstico de estabilidad (03/12/2026)
 
 Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. B desconocida correctamente, A inconclusa; nueva salida de discrepancias y único reintento íntegro del CLI ante diferencia exclusiva de huella, nunca ante cambio de sesión, inventario o registro. 43 pruebas específicas/empaquetado/menú PASS en Linux, 8 nuevas; sin regresión completa nueva. Sin escrituras. Repetir solo A en Windows.
+
+
+## 03/12/2026 · control A final y auditoría de ascendencia observada
+
+- A: CAREER_CANDIDATE_ONLY, palabra 9694864, seis SHA compatibles, 15.941/15.941, 42,8 s, primer intento; sin permisos ni escrituras. Evidencia transcrita en CONTROL_A_FINAL_WINDOWS.md. A/B/Girona no se repiten.
+- Nueva auditoría offline reutiliza registro observado persistente y ZIP, proyecta en una copia temporal y contrasta SHA por SHA con informes de identidad. Sin seleccionar padre/checkpoint ni modificar producción. 10 nuevas, 49 CLI/empaquetado y 50 menú/continuidad PASS; sin regresión completa nueva. Ver AUDITORIA_ASCENDENCIA_OBSERVADA.md. Pendiente ejecutar auditoría de las evidencias del operador; sin despliegue.

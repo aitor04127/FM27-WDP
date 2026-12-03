@@ -47,3 +47,8 @@ El resultado deportivo del Girona devuelve `CAREER_CANDIDATE_ONLY`, UUID esperad
 ## Controles A/B y estabilidad
 
 B devuelve UNKNOWN_CAREER_CANDIDATE con cobertura completa de 15.938 jugadores. A devuelve BLOCKED_SNAPSHOT_CHANGED: causa exacta no demostrada. El CLI incluye `snapshot_mismatch` y `attempts`, y reintenta una sola vez la puerta íntegra ante discrepancia exclusiva de huella poblacional, manteniendo guard de sesión y comparando registro/inventario entre intentos. Los bloqueos de la puerta conservan `differences`. Un candidato desconocido publica ahora la palabra opaca sin asignar carrera. Ver `evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md`. 43 pruebas específicas/empaquetado/menú PASS; 8 nuevas; no se ha repetido la regresión general ni instalado el menú. Repetir solo A.
+
+
+## Control A final y continuidad
+
+A devuelve CAREER_CANDIDATE_ONLY, palabra 9694864, seis SHA compatibles y cobertura completa, sin discrepancia en el primer intento (42,8 s). La causa anterior de inestabilidad sigue sin probarse. No repetir A/B/Girona. La siguiente herramienta `auditar_ascendencia_observada.py` cruza informes archivados con el registro observado existente; no elige padre cuando hay ambigüedad. Ver AUDITORIA_ASCENDENCIA_OBSERVADA.md.

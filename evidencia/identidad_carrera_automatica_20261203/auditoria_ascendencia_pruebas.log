@@ -1,0 +1,60 @@
+test_ambiguous_never_select (test_auditar_ascendencia_observada.LineageAudit.test_ambiguous_never_select) ... ok
+test_blocked_report (test_auditar_ascendencia_observada.LineageAudit.test_blocked_report) ... ok
+test_career_conflict (test_auditar_ascendencia_observada.LineageAudit.test_career_conflict) ... ok
+test_exact_registry_not_invented (test_auditar_ascendencia_observada.LineageAudit.test_exact_registry_not_invented) ... ok
+test_existing_replay_parent_without_source_mutation (test_auditar_ascendencia_observada.LineageAudit.test_existing_replay_parent_without_source_mutation) ... ok
+test_no_sources (test_auditar_ascendencia_observada.LineageAudit.test_no_sources) ... ok
+test_persistent_db_survives_bundle_removal (test_auditar_ascendencia_observada.LineageAudit.test_persistent_db_survives_bundle_removal) ... ok
+test_reject_permission (test_auditar_ascendencia_observada.LineageAudit.test_reject_permission) ... ok
+test_unknown_no_word_join (test_auditar_ascendencia_observada.LineageAudit.test_unknown_no_word_join) ... ok
+test_word_conflict (test_auditar_ascendencia_observada.LineageAudit.test_word_conflict) ... ok
+test_changed_load_not_retried (test_identidad_carrera.AdvisoryRetry.test_changed_load_not_retried) ... ok
+test_file_change_blocks_retry (test_identidad_carrera.AdvisoryRetry.test_file_change_blocks_retry) ... ok
+test_file_gate_details_preserved (test_identidad_carrera.AdvisoryRetry.test_file_gate_details_preserved) ... ok
+test_full_retry_success (test_identidad_carrera.AdvisoryRetry.test_full_retry_success) ... ok
+test_other_block_not_retried (test_identidad_carrera.AdvisoryRetry.test_other_block_not_retried) ... ok
+test_registry_change_blocks_retry (test_identidad_carrera.AdvisoryRetry.test_registry_change_blocks_retry) ... ok
+test_repeated_mismatch_stops (test_identidad_carrera.AdvisoryRetry.test_repeated_mismatch_stops) ... ok
+test_isolated_identity_with_header_limit (test_identidad_carrera.BoundedMetadata.test_isolated_identity_with_header_limit) ... ok
+test_timeout (test_identidad_carrera.BoundedMetadata.test_timeout) ... ok
+test_real_metadata_groups (test_identidad_carrera.HistoricalReplay.test_real_metadata_groups) ... ok
+test_all_other_fields_remain_strict (test_identidad_carrera.IdentityTests.test_all_other_fields_remain_strict) ... ok
+test_bad_reference_binding (test_identidad_carrera.IdentityTests.test_bad_reference_binding) ... ok
+test_conflicting_registered_candidate_word (test_identidad_carrera.IdentityTests.test_conflicting_registered_candidate_word) ... ok
+test_cross_career_word_collision (test_identidad_carrera.IdentityTests.test_cross_career_word_collision) ... ok
+test_date_still_strict (test_identidad_carrera.IdentityTests.test_date_still_strict) ... ok
+test_distinct_matching_words (test_identidad_carrera.IdentityTests.test_distinct_matching_words) ... ok
+test_duplicate_uid_rejected (test_identidad_carrera.IdentityTests.test_duplicate_uid_rejected) ... ok
+test_exact_checkpoint (test_identidad_carrera.IdentityTests.test_exact_checkpoint) ... ok
+test_hidden_registry_collision (test_identidad_carrera.IdentityTests.test_hidden_registry_collision) ... ok
+test_incomplete_coverage (test_identidad_carrera.IdentityTests.test_incomplete_coverage) ... ok
+test_invalid_anchor_blocks_word (test_identidad_carrera.IdentityTests.test_invalid_anchor_blocks_word) ... ok
+test_missing_word (test_identidad_carrera.IdentityTests.test_missing_word) ... ok
+test_new_save_same_word (test_identidad_carrera.IdentityTests.test_new_save_same_word) ... ok
+test_order_and_load_counter_not_identity (test_identidad_carrera.IdentityTests.test_order_and_load_counter_not_identity) ... ok
+test_population_mismatch_detail (test_identidad_carrera.IdentityTests.test_population_mismatch_detail) ... ok
+test_reference_must_match_old_digest (test_identidad_carrera.IdentityTests.test_reference_must_match_old_digest) ... ok
+test_reference_name_only_general (test_identidad_carrera.IdentityTests.test_reference_name_only_general) ... ok
+test_removed_anchor_reported (test_identidad_carrera.IdentityTests.test_removed_anchor_reported) ... ok
+test_same_career_multiple_files_not_checkpoint (test_identidad_carrera.IdentityTests.test_same_career_multiple_files_not_checkpoint) ... ok
+test_same_career_multiple_words (test_identidad_carrera.IdentityTests.test_same_career_multiple_words) ... ok
+test_session_change (test_identidad_carrera.IdentityTests.test_session_change) ... ok
+test_uncertain_inventory (test_identidad_carrera.IdentityTests.test_uncertain_inventory) ... ok
+test_unknown_word (test_identidad_carrera.IdentityTests.test_unknown_word) ... ok
+test_unrecognized_old_population_remains_advisory (test_identidad_carrera.IdentityTests.test_unrecognized_old_population_remains_advisory) ... ok
+test_unsafe_flags (test_identidad_carrera.IdentityTests.test_unsafe_flags) ... ok
+test_real_gate_with_fake_reader_no_disk_or_db_change (test_identidad_carrera.LiveWrapper.test_real_gate_with_fake_reader_no_disk_or_db_change) ... [WDP +0.0s] inventory_start
+[WDP +0.0s] inventory_ok  2
+[WDP +0.0s] inventory_start
+[WDP +0.0s] inventory_ok  2
+[WDP +0.0s] inventory_start
+[WDP +0.0s] inventory_ok  2
+ok
+test_file_changed_during_read_rejected (test_identidad_carrera.MetadataReader.test_file_changed_during_read_rejected) ... ok
+test_hash_bound_small_section_only (test_identidad_carrera.MetadataReader.test_hash_bound_small_section_only) ... ok
+test_isolated_payload (test_preparar_menu_beta.Staging.test_isolated_payload) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.795s
+
+OK

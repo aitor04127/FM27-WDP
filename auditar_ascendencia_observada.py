@@ -1,0 +1,95 @@
+"""Contrast archived career candidates with existing observed-save evidence.
+Only reads installed files; replay writes to a temporary diagnostic database.
+Never assigns a production parent, registers a career or runs the game/writer.
+"""
+import argparse
+import json
+import sqlite3
+import sys
+import tempfile
+from contextlib import closing
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'codigo/menu_0982'))
+from diagnostico_sesion import DiagnosticRecorder
+from registro_observado import NAME, project
+from registro import hex_valid, date_valid
+from identidad_carrera import FLAGS
+
+DEFAULT_FOLDER = Path(r'C:\Program Files (x86)\Steam\steamapps\common\Football Manager 27\BepInEx\plugins\FM27WDPMenu')
+
+
+def readonly(path):
+    db = sqlite3.connect(path.resolve().as_uri() + '?mode=ro', uri=True, timeout=5)
+    db.execute('PRAGMA query_only=ON')
+    return db
+
+
+def assess(report, graph, registry):
+    """Historical evidence per SHA; never select a file among identical populations."""
+    base = dict(scope='archived_read_only_lineage_advisory', **FLAGS)
+    if report.get('scope') != 'read_only_career_advisory' or report.get('schema') != 1 or any(type(report.get(k)) is not type(v) or report[k] != v for k,v in FLAGS.items()):
+        raise ValueError('Informe de identidad incompatible o con permisos')
+    if report.get('status') not in ('CAREER_CANDIDATE_ONLY', 'UNKNOWN_CAREER_CANDIDATE', 'EXACT_REGISTERED_POPULATION_CANDIDATE', 'NAME_VARIANT_REGISTERED_POPULATION_CANDIDATE'):
+        return dict(base, status='IDENTITY_REPORT_NOT_RESOLVED', identity_status=report.get('status'), files=[])
+    shas = report.get('candidate_shas')
+    if not isinstance(shas,list) or not shas or len(shas)>256 or len(set(shas))!=len(shas):
+        raise ValueError('Candidatos invalidos')
+    date = date_valid(report['date']); word = report.get('disk_word_candidate'); career = report.get('career_candidate')
+    by_sha = {sha:c for c in graph['components'] for sha in c['files']}
+    files = []
+    for sha in sorted(map(hex_valid,shas)):
+        row = registry.execute('SELECT career,parent,date FROM checkpoint WHERE sha=?',(sha,)).fetchone()
+        c = by_sha.get(sha)
+        item = dict(sha=sha, registered_career=row[0] if row else None, registered_parent=row[1] if row else None,
+                    observed_parents=[], observed_career=None, issues=[])
+        if row and (row[2]!=date or (career is not None and row[0]!=career)):
+            item['issues'].append('REGISTERED_IDENTITY_CONFLICT')
+        if c:
+            item['observed_career']=c['career_candidate']; item['observed_parents']=c['parent_candidates'].get(sha,[])
+            item['issues'].extend(c['issues'])
+            if career is not None and c['career_candidate'] is not None and career!=c['career_candidate']:
+                item['issues'].append('OBSERVED_CAREER_CONFLICT')
+            meta=graph.get('node_metadata',{}).get(sha)
+            if meta is None or meta[1]!=date or (word is not None and meta[0]!=word):
+                item['issues'].append('OBSERVED_METADATA_CONFLICT')
+        if item['issues']: item['status']='CONFLICT'
+        elif row: item['status']='EXISTING_REGISTERED_CHECKPOINT'
+        elif c and c['career_candidate'] is not None and career==c['career_candidate'] and len(item['observed_parents'])==1:
+            item['status']='OBSERVED_PARENT_CANDIDATE_ONLY'
+        elif c: item['status']='OBSERVED_COMPONENT_ONLY'
+        else: item['status']='NO_OBSERVED_EVIDENCE'
+        files.append(item)
+    if any(f['issues'] for f in files): status='BLOCKED_OBSERVED_CONFLICT'
+    elif len(files)>1: status='AMBIGUOUS_FILE_NO_PARENT_SELECTED'
+    else: status=files[0]['status']
+    return dict(base,status=status,identity_status=report['status'],career_candidate=career, disk_word_candidate=word,
+                candidate_count=len(files),files=files, selected_parent=None, selected_checkpoint=None)
+
+
+def audit(folder, reports):
+    folder=Path(folder)
+    source=folder/NAME; bundle=folder/'WDP_DIAGNOSTICO.zip'
+    with tempfile.TemporaryDirectory(prefix='wdp_lineage_audit_') as tmp, closing(readonly(folder/'carreras.sqlite3')) as reg:
+        # One consistent read transaction for the registry, no writes even if it is WAL.
+        reg.execute('BEGIN');reg.execute('SELECT count(*) FROM checkpoint').fetchone()
+        temp=Path(tmp)
+        if source.exists():
+            with closing(readonly(source)) as src, closing(sqlite3.connect(temp/NAME)) as dst:
+                src.backup(dst)
+        records=DiagnosticRecorder(folder).load() if bundle.exists() else []
+        graph=project(temp,records,reg)
+        with closing(readonly(temp/NAME)) as db:
+            graph['node_metadata']={sha:[word,date] for sha,word,date in db.execute('SELECT sha,word,date FROM observed_node')}
+        results=[dict(report=Path(p).name, **assess(json.loads(Path(p).read_text(encoding='utf-8-sig')),graph,reg)) for p in reports]
+        return dict(schema=1,status='OBSERVED_LINEAGE_AUDIT_ONLY',sources=dict(persistent_observed_db=source.exists(), diagnostic_bundle=bundle.exists(),observations=len(records)),graph=graph,reports=results,**FLAGS)
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--folder',type=Path,default=DEFAULT_FOLDER)
+    p.add_argument('--identity-report',type=Path,action='append',default=[]);p.add_argument('--output',type=Path,required=True)
+    a=p.parse_args(); r=audit(a.folder,a.identity_report)
+    with a.output.open('x',encoding='utf-8') as f:json.dump(r,f,ensure_ascii=False,indent=2)
+    print(json.dumps(dict(status=r['status'],sources=r['sources'],nodes=r['graph']['nodes'],edges=r['graph']['edges'],reports=[dict(report=x['report'],status=x['status'],candidate_count=x.get('candidate_count')) for x in r['reports']],output=str(a.output),**FLAGS),indent=2))
+
+if __name__=='__main__':main()

@@ -1,3 +1,9 @@
+# Continuación vigente · auditoría de ascendencia observada (03/12/2026, base remota d6b4673)
+
+Control A Windows correcto: carrera candidata 9694864, seis SHA compatibles, 15.941 jugadores, un intento, 42,8 s; B desconocida, Girona candidato 7180255. No repetir A/B/Girona ni el escritor deportivo. Leer `documentacion/AUDITORIA_ASCENDENCIA_OBSERVADA.md` y ejecutar `auditar_ascendencia_observada.py` con los informes históricos existentes; usa SQLite instalado en solo lectura y reproyección temporal del observador, no autoriza escrituras. 10 pruebas nuevas, 99 específicas de esta sesión PASS. Pendiente informe real Windows y decidir siguiente prueba de ascendencia. 22 objetivos y estados 13/8/1 intactos.
+
+---
+
 # Continuación vigente · controles de separación A/B (03/12/2026)
 
 B desconocida correctamente (15.938/15.938), A bloqueada por discrepancia de captura aún sin causa demostrada. Girona candidato ya validado. Nuevo diagnóstico de campos discordantes y un único reintento íntegro del CLI si solo difiere la huella poblacional. 43 pruebas específicas/empaquetado/menú PASS en Linux; 8 nuevas; última regresión completa 1.170 antes del ajuste. Ver [evidencia A/B](evidencia/identidad_carrera_automatica_20261203/CONTROLES_A_B_WINDOWS.md). Repetir únicamente A en lectura, sin guardar, sin escribir ni reinstalar. Los 22 objetivos y estados 13/8/1 se conservan.
