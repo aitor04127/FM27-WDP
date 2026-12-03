@@ -1,0 +1,3255 @@
+{
+  "status": "DATED_VS_ANNUAL_CANDIDATES_ONLY",
+  "baseline": "90ba374e90967833f927f1aaaa6ef84b1f67c250e2270cf7563d087ca9d106f6",
+  "checkpoint": "0680bef63fb5ddf37a26504c130d0f52e1aa8811623fce4a2897f95d1c3a9af6",
+  "window": [
+    "2027-06-21",
+    "2028-06-21"
+  ],
+  "rows": 1052,
+  "distinct_players": 114,
+  "distinct_fixture_keys": 483,
+  "months": {
+    "2027-07": 7,
+    "2027-08": 4,
+    "2027-09": 3,
+    "2027-10": 12,
+    "2027-11": 25,
+    "2027-12": 32,
+    "2028-01": 145,
+    "2028-02": 239,
+    "2028-03": 185,
+    "2028-04": 185,
+    "2028-05": 195,
+    "2028-06": 20
+  },
+  "first_team_unclassified_rows": 94,
+  "other_team_unclassified_rows": 84,
+  "annual_candidates": 500,
+  "players_with_both_sources": 57,
+  "league_comparisons": {
+    "PARTIAL_COUNTERS_ONLY": 54,
+    "EXACT_COUNTERS_ONLY": 3
+  },
+  "unclassified_capacity_comparisons": {
+    "PARTIAL_COUNTERS_ONLY": 9
+  },
+  "league_minutes_retained": 26890,
+  "league_minutes_candidate": 84727,
+  "unknown_references": [
+    {
+      "reference": 127,
+      "season": 2028,
+      "rows": 2,
+      "first_team_rows": 2,
+      "stages": [
+        3700,
+        3701
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 1651,
+        "database_id_candidate": 102427,
+        "teams": 128,
+        "fixtures": 144,
+        "stage_count": 8,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "A Rio Negro C (AM)",
+          "ABC Futebol Clube",
+          "AD Vasco da Gama",
+          "Agremiação Sportiva Arapiraquense",
+          "Alagoinhas Atlético Clube",
+          "Amazonas Futebol Clube SAF"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 131,
+      "season": null,
+      "rows": 13,
+      "first_team_rows": 7,
+      "stages": [
+        3112
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 193,
+      "season": 2027,
+      "rows": 15,
+      "first_team_rows": 15,
+      "stages": [
+        210
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 761,
+        "database_id_candidate": 129645,
+        "teams": 10,
+        "fixtures": 180,
+        "stage_count": 1,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "GNK Dinamo Zagreb",
+          "HNK Cibalia Vinkovci",
+          "HNK Gorica",
+          "HNK Hajduk Split",
+          "HNK Rijeka",
+          "NK Istra 1961"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 196,
+      "season": 2027,
+      "rows": 1,
+      "first_team_rows": 1,
+      "stages": [
+        4414
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 761,
+        "database_id_candidate": 129648,
+        "teams": 48,
+        "fixtures": 47,
+        "stage_count": 6,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "GNK Dinamo Zagreb",
+          "HNK Cibalia Vinkovci",
+          "HNK Gorica",
+          "HNK Hajduk Split",
+          "HNK Orijent",
+          "HNK Rijeka"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 2945,
+      "season": 2027,
+      "rows": 13,
+      "first_team_rows": 13,
+      "stages": [
+        4892,
+        5189,
+        5190,
+        5333,
+        5334,
+        5448,
+        5449
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 3930,
+      "season": 2028,
+      "rows": 5,
+      "first_team_rows": 5,
+      "stages": [
+        4770,
+        4771,
+        4773,
+        5307,
+        5308
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 4681,
+      "season": 2027,
+      "rows": 69,
+      "first_team_rows": 0,
+      "stages": [
+        518
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 4686,
+      "season": 2027,
+      "rows": 9,
+      "first_team_rows": 0,
+      "stages": [
+        4841,
+        4902,
+        5215
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 4927,
+      "season": 2027,
+      "rows": 1,
+      "first_team_rows": 1,
+      "stages": [
+        3840
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 58,
+      "season": 2028,
+      "rows": 1,
+      "first_team_rows": 1,
+      "stages": [
+        568
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 1649,
+        "database_id_candidate": 74,
+        "teams": 30,
+        "fixtures": 255,
+        "stage_count": 5,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "Asociación Atlética Argentinos Juniors",
+          "Club Atlético Atlanta",
+          "Club Atlético Banfield",
+          "Club Atlético Barracas Central",
+          "Club Atlético Belgrano",
+          "Club Atlético Boca Juniors"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 6025,
+      "season": 2027,
+      "rows": 12,
+      "first_team_rows": 12,
+      "stages": [
+        5727,
+        5728,
+        5834,
+        5835
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 796,
+        "database_id_candidate": 2000048840,
+        "teams": 8,
+        "fixtures": 12,
+        "stage_count": 4,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "A.D. Mérida",
+          "Albacete Balompié",
+          "Antequera C.F.",
+          "Bilbao Athletic",
+          "Cultural y Deportiva Leonesa",
+          "F.C. Barcelona Atlètic"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 637,
+      "season": 2027,
+      "rows": 4,
+      "first_team_rows": 4,
+      "stages": [
+        5194,
+        5195,
+        5310,
+        5433
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 639,
+      "season": 2027,
+      "rows": 7,
+      "first_team_rows": 7,
+      "stages": [
+        3352,
+        4931,
+        5336
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 6399,
+      "season": 2027,
+      "rows": 14,
+      "first_team_rows": 14,
+      "stages": [
+        5608,
+        5609,
+        5722,
+        5723
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 796,
+        "database_id_candidate": 2000099902,
+        "teams": 24,
+        "fixtures": 34,
+        "stage_count": 6,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "Algeciras C.F.",
+          "Atlético Astorga",
+          "Bergantiños C.F.",
+          "C.D. Estepona",
+          "C.D. Guijuelo",
+          "C.D. Roda"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 646,
+      "season": 2027,
+      "rows": 1,
+      "first_team_rows": 1,
+      "stages": [
+        4452
+      ],
+      "calendar_context_status": "NO_ARCHIVED_GROUP",
+      "calendar_context": null,
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 657,
+      "season": 2027,
+      "rows": 1,
+      "first_team_rows": 1,
+      "stages": [
+        439
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 788,
+        "database_id_candidate": 1301421,
+        "teams": 146,
+        "fixtures": 145,
+        "stage_count": 8,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "AVS Futebol SAD",
+          "Académico de Viseu Futebol Clube",
+          "Amarante Futebol Clube",
+          "Amora Futebol Clube",
+          "Anadia Futebol Clube",
+          "Associação Académica de Coimbra"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    },
+    {
+      "reference": 658,
+      "season": 2027,
+      "rows": 10,
+      "first_team_rows": 10,
+      "stages": [
+        3865,
+        3866,
+        3867,
+        3868
+      ],
+      "calendar_context_status": "UNIQUE_ARCHIVED_GROUP",
+      "calendar_context": {
+        "nation_code": 796,
+        "database_id_candidate": 1301422,
+        "teams": 126,
+        "fixtures": 137,
+        "stage_count": 10,
+        "exact_table_memberships": 0,
+        "club_examples": [
+          "A.D. San Juan",
+          "A.D. Sporting Hortaleza",
+          "A.D. Unión Adarve",
+          "Albacete Balompié",
+          "Antequera C.F.",
+          "Arenas de Armilla"
+        ]
+      },
+      "category": "UNCLASSIFIED",
+      "category_verified": false
+    }
+  ],
+  "comparisons": [
+    {
+      "uid": 219032,
+      "club": 1682,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 13,
+          "minutes": 465,
+          "rated_appearances": 12,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 798
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 32,
+          "minutes": 865,
+          "rated_appearances": 23,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1537
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 19,
+          "minutes": 400,
+          "rated_appearances": 11,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 739
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 13162806,
+      "club": 1773,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 13,
+          "minutes": 464,
+          "rated_appearances": 13,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 899
+        },
+        "candidate": {
+          "starts": 7,
+          "substitute_appearances": 23,
+          "minutes": 1000,
+          "rated_appearances": 25,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1715
+        },
+        "difference": {
+          "starts": 5,
+          "substitute_appearances": 10,
+          "minutes": 536,
+          "rated_appearances": 12,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 816
+        }
+      },
+      "unclassified_first_team_rows": 1,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 120,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 73
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 182,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 143
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 62,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 70
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 13181623,
+      "club": 1729,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 75,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 64
+        },
+        "candidate": {
+          "starts": 33,
+          "substitute_appearances": 0,
+          "minutes": 2904,
+          "rated_appearances": 33,
+          "goals": 0,
+          "assists": 5,
+          "rating_tenths": 2247
+        },
+        "difference": {
+          "starts": 32,
+          "substitute_appearances": 0,
+          "minutes": 2829,
+          "rated_appearances": 32,
+          "goals": 0,
+          "assists": 5,
+          "rating_tenths": 2183
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 16254093,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 19,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 18,
+          "substitute_appearances": 1,
+          "minutes": 1549,
+          "rated_appearances": 18,
+          "goals": 5,
+          "assists": 8,
+          "rating_tenths": 1283
+        },
+        "candidate": {
+          "starts": 35,
+          "substitute_appearances": 1,
+          "minutes": 3051,
+          "rated_appearances": 35,
+          "goals": 7,
+          "assists": 10,
+          "rating_tenths": 2430
+        },
+        "difference": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1502,
+          "rated_appearances": 17,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 1147
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 28122837,
+      "club": 1730,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 70,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 138
+        },
+        "candidate": {
+          "starts": 27,
+          "substitute_appearances": 5,
+          "minutes": 2133,
+          "rated_appearances": 32,
+          "goals": 10,
+          "assists": 5,
+          "rating_tenths": 2189
+        },
+        "difference": {
+          "starts": 27,
+          "substitute_appearances": 3,
+          "minutes": 2063,
+          "rated_appearances": 30,
+          "goals": 9,
+          "assists": 5,
+          "rating_tenths": 2051
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 47022611,
+      "club": 1773,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 64
+        },
+        "candidate": {
+          "starts": 30,
+          "substitute_appearances": 0,
+          "minutes": 2700,
+          "rated_appearances": 30,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2084
+        },
+        "difference": {
+          "starts": 29,
+          "substitute_appearances": 0,
+          "minutes": 2610,
+          "rated_appearances": 29,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2020
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 49044763,
+      "club": 1682,
+      "league_reference": 51,
+      "league_rows": 12,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 10,
+          "minutes": 332,
+          "rated_appearances": 8,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 536
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 25,
+          "minutes": 557,
+          "rated_appearances": 15,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1010
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 15,
+          "minutes": 225,
+          "rated_appearances": 7,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 474
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 49046774,
+      "club": 1717,
+      "league_reference": 51,
+      "league_rows": 4,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 101,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 202
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 7,
+          "minutes": 165,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 334
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 64,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 132
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 61093336,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 12,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 3,
+          "substitute_appearances": 9,
+          "minutes": 375,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 409
+        },
+        "candidate": {
+          "starts": 4,
+          "substitute_appearances": 13,
+          "minutes": 515,
+          "rated_appearances": 9,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 605
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 4,
+          "minutes": 140,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 196
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67149986,
+      "club": 1685,
+      "league_reference": 51,
+      "league_rows": 7,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 5,
+          "minutes": 277,
+          "rated_appearances": 6,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 392
+        },
+        "candidate": {
+          "starts": 5,
+          "substitute_appearances": 14,
+          "minutes": 582,
+          "rated_appearances": 11,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 729
+        },
+        "difference": {
+          "starts": 3,
+          "substitute_appearances": 9,
+          "minutes": 305,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 337
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67158501,
+      "club": 1685,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 22,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        },
+        "candidate": {
+          "starts": 33,
+          "substitute_appearances": 2,
+          "minutes": 2777,
+          "rated_appearances": 35,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 2403
+        },
+        "difference": {
+          "starts": 33,
+          "substitute_appearances": 1,
+          "minutes": 2755,
+          "rated_appearances": 34,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 2336
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67192475,
+      "club": 1664,
+      "league_reference": 51,
+      "league_rows": 3,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 2,
+          "minutes": 99,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        },
+        "candidate": {
+          "starts": 1,
+          "substitute_appearances": 3,
+          "minutes": 103,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 4,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "unclassified_first_team_rows": 3,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 1,
+          "minutes": 182,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 145
+        },
+        "candidate": {
+          "starts": 3,
+          "substitute_appearances": 2,
+          "minutes": 277,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 208
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 1,
+          "minutes": 95,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 63
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67211094,
+      "club": 1730,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 71
+        },
+        "candidate": {
+          "starts": 26,
+          "substitute_appearances": 6,
+          "minutes": 2169,
+          "rated_appearances": 32,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 2183
+        },
+        "difference": {
+          "starts": 25,
+          "substitute_appearances": 6,
+          "minutes": 2079,
+          "rated_appearances": 31,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 2112
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67216538,
+      "club": 1730,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "EXACT_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 69
+        },
+        "candidate": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 69
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "unclassified_first_team_rows": 1,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "candidate": {
+          "starts": 4,
+          "substitute_appearances": 0,
+          "minutes": 390,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 276
+        },
+        "difference": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 300,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 210
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67216778,
+      "club": 1773,
+      "league_reference": 51,
+      "league_rows": 6,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 6,
+          "minutes": 127,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 271
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 11,
+          "minutes": 195,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 404
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 5,
+          "minutes": 68,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 133
+        }
+      },
+      "unclassified_first_team_rows": 1,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 39,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 62
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 41,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 62
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 2,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67225564,
+      "club": 1729,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "EXACT_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 132
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 132
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67232115,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 18,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 5,
+          "substitute_appearances": 13,
+          "minutes": 791,
+          "rated_appearances": 17,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1147
+        },
+        "candidate": {
+          "starts": 5,
+          "substitute_appearances": 24,
+          "minutes": 1023,
+          "rated_appearances": 25,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1687
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 11,
+          "minutes": 232,
+          "rated_appearances": 8,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 540
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67245418,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 14,
+          "substitute_appearances": 1,
+          "minutes": 1197,
+          "rated_appearances": 15,
+          "goals": 9,
+          "assists": 3,
+          "rating_tenths": 1070
+        },
+        "candidate": {
+          "starts": 31,
+          "substitute_appearances": 1,
+          "minutes": 2620,
+          "rated_appearances": 32,
+          "goals": 18,
+          "assists": 6,
+          "rating_tenths": 2258
+        },
+        "difference": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1423,
+          "rated_appearances": 17,
+          "goals": 9,
+          "assists": 3,
+          "rating_tenths": 1188
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67257035,
+      "club": 1773,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 1,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 20,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 19,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        }
+      },
+      "unclassified_first_team_rows": 1,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 120,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 72
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 2,
+          "minutes": 235,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 219
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 2,
+          "minutes": 115,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 147
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67257704,
+      "club": 1710,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 68
+        },
+        "candidate": {
+          "starts": 33,
+          "substitute_appearances": 0,
+          "minutes": 2916,
+          "rated_appearances": 33,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 2199
+        },
+        "difference": {
+          "starts": 32,
+          "substitute_appearances": 0,
+          "minutes": 2826,
+          "rated_appearances": 32,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 2131
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67258408,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 13,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 13,
+          "minutes": 47,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 69
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 21,
+          "minutes": 80,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 207
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 8,
+          "minutes": 33,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 138
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67260440,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 14,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 14,
+          "substitute_appearances": 0,
+          "minutes": 1109,
+          "rated_appearances": 14,
+          "goals": 2,
+          "assists": 3,
+          "rating_tenths": 964
+        },
+        "candidate": {
+          "starts": 31,
+          "substitute_appearances": 0,
+          "minutes": 2600,
+          "rated_appearances": 31,
+          "goals": 4,
+          "assists": 6,
+          "rating_tenths": 2101
+        },
+        "difference": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1491,
+          "rated_appearances": 17,
+          "goals": 2,
+          "assists": 3,
+          "rating_tenths": 1137
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67267209,
+      "club": 1685,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 73
+        },
+        "candidate": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 3146,
+          "rated_appearances": 35,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2378
+        },
+        "difference": {
+          "starts": 34,
+          "substitute_appearances": 0,
+          "minutes": 3056,
+          "rated_appearances": 34,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2305
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67277677,
+      "club": 1725,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 63,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 142
+        },
+        "candidate": {
+          "starts": 15,
+          "substitute_appearances": 10,
+          "minutes": 1197,
+          "rated_appearances": 24,
+          "goals": 0,
+          "assists": 5,
+          "rating_tenths": 1636
+        },
+        "difference": {
+          "starts": 15,
+          "substitute_appearances": 8,
+          "minutes": 1134,
+          "rated_appearances": 22,
+          "goals": 0,
+          "assists": 5,
+          "rating_tenths": 1494
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67278162,
+      "club": 1710,
+      "league_reference": 51,
+      "league_rows": 19,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 17,
+          "substitute_appearances": 2,
+          "minutes": 1271,
+          "rated_appearances": 19,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 1287
+        },
+        "candidate": {
+          "starts": 17,
+          "substitute_appearances": 18,
+          "minutes": 1542,
+          "rated_appearances": 26,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 1760
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 16,
+          "minutes": 271,
+          "rated_appearances": 7,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 473
+        }
+      },
+      "unclassified_first_team_rows": 1,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 0,
+          "minutes": 90,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "candidate": {
+          "starts": 3,
+          "substitute_appearances": 0,
+          "minutes": 208,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 198
+        },
+        "difference": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 118,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 132
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67278254,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 15,
+          "minutes": 206,
+          "rated_appearances": 8,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 559
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 25,
+          "minutes": 381,
+          "rated_appearances": 15,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 1025
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 10,
+          "minutes": 175,
+          "rated_appearances": 7,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 466
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67280848,
+      "club": 1701,
+      "league_reference": 51,
+      "league_rows": 7,
+      "league": {
+        "status": "EXACT_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 7,
+          "minutes": 117,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 337
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 7,
+          "minutes": 117,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 337
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 0,
+          "minutes": 0,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67281886,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 18,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 18,
+          "substitute_appearances": 0,
+          "minutes": 1620,
+          "rated_appearances": 18,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1215
+        },
+        "candidate": {
+          "starts": 30,
+          "substitute_appearances": 0,
+          "minutes": 2700,
+          "rated_appearances": 30,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2032
+        },
+        "difference": {
+          "starts": 12,
+          "substitute_appearances": 0,
+          "minutes": 1080,
+          "rated_appearances": 12,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 817
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67295653,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 9,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 4,
+          "substitute_appearances": 5,
+          "minutes": 338,
+          "rated_appearances": 8,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 564
+        },
+        "candidate": {
+          "starts": 7,
+          "substitute_appearances": 16,
+          "minutes": 783,
+          "rated_appearances": 20,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 1381
+        },
+        "difference": {
+          "starts": 3,
+          "substitute_appearances": 11,
+          "minutes": 445,
+          "rated_appearances": 12,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 817
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67296654,
+      "club": 1708,
+      "league_reference": 51,
+      "league_rows": 12,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 3,
+          "substitute_appearances": 9,
+          "minutes": 449,
+          "rated_appearances": 10,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 697
+        },
+        "candidate": {
+          "starts": 7,
+          "substitute_appearances": 27,
+          "minutes": 1047,
+          "rated_appearances": 27,
+          "goals": 1,
+          "assists": 1,
+          "rating_tenths": 1849
+        },
+        "difference": {
+          "starts": 4,
+          "substitute_appearances": 18,
+          "minutes": 598,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1152
+        }
+      },
+      "unclassified_first_team_rows": 4,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 139,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 275
+        },
+        "candidate": {
+          "starts": 3,
+          "substitute_appearances": 10,
+          "minutes": 465,
+          "rated_appearances": 9,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 612
+        },
+        "difference": {
+          "starts": 3,
+          "substitute_appearances": 6,
+          "minutes": 326,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 337
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 78079444,
+      "club": 322,
+      "league_reference": 124,
+      "league_rows": 4,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 82,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 264
+        },
+        "candidate": {
+          "starts": 1,
+          "substitute_appearances": 6,
+          "minutes": 214,
+          "rated_appearances": 6,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 397
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 2,
+          "minutes": 132,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 133
+        }
+      },
+      "unclassified_first_team_rows": 2,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 36,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 6,
+          "minutes": 151,
+          "rated_appearances": 4,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 270
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 4,
+          "minutes": 115,
+          "rated_appearances": 3,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 204
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 83206395,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 18,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 7,
+          "substitute_appearances": 11,
+          "minutes": 872,
+          "rated_appearances": 17,
+          "goals": 1,
+          "assists": 3,
+          "rating_tenths": 1154
+        },
+        "candidate": {
+          "starts": 15,
+          "substitute_appearances": 19,
+          "minutes": 1677,
+          "rated_appearances": 33,
+          "goals": 1,
+          "assists": 4,
+          "rating_tenths": 2222
+        },
+        "difference": {
+          "starts": 8,
+          "substitute_appearances": 8,
+          "minutes": 805,
+          "rated_appearances": 16,
+          "goals": 0,
+          "assists": 1,
+          "rating_tenths": 1068
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 83261901,
+      "club": 1707,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 5,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "candidate": {
+          "starts": 16,
+          "substitute_appearances": 14,
+          "minutes": 1551,
+          "rated_appearances": 21,
+          "goals": 4,
+          "assists": 1,
+          "rating_tenths": 1432
+        },
+        "difference": {
+          "starts": 16,
+          "substitute_appearances": 13,
+          "minutes": 1546,
+          "rated_appearances": 21,
+          "goals": 4,
+          "assists": 1,
+          "rating_tenths": 1432
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 89051923,
+      "club": 1730,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 136
+        },
+        "candidate": {
+          "starts": 37,
+          "substitute_appearances": 0,
+          "minutes": 3330,
+          "rated_appearances": 37,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2515
+        },
+        "difference": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 3150,
+          "rated_appearances": 35,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2379
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 98041219,
+      "club": 1773,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 29,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 65
+        },
+        "candidate": {
+          "starts": 3,
+          "substitute_appearances": 23,
+          "minutes": 661,
+          "rated_appearances": 18,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1214
+        },
+        "difference": {
+          "starts": 3,
+          "substitute_appearances": 22,
+          "minutes": 632,
+          "rated_appearances": 17,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1149
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000012800,
+      "club": 1754,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 58,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 143
+        },
+        "candidate": {
+          "starts": 10,
+          "substitute_appearances": 16,
+          "minutes": 1086,
+          "rated_appearances": 23,
+          "goals": 11,
+          "assists": 1,
+          "rating_tenths": 1621
+        },
+        "difference": {
+          "starts": 10,
+          "substitute_appearances": 14,
+          "minutes": 1028,
+          "rated_appearances": 21,
+          "goals": 10,
+          "assists": 1,
+          "rating_tenths": 1478
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000031756,
+      "club": 1701,
+      "league_reference": 51,
+      "league_rows": 20,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 17,
+          "substitute_appearances": 3,
+          "minutes": 1235,
+          "rated_appearances": 19,
+          "goals": 4,
+          "assists": 4,
+          "rating_tenths": 1306
+        },
+        "candidate": {
+          "starts": 32,
+          "substitute_appearances": 4,
+          "minutes": 2462,
+          "rated_appearances": 35,
+          "goals": 5,
+          "assists": 4,
+          "rating_tenths": 2352
+        },
+        "difference": {
+          "starts": 15,
+          "substitute_appearances": 1,
+          "minutes": 1227,
+          "rated_appearances": 16,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1046
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000130406,
+      "club": 1686,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 1,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 6,
+          "minutes": 5,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 5,
+          "minutes": 4,
+          "rated_appearances": 0,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 0
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000130568,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 19,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 19,
+          "substitute_appearances": 0,
+          "minutes": 1676,
+          "rated_appearances": 19,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 1327
+        },
+        "candidate": {
+          "starts": 37,
+          "substitute_appearances": 0,
+          "minutes": 3258,
+          "rated_appearances": 37,
+          "goals": 2,
+          "assists": 4,
+          "rating_tenths": 2604
+        },
+        "difference": {
+          "starts": 18,
+          "substitute_appearances": 0,
+          "minutes": 1582,
+          "rated_appearances": 18,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 1277
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000144900,
+      "club": 1729,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 180,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 139
+        },
+        "candidate": {
+          "starts": 36,
+          "substitute_appearances": 0,
+          "minutes": 2732,
+          "rated_appearances": 36,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 2468
+        },
+        "difference": {
+          "starts": 34,
+          "substitute_appearances": 0,
+          "minutes": 2552,
+          "rated_appearances": 34,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 2329
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000150854,
+      "club": 1664,
+      "league_reference": 51,
+      "league_rows": 11,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 4,
+          "substitute_appearances": 7,
+          "minutes": 485,
+          "rated_appearances": 9,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 613
+        },
+        "candidate": {
+          "starts": 12,
+          "substitute_appearances": 25,
+          "minutes": 1437,
+          "rated_appearances": 27,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 1819
+        },
+        "difference": {
+          "starts": 8,
+          "substitute_appearances": 18,
+          "minutes": 952,
+          "rated_appearances": 18,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1206
+        }
+      },
+      "unclassified_first_team_rows": 7,
+      "cup_plus_continental_capacity_only": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 5,
+          "minutes": 254,
+          "rated_appearances": 4,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 270
+        },
+        "candidate": {
+          "starts": 9,
+          "substitute_appearances": 9,
+          "minutes": 901,
+          "rated_appearances": 12,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 819
+        },
+        "difference": {
+          "starts": 7,
+          "substitute_appearances": 4,
+          "minutes": 647,
+          "rated_appearances": 8,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 549
+        }
+      },
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000180831,
+      "club": 1777,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 39,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 68
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 61,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 135
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 22,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000210771,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 15,
+          "substitute_appearances": 0,
+          "minutes": 1350,
+          "rated_appearances": 15,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1036
+        },
+        "candidate": {
+          "starts": 29,
+          "substitute_appearances": 0,
+          "minutes": 2610,
+          "rated_appearances": 29,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1982
+        },
+        "difference": {
+          "starts": 14,
+          "substitute_appearances": 0,
+          "minutes": 1260,
+          "rated_appearances": 14,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 946
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000213590,
+      "club": 1707,
+      "league_reference": 51,
+      "league_rows": 1,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 1,
+          "minutes": 16,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 66
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 43,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 133
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 2,
+          "minutes": 27,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000219705,
+      "club": 1688,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 115,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 128
+        },
+        "candidate": {
+          "starts": 35,
+          "substitute_appearances": 2,
+          "minutes": 2705,
+          "rated_appearances": 36,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2361
+        },
+        "difference": {
+          "starts": 33,
+          "substitute_appearances": 2,
+          "minutes": 2590,
+          "rated_appearances": 34,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 2233
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000227523,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 17,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 14,
+          "substitute_appearances": 3,
+          "minutes": 994,
+          "rated_appearances": 16,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1081
+        },
+        "candidate": {
+          "starts": 31,
+          "substitute_appearances": 3,
+          "minutes": 2135,
+          "rated_appearances": 33,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 2246
+        },
+        "difference": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1141,
+          "rated_appearances": 17,
+          "goals": 1,
+          "assists": 2,
+          "rating_tenths": 1165
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000271703,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 14,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 6,
+          "substitute_appearances": 8,
+          "minutes": 560,
+          "rated_appearances": 12,
+          "goals": 3,
+          "assists": 4,
+          "rating_tenths": 834
+        },
+        "candidate": {
+          "starts": 11,
+          "substitute_appearances": 14,
+          "minutes": 960,
+          "rated_appearances": 19,
+          "goals": 4,
+          "assists": 4,
+          "rating_tenths": 1309
+        },
+        "difference": {
+          "starts": 5,
+          "substitute_appearances": 6,
+          "minutes": 400,
+          "rated_appearances": 7,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 475
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000273533,
+      "club": 1754,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 1,
+          "substitute_appearances": 1,
+          "minutes": 84,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 134
+        },
+        "candidate": {
+          "starts": 2,
+          "substitute_appearances": 5,
+          "minutes": 163,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 272
+        },
+        "difference": {
+          "starts": 1,
+          "substitute_appearances": 4,
+          "minutes": 79,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 138
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000301767,
+      "club": 1707,
+      "league_reference": 51,
+      "league_rows": 7,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 3,
+          "substitute_appearances": 4,
+          "minutes": 307,
+          "rated_appearances": 5,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 341
+        },
+        "candidate": {
+          "starts": 3,
+          "substitute_appearances": 18,
+          "minutes": 434,
+          "rated_appearances": 11,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 754
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 14,
+          "minutes": 127,
+          "rated_appearances": 6,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 413
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000303558,
+      "club": 1725,
+      "league_reference": 51,
+      "league_rows": 3,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 61,
+          "rated_appearances": 3,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 202
+        },
+        "candidate": {
+          "starts": 0,
+          "substitute_appearances": 6,
+          "minutes": 95,
+          "rated_appearances": 4,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 269
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 3,
+          "minutes": 34,
+          "rated_appearances": 1,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 67
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000304487,
+      "club": 1710,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 178,
+          "rated_appearances": 2,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 130
+        },
+        "candidate": {
+          "starts": 28,
+          "substitute_appearances": 4,
+          "minutes": 2327,
+          "rated_appearances": 32,
+          "goals": 7,
+          "assists": 1,
+          "rating_tenths": 2141
+        },
+        "difference": {
+          "starts": 26,
+          "substitute_appearances": 4,
+          "minutes": 2149,
+          "rated_appearances": 30,
+          "goals": 6,
+          "assists": 1,
+          "rating_tenths": 2011
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000320997,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 15,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 15,
+          "substitute_appearances": 0,
+          "minutes": 1218,
+          "rated_appearances": 15,
+          "goals": 3,
+          "assists": 3,
+          "rating_tenths": 1034
+        },
+        "candidate": {
+          "starts": 28,
+          "substitute_appearances": 0,
+          "minutes": 2257,
+          "rated_appearances": 28,
+          "goals": 5,
+          "assists": 6,
+          "rating_tenths": 1931
+        },
+        "difference": {
+          "starts": 13,
+          "substitute_appearances": 0,
+          "minutes": 1039,
+          "rated_appearances": 13,
+          "goals": 2,
+          "assists": 3,
+          "rating_tenths": 897
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000369658,
+      "club": 1710,
+      "league_reference": 51,
+      "league_rows": 2,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 2,
+          "substitute_appearances": 0,
+          "minutes": 177,
+          "rated_appearances": 2,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 128
+        },
+        "candidate": {
+          "starts": 35,
+          "substitute_appearances": 1,
+          "minutes": 2685,
+          "rated_appearances": 35,
+          "goals": 0,
+          "assists": 3,
+          "rating_tenths": 2370
+        },
+        "difference": {
+          "starts": 33,
+          "substitute_appearances": 1,
+          "minutes": 2508,
+          "rated_appearances": 33,
+          "goals": 0,
+          "assists": 3,
+          "rating_tenths": 2242
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000397242,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 17,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 16,
+          "substitute_appearances": 1,
+          "minutes": 1359,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1161
+        },
+        "candidate": {
+          "starts": 32,
+          "substitute_appearances": 2,
+          "minutes": 2600,
+          "rated_appearances": 34,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 2301
+        },
+        "difference": {
+          "starts": 16,
+          "substitute_appearances": 1,
+          "minutes": 1241,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 1140
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000441366,
+      "club": 1729,
+      "league_reference": 51,
+      "league_rows": 13,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 8,
+          "substitute_appearances": 5,
+          "minutes": 684,
+          "rated_appearances": 12,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 794
+        },
+        "candidate": {
+          "starts": 8,
+          "substitute_appearances": 18,
+          "minutes": 1004,
+          "rated_appearances": 23,
+          "goals": 1,
+          "assists": 0,
+          "rating_tenths": 1529
+        },
+        "difference": {
+          "starts": 0,
+          "substitute_appearances": 13,
+          "minutes": 320,
+          "rated_appearances": 11,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 735
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000447536,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 19,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 19,
+          "substitute_appearances": 0,
+          "minutes": 1697,
+          "rated_appearances": 19,
+          "goals": 2,
+          "assists": 0,
+          "rating_tenths": 1291
+        },
+        "candidate": {
+          "starts": 36,
+          "substitute_appearances": 0,
+          "minutes": 3190,
+          "rated_appearances": 36,
+          "goals": 2,
+          "assists": 2,
+          "rating_tenths": 2440
+        },
+        "difference": {
+          "starts": 17,
+          "substitute_appearances": 0,
+          "minutes": 1493,
+          "rated_appearances": 17,
+          "goals": 0,
+          "assists": 2,
+          "rating_tenths": 1149
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000490976,
+      "club": 814087,
+      "league_reference": 51,
+      "league_rows": 19,
+      "league": {
+        "status": "PARTIAL_COUNTERS_ONLY",
+        "excess_fields": [],
+        "retained": {
+          "starts": 19,
+          "substitute_appearances": 0,
+          "minutes": 1453,
+          "rated_appearances": 19,
+          "goals": 0,
+          "assists": 0,
+          "rating_tenths": 1273
+        },
+        "candidate": {
+          "starts": 35,
+          "substitute_appearances": 0,
+          "minutes": 2887,
+          "rated_appearances": 35,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 2371
+        },
+        "difference": {
+          "starts": 16,
+          "substitute_appearances": 0,
+          "minutes": 1434,
+          "rated_appearances": 16,
+          "goals": 2,
+          "assists": 1,
+          "rating_tenths": 1098
+        }
+      },
+      "unclassified_first_team_rows": 0,
+      "cup_plus_continental_capacity_only": null,
+      "other_rows_not_compared": 0,
+      "coverage_verified": false,
+      "write_authorized": false
+    }
+  ],
+  "multi_club_activity": [
+    {
+      "uid": 12093352,
+      "clubs": [
+        {
+          "club": 823,
+          "first": "2027-12-05",
+          "last": "2028-05-13",
+          "league_candidate_rows": 19,
+          "league_candidate_counters": {
+            "starts": 19,
+            "substitute_appearances": 0,
+            "minutes": 1626,
+            "rated_appearances": 19,
+            "goals": 9,
+            "assists": 0,
+            "rating_tenths": 1311
+          },
+          "unclassified_rows": 0,
+          "unclassified_counters": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          }
+        },
+        {
+          "club": 2047,
+          "first": "2027-07-17",
+          "last": "2027-08-07",
+          "league_candidate_rows": 0,
+          "league_candidate_counters": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "unclassified_rows": 7,
+          "unclassified_counters": {
+            "starts": 7,
+            "substitute_appearances": 0,
+            "minutes": 467,
+            "rated_appearances": 7,
+            "goals": 3,
+            "assists": 0,
+            "rating_tenths": 494
+          }
+        }
+      ],
+      "annual_stints_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 67219031,
+      "clubs": [
+        {
+          "club": 431,
+          "first": "2028-02-13",
+          "last": "2028-05-20",
+          "league_candidate_rows": 0,
+          "league_candidate_counters": {
+            "starts": 0,
+            "substitute_appearances": 0,
+            "minutes": 0,
+            "rated_appearances": 0,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 0
+          },
+          "unclassified_rows": 16,
+          "unclassified_counters": {
+            "starts": 16,
+            "substitute_appearances": 0,
+            "minutes": 1400,
+            "rated_appearances": 16,
+            "goals": 4,
+            "assists": 4,
+            "rating_tenths": 1128
+          }
+        },
+        {
+          "club": 1707,
+          "first": "2027-10-17",
+          "last": "2028-02-06",
+          "league_candidate_rows": 10,
+          "league_candidate_counters": {
+            "starts": 5,
+            "substitute_appearances": 5,
+            "minutes": 507,
+            "rated_appearances": 7,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 468
+          },
+          "unclassified_rows": 3,
+          "unclassified_counters": {
+            "starts": 0,
+            "substitute_appearances": 3,
+            "minutes": 105,
+            "rated_appearances": 3,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 207
+          }
+        }
+      ],
+      "annual_stints_verified": false,
+      "write_authorized": false
+    },
+    {
+      "uid": 2000212020,
+      "clubs": [
+        {
+          "club": 1487,
+          "first": "2027-11-28",
+          "last": "2027-12-17",
+          "league_candidate_rows": 1,
+          "league_candidate_counters": {
+            "starts": 0,
+            "substitute_appearances": 1,
+            "minutes": 27,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 65
+          },
+          "unclassified_rows": 2,
+          "unclassified_counters": {
+            "starts": 1,
+            "substitute_appearances": 1,
+            "minutes": 94,
+            "rated_appearances": 1,
+            "goals": 2,
+            "assists": 0,
+            "rating_tenths": 84
+          }
+        },
+        {
+          "club": 1664,
+          "first": "2028-02-17",
+          "last": "2028-05-04",
+          "league_candidate_rows": 6,
+          "league_candidate_counters": {
+            "starts": 2,
+            "substitute_appearances": 4,
+            "minutes": 271,
+            "rated_appearances": 6,
+            "goals": 0,
+            "assists": 1,
+            "rating_tenths": 396
+          },
+          "unclassified_rows": 3,
+          "unclassified_counters": {
+            "starts": 1,
+            "substitute_appearances": 2,
+            "minutes": 104,
+            "rated_appearances": 1,
+            "goals": 0,
+            "assists": 0,
+            "rating_tenths": 62
+          }
+        }
+      ],
+      "annual_stints_verified": false,
+      "write_authorized": false
+    }
+  ],
+  "complete_annual_coverage": false,
+  "period_verified": false,
+  "division_verified": false,
+  "native_save_identity_verified": false,
+  "write_authorized": false,
+  "game_writes": 0,
+  "source_report_sha256": "f770060df3e2ffe1d7dd4d62d54851db322981a763426fb82ab8c7a8a63fb346"
+}
