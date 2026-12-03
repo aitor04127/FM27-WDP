@@ -1,0 +1,2792 @@
+{
+  "profile": {
+    "file": "Zaragoza_LONG_SAVE.fm",
+    "sha": "8e16def5dc33719d326d6d05334096c35f96bc4387d5a6dbb35695f5786e47b5",
+    "date": "2026-07-13",
+    "clubs": [
+      {
+        "name": "Real Zaragoza",
+        "uid": 1749
+      }
+    ],
+    "settings": [
+      {
+        "nation_code": 755,
+        "sex": "MALE",
+        "division_label": "Bundesliga",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 757,
+        "sex": "MALE",
+        "division_label": "Profvoetbal 1A",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 761,
+        "sex": "MALE",
+        "division_label": "HNL",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 764,
+        "sex": "MALE",
+        "division_label": "Superliga",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 764,
+        "sex": "FEMALE",
+        "division_label": "A-Liga",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 765,
+        "sex": "MALE",
+        "division_label": "EFL League Two",
+        "raw_values": [
+          3,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 765,
+        "sex": "FEMALE",
+        "division_label": "WSL",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 769,
+        "sex": "MALE",
+        "division_label": "Ligue 2",
+        "raw_values": [
+          1,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 769,
+        "sex": "FEMALE",
+        "division_label": "Première Ligue",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 771,
+        "sex": "MALE",
+        "division_label": "2. Bundesliga",
+        "raw_values": [
+          1,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 771,
+        "sex": "FEMALE",
+        "division_label": "Frauen-Bundesliga",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 776,
+        "sex": "MALE",
+        "division_label": "Serie B",
+        "raw_values": [
+          1,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 776,
+        "sex": "FEMALE",
+        "division_label": "Serie A Women",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 784,
+        "sex": "MALE",
+        "division_label": "Eredivisie",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 788,
+        "sex": "MALE",
+        "division_label": "Liga Portugal",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 796,
+        "sex": "MALE",
+        "division_label": "Segunda Federación",
+        "raw_values": [
+          3,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 796,
+        "sex": "FEMALE",
+        "division_label": "Liga F",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      },
+      {
+        "nation_code": 799,
+        "sex": "MALE",
+        "division_label": "Süper Lig",
+        "raw_values": [
+          0,
+          0
+        ],
+        "playable_mode": "UNKNOWN"
+      }
+    ],
+    "population": null,
+    "playable_modes_verified": false,
+    "word_candidate": 9357801,
+    "native_save_identity_verified": false,
+    "native_lineage_verified": false,
+    "write_authorized": false,
+    "game_writes": 0
+  },
+  "population": {
+    "sha": "8e16def5dc33719d326d6d05334096c35f96bc4387d5a6dbb35695f5786e47b5",
+    "date": 20260713,
+    "build": "27.1.1+2511875",
+    "words": {
+      "status": "OPAQUE_WORDS_OBSERVED",
+      "word_at_36": 9357801,
+      "word_at_46": 2,
+      "native_save_identity_verified": false,
+      "native_lineage_verified": false,
+      "write_authorized": false,
+      "game_writes": 0
+    },
+    "warnings": {
+      "UnknownBuildWarning": 2
+    },
+    "decoded": 150984,
+    "with_uid_birth": 149048,
+    "with_uid_birth_ca_pa": 149048
+  },
+  "groups": [
+    {
+      "ref": 0,
+      "season": 2026,
+      "nation_code": 757,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 168,
+          "name": "KAA Gent"
+        },
+        {
+          "club_uid": 169,
+          "name": "RAAL La Louvière"
+        },
+        {
+          "club_uid": 184,
+          "name": "KSV Cercle Brugge"
+        },
+        {
+          "club_uid": 186,
+          "name": "Club Brugge KV"
+        },
+        {
+          "club_uid": 231,
+          "name": "KV Kortrijk"
+        },
+        {
+          "club_uid": 232,
+          "name": "Yellow Red KV Mechelen"
+        },
+        {
+          "club_uid": 250,
+          "name": "Royal Standard de Liège"
+        },
+        {
+          "club_uid": 256,
+          "name": "Royal Sporting Club Anderlecht"
+        },
+        {
+          "club_uid": 258,
+          "name": "K Racing Club Genk"
+        },
+        {
+          "club_uid": 262,
+          "name": "Royal Antwerp FC"
+        },
+        {
+          "club_uid": 263,
+          "name": "Royal Charleroi Sporting Club"
+        },
+        {
+          "club_uid": 278,
+          "name": "Koninklijke Sint-Truidense VV"
+        },
+        {
+          "club_uid": 279,
+          "name": "Oud-Heverlee Leuven"
+        },
+        {
+          "club_uid": 287,
+          "name": "Royale Union Saint-Gilloise"
+        },
+        {
+          "club_uid": 289,
+          "name": "KVC Westerlo"
+        },
+        {
+          "club_uid": 299,
+          "name": "SV Zulte-Waregem"
+        },
+        {
+          "club_uid": 539038,
+          "name": "SK Beveren"
+        },
+        {
+          "club_uid": 8156994,
+          "name": "Lommel SK"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "193": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          193
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-07",
+      "last": "2027-05-22"
+    },
+    {
+      "ref": 4,
+      "season": 2026,
+      "nation_code": 764,
+      "database_id": 6,
+      "clubs": [
+        {
+          "club_uid": 481,
+          "name": "Alliance Club Horsens"
+        },
+        {
+          "club_uid": 482,
+          "name": "Aarhus Gymnastikforening"
+        },
+        {
+          "club_uid": 496,
+          "name": "Brøndbyernes Idrætsforening"
+        },
+        {
+          "club_uid": 505,
+          "name": "Football Club København"
+        },
+        {
+          "club_uid": 525,
+          "name": "Football Club Midtjylland"
+        },
+        {
+          "club_uid": 533,
+          "name": "Lyngby Boldklub"
+        },
+        {
+          "club_uid": 545,
+          "name": "Odense Boldklub"
+        },
+        {
+          "club_uid": 549,
+          "name": "Silkeborg Idrætsforening"
+        },
+        {
+          "club_uid": 566,
+          "name": "Viborg Fodsports Forening"
+        },
+        {
+          "club_uid": 925988,
+          "name": "Sønderjyske Fodbold"
+        },
+        {
+          "club_uid": 930351,
+          "name": "Randers Football Club"
+        },
+        {
+          "club_uid": 932443,
+          "name": "Football Club Nordsjælland"
+        }
+      ],
+      "fixtures": 132,
+      "played": 0,
+      "stages": {
+        "221": 132
+      },
+      "metadata": {
+        "database_id": 6,
+        "stages": [
+          219,
+          221,
+          3703,
+          3704
+        ]
+      },
+      "pair_counts": {
+        "1": 132
+      },
+      "first": "2026-07-24",
+      "last": "2027-03-21"
+    },
+    {
+      "ref": 7,
+      "season": 2026,
+      "nation_code": 765,
+      "database_id": 11,
+      "clubs": [
+        {
+          "club_uid": 600,
+          "name": "AFC Bournemouth"
+        },
+        {
+          "club_uid": 602,
+          "name": "Arsenal"
+        },
+        {
+          "club_uid": 603,
+          "name": "Aston Villa"
+        },
+        {
+          "club_uid": 617,
+          "name": "Brentford"
+        },
+        {
+          "club_uid": 618,
+          "name": "Brighton & Hove Albion"
+        },
+        {
+          "club_uid": 630,
+          "name": "Chelsea"
+        },
+        {
+          "club_uid": 639,
+          "name": "Coventry City"
+        },
+        {
+          "club_uid": 642,
+          "name": "Crystal Palace"
+        },
+        {
+          "club_uid": 649,
+          "name": "Everton"
+        },
+        {
+          "club_uid": 654,
+          "name": "Fulham"
+        },
+        {
+          "club_uid": 665,
+          "name": "Hull City"
+        },
+        {
+          "club_uid": 667,
+          "name": "Ipswich Town"
+        },
+        {
+          "club_uid": 671,
+          "name": "Leeds United"
+        },
+        {
+          "club_uid": 676,
+          "name": "Liverpool"
+        },
+        {
+          "club_uid": 679,
+          "name": "Manchester City"
+        },
+        {
+          "club_uid": 680,
+          "name": "Manchester United"
+        },
+        {
+          "club_uid": 688,
+          "name": "Newcastle United"
+        },
+        {
+          "club_uid": 692,
+          "name": "Nottingham Forest"
+        },
+        {
+          "club_uid": 722,
+          "name": "Sunderland"
+        },
+        {
+          "club_uid": 728,
+          "name": "Tottenham Hotspur"
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "253": 380
+      },
+      "metadata": {
+        "database_id": 11,
+        "stages": [
+          253
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-21",
+      "last": "2027-05-30"
+    },
+    {
+      "ref": 8,
+      "season": 2026,
+      "nation_code": 765,
+      "database_id": 12,
+      "clubs": [
+        {
+          "club_uid": 609,
+          "name": "Birmingham City"
+        },
+        {
+          "club_uid": 612,
+          "name": "Blackburn Rovers"
+        },
+        {
+          "club_uid": 614,
+          "name": "Bolton Wanderers"
+        },
+        {
+          "club_uid": 619,
+          "name": "Bristol City"
+        },
+        {
+          "club_uid": 622,
+          "name": "Burnley"
+        },
+        {
+          "club_uid": 625,
+          "name": "Cardiff City"
+        },
+        {
+          "club_uid": 628,
+          "name": "Charlton Athletic"
+        },
+        {
+          "club_uid": 645,
+          "name": "Derby County"
+        },
+        {
+          "club_uid": 675,
+          "name": "Lincoln City"
+        },
+        {
+          "club_uid": 685,
+          "name": "Middlesbrough"
+        },
+        {
+          "club_uid": 686,
+          "name": "Millwall"
+        },
+        {
+          "club_uid": 691,
+          "name": "Norwich City"
+        },
+        {
+          "club_uid": 699,
+          "name": "Portsmouth"
+        },
+        {
+          "club_uid": 700,
+          "name": "Preston North End"
+        },
+        {
+          "club_uid": 701,
+          "name": "Queens Park Rangers"
+        },
+        {
+          "club_uid": 708,
+          "name": "Sheffield United"
+        },
+        {
+          "club_uid": 713,
+          "name": "Southampton"
+        },
+        {
+          "club_uid": 721,
+          "name": "Stoke City"
+        },
+        {
+          "club_uid": 724,
+          "name": "Swansea City"
+        },
+        {
+          "club_uid": 732,
+          "name": "Watford"
+        },
+        {
+          "club_uid": 734,
+          "name": "West Bromwich Albion"
+        },
+        {
+          "club_uid": 735,
+          "name": "West Ham United"
+        },
+        {
+          "club_uid": 740,
+          "name": "Wolverhampton Wanderers"
+        },
+        {
+          "club_uid": 741,
+          "name": "Wrexham"
+        }
+      ],
+      "fixtures": 552,
+      "played": 0,
+      "stages": {
+        "227": 552
+      },
+      "metadata": {
+        "database_id": 12,
+        "stages": [
+          227
+        ]
+      },
+      "pair_counts": {
+        "1": 552
+      },
+      "first": "2026-08-14",
+      "last": "2027-05-01"
+    },
+    {
+      "ref": 9,
+      "season": 2026,
+      "nation_code": 765,
+      "database_id": 13,
+      "clubs": [
+        {
+          "club_uid": 606,
+          "name": "Barnsley"
+        },
+        {
+          "club_uid": 613,
+          "name": "Blackpool"
+        },
+        {
+          "club_uid": 616,
+          "name": "Bradford City"
+        },
+        {
+          "club_uid": 624,
+          "name": "Cambridge United"
+        },
+        {
+          "club_uid": 646,
+          "name": "Doncaster Rovers"
+        },
+        {
+          "club_uid": 664,
+          "name": "Huddersfield Town"
+        },
+        {
+          "club_uid": 673,
+          "name": "Leicester City"
+        },
+        {
+          "club_uid": 674,
+          "name": "Leyton Orient"
+        },
+        {
+          "club_uid": 677,
+          "name": "Luton Town"
+        },
+        {
+          "club_uid": 681,
+          "name": "Mansfield Town"
+        },
+        {
+          "club_uid": 693,
+          "name": "Notts County"
+        },
+        {
+          "club_uid": 695,
+          "name": "Oxford United"
+        },
+        {
+          "club_uid": 696,
+          "name": "Peterborough United"
+        },
+        {
+          "club_uid": 697,
+          "name": "Plymouth Argyle"
+        },
+        {
+          "club_uid": 702,
+          "name": "Reading"
+        },
+        {
+          "club_uid": 709,
+          "name": "Sheffield Wednesday"
+        },
+        {
+          "club_uid": 719,
+          "name": "Stevenage"
+        },
+        {
+          "club_uid": 720,
+          "name": "Stockport County"
+        },
+        {
+          "club_uid": 737,
+          "name": "Wigan Athletic"
+        },
+        {
+          "club_uid": 742,
+          "name": "Wycombe Wanderers"
+        },
+        {
+          "club_uid": 150926,
+          "name": "Milton Keynes Dons"
+        },
+        {
+          "club_uid": 4001705,
+          "name": "Burton Albion"
+        },
+        {
+          "club_uid": 5100152,
+          "name": "Bromley"
+        },
+        {
+          "club_uid": 5110144,
+          "name": "AFC Wimbledon"
+        }
+      ],
+      "fixtures": 552,
+      "played": 0,
+      "stages": {
+        "228": 552
+      },
+      "metadata": {
+        "database_id": 13,
+        "stages": [
+          228
+        ]
+      },
+      "pair_counts": {
+        "1": 552
+      },
+      "first": "2026-08-15",
+      "last": "2027-05-08"
+    },
+    {
+      "ref": 10,
+      "season": 2026,
+      "nation_code": 765,
+      "database_id": 14,
+      "clubs": [
+        {
+          "club_uid": 581,
+          "name": "Newport County"
+        },
+        {
+          "club_uid": 605,
+          "name": "Barnet"
+        },
+        {
+          "club_uid": 620,
+          "name": "Bristol Rovers"
+        },
+        {
+          "club_uid": 631,
+          "name": "Cheltenham Town"
+        },
+        {
+          "club_uid": 634,
+          "name": "Chesterfield"
+        },
+        {
+          "club_uid": 636,
+          "name": "Colchester United"
+        },
+        {
+          "club_uid": 640,
+          "name": "Crawley Town"
+        },
+        {
+          "club_uid": 641,
+          "name": "Crewe Alexandra"
+        },
+        {
+          "club_uid": 651,
+          "name": "Exeter City"
+        },
+        {
+          "club_uid": 656,
+          "name": "Gillingham"
+        },
+        {
+          "club_uid": 658,
+          "name": "Grimsby Town"
+        },
+        {
+          "club_uid": 689,
+          "name": "Northampton Town"
+        },
+        {
+          "club_uid": 694,
+          "name": "Oldham Athletic"
+        },
+        {
+          "club_uid": 698,
+          "name": "Port Vale"
+        },
+        {
+          "club_uid": 703,
+          "name": "Rochdale"
+        },
+        {
+          "club_uid": 704,
+          "name": "Rotherham United"
+        },
+        {
+          "club_uid": 710,
+          "name": "Shrewsbury Town"
+        },
+        {
+          "club_uid": 725,
+          "name": "Swindon Town"
+        },
+        {
+          "club_uid": 729,
+          "name": "Tranmere Rovers"
+        },
+        {
+          "club_uid": 730,
+          "name": "Walsall"
+        },
+        {
+          "club_uid": 744,
+          "name": "York City"
+        },
+        {
+          "club_uid": 109207,
+          "name": "Accrington Stanley"
+        },
+        {
+          "club_uid": 5103834,
+          "name": "Fleetwood Town"
+        },
+        {
+          "club_uid": 5103842,
+          "name": "Salford City"
+        }
+      ],
+      "fixtures": 552,
+      "played": 0,
+      "stages": {
+        "229": 552
+      },
+      "metadata": {
+        "database_id": 14,
+        "stages": [
+          229
+        ]
+      },
+      "pair_counts": {
+        "1": 552
+      },
+      "first": "2026-08-15",
+      "last": "2027-05-08"
+    },
+    {
+      "ref": 11,
+      "season": 2026,
+      "nation_code": 769,
+      "database_id": 16,
+      "clubs": [
+        {
+          "club_uid": 823,
+          "name": "AJ Auxerre"
+        },
+        {
+          "club_uid": 826,
+          "name": "AS Monaco"
+        },
+        {
+          "club_uid": 856,
+          "name": "Havre AC"
+        },
+        {
+          "club_uid": 857,
+          "name": "Le Mans FC"
+        },
+        {
+          "club_uid": 858,
+          "name": "LOSC"
+        },
+        {
+          "club_uid": 862,
+          "name": "OGC Nice"
+        },
+        {
+          "club_uid": 865,
+          "name": "Olympique Lyonnais"
+        },
+        {
+          "club_uid": 866,
+          "name": "Olympique de Marseille"
+        },
+        {
+          "club_uid": 867,
+          "name": "Paris FC"
+        },
+        {
+          "club_uid": 868,
+          "name": "Paris Saint-Germain"
+        },
+        {
+          "club_uid": 871,
+          "name": "RC Lens"
+        },
+        {
+          "club_uid": 872,
+          "name": "RC Strasbourg Alsace"
+        },
+        {
+          "club_uid": 875,
+          "name": "Angers SCO"
+        },
+        {
+          "club_uid": 882,
+          "name": "Stade Rennais FC"
+        },
+        {
+          "club_uid": 886,
+          "name": "Toulouse FC"
+        },
+        {
+          "club_uid": 1970,
+          "name": "ESTAC Troyes"
+        },
+        {
+          "club_uid": 2005,
+          "name": "FC Lorient"
+        },
+        {
+          "club_uid": 2061,
+          "name": "Stade Brestois 29"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "298": 306
+      },
+      "metadata": {
+        "database_id": 16,
+        "stages": [
+          298
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-22",
+      "last": "2027-05-29"
+    },
+    {
+      "ref": 12,
+      "season": 2026,
+      "nation_code": 769,
+      "database_id": 17,
+      "clubs": [
+        {
+          "club_uid": 827,
+          "name": "AS Nancy Lorraine"
+        },
+        {
+          "club_uid": 828,
+          "name": "AS Saint-Étienne"
+        },
+        {
+          "club_uid": 839,
+          "name": "Dijon Football Côte-d'Or"
+        },
+        {
+          "club_uid": 840,
+          "name": "En Avant Guingamp"
+        },
+        {
+          "club_uid": 844,
+          "name": "FC Metz"
+        },
+        {
+          "club_uid": 846,
+          "name": "FC Nantes"
+        },
+        {
+          "club_uid": 852,
+          "name": "Grenoble Foot 38"
+        },
+        {
+          "club_uid": 859,
+          "name": "Montpellier Hérault SC"
+        },
+        {
+          "club_uid": 873,
+          "name": "Red Star FC"
+        },
+        {
+          "club_uid": 1992,
+          "name": "Clermont Foot 63"
+        },
+        {
+          "club_uid": 2002,
+          "name": "US Boulogne CO"
+        },
+        {
+          "club_uid": 2009,
+          "name": "FC Sochaux Montbéliard"
+        },
+        {
+          "club_uid": 2047,
+          "name": "Stade de Reims"
+        },
+        {
+          "club_uid": 2048,
+          "name": "Rodez Aveyron Football"
+        },
+        {
+          "club_uid": 2062,
+          "name": "Stade Lavallois MFC"
+        },
+        {
+          "club_uid": 2072,
+          "name": "USL Dunkerque"
+        },
+        {
+          "club_uid": 2088,
+          "name": "Pau FC"
+        },
+        {
+          "club_uid": 85052676,
+          "name": "FC Annecy"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "299": 306
+      },
+      "metadata": {
+        "database_id": 17,
+        "stages": [
+          299
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-08",
+      "last": "2027-05-22"
+    },
+    {
+      "ref": 16,
+      "season": 2026,
+      "nation_code": 771,
+      "database_id": 22,
+      "clubs": [
+        {
+          "club_uid": 901,
+          "name": "Bayer 04 Leverkusen"
+        },
+        {
+          "club_uid": 906,
+          "name": "Borussia Dortmund"
+        },
+        {
+          "club_uid": 908,
+          "name": "Borussia Mönchengladbach"
+        },
+        {
+          "club_uid": 912,
+          "name": "Eintracht Frankfurt"
+        },
+        {
+          "club_uid": 914,
+          "name": "FC Bayern München"
+        },
+        {
+          "club_uid": 916,
+          "name": "1. FC Köln"
+        },
+        {
+          "club_uid": 917,
+          "name": "1. FSV Mainz 05"
+        },
+        {
+          "club_uid": 920,
+          "name": "FC Schalke 04"
+        },
+        {
+          "club_uid": 944,
+          "name": "Sport-Club Freiburg"
+        },
+        {
+          "club_uid": 947,
+          "name": "Hamburger SV"
+        },
+        {
+          "club_uid": 948,
+          "name": "SV Werder Bremen"
+        },
+        {
+          "club_uid": 960,
+          "name": "VfB Stuttgart"
+        },
+        {
+          "club_uid": 2238,
+          "name": "FC Augsburg"
+        },
+        {
+          "club_uid": 121182,
+          "name": "1. FC Union Berlin"
+        },
+        {
+          "club_uid": 121198,
+          "name": "SC Paderborn 07"
+        },
+        {
+          "club_uid": 121199,
+          "name": "SV Elversberg"
+        },
+        {
+          "club_uid": 879225,
+          "name": "TSG 1899 Hoffenheim"
+        },
+        {
+          "club_uid": 91013387,
+          "name": "RasenBallsport Leipzig"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "309": 306
+      },
+      "metadata": {
+        "database_id": 22,
+        "stages": [
+          309,
+          3726
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-28",
+      "last": "2027-05-22"
+    },
+    {
+      "ref": 17,
+      "season": 2026,
+      "nation_code": 771,
+      "database_id": 23,
+      "clubs": [
+        {
+          "club_uid": 893,
+          "name": "1. FC Nürnberg"
+        },
+        {
+          "club_uid": 903,
+          "name": "DSC Arminia Bielefeld"
+        },
+        {
+          "club_uid": 905,
+          "name": "VfL Bochum 1848"
+        },
+        {
+          "club_uid": 909,
+          "name": "SG Dynamo Dresden"
+        },
+        {
+          "club_uid": 923,
+          "name": "Hannover 96"
+        },
+        {
+          "club_uid": 931,
+          "name": "Karlsruher SC"
+        },
+        {
+          "club_uid": 936,
+          "name": "VfL Osnabrück"
+        },
+        {
+          "club_uid": 945,
+          "name": "1. FC Kaiserslautern"
+        },
+        {
+          "club_uid": 946,
+          "name": "FC St. Pauli"
+        },
+        {
+          "club_uid": 961,
+          "name": "VfL Wolfsburg"
+        },
+        {
+          "club_uid": 2232,
+          "name": "1. FC Magdeburg"
+        },
+        {
+          "club_uid": 2234,
+          "name": "Braunschweiger TSV Eintracht"
+        },
+        {
+          "club_uid": 2239,
+          "name": "FC Energie Cottbus"
+        },
+        {
+          "club_uid": 2245,
+          "name": "Holstein Kiel"
+        },
+        {
+          "club_uid": 2246,
+          "name": "Hertha Berlin SC"
+        },
+        {
+          "club_uid": 2252,
+          "name": "SpVgg Greuther Fürth"
+        },
+        {
+          "club_uid": 108996,
+          "name": "SV Darmstadt 98"
+        },
+        {
+          "club_uid": 880294,
+          "name": "1. FC Heidenheim 1846"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "310": 306
+      },
+      "metadata": {
+        "database_id": 23,
+        "stages": [
+          310,
+          3722
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-07",
+      "last": "2027-05-23"
+    },
+    {
+      "ref": 20,
+      "season": 2026,
+      "nation_code": 784,
+      "database_id": 29,
+      "clubs": [
+        {
+          "club_uid": 986,
+          "name": "ADO Den Haag"
+        },
+        {
+          "club_uid": 990,
+          "name": "AZ Alkmaar"
+        },
+        {
+          "club_uid": 992,
+          "name": "AFC Ajax"
+        },
+        {
+          "club_uid": 993,
+          "name": "SC Cambuur"
+        },
+        {
+          "club_uid": 1004,
+          "name": "Excelsior Rotterdam"
+        },
+        {
+          "club_uid": 1006,
+          "name": "FC Groningen"
+        },
+        {
+          "club_uid": 1009,
+          "name": "FC Twente"
+        },
+        {
+          "club_uid": 1010,
+          "name": "FC Utrecht"
+        },
+        {
+          "club_uid": 1012,
+          "name": "PEC Zwolle"
+        },
+        {
+          "club_uid": 1013,
+          "name": "Feyenoord Rotterdam"
+        },
+        {
+          "club_uid": 1014,
+          "name": "Fortuna Sittard"
+        },
+        {
+          "club_uid": 1015,
+          "name": "Go Ahead Eagles"
+        },
+        {
+          "club_uid": 1025,
+          "name": "N.E.C. Nijmegen"
+        },
+        {
+          "club_uid": 1028,
+          "name": "PSV"
+        },
+        {
+          "club_uid": 1035,
+          "name": "sc Heerenveen"
+        },
+        {
+          "club_uid": 1039,
+          "name": "Sparta Rotterdam"
+        },
+        {
+          "club_uid": 1043,
+          "name": "SC Telstar"
+        },
+        {
+          "club_uid": 1047,
+          "name": "Willem II"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "403": 306
+      },
+      "metadata": {
+        "database_id": 29,
+        "stages": [
+          403,
+          3723,
+          3725
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-07",
+      "last": "2027-05-23"
+    },
+    {
+      "ref": 22,
+      "season": 2026,
+      "nation_code": 776,
+      "database_id": 32,
+      "clubs": [
+        {
+          "club_uid": 1099,
+          "name": "A.C. Milan"
+        },
+        {
+          "club_uid": 1100,
+          "name": "A.S. Roma"
+        },
+        {
+          "club_uid": 1106,
+          "name": "Atalanta Bergamasca Calcio"
+        },
+        {
+          "club_uid": 1111,
+          "name": "Bologna F.C. 1909"
+        },
+        {
+          "club_uid": 1114,
+          "name": "Cagliari Calcio"
+        },
+        {
+          "club_uid": 1123,
+          "name": "Como 1907"
+        },
+        {
+          "club_uid": 1129,
+          "name": "A.C.F. Fiorentina"
+        },
+        {
+          "club_uid": 1132,
+          "name": "Genoa C.F.C."
+        },
+        {
+          "club_uid": 1135,
+          "name": "F.C. Internazionale Milano"
+        },
+        {
+          "club_uid": 1139,
+          "name": "Juventus F.C."
+        },
+        {
+          "club_uid": 1140,
+          "name": "S.S. Lazio"
+        },
+        {
+          "club_uid": 1141,
+          "name": "U.S. Lecce"
+        },
+        {
+          "club_uid": 1148,
+          "name": "A.C. Monza"
+        },
+        {
+          "club_uid": 1150,
+          "name": "S.S.C. Napoli"
+        },
+        {
+          "club_uid": 1155,
+          "name": "Parma Calcio 1913"
+        },
+        {
+          "club_uid": 1174,
+          "name": "Torino F.C."
+        },
+        {
+          "club_uid": 1177,
+          "name": "Udinese Calcio"
+        },
+        {
+          "club_uid": 1179,
+          "name": "Venezia F.C."
+        },
+        {
+          "club_uid": 2199,
+          "name": "Frosinone Calcio"
+        },
+        {
+          "club_uid": 3800057,
+          "name": "U.S. Sassuolo Calcio"
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "364": 380
+      },
+      "metadata": {
+        "database_id": 32,
+        "stages": [
+          364
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-22",
+      "last": "2027-05-30"
+    },
+    {
+      "ref": 23,
+      "season": 2026,
+      "nation_code": 776,
+      "database_id": 33,
+      "clubs": [
+        {
+          "club_uid": 1105,
+          "name": "Ascoli Calcio 1898 F.C."
+        },
+        {
+          "club_uid": 1108,
+          "name": "U.S. Avellino 1912"
+        },
+        {
+          "club_uid": 1116,
+          "name": "Carrarese Calcio 1908"
+        },
+        {
+          "club_uid": 1119,
+          "name": "U.S. Catanzaro 1929"
+        },
+        {
+          "club_uid": 1120,
+          "name": "Cesena F.C."
+        },
+        {
+          "club_uid": 1125,
+          "name": "U.S. Cremonese"
+        },
+        {
+          "club_uid": 1126,
+          "name": "Empoli F.C."
+        },
+        {
+          "club_uid": 1137,
+          "name": "S.S. Juve Stabia"
+        },
+        {
+          "club_uid": 1147,
+          "name": "Modena F.C. 2018"
+        },
+        {
+          "club_uid": 1154,
+          "name": "Calcio Padova"
+        },
+        {
+          "club_uid": 1167,
+          "name": "U.C. Sampdoria"
+        },
+        {
+          "club_uid": 1180,
+          "name": "L.R. Vicenza"
+        },
+        {
+          "club_uid": 2184,
+          "name": "S.S. Arezzo"
+        },
+        {
+          "club_uid": 2188,
+          "name": "Benevento Calcio"
+        },
+        {
+          "club_uid": 2194,
+          "name": "Palermo F.C."
+        },
+        {
+          "club_uid": 2201,
+          "name": "Hellas Verona F.C."
+        },
+        {
+          "club_uid": 2215,
+          "name": "Pisa S.C."
+        },
+        {
+          "club_uid": 700174,
+          "name": "Mantova 1911"
+        },
+        {
+          "club_uid": 829172,
+          "name": "F.C. Südtirol"
+        },
+        {
+          "club_uid": 43036943,
+          "name": "Virtus Entella"
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "354": 380
+      },
+      "metadata": {
+        "database_id": 33,
+        "stages": [
+          354
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-21",
+      "last": "2027-05-14"
+    },
+    {
+      "ref": 45,
+      "season": 2026,
+      "nation_code": 788,
+      "database_id": 60,
+      "clubs": [
+        {
+          "club_uid": 1476,
+          "name": "Clube Sport Marítimo"
+        },
+        {
+          "club_uid": 1478,
+          "name": "Futebol Clube do Porto"
+        },
+        {
+          "club_uid": 1481,
+          "name": "Gil Vicente Futebol Clube"
+        },
+        {
+          "club_uid": 1487,
+          "name": "Sport Lisboa e Benfica"
+        },
+        {
+          "club_uid": 1488,
+          "name": "Sporting Clube de Braga"
+        },
+        {
+          "club_uid": 1489,
+          "name": "Sporting Clube de Portugal"
+        },
+        {
+          "club_uid": 1494,
+          "name": "Vitória Sport Club"
+        },
+        {
+          "club_uid": 2383,
+          "name": "Rio Ave Futebol Clube"
+        },
+        {
+          "club_uid": 2388,
+          "name": "Académico de Viseu Futebol Clube"
+        },
+        {
+          "club_uid": 2389,
+          "name": "Moreirense Futebol Clube"
+        },
+        {
+          "club_uid": 2390,
+          "name": "Estoril Praia Futebol"
+        },
+        {
+          "club_uid": 2391,
+          "name": "Futebol Clube de Alverca"
+        },
+        {
+          "club_uid": 2397,
+          "name": "Futebol Clube Famalicão"
+        },
+        {
+          "club_uid": 2433,
+          "name": "Clube Desportivo Nacional"
+        },
+        {
+          "club_uid": 2443,
+          "name": "Casa Pia Atlético Clube"
+        },
+        {
+          "club_uid": 2448,
+          "name": "Clube Desportivo Santa Clara"
+        },
+        {
+          "club_uid": 729487,
+          "name": "Futebol Clube de Arouca"
+        },
+        {
+          "club_uid": 2000030595,
+          "name": "Club Football Estrela da Amadora"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "442": 306
+      },
+      "metadata": {
+        "database_id": 60,
+        "stages": [
+          442
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-07",
+      "last": "2027-05-16"
+    },
+    {
+      "ref": 51,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": 67,
+      "clubs": [
+        {
+          "club_uid": 1664,
+          "name": "Athletic Club"
+        },
+        {
+          "club_uid": 1685,
+          "name": "Club Atlético Osasuna"
+        },
+        {
+          "club_uid": 1686,
+          "name": "Club Atlético de Madrid"
+        },
+        {
+          "club_uid": 1688,
+          "name": "Deportivo Alavés"
+        },
+        {
+          "club_uid": 1705,
+          "name": "Real Club Deportivo de A Coruña"
+        },
+        {
+          "club_uid": 1707,
+          "name": "Elche C.F."
+        },
+        {
+          "club_uid": 1708,
+          "name": "F.C. Barcelona"
+        },
+        {
+          "club_uid": 1710,
+          "name": "Getafe C.F."
+        },
+        {
+          "club_uid": 1717,
+          "name": "Levante U.D."
+        },
+        {
+          "club_uid": 1724,
+          "name": "R.C. Celta de Vigo"
+        },
+        {
+          "club_uid": 1725,
+          "name": "R.C.D. Espanyol de Barcelona"
+        },
+        {
+          "club_uid": 1728,
+          "name": "Real Racing Club de Santander"
+        },
+        {
+          "club_uid": 1729,
+          "name": "Rayo Vallecano de Madrid"
+        },
+        {
+          "club_uid": 1730,
+          "name": "Real Betis Balompié"
+        },
+        {
+          "club_uid": 1734,
+          "name": "Real Madrid C.F."
+        },
+        {
+          "club_uid": 1742,
+          "name": "Real Sociedad de Fútbol"
+        },
+        {
+          "club_uid": 1754,
+          "name": "Sevilla F.C."
+        },
+        {
+          "club_uid": 1773,
+          "name": "Valencia C.F."
+        },
+        {
+          "club_uid": 1777,
+          "name": "Villarreal C.F."
+        },
+        {
+          "club_uid": 2096,
+          "name": "Málaga C.F."
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "516": 380
+      },
+      "metadata": {
+        "database_id": 67,
+        "stages": [
+          516
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-16",
+      "last": "2027-05-30"
+    },
+    {
+      "ref": 52,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": 68,
+      "clubs": [
+        {
+          "club_uid": 1660,
+          "name": "Albacete Balompié"
+        },
+        {
+          "club_uid": 1661,
+          "name": "U.D. Almería"
+        },
+        {
+          "club_uid": 1672,
+          "name": "C.E. Sabadell F.C."
+        },
+        {
+          "club_uid": 1678,
+          "name": "C.D. Leganés"
+        },
+        {
+          "club_uid": 1680,
+          "name": "C.D. Tenerife"
+        },
+        {
+          "club_uid": 1682,
+          "name": "Cádiz C.F."
+        },
+        {
+          "club_uid": 1690,
+          "name": "C.D. Castellón"
+        },
+        {
+          "club_uid": 1701,
+          "name": "Córdoba C.F."
+        },
+        {
+          "club_uid": 1709,
+          "name": "F.C. Andorra"
+        },
+        {
+          "club_uid": 1711,
+          "name": "Granada C.F."
+        },
+        {
+          "club_uid": 1726,
+          "name": "R.C.D. Mallorca"
+        },
+        {
+          "club_uid": 1741,
+          "name": "Real Oviedo"
+        },
+        {
+          "club_uid": 1743,
+          "name": "Real Sociedad de Fútbol B"
+        },
+        {
+          "club_uid": 1744,
+          "name": "Real Sporting de Gijón"
+        },
+        {
+          "club_uid": 1747,
+          "name": "Real Valladolid C.F."
+        },
+        {
+          "club_uid": 1753,
+          "name": "S.D. Eibar"
+        },
+        {
+          "club_uid": 1770,
+          "name": "U.D. Las Palmas"
+        },
+        {
+          "club_uid": 2092,
+          "name": "R.C. Celta Fortuna"
+        },
+        {
+          "club_uid": 814087,
+          "name": "Girona F.C."
+        },
+        {
+          "club_uid": 4200565,
+          "name": "Burgos C.F."
+        },
+        {
+          "club_uid": 4212204,
+          "name": "C.D. Eldense"
+        },
+        {
+          "club_uid": 67016722,
+          "name": "Ceuta"
+        }
+      ],
+      "fixtures": 462,
+      "played": 0,
+      "stages": {
+        "511": 462
+      },
+      "metadata": {
+        "database_id": 68,
+        "stages": [
+          511
+        ]
+      },
+      "pair_counts": {
+        "1": 462
+      },
+      "first": "2026-08-16",
+      "last": "2027-06-06"
+    },
+    {
+      "ref": 193,
+      "season": 2026,
+      "nation_code": 761,
+      "database_id": 129645,
+      "clubs": [
+        {
+          "club_uid": 431,
+          "name": "GNK Dinamo Zagreb"
+        },
+        {
+          "club_uid": 433,
+          "name": "HNK Hajduk Split"
+        },
+        {
+          "club_uid": 440,
+          "name": "NK Osijek"
+        },
+        {
+          "club_uid": 441,
+          "name": "HNK Rijeka"
+        },
+        {
+          "club_uid": 447,
+          "name": "NK Varaždin"
+        },
+        {
+          "club_uid": 106749,
+          "name": "NK Slaven Belupo"
+        },
+        {
+          "club_uid": 129859,
+          "name": "NK Lokomotiva Zagreb"
+        },
+        {
+          "club_uid": 658353,
+          "name": "NK Rudeš"
+        },
+        {
+          "club_uid": 662238,
+          "name": "NK Istra 1961"
+        },
+        {
+          "club_uid": 24012851,
+          "name": "HNK Gorica"
+        }
+      ],
+      "fixtures": 180,
+      "played": 0,
+      "stages": {
+        "211": 180
+      },
+      "metadata": {
+        "database_id": 129645,
+        "stages": [
+          211
+        ]
+      },
+      "pair_counts": {
+        "2": 90
+      },
+      "first": "2026-07-31",
+      "last": "2027-05-22"
+    },
+    {
+      "ref": 224,
+      "season": 2026,
+      "nation_code": 799,
+      "database_id": 130286,
+      "clubs": [
+        {
+          "club_uid": 1866,
+          "name": "Beşiktaş A.Ş."
+        },
+        {
+          "club_uid": 1869,
+          "name": "Fenerbahçe A.Ş."
+        },
+        {
+          "club_uid": 1871,
+          "name": "Galatasaray A.Ş."
+        },
+        {
+          "club_uid": 1873,
+          "name": "Gençlerbirliği"
+        },
+        {
+          "club_uid": 1876,
+          "name": "Kocaelispor"
+        },
+        {
+          "club_uid": 1878,
+          "name": "Samsunspor A.Ş."
+        },
+        {
+          "club_uid": 1879,
+          "name": "Trabzonspor A.Ş."
+        },
+        {
+          "club_uid": 130289,
+          "name": "İKAS Eyüpspor"
+        },
+        {
+          "club_uid": 130338,
+          "name": "Göztepe A.Ş."
+        },
+        {
+          "club_uid": 130341,
+          "name": "Gaziantep Futbol Kulübü A.Ş."
+        },
+        {
+          "club_uid": 130343,
+          "name": "Rams Başakşehir Futbol Kulübü"
+        },
+        {
+          "club_uid": 130344,
+          "name": "Tümosan Konyaspor"
+        },
+        {
+          "club_uid": 130360,
+          "name": "Kasımpaşa A.Ş."
+        },
+        {
+          "club_uid": 130366,
+          "name": "Çaykur Rizespor A.Ş."
+        },
+        {
+          "club_uid": 455599,
+          "name": "Amed Sportif Faaliyetler"
+        },
+        {
+          "club_uid": 458639,
+          "name": "Corendon Alanyaspor"
+        },
+        {
+          "club_uid": 70054557,
+          "name": "Erzurumspor Futbol Kulübü"
+        },
+        {
+          "club_uid": 70055737,
+          "name": "Ahlatcı Çorum Futbol Kulübü"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "563": 306
+      },
+      "metadata": {
+        "database_id": 130286,
+        "stages": [
+          563
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-08-15",
+      "last": "2027-05-23"
+    },
+    {
+      "ref": 293,
+      "season": 2026,
+      "nation_code": 755,
+      "database_id": 136543,
+      "clubs": [
+        {
+          "club_uid": 152,
+          "name": "FK Austria Wien"
+        },
+        {
+          "club_uid": 154,
+          "name": "Linzer ASK"
+        },
+        {
+          "club_uid": 155,
+          "name": "SK Rapid Wien"
+        },
+        {
+          "club_uid": 156,
+          "name": "SK Puntigamer Sturm Graz"
+        },
+        {
+          "club_uid": 158,
+          "name": "FC Red Bull Salzburg"
+        },
+        {
+          "club_uid": 159,
+          "name": "SV Guntamatic Ried"
+        },
+        {
+          "club_uid": 106191,
+          "name": "SC Austria Lustenau"
+        },
+        {
+          "club_uid": 137959,
+          "name": "TSV Prolactal Hartberg"
+        },
+        {
+          "club_uid": 137973,
+          "name": "CASHPOINT SCR Altach"
+        },
+        {
+          "club_uid": 16034542,
+          "name": "RZ Pellets Wolfsberger AC"
+        },
+        {
+          "club_uid": 16289632,
+          "name": "Grazer AK 1902"
+        },
+        {
+          "club_uid": 16314056,
+          "name": "Wattener SG Tirol"
+        }
+      ],
+      "fixtures": 132,
+      "played": 0,
+      "stages": {
+        "187": 132
+      },
+      "metadata": {
+        "database_id": 136543,
+        "stages": [
+          187,
+          3715,
+          3716
+        ]
+      },
+      "pair_counts": {
+        "1": 132
+      },
+      "first": "2026-07-31",
+      "last": "2027-03-01"
+    },
+    {
+      "ref": 6026,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1665,
+          "name": "Bilbao Athletic"
+        },
+        {
+          "club_uid": 1667,
+          "name": "Barakaldo C.F."
+        },
+        {
+          "club_uid": 1676,
+          "name": "C.P. Cacereño"
+        },
+        {
+          "club_uid": 1691,
+          "name": "C.D. Lugo"
+        },
+        {
+          "club_uid": 1720,
+          "name": "Pontevedra C.F."
+        },
+        {
+          "club_uid": 1727,
+          "name": "Racing Club Ferrol"
+        },
+        {
+          "club_uid": 1746,
+          "name": "Real Unión Club"
+        },
+        {
+          "club_uid": 2093,
+          "name": "Cultural y Deportiva Leonesa"
+        },
+        {
+          "club_uid": 2094,
+          "name": "R.C. Deportivo de La Coruña Fabril"
+        },
+        {
+          "club_uid": 102026,
+          "name": "Arenas Club de Getxo"
+        },
+        {
+          "club_uid": 109004,
+          "name": "Real Avilés C.F."
+        },
+        {
+          "club_uid": 814830,
+          "name": "C.D. Coria"
+        },
+        {
+          "club_uid": 4212180,
+          "name": "C.D. Mirandés"
+        },
+        {
+          "club_uid": 4212243,
+          "name": "Zamora C.F."
+        },
+        {
+          "club_uid": 4212279,
+          "name": "A.D. Mérida"
+        },
+        {
+          "club_uid": 4212305,
+          "name": "S.D. Ponferradina"
+        },
+        {
+          "club_uid": 67084098,
+          "name": "U.D. Logroñés"
+        },
+        {
+          "club_uid": 67243415,
+          "name": "Unionistas de Salamanca C.F."
+        },
+        {
+          "club_uid": 67259063,
+          "name": "U.D. Ourense"
+        },
+        {
+          "club_uid": 2000380395,
+          "name": "C.D. Extremadura 1924"
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "517": 380
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          517
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-30",
+      "last": "2027-05-23"
+    },
+    {
+      "ref": 6027,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1666,
+          "name": "Club Atlético de Madrid B"
+        },
+        {
+          "club_uid": 1715,
+          "name": "Hércules de Alicante C.F."
+        },
+        {
+          "club_uid": 1737,
+          "name": "Real Madrid Castilla C.F."
+        },
+        {
+          "club_uid": 1739,
+          "name": "Real Murcia C.F."
+        },
+        {
+          "club_uid": 1748,
+          "name": "Real Zaragoza"
+        },
+        {
+          "club_uid": 2095,
+          "name": "Real Jaén C.F."
+        },
+        {
+          "club_uid": 810088,
+          "name": "A.D. Alcorcón"
+        },
+        {
+          "club_uid": 814588,
+          "name": "Antequera C.F."
+        },
+        {
+          "club_uid": 814615,
+          "name": "Juventud Torremolinos C.F."
+        },
+        {
+          "club_uid": 814933,
+          "name": "C.D. Teruel"
+        },
+        {
+          "club_uid": 4203002,
+          "name": "F.C. Cartagena"
+        },
+        {
+          "club_uid": 4203004,
+          "name": "Club Gimnàstic de Tarragona"
+        },
+        {
+          "club_uid": 4203019,
+          "name": "Algeciras C.F."
+        },
+        {
+          "club_uid": 4212116,
+          "name": "U.E. Sant Andreu"
+        },
+        {
+          "club_uid": 4212166,
+          "name": "U.D. Ibiza"
+        },
+        {
+          "club_uid": 4212228,
+          "name": "C.F. Rayo Majadahonda"
+        },
+        {
+          "club_uid": 4212293,
+          "name": "S.D. Huesca"
+        },
+        {
+          "club_uid": 4212393,
+          "name": "C.E. Europa"
+        },
+        {
+          "club_uid": 7452072,
+          "name": "Villarreal C.F. B"
+        },
+        {
+          "club_uid": 67156313,
+          "name": "Águilas F.C."
+        }
+      ],
+      "fixtures": 380,
+      "played": 0,
+      "stages": {
+        "518": 380
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          518
+        ]
+      },
+      "pair_counts": {
+        "1": 380
+      },
+      "first": "2026-08-30",
+      "last": "2027-05-23"
+    },
+    {
+      "ref": 6400,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1740,
+          "name": "Real Oviedo Vetusta"
+        },
+        {
+          "club_uid": 1752,
+          "name": "S.D. Compostela"
+        },
+        {
+          "club_uid": 102014,
+          "name": "C.D. Basconia"
+        },
+        {
+          "club_uid": 109006,
+          "name": "Gernika Club"
+        },
+        {
+          "club_uid": 109010,
+          "name": "R.S. Gimnástica de Torrelavega"
+        },
+        {
+          "club_uid": 814438,
+          "name": "Atlético Astorga"
+        },
+        {
+          "club_uid": 824127,
+          "name": "Club Portugalete"
+        },
+        {
+          "club_uid": 4212149,
+          "name": "Rayo Cantabria"
+        },
+        {
+          "club_uid": 4212154,
+          "name": "Deportivo Alavés B"
+        },
+        {
+          "club_uid": 4212244,
+          "name": "Arosa S.C."
+        },
+        {
+          "club_uid": 4212291,
+          "name": "Ourense C.F."
+        },
+        {
+          "club_uid": 4212311,
+          "name": "Club Marino de Luanco"
+        },
+        {
+          "club_uid": 6706315,
+          "name": "S.D. Amorebieta"
+        },
+        {
+          "club_uid": 6706365,
+          "name": "Sestao River Club"
+        },
+        {
+          "club_uid": 7441043,
+          "name": "Bergantiños C.F."
+        },
+        {
+          "club_uid": 7448010,
+          "name": "Coruxo F.C."
+        },
+        {
+          "club_uid": 67128764,
+          "name": "U.D. Llanera"
+        },
+        {
+          "club_uid": 2000383187,
+          "name": "Eibar B"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "519": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          519
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-09-05",
+      "last": "2027-05-09"
+    },
+    {
+      "ref": 6401,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1668,
+          "name": "F.C. Barcelona Atlètic"
+        },
+        {
+          "club_uid": 2097,
+          "name": "R.C.D. Espanyol de Barcelona B"
+        },
+        {
+          "club_uid": 109022,
+          "name": "Terrassa F.C."
+        },
+        {
+          "club_uid": 814881,
+          "name": "Arnedo"
+        },
+        {
+          "club_uid": 814905,
+          "name": "C.D. Ebro"
+        },
+        {
+          "club_uid": 1503463,
+          "name": "Náxara C.D."
+        },
+        {
+          "club_uid": 4200562,
+          "name": "Club Atlético Osasuna B"
+        },
+        {
+          "club_uid": 4212276,
+          "name": "U.D. Barbastro"
+        },
+        {
+          "club_uid": 4212415,
+          "name": "Peña Sport F.C."
+        },
+        {
+          "club_uid": 4212417,
+          "name": "C.D. Tudelano"
+        },
+        {
+          "club_uid": 6701136,
+          "name": "Utebo F.C."
+        },
+        {
+          "club_uid": 7446366,
+          "name": "C.E. Manresa"
+        },
+        {
+          "club_uid": 67083646,
+          "name": "S.D. Logroñés"
+        },
+        {
+          "club_uid": 67105829,
+          "name": "C.F. Calamocha"
+        },
+        {
+          "club_uid": 67121474,
+          "name": "U.D. Logroñés Promesas"
+        },
+        {
+          "club_uid": 67128571,
+          "name": "U.E. Olot"
+        },
+        {
+          "club_uid": 67142514,
+          "name": "Girona F.C. B"
+        },
+        {
+          "club_uid": 2000282426,
+          "name": "Reus F.C. Reddis"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "520": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          520
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-09-05",
+      "last": "2027-05-09"
+    },
+    {
+      "ref": 6402,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1689,
+          "name": "C.D. Alcoyano"
+        },
+        {
+          "club_uid": 1776,
+          "name": "Valencia C.F. Mestalla"
+        },
+        {
+          "club_uid": 2098,
+          "name": "R.C.D. Mallorca B"
+        },
+        {
+          "club_uid": 810129,
+          "name": "C.D. Atlético Baleares"
+        },
+        {
+          "club_uid": 814093,
+          "name": "Elche Ilicitano C.F."
+        },
+        {
+          "club_uid": 814427,
+          "name": "C.D. Castellón B"
+        },
+        {
+          "club_uid": 814636,
+          "name": "Poblense"
+        },
+        {
+          "club_uid": 814657,
+          "name": "S.C.R. Peña Deportiva"
+        },
+        {
+          "club_uid": 814731,
+          "name": "Cieza"
+        },
+        {
+          "club_uid": 4203016,
+          "name": "Club Yeclano Deportivo"
+        },
+        {
+          "club_uid": 4212115,
+          "name": "Orihuela C.F."
+        },
+        {
+          "club_uid": 4212410,
+          "name": "Real Murcia Imperial C.F."
+        },
+        {
+          "club_uid": 67041046,
+          "name": "C.F. La Nucía"
+        },
+        {
+          "club_uid": 67148467,
+          "name": "UCAM Murcia C.F."
+        },
+        {
+          "club_uid": 67178493,
+          "name": "C.D. Minera"
+        },
+        {
+          "club_uid": 67224695,
+          "name": "C.F. Lorca Deportiva"
+        },
+        {
+          "club_uid": 67278481,
+          "name": "C.F. Intercity"
+        },
+        {
+          "club_uid": 2000280922,
+          "name": "U.D. Castellonense"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "521": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          521
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-09-06",
+      "last": "2027-05-09"
+    },
+    {
+      "ref": 6403,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1683,
+          "name": "Marbella F.C."
+        },
+        {
+          "club_uid": 1751,
+          "name": "R.C. Recreativo de Huelva"
+        },
+        {
+          "club_uid": 1778,
+          "name": "Xerez"
+        },
+        {
+          "club_uid": 4200577,
+          "name": "Sevilla Atlético Club"
+        },
+        {
+          "club_uid": 4203034,
+          "name": "Betis Deportivo Balompié"
+        },
+        {
+          "club_uid": 4212260,
+          "name": "U.D. Las Palmas Atlético"
+        },
+        {
+          "club_uid": 4212285,
+          "name": "C.D. Tenerife B"
+        },
+        {
+          "club_uid": 4212401,
+          "name": "Atlético Sanluqueño C.F."
+        },
+        {
+          "club_uid": 6706373,
+          "name": "C.D. Don Benito"
+        },
+        {
+          "club_uid": 7443946,
+          "name": "Club Atlético Antoniano"
+        },
+        {
+          "club_uid": 67023818,
+          "name": "Puente Genil F.C."
+        },
+        {
+          "club_uid": 67174173,
+          "name": "Linares Deportivo"
+        },
+        {
+          "club_uid": 67179924,
+          "name": "C.D. Badajoz"
+        },
+        {
+          "club_uid": 67224512,
+          "name": "Ciudad de Lucena"
+        },
+        {
+          "club_uid": 67276802,
+          "name": "U.D. Tamaraceite"
+        },
+        {
+          "club_uid": 2000034642,
+          "name": "C.D. Estepona"
+        },
+        {
+          "club_uid": 2000295246,
+          "name": "C.P. Mijas-Las Lagunas"
+        },
+        {
+          "club_uid": 2000380390,
+          "name": "Club Atlético Central Sevilla"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "522": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          522
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-09-06",
+      "last": "2027-05-09"
+    },
+    {
+      "ref": 6404,
+      "season": 2026,
+      "nation_code": 796,
+      "database_id": null,
+      "clubs": [
+        {
+          "club_uid": 1698,
+          "name": "C.D. Numancia de Soria"
+        },
+        {
+          "club_uid": 1738,
+          "name": "Real Madrid C.F. C"
+        },
+        {
+          "club_uid": 814105,
+          "name": "A. Madrid C"
+        },
+        {
+          "club_uid": 814346,
+          "name": "C.D.A. Navalcarnero"
+        },
+        {
+          "club_uid": 814961,
+          "name": "C.D. Guadalajara"
+        },
+        {
+          "club_uid": 1503282,
+          "name": "Getafe C.F. B"
+        },
+        {
+          "club_uid": 4200482,
+          "name": "U.D. San Sebastián de los Reyes"
+        },
+        {
+          "club_uid": 4200573,
+          "name": "Real Valladolid C.F. Promesas"
+        },
+        {
+          "club_uid": 4200576,
+          "name": "U.B. Conquense"
+        },
+        {
+          "club_uid": 4212161,
+          "name": "Real S.D. Alcalá"
+        },
+        {
+          "club_uid": 4212214,
+          "name": "Club Atlético Albacete"
+        },
+        {
+          "club_uid": 4212233,
+          "name": "Salamanca C.F. U.D.S."
+        },
+        {
+          "club_uid": 4212396,
+          "name": "Gimnástica Segoviana C.F."
+        },
+        {
+          "club_uid": 4212426,
+          "name": "Real Ávila C.F."
+        },
+        {
+          "club_uid": 7443169,
+          "name": "C.D. Atlético Tordesillas"
+        },
+        {
+          "club_uid": 67156653,
+          "name": "C.F. Talavera de la Reina"
+        },
+        {
+          "club_uid": 67276608,
+          "name": "Calvo Sotelo de Puertollano C.F."
+        },
+        {
+          "club_uid": 67291344,
+          "name": "C.D. Atlético Paso"
+        }
+      ],
+      "fixtures": 306,
+      "played": 0,
+      "stages": {
+        "523": 306
+      },
+      "metadata": {
+        "database_id": null,
+        "stages": [
+          523
+        ]
+      },
+      "pair_counts": {
+        "1": 306
+      },
+      "first": "2026-09-06",
+      "last": "2027-05-09"
+    }
+  ],
+  "source_size": 98111110,
+  "selected_groups": 26,
+  "selected_levels": 21,
+  "unique_clubs": 482,
+  "scheduled_fixtures": 8820,
+  "game_writes": 0,
+  "write_authorized": false
+}

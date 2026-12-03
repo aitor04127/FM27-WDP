@@ -58,11 +58,14 @@ fn file_sha(p:&std::path::Path)->Result<String>{
     Ok(format!("{:x}",h.finalize()))
 }
 #[cfg(feature="registered-copy-trial")]
-fn registered_gate(m:&Plan,original:&std::path::Path,copy:&std::path::Path,root:&std::path::Path)->Result<()> {
+fn registered_gate(m:&Plan,original:&std::path::Path,copy:&std::path::Path,work:&std::path::Path,root:&std::path::Path)->Result<()> {
     ensure!(m.loads>=2 && m.career!="fa9aeba8-7eac-5abc-adb3-7f614495edc7" && m.checkpoint!=TRIAL_CHECKPOINT,"registered-copy mode is not the fixed historical trial");
     let folder=root.join(&m.career).join(m.cycle_year.to_string());
-    ensure!(copy.parent()==Some(folder.as_path()) && !original.starts_with(root) && original!=copy,"invalid registered copy workspace");
-    ensure!(original.extension().and_then(|x|x.to_str()).is_some_and(|x|x.eq_ignore_ascii_case("fm")) && copy.file_name().and_then(|x|x.to_str())==Some("WDP_BETA_COPY.fm"),"invalid registered copy paths");
+    ensure!(work==folder.as_path() && !original.starts_with(root) && original!=copy,"invalid registered copy workspace");
+    let name=format!("WDP_{}_{}_COPY.fm",m.career,m.cycle_year);
+    let legacy=copy.parent()==Some(folder.as_path()) && copy.file_name().and_then(|x|x.to_str())==Some("WDP_BETA_COPY.fm");
+    let in_games=original.parent()==copy.parent() && copy.file_name().and_then(|x|x.to_str())==Some(name.as_str());
+    ensure!(original.extension().and_then(|x|x.to_str()).is_some_and(|x|x.eq_ignore_ascii_case("fm")) && (legacy || in_games),"invalid registered copy paths");
     Ok(())
 }
 #[cfg(feature="sports-copy-trial")]
@@ -99,14 +102,14 @@ pub(super) fn run(cli:&Cli,raw:Value,m:&Plan,before:&BTreeMap<u32,Value>)->Resul
     if !cli.registered_copy && !sports {
         ensure!(original!=copy && original.file_name().and_then(|n|n.to_str())==Some("GIRONA_TEST_2028v086.fm") && copy.file_name().and_then(|n|n.to_str())==Some("WDP_BETA_COPY.fm"),"invalid trial paths");
     }
+    let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
     #[cfg(feature="registered-copy-trial")]
     if cli.registered_copy {
         let local=std::env::var_os("LOCALAPPDATA").context("LOCALAPPDATA required")?;
         let root=PathBuf::from(local).join("WDP").join("beta_registered").canonicalize()?;
-        registered_gate(m,&original,&copy,&root)?;
+        registered_gate(m,&original,&copy,&journal_parent,&root)?;
     }
-    let journal_parent=cli.journal.parent().context("journal directory required")?.canonicalize()?;
-    let folder=if sports {journal_parent.as_path()} else {copy.parent().context("copy folder required")?};
+    let folder=if sports || cli.registered_copy {journal_parent.as_path()} else {copy.parent().context("copy folder required")?};
     if sports {
         let local=std::env::var_os("LOCALAPPDATA").context("LOCALAPPDATA required")?;
         let root=PathBuf::from(local).join("WDP").join("beta_deportiva_nativa").canonicalize()?;
@@ -139,13 +142,23 @@ mod registered_tests {
     fn plan()->Plan {let raw:Value=serde_json::from_str(include_str!("../fixtures/python_plan.json")).unwrap();let(m,_)=validate(raw).unwrap();m}
     #[test] fn arbitrary_registered_paths() {
         let mut m=plan();m.loads=2;m.career="11111111-2222-4333-8444-555555555555".into();let root=PathBuf::from("workspace");let copy=root.join(&m.career).join(m.cycle_year.to_string()).join("WDP_BETA_COPY.fm");
-        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,&root).is_ok());
+        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,copy.parent().unwrap(),&root).is_ok());
+    }
+    #[test] fn registered_copy_in_games_with_reserved_name_and_workspace() {
+        let mut m=plan();m.loads=2;m.career="11111111-2222-4333-8444-555555555555".into();
+        let root=PathBuf::from("workspace");let work=root.join(&m.career).join(m.cycle_year.to_string());
+        let original=PathBuf::from("games/source.fm");let copy=PathBuf::from("games").join(format!("WDP_{}_{}_COPY.fm",m.career,m.cycle_year));
+        assert!(registered_gate(&m,&original,&copy,&work,&root).is_ok());
+        assert!(registered_gate(&m,&original,&copy,&root,&root).is_err());
+        assert!(registered_gate(&m,&original,&original,&work,&root).is_err());
+        assert!(registered_gate(&m,&original,&PathBuf::from("games/other.fm"),&work,&root).is_err());
+        assert!(registered_gate(&m,&original,&PathBuf::from("elsewhere").join(copy.file_name().unwrap()),&work,&root).is_err());
     }
     #[test] fn blocks_foreign_workspace_and_old_trial() {
         let mut m=plan();m.loads=2;let root=PathBuf::from("workspace");let copy=PathBuf::from("other/WDP_BETA_COPY.fm");
-        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,&root).is_err());
+        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,copy.parent().unwrap(),&root).is_err());
         m.career="fa9aeba8-7eac-5abc-adb3-7f614495edc7".into();let copy=root.join(&m.career).join(m.cycle_year.to_string()).join("WDP_BETA_COPY.fm");
-        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,&root).is_err());
+        assert!(registered_gate(&m,&PathBuf::from("source.fm"),&copy,copy.parent().unwrap(),&root).is_err());
     }
 }
 

@@ -179,7 +179,7 @@ class SportsNative(unittest.TestCase):
         self.assertIn(native.HISTORICAL_AFTER_SHA,source)
         self.assertIn('sports-copy-trial = ["disposable-trial"]',(root/'Cargo.toml').read_text())
         self.assertIn('trial_plan(&raw,m,before)?',source)
-        self.assertIn('registered_gate(m,&original,&copy,&root)?',source)
+        self.assertIn('registered_gate(m,&original,&copy,&journal_parent,&root)?',source)
         self.assertIn('beta_deportiva_nativa',source)
 
 class SportsDiskGate(unittest.TestCase):

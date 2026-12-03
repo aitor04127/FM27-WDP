@@ -37,7 +37,8 @@ def plan_calendar(report, reference):
     active=sorted((g for g in rows if g['played_strictly_inside']),key=lambda g:g['season'])
     if not active or not all(g['all_stage_links_candidate'] for g in active):raise ValueError('Missing linked calendar evidence')
     ids={g['database_id_candidate'] for g in active}
-    if len(ids)!=1 or None in ids or len({g['nation_code'] for g in active})!=1:raise ValueError('Ambiguous competition candidate')
+    personal = short and reference in report.get('personal_first_season_refs', [])
+    if len(ids)!=1 or (None in ids and not personal) or len({g['nation_code'] for g in active})!=1:raise ValueError('Ambiguous competition candidate')
     first,last=active[0],active[-1]
     if len(active)==1 and start<dt.date.fromisoformat(first['first'])<=dt.date.fromisoformat(first['last'])<end and first['played']==first['fixtures']==first['played_strictly_inside']:
         mode='COMPLETE_SEASON_BUCKET_CANDIDATE'

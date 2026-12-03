@@ -170,7 +170,41 @@ def automatic_selection(calendar, fixtures):
     return selection,scope
 
 
-def from_saves(first, last, refs, build_report, *, automatic=False, initial_window=None):
+def confirmed_profile_refs(calendar, profile, career):
+    """Resolve an existing explicit profile to this save's local references.
+    No inferred division level; every confirmed division must resolve uniquely.
+    """
+    from perfil_alcance_anual import POLICY, valid_career, require_depth
+    valid_career(career)
+    settings=sorted([{k:r[k] for k in ('nation_code','division_label','raw_values')}
+                     for r in calendar['selected_male_settings']],key=lambda r:r['nation_code'])
+    if (profile.get('schema')!=1 or profile.get('policy')!=POLICY or
+            profile.get('career')!=career or profile.get('write_authorized') is not False or
+            profile.get('settings')!=settings):
+        raise ValueError('Perfil confirmado ajeno o configuracion cambiada')
+    divisions=profile['divisions']; ids=[d['database_id'] for d in divisions]
+    if not ids or len(ids)!=len(set(ids)) or {d['nation_code'] for d in divisions}!={r['nation_code'] for r in settings}:
+        raise ValueError('Perfil confirmado incompleto o ambiguo')
+    require_depth(settings,divisions)
+    result={}
+    for d in divisions:
+        refs={g['competition'] for g in calendar['groups'] if g['database_id_candidate']==d['database_id']}
+        eligible=[]
+        for ref in refs:
+            try:
+                plan=plan_calendar(calendar,ref)
+                active=[g for g in calendar['groups'] if g['competition']==ref and g['season'] in plan['seasons']]
+                if active and all(g['database_id_candidate']==d['database_id'] and g['nation_code']==d['nation_code']
+                        and g['teams']==d['expected_teams'] and g['stage_count']==1 and g['double_round_robin_shape']
+                        and g['exact_table_memberships']==1 for g in active):eligible.append(ref)
+            except ValueError:continue
+        if len(eligible)!=1 or eligible[0] in result:
+            raise ValueError('Division confirmada no resuelta sin ambiguedad: '+str(d['database_id']))
+        result[eligible[0]]=d['expected_teams']
+    return result
+
+
+def from_saves(first, last, refs, build_report, *, automatic=False, initial_window=None, confirmed_profile=None, career=None):
     import fmsave
     from evidencia.motor_oficial_20261202.leer_divisiones import read, sha
     from participacion_fechada import capture
@@ -188,6 +222,17 @@ def from_saves(first, last, refs, build_report, *, automatic=False, initial_wind
         calendar['first_season_window']=initial_window
     if not first_season_window(calendar) and not 365 <= (date.fromisoformat(calendar["end"])-start).days <= 366:
         raise ValueError("Se necesitan dos copias separadas por una temporada anual.")
+    profile_refs=None; personal_scope=None
+    from alcance_personal import POLICY as PERSONAL_POLICY
+    if confirmed_profile is not None and confirmed_profile.get("policy")==PERSONAL_POLICY:
+        if refs or automatic:raise ValueError("Elige solo el perfil personal confirmado.")
+        from alcance_personal import resolve_saves
+        selection,personal_scope=resolve_saves(first,last,calendar,confirmed_profile,career)
+        refs=sorted({r for _,r in selection})
+    elif confirmed_profile is not None:
+        if refs or automatic:raise ValueError("Elige solo el perfil confirmado.")
+        profile_refs=confirmed_profile_refs(calendar,confirmed_profile,career)
+        refs=sorted(profile_refs)
     if refs and automatic:
         raise ValueError("Elige alcance explicito o automatico.")
     if not refs and not automatic:
@@ -200,11 +245,14 @@ def from_saves(first, last, refs, build_report, *, automatic=False, initial_wind
             group = next(g for g in calendar['groups'] if g['competition']==ref and g['season']==seasons[-1])
             choices[ref] = dict(pais=group['nation_code'],ejemplos=group['club_examples'])
         return dict(referencias_candidatas=choices, write_authorized=False, game_writes=0)
-    with fmsave.open(last,strict=True) as save:
-        if automatic:
-            selection,scope = automatic_selection(calendar,save.fixtures())
-        else:
-            selection = choose_clubs(calendar, save.fixtures(),refs)
+    if personal_scope is None:
+        with fmsave.open(last,strict=True) as save:
+            if automatic:
+                selection,scope = automatic_selection(calendar,save.fixtures())
+            else:
+                selection = choose_clubs(calendar, save.fixtures(),refs)
+    if profile_refs is not None and Counter(r for _,r in selection)!=profile_refs:
+        raise ValueError("Cobertura de clubes del perfil incompleta")
     if not selection:
         return dict(automatic_scope=scope,write_authorized=False,game_writes=0)
     _, cur_stats, cur = read(last,selection)
@@ -214,4 +262,8 @@ def from_saves(first, last, refs, build_report, *, automatic=False, initial_wind
     report = build_report(old,cur,old_stats,cur_stats,calendar,selection)
     report['participacion_fechada_parcial'] = capture(last,(old,cur),calendar,selection)
     if automatic:report['automatic_scope']=scope
+    if profile_refs is not None:
+        report['confirmed_profile_scope']=dict(references=sorted(profile_refs),clubs=len(selection),division_scope_verified=False,write_authorized=False)
+    if personal_scope is not None:
+        report['confirmed_profile_scope']=dict(personal_scope,references=sorted(refs),clubs=len(selection))
     return report

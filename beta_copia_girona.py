@@ -82,6 +82,18 @@ def sports_paths(cur):
     return dest,result
 
 
+def registered_games_paths(cur, plan):
+    """One exclusive copy and result per career/cycle, in FM's games folder."""
+    from uuid import UUID
+    cid=plan['career'];year=plan['cycle_year']
+    require(str(UUID(cid))==cid and type(year) is int and 1900<=year<=9999,'Identidad o ciclo no valido')
+    folder=cur.resolve(strict=True).parent
+    prefix=f'WDP_{cid}_{year}'
+    dest=folder/(prefix+'_COPY.fm');result=folder/(prefix+'_RESULT.fm')
+    require(not os.path.lexists(dest) and not os.path.lexists(result),'Ya existe copia o resultado de este ciclo; no repetir')
+    return dest,result
+
+
 def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None):
     from menu_core import challenge_valid,session,single_game,now
     from automatizacion import probe
@@ -111,7 +123,10 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
     rebase_plan(plan,ch['loads']+1) # Fail before creating any copy if not the verified plan.
     original_session=session(ch);native_sha=sha_file(native)[0]
     sports=registered is not None and registered.get('sports_trial') is True
-    dest,result_hint=sports_paths(cur) if sports else (work/'WDP_BETA_COPY.fm',work/'WDP_BETA_RESULT.fm')
+    games_copy=registered is not None and registered.get('games_copy') is True
+    require(not (sports and games_copy),'Modalidades incompatibles')
+    dest,result_hint=sports_paths(cur) if sports else registered_games_paths(cur,plan) if games_copy else (work/'WDP_BETA_COPY.fm',work/'WDP_BETA_RESULT.fm')
+    if games_copy:require(registered.get('games_paths')==(dest,result_hint),'Rutas de copia distintas de la autorizacion')
     result_folder=dest.parent
     protected=(base,cur,dest)
     def files_ok(copy_exists=True):
@@ -179,14 +194,14 @@ def trial(report,plan,first,ch,exe,native,base,cur,guard,work,*,registered=None)
         require(report.get('ledger',{}).get('status')=='HELD_PENDING_PERSISTENCE','Diario no confirma retencion; no guardar')
         expected=apply_expected(before,plan['changes']);require(population(live(current))==expected,'Poblacion posterior distinta; no guardar')
         files_ok();report.update(stage='held',status='HELD_PENDING_PERSISTENCE',game_writes=target_count)
-        if sports:
-            require(not os.path.lexists(result_hint),'El resultado deportivo ya existe; no sobrescribir')
+        if sports or games_copy:
+            require(not os.path.lexists(result_hint),'El resultado ya existe; no sobrescribir')
             print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo EXACTAMENTE en:\n'+str(result_hint)+'\nNO sobrescribas ningun archivo.',flush=True)
         else:
             require({p.resolve() for p in work.glob('*.fm')}=={dest.resolve()},'Hay otro guardado previo en la carpeta de ensayo')
             print('\nPA VERIFICADO EN MEMORIA. Guarda COMO un TERCER archivo dentro de:\n'+str(work)+'\nNombre recomendado: WDP_BETA_RESULT.fm. NO sobrescribas ningun archivo.',flush=True)
         result=fresh_result(parse_result_input(input('Arrastra aqui el nuevo archivo .fm y pulsa Enter: ')),result_folder,protected)
-        if sports:require(result==result_hint and not result_hint.is_symlink(),'Resultado deportivo distinto del nombre autorizado')
+        if sports or games_copy:require(result==result_hint and not result_hint.is_symlink(),'Resultado distinto del nombre autorizado')
         files_ok();result_sha=sha_file(result)[0];require(result_sha!=current_sha,'Resultado identico al original')
         report.update(stage='disk',result_path=str(result),result_sha=result_sha)
         if registered is None:

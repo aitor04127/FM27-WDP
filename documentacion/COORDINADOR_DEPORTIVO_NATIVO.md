@@ -1,0 +1,15 @@
+# Coordinador deportivo y contrato nativo (03/12/2026)
+
+Base Windows `abad5f3`, árbol `a75a747c8944c74469d6a24001a9eb9c676bdfb2`: 255 pruebas específicas PASS según captura, main sincronizada. Se conserva la hoja de ruta de 22 objetivos (13 completos, 8 parciales, 1 pendiente).
+
+## Integración
+
+- `preflight_carrera.py --official` conecta la evaluación oficial con el contrato nativo existente. Requiere una carrera registrada y habilitada, ascendencia registrada, ciclo pendiente, perfil confirmado de divisiones, ventana admisible, hashes y población viva estables. El alcance se limita a las divisiones seleccionadas confirmadas y competiciones compatibles. No se altera el recorrido anterior. El ensayo `--official --copy-trial` sigue sometido a todas las confirmaciones, reservas y verificaciones de copia existentes; no se autoriza aquí su ejecución ni se permite repetir el ensayo histórico de Girona.
+- `preflight_carrera.py --observed` conecta un LOAD automático actual y corroborado, UUID local, SQLite v2, calendario, localización de ancestro y motor oficial con el preflight nativo instalado exclusivamente de lectura. Rechaza combinaciones con copia o perfil registrado. Exige coincidencia completa entre disco y memoria para este camino. No exporta plan de escritura, reserva ciclo aplicado ni admite UUID local en producción. La fecha es la del checkpoint guardado, no una prueba de avance residente sin guardar. Si el registro o la cobertura no son suficientes, se bloquea.
+- El contrato compacto conserva las comprobaciones del escritor y la inmutabilidad de CA. El modo observado no se convierte en registro de producción. No se modifican las fórmulas PA, el calendario ni el código Rust.
+
+## Validación y límites
+
+335 pruebas específicas Linux PASS (6 nuevas en el coordinador), registro `evidencia/coordinador_deportivo_20261203/pruebas_especificas.log`. La reproducción de estadísticas archivadas Girona conserva 230 evaluados, 13 subidas, +37 PA y ningún cambio de CA. Los archivos de prueba, población viva de 13 objetivos, recibos nativos, diario y verificación de disco son sintéticos: se ejercitan los contratos y los métodos reales del registro de copias, incluida la protección contra repetir un ciclo después de reabrir SQLite. No es una nueva escritura real en FM27 ni una prueba de la población nativa completa. No se ha ejecutado Rust ni regresión general en esta entrega; la anterior tenía dos errores de dependencia `backports.zstd` en Linux. No se ha validado en Windows esta nueva versión.
+
+No se modifica instalación, partidas ni bases activas. La cola anual v2 todavía requiere despliegue agrupado autorizado y el nuevo camino no se dispara automáticamente desde el menú. Pendientes: habilitar una ruta funcional integrada para un ciclo real y una copia autorizada, generalizar cobertura de estadísticas y ramas, persistencia verificada y automatización final. No se acredita cierre de objetivos 14–22 por estas pruebas. Mantener el porcentaje estricto 59,1% y siguiente hito 68,2%, sin cambiar el criterio de contabilización.

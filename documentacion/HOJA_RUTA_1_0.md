@@ -207,3 +207,25 @@ Limitación funcional: A/B empiezan 13/07/2026; 20/06/2027 queda a 342 días. El
 ## Primera temporada corta y conversión deportiva compartida (03/12/2026)
 
 Windows `0592501`: 192 pruebas específicas PASS según captura, commit sincronizado. Se amplía la previsualización anual local con contrato inicial de temporada completa dentro de una ventana corta, sin actividad oficial inicial o archivada relevante, y se comparte el conversor de propuestas PA con el ensayo del escritor nativo. No se altera el contrato anual posterior ni las fórmulas o umbrales. Reproducción Girona conserva 13 subidas (+37), CA intacto. 255 específicas Linux PASS; regresión general 1.400/1.402 con dos errores por ausencia de `backports.zstd`, Rust no ejecutado. No se acredita ejecución residente, escritura de producción ni cobertura universal. El caso real A/B de 342 días sigue pendiente de alcanzar fecha; la prueba inicial es sintética. Ver `documentacion/PRIMERA_TEMPORADA_Y_PROPUESTAS_PA.md`. Objetivos 17/18/20 avanzan; 22 objetivos y estados 13/8/1 intactos. Siguiente prioridad: integración funcional en el coordinador anual y una prueba de copia autorizada, sin repetir cargas A/B.
+
+## Integración del coordinador deportivo con el contrato nativo (03/12/2026)
+
+Windows `abad5f3`: 255 pruebas PASS y main sincronizada según captura. El coordinador existente admite el motor oficial con perfil confirmado en el flujo registrado de copia supervisada (`--official`) y un recorrido local observado de preflight de solo lectura (`--observed`), sin admitir UUID local en producción. 335 pruebas específicas Linux PASS, 6 nuevas; reproducción Girona conserva 13 propuestas (+37 PA, CA intacto), con recibos, sesión y persistencia simulados. Sin nueva escritura real, ejecución Rust, regresión general ni instalación. Ver `documentacion/COORDINADOR_DEPORTIVO_NATIVO.md`. Siguiente hito funcional: un ciclo completo en copia autorizada y conexión residente, sin repetir ensayos A/B. 13/22 (59,1%), 8 parciales y 1 pendiente; no se acreditan cierres adicionales.
+
+Hito separado solicitado por el usuario (03/12/2026): **Beta Personal 0.1**,
+una carrera y divisiones jugables confirmadas, flujo anual oficial supervisado
+con copia en games. No se elimina ningún objetivo de la versión universal.
+Ver `BETA_PERSONAL_0_1.md`. Candidata preparada; Windows y ciclo real pendientes.
+
+## Beta Personal Zaragoza — alcance inicial (03/12/2026)
+
+Guardado inicial real recibido y leído sin modificarlo: 150.984 registros,
+12 países masculinos jugables según capturas, 21 niveles, 26 grupos candidatos,
+482 clubes, 8.820 partidos programados. Seis ligas femeninas Solo ver excluidas.
+El perfil personal explícito permite cotejar los ocho grupos sin ID por
+composición y calendario de la primera temporada corta, incluido Zaragoza
+(ref 6027); no convierte referencias locales en IDs nativos ni concede escritura.
+199 pruebas Python específicas PASS, 15 nuevas; final sintético, Rust y ciclo
+real pendientes. Ver `documentacion/BETA_PERSONAL_ZARAGOZA.md`. Próximo paso:
+alta y configuración del archivo exacto en Windows tras compilar; jugar solo
+tras confirmar alcance, conservar origen. 22 objetivos y 13/8/1 intactos.

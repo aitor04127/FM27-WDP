@@ -15,7 +15,7 @@ ROOT=Path(__file__).resolve().parent
 GROUPS=(('motor','codigo/motor_y_escritores',['discover','-p','test_*.py']),
         ('menu','codigo/menu_0982',['discover','-p','test_*.py']),
         ('beta_copia','.',['test_beta_copia_girona']),
-        ('beta_deportiva','.', ['test_beta_deportiva','test_previsualizar_ciclo_deportivo']),
+        ('beta_deportiva','.', ['test_beta_deportiva','test_previsualizar_ciclo_deportivo','test_alcance_personal']),
         ('beta_anual_nativa','.',['test_beta_anual_nativa','test_diagnosticar_poblacion_historica','test_recuperar_persistencia_deportiva']),
         ('preflight_carrera','.',['test_preflight_carrera']),
         ('menu_staging','.',['test_preparar_menu_beta']),

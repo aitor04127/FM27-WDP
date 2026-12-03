@@ -70,7 +70,7 @@ def apply_expected(p, ts):
     return after
 
 
-def prepare_core(schedule, state, snapshot, changes):
+def prepare_core(schedule, state, snapshot, changes, *, observed=False):
     """Prepare rehearsal manifests from already screened targets, not a scope proof.
     Caller must eventually establish selected division, period and native identity.
     Reject unsupported deltas instead of silently altering the sports model.
@@ -79,9 +79,15 @@ def prepare_core(schedule, state, snapshot, changes):
             schedule.get('status') == 'DATE_REACHED_READ_ONLY' and
             schedule.get('write_authorized') is False and
             schedule.get('closure_required') is False, 'Fecha no alcanzada')
-    require(state.get('status') == 'KNOWN_STATE_READ_ONLY' and
-            state.get('local_enabled') is True and state.get('write_authorized') is False,
-            'Estado no vigente')
+    if observed:
+        require(state.get('status')=='LOCAL_OBSERVED_STATE_READ_ONLY' and
+                state.get('registration_authorized') is False and state.get('write_authorized') is False and
+                state.get('native_save_identity_verified') is False and state.get('native_lineage_verified') is False,
+                'Estado local observado no vigente')
+    else:
+        require(state.get('status') == 'KNOWN_STATE_READ_ONLY' and
+                state.get('local_enabled') is True and state.get('write_authorized') is False,
+                'Estado no vigente')
     cid = state['career']; require(isinstance(cid, str) and str(uuid.UUID(cid)) == cid, 'Carrera invalida')
     ck = state['checkpoint']; require(hex_ok(ck), 'Checkpoint invalido')
     require((schedule['career'], schedule['checkpoint']) == (cid, ck), 'Fecha de otra carrera')

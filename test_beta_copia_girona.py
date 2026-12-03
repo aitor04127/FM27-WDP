@@ -74,7 +74,7 @@ class BetaCopy(unittest.TestCase):
             with self.assertRaises(FileExistsError):beta.save_json(p,{'x':2})
             self.assertEqual(json.loads(p.read_text()),{'x':1})
 
-    def exercise(self, cancel=False, fail_writer=False, registered=False, sports=False, alias=False):
+    def exercise(self, cancel=False, fail_writer=False, registered=False, sports=False, alias=False, games=False):
         from test_transaccion_anual import fixture
         from contrato_nativo_anual import compact_plan
         from transaccion_anual import apply_expected, population, ordered
@@ -92,6 +92,8 @@ class BetaCopy(unittest.TestCase):
                 reg.executescript('CREATE TABLE career(id,enabled); CREATE TABLE checkpoint(sha,career,parent,date,build,count);')
                 reg.execute('INSERT INTO career VALUES(?,1)',(plan['career'],));reg.execute('INSERT INTO checkpoint VALUES(?,?,?,?,?,?)',(plan['checkpoint'],plan['career'],None,plan['date'],plan['build'],3))
                 policy=dict(plan_sha=plan['plan_sha'],checkpoint=plan['checkpoint'],career=plan['career'],baseline=sha(base),plugin=root,ledger_path=root/'registered_copy_cycles.sqlite3',registry=reg,files_guard=lambda:None)
+            if games:
+                policy.update(games_copy=True,games_paths=beta.registered_games_paths(cur,plan))
             if sports:
                 import beta_anual_nativa
                 policy['sports_trial']=True
@@ -112,7 +114,7 @@ class BetaCopy(unittest.TestCase):
                     for p in current['players']:
                         if p['uid'] in (1,2):p['name']='Copy display '+str(p['uid'])
             def fake_input(text):
-                r=(cur.parent/beta.SPORTS_RESULT_NAME) if sports else work/'result.fm';r.write_bytes(b'changed');return str(r)
+                r=(cur.parent/beta.SPORTS_RESULT_NAME) if sports else policy['games_paths'][1] if games else work/'result.fm';r.write_bytes(b'changed');return str(r)
             def read(f):
                 if f.name=='menu_sesion.json':return dict(ch)
                 return json.loads(f.read_text())
@@ -165,10 +167,20 @@ class BetaCopy(unittest.TestCase):
                         with beta.closing(CopyCycleLedger(policy['ledger_path'])) as reopened:
                             self.assertEqual(reopened.status(plan,policy['registry']),'BLOCKED_CYCLE_ALREADY_VERIFIED')
                 self.assertFalse(report['production_eligible']);self.assertEqual(len(calls),2)
-            self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual(((cur.parent/beta.SPORTS_COPY_NAME) if sports else work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
+            self.assertEqual(cur.read_bytes(),b'\x01');self.assertEqual(((cur.parent/beta.SPORTS_COPY_NAME) if sports else policy['games_paths'][0] if games else work/'WDP_BETA_COPY.fm').read_bytes(),cur.read_bytes())
     def test_simulated_full_flow(self):self.exercise()
     def test_cancel_before_reserving_or_writing(self):self.exercise(cancel=True)
     def test_failed_native_run_keeps_pending(self):self.exercise(fail_writer=True)
+    def test_registered_games_flow(self):self.exercise(registered=True,games=True)
+    def test_registered_games_cancel(self):self.exercise(registered=True,games=True,cancel=True)
+    def test_registered_games_failed_write(self):self.exercise(registered=True,games=True,fail_writer=True)
+    def test_registered_games_paths_refuse_existing(self):
+        with tempfile.TemporaryDirectory() as td:
+            p=Path(td)/'source.fm';p.write_bytes(b'original');plan=dict(career='11111111-2222-4333-8444-555555555555',cycle_year=2027)
+            copy_path,result=beta.registered_games_paths(p,plan)
+            self.assertEqual(copy_path.parent,p.parent);result.write_bytes(b'existing')
+            with self.assertRaises(ValueError):beta.registered_games_paths(p,plan)
+            self.assertEqual(result.read_bytes(),b'existing')
     def test_registered_full_flow(self):self.exercise(registered=True)
     def test_registered_cancel(self):self.exercise(registered=True,cancel=True)
     def test_registered_failed_write(self):self.exercise(registered=True,fail_writer=True)

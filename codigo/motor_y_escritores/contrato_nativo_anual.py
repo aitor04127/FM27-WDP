@@ -17,7 +17,16 @@ def _wire_value(value):
 
 
 def compact_plan(schedule, state, snapshot, changes):
-    initial, rows, cid, year, ck, due = prepare_core(schedule, state, snapshot, changes)
+    return _compact(schedule,state,snapshot,changes,observed=False)
+
+
+def compact_observed_plan(schedule,state,snapshot,changes):
+    """Only for the read-only local coordinator. No registered-career promotion."""
+    return _compact(schedule,state,snapshot,changes,observed=True)
+
+
+def _compact(schedule,state,snapshot,changes,*,observed):
+    initial, rows, cid, year, ck, due = prepare_core(schedule, state, snapshot, changes, observed=observed)
     expected = apply_expected(initial, rows)
     plan = dict(schema=1, scope='ANNUAL_PA_PREFLIGHT_ONLY', build=BUILD,
                 career=cid, cycle_year=year, checkpoint=ck, due_date=due.isoformat(),

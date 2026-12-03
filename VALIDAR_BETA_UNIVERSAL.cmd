@@ -8,7 +8,7 @@ cargo test --locked -p wdp-annual-preflight --features registered-copy-trial > "
 set "RC=%ERRORLEVEL%"
 type "%OUT%\test.log"
 if not "%RC%"=="0" goto failed
-findstr /c:"17 passed; 0 failed;" "%OUT%\test.log" >nul
+findstr /c:"18 passed; 0 failed;" "%OUT%\test.log" >nul
 if errorlevel 1 goto failed
 cargo build --locked -p wdp-annual-preflight --features registered-copy-trial > "%OUT%\build.log" 2>&1
 set "RC=%ERRORLEVEL%"
