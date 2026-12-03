@@ -358,3 +358,8 @@ Validación de grupos y movilidad Windows confirmada por captura: 56 pruebas de 
 ## 03/12/2026 · cierre de SQLite temporal en Windows
 
 Capturas: 58 pruebas raíz PASS y 410 de 411 menú; `WinError 32` en limpieza del directorio de `test_integrated_registered_event_history_real_replay`. `self.addCleanup(reg.close)` se ejecutaba después de `TemporaryDirectory.__exit__`. Cambio exclusivamente de test: `ExitStack` y `closing` liberan SQLite antes de borrar, incluso si falla una aserción. Comprobación instrumentada reproducible: antes FAIL y después PASS; 58 raíz + 411 menú PASS Linux. No se repite escritor ni se altera instalación/partidas, código funcional o condiciones de aceptación. Validación Windows y despliegue autorizado pendientes; estados 13/8/1. Ver `evidencia/continuidad_residente_20261203/cierre_sqlite/`.
+
+
+## 03/12/2026 · bloqueo de SAVE residente (Windows 5d4be86)
+
+469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.

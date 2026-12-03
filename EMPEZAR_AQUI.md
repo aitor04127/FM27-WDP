@@ -1,3 +1,9 @@
+# Continuación vigente · bloqueo SAVE residente (03/12/2026, base Windows 5d4be86)
+
+469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.
+
+---
+
 # Continuación vigente · corrección de cierre SQLite Windows (03/12/2026)
 
 Windows: 58/58 raíz, 410/411 menú; `WinError 32` al borrar la BD temporal de `test_integrated_registered_event_history_real_replay`. Parche residente preparado pero no confirmado ni desplegado. Corrección exclusiva de prueba: `ExitStack` + `closing` antes de salir de `TemporaryDirectory`; no se omiten aserciones. Comprobación instrumentada de cierre antes/después y 469/469 pruebas específicas Linux PASS. Aplicar sobre árbol preparado `df14ac63e8e8a0695bdd71e2d152937070180fce`, repetir validación Windows y continuar el mismo ensayo agrupado descrito en `documentacion/CONTINUIDAD_RESIDENTE_PERSISTENTE.md`. Sin cambios de lógica de producción, instalación o partidas. 22 objetivos y 13/8/1 intactos.

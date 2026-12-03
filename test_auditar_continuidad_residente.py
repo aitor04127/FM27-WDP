@@ -41,3 +41,11 @@ class ResidentContinuity(unittest.TestCase):
         self.assertEqual(assess(graph(),A,since=101)['status'],'SOURCE_AUTOMATIC_LOAD_MISSING');self.assertEqual(assess(graph(),A,since=99)['status'],'SOURCE_AUTOMATIC_LOAD_CORROBORATED')
     def test_unanchored(self):
         g=graph();g['components'][0]['career_candidate']=None;self.assertEqual(assess(g,A,B)['status'],'SOURCE_NOT_ANCHORED_OR_CONFLICT')
+
+    def test_receipt_reported_independently_of_parent(self):
+        g=graph();g['components'][0]['parent_candidates']={}
+        r=assess(g,A,B)
+        self.assertEqual(r['status'],'DESTINATION_PARENT_NOT_CORROBORATED')
+        self.assertTrue(r['checks']['destination_automatic_save'])
+        self.assertFalse(r['checks']['observed_parent'])
+        self.assertFalse(r['write_authorized'])

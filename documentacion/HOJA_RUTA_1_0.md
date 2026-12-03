@@ -149,3 +149,6 @@ Avance 14/15 (03/12/2026, base Windows 282ffb7): acumulados validados. Recibos d
 
 
 Corrección de validación 14/15 (03/12/2026): Windows 58/58 raíz, 410/411 menú por cierre tardío de SQLite temporal de una prueba; cierre explícito anterior a borrado, sin relajar pruebas. 469/469 específicas Linux tras corrección. Ensayo residente real sigue pendiente; 22 objetivos y 13/8/1 intactos.
+
+
+Avance 14/15: 469 pruebas Windows superadas. LOAD A automático corroborado; primer SAVE con `.fm.fm`, segundo con nombre correcto sigue `DESTINATION_PARENT_NOT_CORROBORATED`. Destino `WDP_CONTINUIDAD_20261203_125032.fm` leído, ausente de SQLite, sin recibo/arista. No repetir guardado. Leer `documentacion/BLOQUEO_GUARDADO_RESIDENTE.md`; corrección del indicador SAVE independiente del padre y nuevo auditor retrospectivo offline de ambos ZIP, eventos y SQLite existente. 103 pruebas específicas Linux PASS (4 nuevas). Pendiente informe real y causa exacta. Sin cambiar TTL, permisos, menú o escritor. 22 objetivos, 13/8/1 intactos.

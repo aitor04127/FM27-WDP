@@ -41,10 +41,10 @@ def assess(graph, source, destination=None, since=0):
     loads=[r for r in receipts if r['sha']==source and r['operation']=='LOAD']
     checks=dict(source_automatic_load=bool(loads),destination_automatic_save=False,observed_parent=False,reload_after_restart=False)
     if destination is None:return dict(base,status='SOURCE_AUTOMATIC_LOAD_CORROBORATED' if loads else 'SOURCE_AUTOMATIC_LOAD_MISSING',career_candidate=career,checks=checks)
-    if components.get(destination) is not component or component['parent_candidates'].get(destination)!=[source]:
-        return dict(base,status='DESTINATION_PARENT_NOT_CORROBORATED',career_candidate=career,checks=checks)
     saves=[r for r in receipts if r['sha']==destination and r['operation']=='SAVE']
     checks['destination_automatic_save']=bool(saves)
+    if components.get(destination) is not component or component['parent_candidates'].get(destination)!=[source]:
+        return dict(base,status='DESTINATION_PARENT_NOT_CORROBORATED',career_candidate=career,checks=checks)
     for load in loads:
         for save in saves:
             if (load['run'],load['pid'],load['nonce'],load['loads'])!=(save['run'],save['pid'],save['nonce'],save['loads']):continue
